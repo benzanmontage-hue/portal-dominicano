@@ -1,44 +1,51 @@
 {
-  "updated": "2026-11-28T15:41:28.334668-04:00",
-  "hora": "15:41",
+  "updated": "2026-11-28T15:51:58.271377-04:00",
+  "hora": "15:51",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "psg - lorient",
+      "trafico": "200+",
+      "noticia": "PSG : le groupe convoqué pour la réception de Lorient sans Nuno Mendes",
+      "enlace": "https://www.footmercato.net/a2743467077444889641-psg-le-groupe-convoque-pour-la-reception-de-lorient",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHQI8QTNbXnoJPGeeIout7IyjC0YkOjfQzPsB1oQ36X2OP3PQYYp2ddz5e_fw"
+    },
+    {
       "termino": "real madrid - alavés",
       "trafico": "1000+",
-      "noticia": "Real Madrid - Alavés hoy, en directo: LaLiga EA Sports en vivo, última hora en el Bernabéu",
-      "enlace": "https://as.com/futbol/primera/real-madrid-alaves-hoy-en-directo-laliga-ea-sports-en-vivo-ultima-hora-en-el-bernabeu-f202611-d/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0FYT_Uf3miszaIA3qdXtleDKX0ZwXWriO0tQ-G5x0n51avUsunKG7K-NI308"
+      "noticia": "Real Madrid - Alavés en directo | Última hora de LALIGA EA Sports en vivo hoy",
+      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/r-madrid-alaves/2026/11/28/01_0101_20261128_186_173-directo.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn3EFkQ75wQSNvVbPFvagBgra_fbY03uV8qQwHUtNOi-arFRje2-U5S-srHQE"
     },
     {
       "termino": "ipswich - aston villa",
       "trafico": "100+",
-      "noticia": "Ipswich Town v Aston Villa: Premier League – live",
-      "enlace": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWeec9fDzNxPpigEexi-KRnQNA5i9aJWivkTixM2gseKArkz6B-fCC0jfqvLU"
+      "noticia": "Match Summary",
+      "enlace": "https://www.bbc.com/sport/football/live/cmz9823qpznet",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6tdXYYw3vh7guSUZCbvonhjI-1Js3xo6qof8UlxRy_R025dcpYnS-iT4vgU0"
     },
     {
       "termino": "posiciones de manchester united contra brentford",
       "trafico": "1000+",
-      "noticia": "Match Summary",
-      "enlace": "https://www.bbc.com/sport/football/live/cmz9823qpznet",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzfXTzapNX5EQL3UHcykxOqYQwuX79GreeF1c3EjC44ceNJ8C-LQV9UYh_1Gc"
+      "noticia": "Man Utd 0 Brentford 4: Relegation concerns grow as Pochettino’s first game at Old Trafford ends in heavy defeat",
+      "enlace": "https://www.nytimes.com/athletic/7814365/2026/11/28/man-utd-brentford-recap-analysis/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq8C-j9CovISjiMkVHNcpLpF7ZKzsaY8NrLNyen-szNsgst4It-Q8-9UBFKuI"
     },
     {
       "termino": "rafael devers",
       "trafico": "200+",
-      "noticia": "Varios de RD en “Equipo de Estrellas no Premiadas” de la MLB",
-      "enlace": "https://elnuevodiario.com.do/varios-de-rd-en-equipo-de-estrellas-no-premiadas-de-la-mlb/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMMIYOX5Yt735mgHjx11Y4CronVhL9vY1CPVuOkcEXBRlJjDyshMa8XpIMWRU"
+      "noticia": "Players NY Mets fans can t stop dreaming about who definitely aren t coming to Queens",
+      "enlace": "https://risingapple.com/ny-mets-fans-players-cant-stop-dreaming-definitely-not-coming",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVVMvwy-PTYyd0djTXSNQ4eEQ05-FTD0cYHKpw-800sHQ0bQULDcumJIPnddI"
     },
     {
       "termino": "elche c. f. - atlético madrid",
       "trafico": "2000+",
-      "noticia": "Anselmi:  Tengo una profunda admiración por Simeone",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17568958/martin-anselmi-admiracion-diego-simeone-elche-atletico",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqtAtlObK2fmLm4kinRBKSSpYWEDbi9xiMDFabuFCWSZfZU61M9VymhbqmEPg"
+      "noticia": "VIDEO: Julián Álvarez coronó una gran jugada colectiva con un golazo ante Elche",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17574221/video-julian-alvarez-corono-una-gran-jugada-colectiva-con-un-golazo-ante-elche",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMDc-bSiXViZlgiqSbd2vgglRG-UEAOAw4bgymXGEAjAKF7HCLAtN5Uq3oMVs"
     },
     {
       "termino": "posiciones de al-hazm contra al-nassr",
@@ -67,13 +74,6 @@
       "noticia": "Designan juez para controlar investigaciones contra diputados vinculados a lavado de activos",
       "enlace": "https://listindiario.com/la-republica/justicia/20261128/designan-juez-controlar-investigaciones-diputados-vinculados-lavado-activos_931795.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfXf9WEKO0E6LoNxxakvpM7A4bZPQrTbjwK7EeM8WU4hh4fTwhMbNFRimnxm0"
-    },
-    {
-      "termino": "real betis - rayo vallecano",
-      "trafico": "500+",
-      "noticia": "El Rayo acaba con la racha del Betis y se estrena a domicilio",
-      "enlace": "https://elpais.com/deportes/futbol/2026-11-28/el-rayo-acaba-con-la-racha-del-betis-y-se-estrena-a-domicilio.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQf30SnfAHvaayJTfSuRAYWSeNweiMgqV4w4WPUK51eYP38rvCoWo29eRu8NQ"
     }
   ]
 }
