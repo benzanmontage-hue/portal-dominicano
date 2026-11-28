@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-28T10:58:40.161661-04:00",
-  "hora": "10:58",
+  "updated": "2026-11-28T11:08:59.975048-04:00",
+  "hora": "11:08",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "posiciones de al-hazm contra al-nassr",
+      "trafico": "200+",
+      "noticia": "[STREAM@TV] How to Watch Al Hazem vs. Al Nassr Online for Free Start Time, Live Streaming   TV Channels in USA and Other Countries",
+      "enlace": "https://www.tallahatchienews.ms/node/479441",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw219bYHkbj9DFYQg_sRucn-ludx6MHiGZzfhGcDStpeACMbS_TGgWfnxEwx0"
+    },
     {
       "termino": "hamburg - bayern",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "real betis - rayo vallecano",
       "trafico": "200+",
-      "noticia": "Alineaciones oficiales del Betis - Rayo de LaLiga EA Sports 2026-2027: Junior Firpo vuelve a ocupar el lateral izquierdo",
-      "enlace": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/alineaciones-probables-betis-rayo-laliga-sports-20262027-20261127220746-nts.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqAwAP0BeboK3eLORdcdnQEXmZPX06-g2QXZ4zLtfO5GzcHoAkaL2y-7erYu0"
+      "noticia": "Cucho lidera el ataque bético ante un Rayo con Pedrosa y Álvaro",
+      "enlace": "https://www.infobae.com/espana/agencias/2026/11/28/cucho-lidera-el-ataque-betico-ante-un-rayo-con-pedrosa-y-alvaro/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
     },
     {
       "termino": "esmil rogers",
@@ -32,13 +39,6 @@
       "noticia": "Boletín de Prensa No.34 – Águilas Cibaeñas – Serie Regular 2026-27",
       "enlace": "https://aguilas.com.do/boletin-de-prensa-no-34-aguilas-cibaenas-serie-regular-2026-27/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMj-UBx72IZGkyUxTJlj_UHuXTDb2ItxdpkWqokRgMJaXUj9V2SiX93ltAh18"
-    },
-    {
-      "termino": "al hazm – al-nassr fc",
-      "trafico": "200+",
-      "noticia": "[STREAM@TV] How to Watch Al Hazem vs. Al Nassr Online for Free Start Time, Live Streaming   TV Channels in USA and Other Countries",
-      "enlace": "https://www.tallahatchienews.ms/node/479441",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw219bYHkbj9DFYQg_sRucn-ludx6MHiGZzfhGcDStpeACMbS_TGgWfnxEwx0"
     },
     {
       "termino": "diario libre",
@@ -62,18 +62,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8b2kDSGLl2K0AsgS3wDJZSHTyTZgloXh5RgAJMjRYQpduwNBAChKMV0e4MoU"
     },
     {
+      "termino": "nba",
+      "trafico": "500+",
+      "noticia": "Luka SHOVED out of NBA Cup contention",
+      "enlace": "https://www.teamziller.com/luka-doncic-shove-lakers-vs-spurs-nba-cup-celtics-raptors/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkGpkj3LkP_BmiTXTvZ0x-hKc3N1nbAQQk4-3aN4M_Eac95t7SFZyzsgC22Hs"
+    },
+    {
       "termino": "trail blazers - warriors",
       "trafico": "2000+",
       "noticia": "Yaxel Lendeborg, Warriors fail to overcome abysmal start in loss to Blazers",
       "enlace": "https://www.goldenstateofmind.com/general/113725/yaxel-lendeborg-warriors-fail-to-overcome-abysmal-start-in-loss-to-blazers",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPXmHkrKiD8y_6PIsJEOMOn29aFFnX4urLqwmBYXlz2IQqNDc7zeb1XzleBeU"
-    },
-    {
-      "termino": "timberwolves - grizzlies",
-      "trafico": "200+",
-      "noticia": "NBA: Memphis Grizzlies at Minnesota Timberwolves",
-      "enlace": "https://www.reutersconnect.com/item/nba-memphis-grizzlies-at-minnesota-timberwolves/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0NTg4NjE%3D?utm_medium=rcom-article-media utm_campaign=rcom-rcp-lead",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTS9OORdtWjzCh1XGVjnfOMQvGJ_w8UDnYTMyb6-4KqXFSXEMxYBPbJrE0UTHc"
     }
   ]
 }
