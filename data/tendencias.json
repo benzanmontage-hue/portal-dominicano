@@ -1,20 +1,27 @@
 {
-  "updated": "2026-11-28T16:44:26.542205-04:00",
-  "hora": "16:44",
+  "updated": "2026-11-28T16:54:50.787563-04:00",
+  "hora": "16:54",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "inter - genoa",
+      "trafico": "100+",
+      "noticia": "LIVE Inter-Genoa 3-0 Serie A 2026/2027: Sucic segna su rigore",
+      "enlace": "https://www.virgilio.it/sport/dirette/live/serie-a/28-11-2026/inter-genoa/2638245/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0Ah-WolDIcLolwD8DGQu4YUPutvo7QOQ9PC5ryjlBp2JUVkzO9tLm8u0IBaI"
+    },
+    {
       "termino": "posiciones de elche c. f. contra atlético de madrid",
       "trafico": "200+",
-      "noticia": "Elche 2-3 Atlético (Nov 28, 2026) Game Analysis",
-      "enlace": "https://www.espn.com/soccer/report/_/gameId/401882793",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5b5pvTKcGW1WIKYSb3JrNkEj64zzrW4EFeh7zA5V3K1NSFK_huvJem_IbEME"
+      "noticia": "Elche vs Atlético Madrid: Spanish La Liga stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/cqn70z87v6ndt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     },
     {
       "termino": "psg - lorient",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "PSG : le groupe convoqué pour la réception de Lorient sans Nuno Mendes",
       "enlace": "https://www.footmercato.net/a2743467077444889641-psg-le-groupe-convoque-pour-la-reception-de-lorient",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHQI8QTNbXnoJPGeeIout7IyjC0YkOjfQzPsB1oQ36X2OP3PQYYp2ddz5e_fw"
@@ -24,7 +31,7 @@
       "trafico": "5000+",
       "noticia": "Real Madrid - Alavés hoy, en directo: LaLiga EA Sports en vivo, última hora en el Bernabéu",
       "enlace": "https://as.com/futbol/primera/real-madrid-alaves-hoy-en-directo-laliga-ea-sports-en-vivo-ultima-hora-en-el-bernabeu-f202611-d/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-yxuD-Gi7TqfSTBIpS1SeylOJytC9WjmCfD-Xwb0MpadJHqiKvDaErmeDhp0"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLUxIoBePFWwiqMPyH-Y3KVB4o-8qOuTf_zcDEsdJFhOgwwcV2uZUI8elNcBw"
     },
     {
       "termino": "ipswich - aston villa",
@@ -36,9 +43,9 @@
     {
       "termino": "posiciones de manchester united contra brentford",
       "trafico": "1000+",
-      "noticia": "Manchester United vs Brentford: Premier League preview, team news, stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/cmn0d5804z76t",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoZKYugCzDFTo4qtlBnQeu27d128BjyBtbunBck-DLGeO_hRxDnnrvYaa84Xo"
+      "noticia": "Man United at risk of going bottom of Premier League after 4-0 Brentford loss",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50622177/man-united-brentford-premier-league",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_SAzoqGL2quz3uR-4qeXXT8flE0aJ7hynR5Jthr95klEMKv0nO56Iw0jtY6U"
     },
     {
       "termino": "rafael devers",
@@ -67,13 +74,6 @@
       "noticia": "Al-Hazem FC vs. Al-Nassr FC - Final Score - November 28, 2026",
       "enlace": "https://www.foxsports.com/soccer/saudi-pro-league-al-hazem-fc-vs-al-nassr-fc-nov-28-2026-game-boxscore-1101055",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNVjT7d5fNZDfK9VfBxoWaKXRuqYbFYj51UqpRiBjsO6YQbEO_madDDyXxzo"
-    },
-    {
-      "termino": "hamburg - bayern",
-      "trafico": "500+",
-      "noticia": "So emotional blickt Vuskovic auf sein Comeback",
-      "enlace": "https://www.sport1.de/tv-video/video/so-emotional-blickt-vuskovic-auf-sein-hsv-comeback__c3b55da5-57bd-48a5-b1ec-cd9a6574c298",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-yMaC-Vi-uS49O5fOKHeLkv4d5pri80iOT75IdcLT9jtPT217qT6zNrXyNao"
     }
   ]
 }
