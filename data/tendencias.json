@@ -1,16 +1,23 @@
 {
-  "updated": "2026-11-28T11:08:59.975048-04:00",
-  "hora": "11:08",
+  "updated": "2026-11-28T11:19:22.491813-04:00",
+  "hora": "11:19",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "manchester united - brentford",
+      "trafico": "200+",
+      "noticia": "Manchester United v Brentford buildup, Premier League news and more – matchday live",
+      "enlace": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-buildup-premier-league-news-and-more-matchday-live",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7nlSD0-Jf-JQBA0rZeVjjKi4AS3hdIxzyMDHf2olwgpq4gv5UxrJ6mMQ4rCk"
+    },
+    {
       "termino": "posiciones de al-hazm contra al-nassr",
       "trafico": "200+",
-      "noticia": "[STREAM@TV] How to Watch Al Hazem vs. Al Nassr Online for Free Start Time, Live Streaming   TV Channels in USA and Other Countries",
-      "enlace": "https://www.tallahatchienews.ms/node/479441",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw219bYHkbj9DFYQg_sRucn-ludx6MHiGZzfhGcDStpeACMbS_TGgWfnxEwx0"
+      "noticia": "Al-Hazem FC vs. Al-Nassr FC - Final Score - November 28, 2026",
+      "enlace": "https://www.foxsports.com/soccer/saudi-pro-league-al-hazem-fc-vs-al-nassr-fc-nov-28-2026-game-boxscore-1101055",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNVjT7d5fNZDfK9VfBxoWaKXRuqYbFYj51UqpRiBjsO6YQbEO_madDDyXxzo"
     },
     {
       "termino": "hamburg - bayern",
@@ -29,9 +36,16 @@
     {
       "termino": "real betis - rayo vallecano",
       "trafico": "200+",
-      "noticia": "Cucho lidera el ataque bético ante un Rayo con Pedrosa y Álvaro",
-      "enlace": "https://www.infobae.com/espana/agencias/2026/11/28/cucho-lidera-el-ataque-betico-ante-un-rayo-con-pedrosa-y-alvaro/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
+      "noticia": "0-1. El Rayo gana con justicia en La Cartuja",
+      "enlace": "https://holanews.com/0-1-el-rayo-gana-con-justicia-en-la-cartuja/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRiZ91A6Mux2D-xWoHx68lE_47bmfKXwDfD4NK5xgdUYyhm-LeI_SYUkbTS7o"
+    },
+    {
+      "termino": "al hazm – al-nassr fc",
+      "trafico": "200+",
+      "noticia": "Costa strike sees Al-Nassr past Al-Hazem to draw level with Al-Qadsiah at SPL summit",
+      "enlace": "https://www.arabnews.com/saudi-pro-league/costa-strike-sees-al-nassr-past-al-hazem-to-draw-level-with-al-qadsiah-at-spl-summit-3014383",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpAYM5j7XxPCMxAnpp7gY1UHoQpNepbsmOnZt2nZGXEHKtJdEQD4x2lKdGF3A"
     },
     {
       "termino": "esmil rogers",
@@ -43,9 +57,9 @@
     {
       "termino": "diario libre",
       "trafico": "200+",
-      "noticia": "Presidencia aclara que imagen de Abinader junto a Eliezer Salvador es un fotomontaje",
-      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/11/27/presidencia-desmiente-fotomontaje-de-abinader-con-eliezer-salvador/3733806",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXsu3uegcd4ThwyTxympARyYRInoUUJPmMPWvxLN4z0vqNanvykN_sueECn-4"
+      "noticia": "EE. UU. insiste en que República Dominicana exija a Viettel utilizar tecnología confiable",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/11/27/embajadora-leah-f-campos-sobre-viettel-republica-dominicana/3733783",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp4hCjjCHrUC6RquMeArZR2QExaQw2V5tSEDkXOJujR3aPHOusRVor2_9dROk"
     },
     {
       "termino": "combustible",
@@ -60,20 +74,6 @@
       "noticia": "Minerd y MAP reconocen 41 centros regionales y distritos en Premio a la Calidad Educativa 2026",
       "enlace": "https://elnuevodiario.com.do/minerd-y-map-reconocen-41-centros-regionales-y-distritos-en-premio-a-la-calidad-educativa-2026/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8b2kDSGLl2K0AsgS3wDJZSHTyTZgloXh5RgAJMjRYQpduwNBAChKMV0e4MoU"
-    },
-    {
-      "termino": "nba",
-      "trafico": "500+",
-      "noticia": "Luka SHOVED out of NBA Cup contention",
-      "enlace": "https://www.teamziller.com/luka-doncic-shove-lakers-vs-spurs-nba-cup-celtics-raptors/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkGpkj3LkP_BmiTXTvZ0x-hKc3N1nbAQQk4-3aN4M_Eac95t7SFZyzsgC22Hs"
-    },
-    {
-      "termino": "trail blazers - warriors",
-      "trafico": "2000+",
-      "noticia": "Yaxel Lendeborg, Warriors fail to overcome abysmal start in loss to Blazers",
-      "enlace": "https://www.goldenstateofmind.com/general/113725/yaxel-lendeborg-warriors-fail-to-overcome-abysmal-start-in-loss-to-blazers",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPXmHkrKiD8y_6PIsJEOMOn29aFFnX4urLqwmBYXlz2IQqNDc7zeb1XzleBeU"
     }
   ]
 }
