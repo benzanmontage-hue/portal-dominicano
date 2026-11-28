@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-28T15:20:37.203257-04:00",
-  "hora": "15:20",
+  "updated": "2026-11-28T15:30:59.298771-04:00",
+  "hora": "15:30",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real madrid - alavés",
+      "trafico": "200+",
+      "noticia": "Real Madrid - Alavés hoy, en directo: LaLiga EA Sports en vivo, última hora en el Bernabéu",
+      "enlace": "https://as.com/futbol/primera/real-madrid-alaves-hoy-en-directo-laliga-ea-sports-en-vivo-ultima-hora-en-el-bernabeu-f202611-d/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0FYT_Uf3miszaIA3qdXtleDKX0ZwXWriO0tQ-G5x0n51avUsunKG7K-NI308"
+    },
     {
       "termino": "ipswich - aston villa",
       "trafico": "100+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "rafael devers",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Varios de RD en “Equipo de Estrellas no Premiadas” de la MLB",
       "enlace": "https://elnuevodiario.com.do/varios-de-rd-en-equipo-de-estrellas-no-premiadas-de-la-mlb/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMMIYOX5Yt735mgHjx11Y4CronVhL9vY1CPVuOkcEXBRlJjDyshMa8XpIMWRU"
@@ -43,9 +50,9 @@
     {
       "termino": "hamburg - bayern",
       "trafico": "500+",
-      "noticia": "Liveticker | Hamburger SV - Bayern München 0:0 | 11. Spieltag | Bundesliga 2026/27",
-      "enlace": "https://www.kicker.de/hsv-gegen-bayern-2026-bundesliga-5226904/ticker",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPNtwvzAeYJHYr6gZsbEYAGipZgBkHNcKqr-rJFT8EIyw6b7rB9z_rga9eoew"
+      "noticia": "„Ich war wie tot!“ Vuskovic mit emotionaler Beichte nach seinem HSV-Comeback",
+      "enlace": "https://www.mopo.de/sport/hsv/ich-war-wie-tot-vuskovic-mit-emotionaler-beichte-nach-seinem-hsv-comeback/5110023",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSB2NknuXOQKBOuXWMEm-MdCl9xbUu4YhLMlYMwsv0JcM-13iK7vIeug0tzCJM"
     },
     {
       "termino": "coerción",
@@ -67,13 +74,6 @@
       "noticia": "El Rayo acaba con la racha del Betis y se estrena a domicilio",
       "enlace": "https://elpais.com/deportes/futbol/2026-11-28/el-rayo-acaba-con-la-racha-del-betis-y-se-estrena-a-domicilio.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQf30SnfAHvaayJTfSuRAYWSeNweiMgqV4w4WPUK51eYP38rvCoWo29eRu8NQ"
-    },
-    {
-      "termino": "al hazm – al-nassr fc",
-      "trafico": "200+",
-      "noticia": "Video: historic record as Al-Nassr write their name in gold in the Roshn Saudi League",
-      "enlace": "https://www.goal.com/en/news/video-historic-record-as-al-nassr-write-their-name-in-gold-in-the-roshn-saudi-league/blt503e7ef7ea8f0003",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZadsSbCsYcAlIg1DSkDOCzYK8UUoNgw4ep9bXui1qhNHPh2dz5wAHfKUMq2M"
     }
   ]
 }
