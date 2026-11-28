@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-28T14:49:08.872271-04:00",
-  "hora": "14:49",
+  "updated": "2026-11-28T14:59:39.753490-04:00",
+  "hora": "14:59",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "ipswich - aston villa",
+      "trafico": "100+",
+      "noticia": "Match Summary",
+      "enlace": "https://www.bbc.com/sport/football/live/cmz9823qpznet",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6tdXYYw3vh7guSUZCbvonhjI-1Js3xo6qof8UlxRy_R025dcpYnS-iT4vgU0"
+    },
     {
       "termino": "posiciones de manchester united contra brentford",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "Video: historic record as Al-Nassr write their name in gold in the Roshn Saudi League",
       "enlace": "https://www.goal.com/en/news/video-historic-record-as-al-nassr-write-their-name-in-gold-in-the-roshn-saudi-league/blt503e7ef7ea8f0003",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZadsSbCsYcAlIg1DSkDOCzYK8UUoNgw4ep9bXui1qhNHPh2dz5wAHfKUMq2M"
-    },
-    {
-      "termino": "esmil rogers",
-      "trafico": "100+",
-      "noticia": "Boletín de Prensa No.34 – Águilas Cibaeñas – Serie Regular 2026-27",
-      "enlace": "https://aguilas.com.do/boletin-de-prensa-no-34-aguilas-cibaenas-serie-regular-2026-27/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMj-UBx72IZGkyUxTJlj_UHuXTDb2ItxdpkWqokRgMJaXUj9V2SiX93ltAh18"
     }
   ]
 }
