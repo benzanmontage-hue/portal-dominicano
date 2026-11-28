@@ -1,10 +1,31 @@
 {
-  "updated": "2026-11-28T09:14:42.253220-04:00",
-  "hora": "09:14",
+  "updated": "2026-11-28T09:25:08.721372-04:00",
+  "hora": "09:25",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real betis - rayo vallecano",
+      "trafico": "200+",
+      "noticia": "Alineaciones oficiales del Betis - Rayo de LaLiga EA Sports 2026-2027: Junior Firpo vuelve a ocupar el lateral izquierdo",
+      "enlace": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/alineaciones-probables-betis-rayo-laliga-sports-20262027-20261127220746-nts.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqAwAP0BeboK3eLORdcdnQEXmZPX06-g2QXZ4zLtfO5GzcHoAkaL2y-7erYu0"
+    },
+    {
+      "termino": "al hazm – al-nassr fc",
+      "trafico": "100+",
+      "noticia": "[STREAM@TV] How to Watch Al Hazem vs. Al Nassr Online for Free Start Time, Live Streaming   TV Channels in USA and Other Countries",
+      "enlace": "https://www.tallahatchienews.ms/node/479441",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw219bYHkbj9DFYQg_sRucn-ludx6MHiGZzfhGcDStpeACMbS_TGgWfnxEwx0"
+    },
+    {
+      "termino": "juez",
+      "trafico": "100+",
+      "noticia": "Designan juez para controlar investigaciones contra diputados vinculados a lavado de activos",
+      "enlace": "https://listindiario.com/la-republica/justicia/20261128/designan-juez-controlar-investigaciones-diputados-vinculados-lavado-activos_931795.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfXf9WEKO0E6LoNxxakvpM7A4bZPQrTbjwK7EeM8WU4hh4fTwhMbNFRimnxm0"
+    },
     {
       "termino": "diario libre",
       "trafico": "200+",
@@ -49,31 +70,10 @@
     },
     {
       "termino": "spurs - lakers",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "The San Antonio Spurs Earn the Win",
       "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600071",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlCa7J0jltrgmvGmRrrF9ExKeTjlmNj-CED48aR6Choa26kHvFnZS9Z2Fonck"
-    },
-    {
-      "termino": "celtics - hawks",
-      "trafico": "200+",
-      "noticia": "Jalen Johnson News: Posts double-double in Friday s win",
-      "enlace": "https://www.rotowire.com/basketball/headlines/jalen-johnson-news-posts-double-double-in-fridays-win-541244",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfXm-fJKxSfvN4JDANMkD0wFZ0P6isNY82VIbvE-C_O2clkizORWmGDZ7YUnY"
-    },
-    {
-      "termino": "alofoke casa 3",
-      "trafico": "200+",
-      "noticia": "“Las Mellas”, de ‘La casa de Alofoke 3’, quedan eliminadas del reality tras agredir a Manuel Conet",
-      "enlace": "https://listindiario.com/entretenimiento/farandula/20261126/mellas-casa-alofoke-3-quedan-eliminadas-reality-agredir-manuel-conet_931598.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUgeo3BVajb3sK4ADVj6X0ZZCMdAUeMaurl-UaNo_Ngu0tQyGg5t8f4b8cEQE"
-    },
-    {
-      "termino": "colombia - república dominicana",
-      "trafico": "500+",
-      "noticia": "Quiñones y Feliz lideran triunfo cómodo ante Colombia y RD se pone al frente del Grupo E",
-      "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/11/28/mundial-fiba-2027-rd-arrolla-110-68-a-colombia-y-lidera-grupo-e/3733978",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJBpI6dr5jejWaRcPs3IZpEwu-d8qFVU3S5oTwErvVK1Dlc46o7e0XK651i4c"
     }
   ]
 }
