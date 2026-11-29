@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-28T22:28:32.886955-04:00",
-  "hora": "22:28",
+  "updated": "2026-11-28T22:38:49.447697-04:00",
+  "hora": "22:38",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "instituto - river plate",
+      "trafico": "100+",
+      "noticia": "Dónde ver Instituto vs River hoy: canal y horario del Clausura",
+      "enlace": "https://www.365scores.com/es/news/donde-ver-instituto-vs-river-hoy-tv/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnW6s6Ovs7L8kUdhePicWqe8isWUHGVJo1LN-VeD0lPpcBcllKO9AUOWDgSCU"
+    },
     {
       "termino": "bucks - thunder",
       "trafico": "100+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "rockets - 76ers",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Rockets test dominant rebounding against surging 76ers",
       "enlace": "https://www.cbssports.com/nba/news/rockets-test-dominant-rebounding-against-surging-76ers/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
@@ -50,9 +57,9 @@
     {
       "termino": "wizards - magic",
       "trafico": "500+",
-      "noticia": "Orlando Magic vs. Washington Wizards Live Score and Stats - November 28, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261128_ORL@WAS/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9CeH0Lwqw7LQgP7t1O6ucGICJxX3XBXrQpq_6CRDU95JLHa3EusH5OiXiRs8"
+      "noticia": "Jevon Carter has season-high 17 points in perfect first half as Magic rout Wizards 116-91",
+      "enlace": "https://www.thestar.com/sports/basketball/jevon-carter-has-season-high-17-points-in-perfect-first-half-as-magic-rout-wizards-116-91/article_8c8a3fea-2a70-5be2-8fcf-e9e35beddd4b.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQykA2DALg65DImAc07C7fMCjvUu7Se6owxUeA5e0VXu2soWNPzaARtqdxuq8c"
     },
     {
       "termino": "classement real madrid – deportivo alavés",
@@ -67,13 +74,6 @@
       "noticia": "Palmeiras 1 x 0 Estudiantes | Taça Conmebol Libertadores: melhores momentos",
       "enlace": "https://ge.globo.com/sp/futebol/libertadores/jogo/28-11-2026/palmeiras-estudiantes-lp.ghtml",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoKpl6CkFfK80hYViKT0UUDHy2H0l8CjTQ8QfjSqYngqGNdF7xzkwCv622FhE"
-    },
-    {
-      "termino": "méxico - haití",
-      "trafico": "200+",
-      "noticia": "México Femenil supera a Haití y está de vuelta en un Mundial",
-      "enlace": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17576008/mexico-femenil-vs-haiti-concacaf-w-boleto-mundial-olimpicos",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLZxF-Wr2xYAw25H4A4HsZ7AZt2z3YQ7Gy7lkTeUqBVOsCBePnsv840GnmX0A"
     }
   ]
 }
