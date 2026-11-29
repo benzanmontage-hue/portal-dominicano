@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T08:51:26.135666-04:00",
-  "hora": "08:51",
+  "updated": "2026-11-29T09:01:52.626736-04:00",
+  "hora": "09:01",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bono navideño",
+      "trafico": "100+",
+      "noticia": "Raquel Peña comparte almuerzo navideño con más de mil personas en Santo Domingo Norte",
+      "enlace": "https://hoy.com.do/el-pais/raquel-pena-comparte-almuerzo-navideno-mil-personas-santo-domingo-norte_1110261.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDEVUs0ZiMR6Th8myZb9cmmhcRA1e6joLMT5eUBQmHmSkFec_WwGPx6NHA-QM"
+    },
     {
       "termino": "everton - liverpool",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Plantean soluciones a desafíos de comunicación del sector empresarial dominicano",
       "enlace": "https://hoy.com.do/vivir/plantean-soluciones-desafios-comunicacion-sector-empresarial-dominicano_1110171.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDZhlaX8LnOv48WQcGNdyt1qsanFljwS2DEbqsYrWBz4GD9OWz1iNIkXu9OSM"
-    },
-    {
-      "termino": "alfredo escalera",
-      "trafico": "1000+",
-      "noticia": "Fallece el excampeón mundial de boxeo, Alfredo “El Salsero” Escalera, a los 74 años",
-      "enlace": "https://www.elnuevodia.com/deportes/boxeo/notas/fallece-el-excampeon-mundial-de-boxeo-alfredo-el-salsero-escalera-a-los-74-anos/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQW4Zkahm-67y_sE-4Moic3bIUjna7DKVAM47nagLQdA4BV6QakltULVPQiNrA"
     }
   ]
 }
