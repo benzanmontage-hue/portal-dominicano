@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T16:51:14.803399-04:00",
-  "hora": "16:51",
+  "updated": "2026-11-29T17:01:35.822562-04:00",
+  "hora": "17:01",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real sociedad - sevilla",
+      "trafico": "100+",
+      "noticia": "Alineación posible del Sevilla ante la Real en LaLiga EA Sports",
+      "enlace": "https://as.com/futbol/primera/alineacion-posible-del-sevilla-ante-la-real-en-laliga-ea-sports-f202611-n/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNnBZ3dP_KVLOZOE97MHC52AEv_0CeHQCAI3QqAfnyXupcpBonnuvMZYMVKig"
+    },
     {
       "termino": "cavaliers - heat",
       "trafico": "200+",
@@ -15,23 +22,16 @@
     {
       "termino": "como - juventus",
       "trafico": "200+",
-      "noticia": "Salvaje agresión de Kolo Muani a Álex Valle en el Como-Juve: a la calle en el 4′",
-      "enlace": "https://as.com/futbol/videos/salvaje-agresion-de-kolo-muani-a-alex-valle-en-el-como-juve-a-la-calle-en-el-4-f202611-v/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr6M5EL2V27W6E3JnNoYA3eMLp1WSSc05NScRQECyyWPYzv4zJGgbPuH5XUVo"
+      "noticia": "¡Golazo de Nico Paz! Un tiro libre espectacular sorprende a Juventus y adelanta al Como",
+      "enlace": "https://www.telemundo.com/deportes/serie-a/video/golazo-de-nico-paz-un-tiro-libre-espectacular-sorprende-a-juventus-y-adelanta-al-como-tmvo13249408",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlVYaNt6VPo-LScCT9_YE8KNghH20g71TGctVAFx_wsGlgqIvQcoiAaGUDPaw"
     },
     {
       "termino": "posiciones de arsenal contra manchester city",
       "trafico": "2000+",
-      "noticia": "Arsenal rescue draw, Man City denied a last-gasp penalty appeal",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50634775/arsenal-draw-man-city-gianluigi-donnarumma",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2I_E9VYGV9sRToHZEDU2vdZ4TDEvgser8BBF9hGcNuV8U-AkYRGnhFKz6u8k"
-    },
-    {
-      "termino": "elecciones en españa 2026",
-      "trafico": "100+",
-      "noticia": "Resultados Elecciones Generales 2026 en España, escrutinio en directo | 4% escrutado: PP y Vox sumarían 167 diputados, a 11 de la mayoría absoluta",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c7fc5d45823561934e49a-directo.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDCRVQQXPU_0B4X5I9XtAan5gzU5pWpeKjPMlghVH20k6pi3TQRiPJex8pVxc"
+      "noticia": "Club statement on Arsenal game",
+      "enlace": "https://www.mancity.com/news/mens/club-statement-arsenal-game-referee-decisions-63931579",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0dSe5UjUQ__IsfmlHwK1diwAq238tDqV4C_X1BAOHoGyu2SrjzLy3jLFi-YI"
     },
     {
       "termino": "roma - monza",
@@ -57,9 +57,9 @@
     {
       "termino": "laliga",
       "trafico": "500+",
-      "noticia": "Licensable picture: LaLiga - Deportivo de A Coruna v FC Barcelona",
-      "enlace": "https://www.reutersconnect.com/item/laliga-deportivo-de-a-coruna-v-fc-barcelona/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxOFEzRzU",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZDePoNyoEGMXDxz3IVC5yyx4ftQtSmVRXhOtRqereFJgNLd5xybSeRTsRwLc"
+      "noticia": "Licensable picture: Davis Cup - Final 8 - Final - Italy v Spain",
+      "enlace": "https://www.reutersconnect.com/item/davis-cup-final-8-final-italy-v-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxR1gxV0c",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTw6Bv_FEsEKqlxUMYjUSsrM8ZB7WJRKPTcUNtZGCaN4VriE6iEdrlAgWTnnLM"
     },
     {
       "termino": "catalina princesa de gales",
