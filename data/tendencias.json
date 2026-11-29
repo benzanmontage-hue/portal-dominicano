@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T15:38:35.062343-04:00",
-  "hora": "15:38",
+  "updated": "2026-11-29T15:48:54.053529-04:00",
+  "hora": "15:48",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -11,6 +11,13 @@
       "noticia": "Roma, tutto facile. Con il Monza decidono Malen e Soulè: finisce 4-0. Gasp torna secondo",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Roma/29-11-2026/live-roma-monza-serie-a-risultato-e-gol-in-diretta.shtml",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXZ2AVDfzINBZDfmQyKu84FWyhJPuGDNR9e992_KS0s3mr5VsbGN8-PTZtA7E"
+    },
+    {
+      "termino": "elecciones españa",
+      "trafico": "100+",
+      "noticia": "Resultados de las elecciones generales 29N, en directo | El sondeo de TVE da como ganador al PP y Feijóo podrá gobernar con el apoyo de Vox",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm-hNgqIqO3E6V8FTBEtqqkaBPLZIBSJKy6-6BokvFmr7QdV5AA58H2JRB6pw"
     },
     {
       "termino": "celta de vigo - villarreal",
@@ -43,9 +50,9 @@
     {
       "termino": "arsenal - manchester city",
       "trafico": "2000+",
-      "noticia": "Arsenal 2-2 Man City: Jurrien Timber rescues point for Gunners in dramatic draw",
-      "enlace": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCJJYotf2eAgskXcusROuKmYCSRrGyRny9wZlnAAySnOAp0NdOoFn-TEtMMzg"
+      "noticia": "Arsenal 2-2 Man City: Visitors controversially denied stoppage-time penalty by VAR in thrilling draw",
+      "enlace": "https://www.skysports.com/football/news/13613244/arsenal-2-2-man-city-visitors-controversially-denied-stoppage-time-penalty-by-var-in-thrilling-draw",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjZH7b3IIvnroY6LBljpq5SDOsdygY4QjXod75L0hpXTrr9zONyvTdFm0n-IA"
     },
     {
       "termino": "sunderland afc - tottenham",
@@ -64,16 +71,9 @@
     {
       "termino": "deportivo - barcelona",
       "trafico": "10000+",
-      "noticia": "Deportivo - Barcelona resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-barcelona/2026/11/29/01_0101_20261129_180_178-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPbeI-DDBDbPFDcemKoKYt-t4byjfYfaqWxj7tiaH8PQhE68bsEFAZTN-rU4o"
-    },
-    {
-      "termino": "deportivo – barcelone",
-      "trafico": "2000+",
-      "noticia": "La Corogne - Barcelone : les compositions officielles",
-      "enlace": "https://www.footmercato.net/a6707521411625820611-la-corogne-barcelone-les-compositions-officielles",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEvL8inRQMwK1WICNc9soNvNWfKFQpaMdtenC-fcXzIwH68PjLyx82ew0k2uY"
+      "noticia": "Barcelona: alineaciones vs Deportivo en la J14 de LaLiga",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17577724/barcelona-vs-deportivo-alineacion-jornada-14-laliga",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyfSm1areugZ0OiVvRd6PZM4bOF987xB1e_D8H0OQQQAg2Y79xlzjqqCFmqKA"
     }
   ]
 }
