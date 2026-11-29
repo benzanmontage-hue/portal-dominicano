@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T10:04:19.220331-04:00",
-  "hora": "10:04",
+  "updated": "2026-11-29T10:14:45.170640-04:00",
+  "hora": "10:14",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "valencia c. f. - osasuna",
+      "trafico": "100+",
+      "noticia": "Javier Aguirre: no he perdido el hambre de ganar en España",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17573340/javier-aguirre-valencia-vs-osasuna-sin-perder-hambre-ganar",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDJS0fwERajz6EiznXbtEyIZKcD84XTG315qyN9a1NsgLpKBKvohVX7239SA"
+    },
     {
       "termino": "premier league",
       "trafico": "100+",
@@ -57,9 +64,9 @@
     {
       "termino": "instituto - river plate",
       "trafico": "100+",
-      "noticia": "River Plate le ganó 1-0 a Instituto y enfrentará a Independiente en las semifinales del Torneo Clausura",
-      "enlace": "https://www.infobae.com/deportes/2026/11/28/river-plate-buscara-pisar-fuerte-ante-instituto-en-cordoba-para-meterse-en-las-semifinales-del-clausura-hora-tv-y-posibles-formaciones/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3vq__In4WmK6Om1FEGtinSbE_gE4NzirpTlCDnqFjP5iv8QkDwmHDYgrigu8"
+      "noticia": "Dominio total y una docena de goles errados: el River de Ponzio dio un pasó importante y se metió en semifinales",
+      "enlace": "https://www.ole.com.ar/futbol-primera/instituto-vs-river-vivo-hora-ver-hoy-torneo-clausura-cuartos-final-tv-online-formaciones_0_Bf5vSWVNHD.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-J7_n9Lo32IuC6y4ocwo0JRHNgo6oA00rYU-DiXI3ucdaOEZ5ncjrOkhRsZc"
     },
     {
       "termino": "bucks - thunder",
@@ -67,13 +74,6 @@
       "noticia": "Thunder look to snap three-game skid against Bucks",
       "enlace": "https://www.cbssports.com/nba/news/thunder-look-to-snap-three-game-skid-against-bucks/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
-    },
-    {
-      "termino": "rockets - 76ers",
-      "trafico": "2000+",
-      "noticia": "Source: Sixers  Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
-      "enlace": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoBmFYit7AWIHmW0dRvtgHscwVUQ6shqkjsOdv0Bq2VmagmFymdd25AJlcnBQ"
     }
   ]
 }
