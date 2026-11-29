@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:38:38-04:00",
+ "updated": "2026-11-29T19:48:56-04:00",
  "temporada": "2026",
  "inicio": "2026-10-15",
  "fin_regular": "2026-12-16",
@@ -52,11 +52,11 @@
   {
    "id": 667,
    "equipo": "Aguilas",
-   "g": 13,
+   "g": 14,
    "p": 20,
-   "pct": ".394",
-   "dif": "4.0",
-   "racha": "W1",
+   "pct": ".412",
+   "dif": "3.5",
+   "racha": "W2",
    "pos": 5,
    "nombre": "Aguilas Cibaenas"
   },
@@ -64,10 +64,10 @@
    "id": 668,
    "equipo": "Toros",
    "g": 13,
-   "p": 20,
-   "pct": ".394",
-   "dif": "4.0",
-   "racha": "W2",
+   "p": 21,
+   "pct": ".382",
+   "dif": "4.5",
+   "racha": "L1",
    "pos": 6,
    "nombre": "Toros del Este"
   }
@@ -408,7 +408,7 @@
    "fecha": "2026-11-29",
    "hora": "17:00",
    "estado": "Final",
-   "detalle": "Game Over",
+   "detalle": "Final",
    "visitante": "Toros del Este",
    "visitante_id": 668,
    "carreras_v": 0,
