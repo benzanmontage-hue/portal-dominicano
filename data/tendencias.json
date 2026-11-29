@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T17:22:23.308796-04:00",
-  "hora": "17:22",
+  "updated": "2026-11-29T17:32:45.315418-04:00",
+  "hora": "17:32",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "spurs - celtics",
+      "trafico": "200+",
+      "noticia": "West-leading Spurs host slumping Celtics in Sunday showdown",
+      "enlace": "https://www.cbssports.com/nba/news/west-leading-spurs-host-slumping-celtics-in-sunday-showdown/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
+    },
     {
       "termino": "grizzlies - lakers",
       "trafico": "200+",
@@ -29,16 +36,16 @@
     {
       "termino": "como - juventus",
       "trafico": "200+",
-      "noticia": "Nico Paz y Máximo Perrone son titulares en Como – Juventus",
-      "enlace": "https://es-us.noticias.yahoo.com/deportes/nico-paz-m%C3%A1ximo-perrone-titulares-193600318.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx8CE4SRJorEw3mGB1IRa_0o8FSMnVZYH2p_8yjqFUaRXwe9riHHWGRFR41kw"
+      "noticia": "Nico Paz marcó un golazo de tiro libre para Como vs. Juventus en la Serie A",
+      "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17579517/video-gol-nico-paz-como-vs-juventus-tiro-libre-serie-a",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrvbqZc8ZU97QIpY6rvqs2q4qB6M0iPg0EwkxVwASYjeppCZT9plq48UDaSMg"
     },
     {
       "termino": "posiciones de arsenal contra manchester city",
       "trafico": "2000+",
-      "noticia": "Premier League live updates: Arsenal draw Man City in top-of-the-table clash",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJtDa3-3c_W1giIFAqZNMlPbk6tfxlYbsqOjEyLz8GSRDzks9NThdMAd4AJiQ"
+      "noticia": "Club statement on Arsenal game",
+      "enlace": "https://www.mancity.com/news/mens/club-statement-arsenal-game-referee-decisions-63931579",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0dSe5UjUQ__IsfmlHwK1diwAq238tDqV4C_X1BAOHoGyu2SrjzLy3jLFi-YI"
     },
     {
       "termino": "elecciones en españa 2026",
@@ -67,13 +74,6 @@
       "noticia": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
       "enlace": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXExisXUE9JIVxh1x0N4kPlfn1kcJWPTLhQVH5Lygdlbl5XkL82xpCM-z-wmI"
-    },
-    {
-      "termino": "arsenal – manchester city",
-      "trafico": "200+",
-      "noticia": "Arteta: I have to praise the team for their response",
-      "enlace": "https://arseblog.news/2026/11/arteta-i-have-to-praise-the-team-for-their-response/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNa6mpAg1C3krz_8N8kMf_yBLpdcHkic5AMI7So_caRroOdLax98GR2ZhlVbk"
     }
   ]
 }
