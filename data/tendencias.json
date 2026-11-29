@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T13:23:38.256421-04:00",
-  "hora": "13:23",
+  "updated": "2026-11-29T13:34:00.820622-04:00",
+  "hora": "13:34",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "laliga",
+      "trafico": "200+",
+      "noticia": "Licensable picture: Pope Leo visits the parish of San Carlo da Sezze in Rome",
+      "enlace": "https://www.reutersconnect.com/item/pope-leo-visits-the-parish-of-san-carlo-da-sezze-in-rome/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlRYT0E3S045SA",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPXtaJTp3UVdWxiaQbS1cAo01h7KwvUOmW3XKhKvq5fBUCVaXM_Nm6kZxUj1c"
+    },
     {
       "termino": "arsenal - manchester city",
       "trafico": "500+",
@@ -28,14 +35,14 @@
     },
     {
       "termino": "elecciones en españa",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
       "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPTd6OqM97pmou7Ns68iLpaLAEpY2253MaX1IaDe4R2BwWRftLxjziTP393bI"
     },
     {
       "termino": "deportivo - barcelona",
-      "trafico": "5000+",
+      "trafico": "10000+",
       "noticia": "Deportivo - Barcelona en directo: gol de Raphinha | Última hora de LALIGA EA Sports en vivo hoy",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-barcelona/2026/11/29/01_0101_20261129_180_178-directo.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjk5dQzsS7f-egf_QVw2pZOPpHDKMkLf7rfJsAxjs3SyTKvZg5D_kRfS8cBew"
@@ -67,13 +74,6 @@
       "noticia": "La Brisita Navideña 2026 impactará a más de 2.7 millones de personas con bono económico",
       "enlace": "https://presidencia.gob.do/noticias/la-brisita-navidena-2026-impactara-mas-de-27-millones-de-personas-con-bono-economico",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJlu83Gq29FFpF13zQqt-kKfGpvczvgU02wLcjSQ8__qfKigNRDtpfV8q413M"
-    },
-    {
-      "termino": "everton - liverpool",
-      "trafico": "500+",
-      "noticia": "Premier League: Newcastle, Tottenham, Bournemouth and Hull all win",
-      "enlace": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgmiLVs2wYwgpAciMNCZ-51rHNDfumnmW3AYoAaOogWqFb5Z9blhh1Fuq0ats"
     }
   ]
 }
