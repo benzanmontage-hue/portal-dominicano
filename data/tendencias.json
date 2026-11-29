@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-28T21:57:36.453272-04:00",
-  "hora": "21:57",
+  "updated": "2026-11-28T22:07:54.083158-04:00",
+  "hora": "22:07",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bucks - thunder",
+      "trafico": "100+",
+      "noticia": "Thunder look to snap three-game skid against Bucks",
+      "enlace": "https://www.cbssports.com/nba/news/thunder-look-to-snap-three-game-skid-against-bucks/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
+    },
     {
       "termino": "rockets - 76ers",
       "trafico": "500+",
@@ -67,13 +74,6 @@
       "noticia": "México Femenil supera a Haití y está de vuelta en un Mundial",
       "enlace": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17576008/mexico-femenil-vs-haiti-concacaf-w-boleto-mundial-olimpicos",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLZxF-Wr2xYAw25H4A4HsZ7AZt2z3YQ7Gy7lkTeUqBVOsCBePnsv840GnmX0A"
-    },
-    {
-      "termino": "la liga",
-      "trafico": "200+",
-      "noticia": "How will Barcelona line up against Deportivo in their next La Liga match?",
-      "enlace": "https://www.barcablaugranes.com/barcelona-la-liga/139231/how-will-barcelona-line-up-deportivo-la-liga",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJPTOagIMw0P1C00xwv86Vge48PP5h7aLHNBeuVCLcAk0RBRq2cpE09HexPZA"
     }
   ]
 }
