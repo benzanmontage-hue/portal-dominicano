@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T07:06:02.261028-04:00",
-  "hora": "07:06",
+  "updated": "2026-11-29T07:16:38.713900-04:00",
+  "hora": "07:16",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "diario libre",
+      "trafico": "100+",
+      "noticia": "Jamaica busca a Barbecue y alerta sobre la expansión de las pandillas haitianas",
+      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/11/28/pandilleros-haitianos-en-jamaica-alerta-por-jimmy-cherizier/3734572",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOaClUDbjtCQvgcxhQEVc_ix_WWyNwXd6QBex3Z9f8tyQXZi-HBOpFSNb_bGI"
+    },
     {
       "termino": "instituto - river plate",
       "trafico": "100+",
@@ -29,9 +36,9 @@
     {
       "termino": "hornets - nets",
       "trafico": "200+",
-      "noticia": "Coby White News: Pours in season-high 37 points in loss",
-      "enlace": "https://www.rotowire.com/basketball/headlines/coby-white-news-pours-in-season-high-37-points-in-loss-541411",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEAY_7Rk_ZZreANgtRlFse59cEVw6EU-HNOI2IMTC-A-CH-Jcxj48X_5Avtxk"
+      "noticia": "Nets hang on for tight win over Hornets after fourth-quarter collapse",
+      "enlace": "https://nypost.com/2026/11/28/sports/nets-hang-on-for-tight-win-over-hornets-after-fourth-quarter-collapse/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaZKR9RBShyNLIQpCJSeQ7vHeIxOXgptRCy8gnBwLJvHpKRL3kgGQRy9syquI"
     },
     {
       "termino": "leah campos",
@@ -49,7 +56,7 @@
     },
     {
       "termino": "alfredo escalera",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Fallece el excampeón mundial de boxeo, Alfredo “El Salsero” Escalera, a los 74 años",
       "enlace": "https://www.elnuevodia.com/deportes/boxeo/notas/fallece-el-excampeon-mundial-de-boxeo-alfredo-el-salsero-escalera-a-los-74-anos/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQW4Zkahm-67y_sE-4Moic3bIUjna7DKVAM47nagLQdA4BV6QakltULVPQiNrA"
@@ -57,9 +64,9 @@
     {
       "termino": "wizards - magic",
       "trafico": "500+",
-      "noticia": "Beede’s Breakdown: Magic correct course in road win over Wizards, who fire coach",
-      "enlace": "https://www.orlandosentinel.com/2026/11/28/orlando-magic-washington-wizards-franz-wagner-desmond-bane-jalen-suggs-nba-game-recap-capital-one-arena-sean-sweeney/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOc36RnzCfkmiY_ML7F951KcShOoFOX9Pvs9NOyGIVopx1dIJ1hjgbg5jbCc0"
+      "noticia": "Franz Wagner, Tristan Da Silva combine for 45 in easy Magic win over Washington",
+      "enlace": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/franz-wagner-tristan-da-silva-combine-for-45-in-easy-magic-win-over-washington/93000140007/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr3m7TEPb6tmWUFO-6kfQFwoa0akOTa_OD81KMB2MrDX9C0sZQaYXe3P56lOo"
     },
     {
       "termino": "libertadores",
@@ -67,13 +74,6 @@
       "noticia": "Palmeiras 1 x 0 Estudiantes | Taça Conmebol Libertadores: melhores momentos",
       "enlace": "https://ge.globo.com/sp/futebol/libertadores/jogo/28-11-2026/palmeiras-estudiantes-lp.ghtml",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoKpl6CkFfK80hYViKT0UUDHy2H0l8CjTQ8QfjSqYngqGNdF7xzkwCv622FhE"
-    },
-    {
-      "termino": "méxico - haití",
-      "trafico": "200+",
-      "noticia": "México Femenil supera a Haití y está de vuelta en un Mundial",
-      "enlace": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17576008/mexico-femenil-vs-haiti-concacaf-w-boleto-mundial-olimpicos",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLZxF-Wr2xYAw25H4A4HsZ7AZt2z3YQ7Gy7lkTeUqBVOsCBePnsv840GnmX0A"
     }
   ]
 }
