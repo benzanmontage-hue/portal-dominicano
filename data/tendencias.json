@@ -1,13 +1,20 @@
 {
-  "updated": "2026-11-29T11:06:48.857789-04:00",
-  "hora": "11:06",
+  "updated": "2026-11-29T11:17:12.692199-04:00",
+  "hora": "11:17",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "sunderland afc - tottenham",
+      "trafico": "100+",
+      "noticia": "Premier League: Spurs lead 10-man Sunderland, Hull and Newcastle in front",
+      "enlace": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpLA_CzePwlxzLMYrCzTuOVSnm9MUGzGEUERTJQfYQK3LDqYYe-Uq4qaeArww"
+    },
+    {
       "termino": "deportivo - barcelona",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Barcelona: alineaciones vs Deportivo en la J14 de LaLiga",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17577724/barcelona-vs-deportivo-alineacion-jornada-14-laliga",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2xumcv_eugAdDtZ6g7RVhqLMZyvHV-kAoa85TPaweXy7T2rbSgSAtXRXsgmQ"
@@ -57,9 +64,9 @@
     {
       "termino": "everton - liverpool",
       "trafico": "500+",
-      "noticia": "Team news: Confirmed Liverpool line-up v Everton",
-      "enlace": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaLbOf4-XC7StVOy9e8W29LqkHv65ao4Ai1r5PkyZpJxY-qoFm5qFXtqt8x34"
+      "noticia": "Everton 1-1 Liverpool: Jeremie Frimpong own goal hands Tofees derby draw",
+      "enlace": "https://www.bbc.com/sport/football/live/cwm25mem27lnt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2rt6VSxGJHiQm-rOHa9pvKEenc0qNL6oRMTvf9F4xGoscyFCD-vxTwG-1LvU"
     },
     {
       "termino": "american airlines",
@@ -67,13 +74,6 @@
       "noticia": "Two American Airlines planes clip wings before takeoff at Reagan airport",
       "enlace": "https://www.bbc.com/news/articles/cqkgr4g5nrnlo",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNBh29APktRbYM1S0ZqQ8qPWuenHIpNA_uER6hX21itgMF2Hz_k4bWOd6n57k"
-    },
-    {
-      "termino": "diario libre",
-      "trafico": "100+",
-      "noticia": "Jamaica busca a Barbecue y alerta sobre la expansión de las pandillas haitianas",
-      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/11/28/pandilleros-haitianos-en-jamaica-alerta-por-jimmy-cherizier/3734572",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOaClUDbjtCQvgcxhQEVc_ix_WWyNwXd6QBex3Z9f8tyQXZi-HBOpFSNb_bGI"
     }
   ]
 }
