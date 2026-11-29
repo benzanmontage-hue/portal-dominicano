@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T17:32:45.315418-04:00",
-  "hora": "17:32",
+  "updated": "2026-11-29T17:43:08.862429-04:00",
+  "hora": "17:43",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -28,31 +28,17 @@
     },
     {
       "termino": "cavaliers - heat",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Final Giannis Antetokounmpo injury status update ahead of game vs. Cavs",
       "enlace": "https://basketnews.com/news-260407-final-giannis-antetokounmpo-injury-status-update-ahead-of-game-vs-cavs.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpwUk0shYu6hz1Ezx4IipQy5VC_3N6uXtq5MFXtve9adaWIUOfAEdmnO4ZZuY"
     },
     {
       "termino": "como - juventus",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Nico Paz marcó un golazo de tiro libre para Como vs. Juventus en la Serie A",
       "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17579517/video-gol-nico-paz-como-vs-juventus-tiro-libre-serie-a",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrvbqZc8ZU97QIpY6rvqs2q4qB6M0iPg0EwkxVwASYjeppCZT9plq48UDaSMg"
-    },
-    {
-      "termino": "posiciones de arsenal contra manchester city",
-      "trafico": "2000+",
-      "noticia": "Club statement on Arsenal game",
-      "enlace": "https://www.mancity.com/news/mens/club-statement-arsenal-game-referee-decisions-63931579",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0dSe5UjUQ__IsfmlHwK1diwAq238tDqV4C_X1BAOHoGyu2SrjzLy3jLFi-YI"
-    },
-    {
-      "termino": "elecciones en españa 2026",
-      "trafico": "200+",
-      "noticia": "España vota entre la continuidad de Sánchez y un giro a la derecha",
-      "enlace": "https://www.diariolibre.com/mundo/espana/2026/11/29/resultados-de-las-elecciones-generales-espana-y-sus-implicaciones/3734741",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVNiVLzYymNPQeSNlOn0nK9RsKnN5euB5zPwDi9eS4oqCyjuiAe0AZWubLM-E"
     },
     {
       "termino": "roma - monza",
@@ -62,11 +48,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm7h8ZukWf5YA8E2g2ZMTFRzWTAuWuTkbP3KSFLtWxB1Q7l2NOcU9aNxEk-ww"
     },
     {
+      "termino": "elecciones españa",
+      "trafico": "1000+",
+      "noticia": "Resultados de las elecciones generales 29N, en directo | El PP gana las elecciones y Feijóo podrá gobernar con mayoría con el apoyo de Vox",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CZPlqP1tOuC41p-hoxa-E_h-OTumSolVPBSJZw8arNzjYcO8avguebb7eak"
+    },
+    {
       "termino": "celta de vigo - villarreal",
       "trafico": "500+",
-      "noticia": "Mikautadze agudiza la crisis del Celta",
-      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261129/1004257048/cronica-celta-villarreal.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRonydb1MkDRMQV3R1_Tt_lWGfkm-lzlRATBEgKDJQHNCEy2LsaoQD5NozKYNA"
+      "noticia": "1-2. El Celta  regala  la victoria al Villarreal",
+      "enlace": "https://es-us.noticias.yahoo.com/deportes/1-2-mikautadze-aprovecha-regalos-193231303.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQPhgoo4XCqFkdTd5tbHIiKuxE7xObmLypA93oSqPEAfSYDJv6lBZpz0FRWlo"
     },
     {
       "termino": "posiciones de deportivo la coruña contra fc barcelona",
@@ -74,6 +67,13 @@
       "noticia": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
       "enlace": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXExisXUE9JIVxh1x0N4kPlfn1kcJWPTLhQVH5Lygdlbl5XkL82xpCM-z-wmI"
+    },
+    {
+      "termino": "laliga",
+      "trafico": "500+",
+      "noticia": "Licensable picture: General election in Spain",
+      "enlace": "https://www.reutersconnect.com/item/general-election-in-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlZYT0FFWjEwWA",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROZBxYWJ81glclVYrsqE9Xb6VZ1pHCuOCRoHDd_LEm5jbP1T57cabM0r5fNkY"
     }
   ]
 }
