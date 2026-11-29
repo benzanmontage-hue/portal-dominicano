@@ -1,16 +1,30 @@
 {
-  "updated": "2026-11-29T19:48:52.313333-04:00",
-  "hora": "19:48",
+  "updated": "2026-11-29T19:59:13.213863-04:00",
+  "hora": "19:59",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "luis arráez",
+      "trafico": "100+",
+      "noticia": "Arráez firma con los Yankees por tres años y US$45 millones",
+      "enlace": "https://elnuevodiario.com.do/arraez-firma-con-los-yankees-por-tres-anos-y-us45-millones/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUFLJM_PA5sD00s4HKKnPrBPgNr7saMPTa5FcYqfo3FezwH0wFrhZzb40yyXY"
+    },
     {
       "termino": "knicks - hawks",
       "trafico": "200+",
       "noticia": "Surging Hawks look to extend five-game win streak against Knicks",
       "enlace": "https://www.cbssports.com/nba/news/surging-hawks-look-to-extend-five-game-win-streak-against-knicks/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
+    },
+    {
+      "termino": "puerto rico",
+      "trafico": "200+",
+      "noticia": "Grammy Winning Rapper PJ Sin Suela Joins Puerto Rico’s Black Friday Day Of Outrage",
+      "enlace": "https://allhiphop.com/?p=6164787",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQTun4qJdCWw_ZblhfhHFy5zTp22qoRWnH0XhCz1GHB0SOpCL34eYYkdnWsAM"
     },
     {
       "termino": "nacional noche de hoy",
@@ -29,15 +43,15 @@
     {
       "termino": "spurs - celtics",
       "trafico": "500+",
-      "noticia": "West-leading Spurs host slumping Celtics in Sunday showdown",
-      "enlace": "https://www.cbssports.com/nba/news/west-leading-spurs-host-slumping-celtics-in-sunday-showdown/",
+      "noticia": "Victor Wembanyama drops 40, blocks 7 as Spurs rout Celtics",
+      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-drops-40-blocks-7-as-spurs-rout-celtics/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
     },
     {
       "termino": "grizzlies - lakers",
       "trafico": "1000+",
-      "noticia": "Surging Grizzlies look to snap six-game skid against Lakers",
-      "enlace": "https://www.cbssports.com/nba/news/surging-grizzlies-look-to-snap-six-game-skid-against-lakers/",
+      "noticia": "Luka Doncic scores 38 as Lakers hold off Grizzlies rally",
+      "enlace": "https://www.cbssports.com/nba/news/luka-doncic-scores-38-as-lakers-hold-off-grizzlies-rally/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
     },
     {
@@ -60,20 +74,6 @@
       "noticia": "VIDEO: resumen de Como vs. Juventus por la Serie A",
       "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17579891/video-resumen-como-vs-juventus-por-la-serie-a",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbHpeONniK0RUFAnf2V9x7PJDHTWbwfS16DsU8XhzigY8ypd53ThHAZiD8BQg"
-    },
-    {
-      "termino": "roma - monza",
-      "trafico": "100+",
-      "noticia": "Roma, tutto facile. Con il Monza decidono Malen e Soulè: finisce 4-0. Gasp torna secondo",
-      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Roma/29-11-2026/live-roma-monza-serie-a-risultato-e-gol-in-diretta.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm7h8ZukWf5YA8E2g2ZMTFRzWTAuWuTkbP3KSFLtWxB1Q7l2NOcU9aNxEk-ww"
-    },
-    {
-      "termino": "celta de vigo - villarreal",
-      "trafico": "500+",
-      "noticia": "1-2. El Celta  regala  la victoria al Villarreal",
-      "enlace": "https://es-us.noticias.yahoo.com/deportes/1-2-mikautadze-aprovecha-regalos-193231303.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQPhgoo4XCqFkdTd5tbHIiKuxE7xObmLypA93oSqPEAfSYDJv6lBZpz0FRWlo"
     }
   ]
 }
