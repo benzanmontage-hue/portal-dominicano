@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T13:54:40.319257-04:00",
-  "hora": "13:54",
+  "updated": "2026-11-29T14:05:02.300605-04:00",
+  "hora": "14:05",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "celta de vigo - villarreal",
+      "trafico": "200+",
+      "noticia": "El uruguayo Cáceres vuelve al once del Celta ante el Villarreal",
+      "enlace": "https://www.infobae.com/espana/agencias/2026/11/29/el-uruguayo-caceres-vuelve-al-once-del-celta-ante-el-villarreal/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
+    },
     {
       "termino": "posiciones de deportivo la coruña contra fc barcelona",
       "trafico": "1000+",
@@ -15,9 +22,9 @@
     {
       "termino": "laliga",
       "trafico": "500+",
-      "noticia": "Licensable picture: Annual meeting of the rent-a-Santa Claus service in Berlin",
-      "enlace": "https://www.reutersconnect.com/item/annual-meeting-of-the-rent-a-santa-claus-service-in-berlin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlBYT0FBSVVQRw",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDJ-97sRCt58UHBZkxJOqNhhpVq6MIXvJI1H5XVaqnF4NDAE_kJ5hKTuIUv0I"
+      "noticia": "Licensable picture: LaLiga - Deportivo de A Coruna v FC Barcelona",
+      "enlace": "https://www.reutersconnect.com/item/laliga-deportivo-de-a-coruna-v-fc-barcelona/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxOEQxRjk%3D?utm_medium=rcom-article-media utm_campaign=rcom-rcp-lead",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkJKy7XLSx1PSKBKG5mg5P_U2Uvckl6qKWBASgxBG6dPH4NIqSI9ELha166JQ"
     },
     {
       "termino": "arsenal - manchester city",
@@ -29,9 +36,9 @@
     {
       "termino": "sunderland afc - tottenham",
       "trafico": "100+",
-      "noticia": "Tottenham player ratings vs Sunderland - Maddison and Robertson the difference makers after red",
-      "enlace": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-players-ratings-vs-sunderland-34982876",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3p1qt2lPEdGBvKWPzB0TqnFmeshsiGFTGjfhOXMKBK7SqBsXdORaWMHh2czg"
+      "noticia": "James Maddison scores direct from corner as Tottenham win at 10-man Sunderland",
+      "enlace": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgdpEgqX7rssO-5i1ZPwHs18AB3IxqgHAJQFt8NP-bc1YxGLzstSYE6iKbYnQ"
     },
     {
       "termino": "elecciones en españa",
@@ -62,18 +69,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDJS0fwERajz6EiznXbtEyIZKcD84XTG315qyN9a1NsgLpKBKvohVX7239SA"
     },
     {
-      "termino": "liga de béisbol profesional de la república dominicana",
-      "trafico": "500+",
-      "noticia": "¿Cómo ha sido el primer mes de Trevor Bauer junto a Estrellas en LIDOM?",
-      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17577833/lidom-estrellas-primer-mes-trevor-bauer-temporada",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZjC27LH7hVaWuKtmWVsSoQNYElb_AtoinUuYwiOo7QUTzvzpko-6ktQKFXwo"
-    },
-    {
-      "termino": "bono navideño",
-      "trafico": "2000+",
-      "noticia": "“La Brisita ya llegó”: Gobierno inicia este domingo la entrega del bono de RD$1,500",
-      "enlace": "https://eldia.com.do/la-brisita-ya-llego-gobierno-inicia-este-domingo-la-entrega-del-bono-de-rd1500/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuaosZ86rkrHwjSgTOmiks4YZ4XiGCOv_Lm3CKHRJ2f0A-TMzWYdcC38vnk7M"
+      "termino": "premier league",
+      "trafico": "100+",
+      "noticia": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule",
+      "enlace": "https://www.independent.co.uk/sport/football/mikel-arteta-suspension-booking-arsenal-brentford-premier-league-b3093501.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmMtdnjTXD1HL_PTWWsdTF3A47fGrwRKQdkiJGGe6BMMx9CD517UTiCBMxPkA"
     }
   ]
 }
