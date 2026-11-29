@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T08:19:50.498749-04:00",
-  "hora": "08:19",
+  "updated": "2026-11-29T08:30:25.678063-04:00",
+  "hora": "08:30",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "everton - liverpool",
+      "trafico": "200+",
+      "noticia": "Team news: Confirmed Liverpool line-up v Everton",
+      "enlace": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaLbOf4-XC7StVOy9e8W29LqkHv65ao4Ai1r5PkyZpJxY-qoFm5qFXtqt8x34"
+    },
     {
       "termino": "diario libre",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Fallece el excampeón mundial de boxeo, Alfredo “El Salsero” Escalera, a los 74 años",
       "enlace": "https://www.elnuevodia.com/deportes/boxeo/notas/fallece-el-excampeon-mundial-de-boxeo-alfredo-el-salsero-escalera-a-los-74-anos/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQW4Zkahm-67y_sE-4Moic3bIUjna7DKVAM47nagLQdA4BV6QakltULVPQiNrA"
-    },
-    {
-      "termino": "wizards - magic",
-      "trafico": "500+",
-      "noticia": "Beede’s Breakdown: Magic correct course in road win over Wizards, who fire coach",
-      "enlace": "https://www.orlandosentinel.com/2026/11/28/orlando-magic-washington-wizards-franz-wagner-desmond-bane-jalen-suggs-nba-game-recap-capital-one-arena-sean-sweeney/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOc36RnzCfkmiY_ML7F951KcShOoFOX9Pvs9NOyGIVopx1dIJ1hjgbg5jbCc0"
     }
   ]
 }
