@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-28T19:53:45.585096-04:00",
-  "hora": "19:53",
+  "updated": "2026-11-28T20:04:11.214116-04:00",
+  "hora": "20:04",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "hornets - nets",
+      "trafico": "100+",
+      "noticia": "Hornets look to snap six-game skid against Nets",
+      "enlace": "https://www.cbssports.com/nba/news/hornets-look-to-snap-six-game-skid-against-nets/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
+    },
     {
       "termino": "leah campos",
       "trafico": "200+",
@@ -57,9 +64,9 @@
     {
       "termino": "inter - genoa",
       "trafico": "200+",
-      "noticia": "Inter, la regola del quattro: Chivu resta agganciato alla vetta dominando il Genoa",
-      "enlace": "https://www.repubblica.it/sport/calcio/serie-a/2026/11/28/news/inter_quattro_gol_genoa_dominio-425758135/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTpAlJmLWoVBFQi2_yTLxr1HOYkEeywMbbynLo6S9YR2pDPkUMR10p5hiCtV0"
+      "noticia": "Genoa, De Rossi:  Con qualche episodio a nostro favore poteva finire in modo diverso...",
+      "enlace": "https://www.sportmediaset.mediaset.it/calcio/genoa-de-rossi-con-qualche-episodio-a-nostro-favore-poteva-finire-in-modo-diverso-_119543557-202602k.shtml",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFMj5E9qeWeln1gkrJvXa5GS4edparJonGKpQGVyW6rl3L1CCJBU01zsUNWY0"
     },
     {
       "termino": "posiciones de elche c. f. contra atlético de madrid",
@@ -67,13 +74,6 @@
       "noticia": "Elche vs Atlético Madrid: Spanish La Liga stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/cqn70z87v6ndt",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-    },
-    {
-      "termino": "psg - lorient",
-      "trafico": "1000+",
-      "noticia": "PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l avance",
-      "enlace": "https://www.lequipe.fr/Football/match-direct/ligue-1/2026-2027/psg-lorient-live/690365",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtmkMKxVItNmZaOHZrahNrkbkcsrRfL6Zw9bO-cuGDKEliDOg20j2ovLE8aJw"
     }
   ]
 }
