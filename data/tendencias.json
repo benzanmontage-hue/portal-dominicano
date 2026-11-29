@@ -1,10 +1,24 @@
 {
-  "updated": "2026-11-29T10:35:36.644597-04:00",
-  "hora": "10:35",
+  "updated": "2026-11-29T10:46:01.874933-04:00",
+  "hora": "10:46",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "deportivo - barcelona",
+      "trafico": "500+",
+      "noticia": "Barcelona: alineaciones vs Deportivo en la J14 de LaLiga",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17577724/barcelona-vs-deportivo-alineacion-jornada-14-laliga",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyfSm1areugZ0OiVvRd6PZM4bOF987xB1e_D8H0OQQQAg2Y79xlzjqqCFmqKA"
+    },
+    {
+      "termino": "deportivo – barcelone",
+      "trafico": "200+",
+      "noticia": "Barça : le retour de Rodri est confirmé",
+      "enlace": "https://www.footmercato.net/a100007230652200430-barcelone-rodri-est-tres-proche-dun-retour",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZkjNwNraCOhvnRzt6uhC46RZYV2m6haDM3QoJIqJkyvoAU36yP7UGU1ajGlk"
+    },
     {
       "termino": "valencia c. f. - osasuna",
       "trafico": "100+",
@@ -15,16 +29,16 @@
     {
       "termino": "premier league",
       "trafico": "100+",
-      "noticia": "Arsenal v Man City: The title showdown that probably doesn t matter",
-      "enlace": "https://www.bbc.com/sport/football/articles/ck9q8yj9893do",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOIKRygGQzPA5RasGHZUwMK-0oLsGAgqq4gkYUJsmjseKitXCIuEH1_JDD9w"
+      "noticia": "Arsenal news: David Raya awaits medical clearance to face Man City in Premier League",
+      "enlace": "https://www.bbc.com/sport/football/articles/cwdd1mvgv188o",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF6u5r781QPK3Y4iSqV1e3bw7Q19BvWv7JYVjB7x7-fFakAZLTlVaQ9J4aEu4"
     },
     {
       "termino": "liga de béisbol profesional de la república dominicana",
       "trafico": "200+",
-      "noticia": "Partidos de hoy en Lidom: Licey recibe a Gigantes, Águilas enfrentan al Escogido y Estrellas buscan su victoria 11 seguida",
-      "enlace": "https://acento.com.do/deportes/partidos-de-hoy-en-lidom-licey-recibe-a-gigantes-aguilas-enfrentan-al-escogido-y-estrellas-buscan-su-victoria-11-seguida-9798181.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNpCWhp66q-7TX6qKHCb5aNhAhJEn85H9AOOpU1LPJldPEZjy5IB-Qa6KWMio"
+      "noticia": "¿Cómo ha sido el primer mes de Trevor Bauer junto a Estrellas en LIDOM?",
+      "enlace": "https://www.espn.com.do/beisbol/beisbolinvernal/nota/_/id/17577833/lidom-estrellas-primer-mes-trevor-bauer-temporada",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZjC27LH7hVaWuKtmWVsSoQNYElb_AtoinUuYwiOo7QUTzvzpko-6ktQKFXwo"
     },
     {
       "termino": "bono navideño",
@@ -36,13 +50,13 @@
     {
       "termino": "everton - liverpool",
       "trafico": "500+",
-      "noticia": "Everton vs Liverpool: Premier League preview, team news, stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/cwm25mem27lnt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP3Mlbv0aGZpxQuUKJHzfSaAtRpLb_NobkFq_ppzgJzO45YnE4waAQNAZ9DhQ"
+      "noticia": "Team news: Confirmed Liverpool line-up v Everton",
+      "enlace": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaLbOf4-XC7StVOy9e8W29LqkHv65ao4Ai1r5PkyZpJxY-qoFm5qFXtqt8x34"
     },
     {
       "termino": "american airlines",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Two American Airlines planes clip wings before takeoff at Reagan airport",
       "enlace": "https://www.bbc.com/news/articles/cqkgr4g5nrnlo",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNBh29APktRbYM1S0ZqQ8qPWuenHIpNA_uER6hX21itgMF2Hz_k4bWOd6n57k"
@@ -60,20 +74,6 @@
       "noticia": "NBA: Indiana Pacers at Chicago Bulls",
       "enlace": "https://www.reutersconnect.com/item/nba-indiana-pacers-at-chicago-bulls/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0NzAyNzI",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ08F_agI__yyc5WSQz9mD8RRFm8GyQ_UnTafp08AYPnrID1zjBy_Ww3AQjSAo"
-    },
-    {
-      "termino": "instituto - river plate",
-      "trafico": "100+",
-      "noticia": "Dominio total y una docena de goles errados: el River de Ponzio dio un pasó importante y se metió en semifinales",
-      "enlace": "https://www.ole.com.ar/futbol-primera/instituto-vs-river-vivo-hora-ver-hoy-torneo-clausura-cuartos-final-tv-online-formaciones_0_Bf5vSWVNHD.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-J7_n9Lo32IuC6y4ocwo0JRHNgo6oA00rYU-DiXI3ucdaOEZ5ncjrOkhRsZc"
-    },
-    {
-      "termino": "bucks - thunder",
-      "trafico": "200+",
-      "noticia": "Thunder look to snap three-game skid against Bucks",
-      "enlace": "https://www.cbssports.com/nba/news/thunder-look-to-snap-three-game-skid-against-bucks/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
     }
   ]
 }
