@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T12:40:32.164693-04:00",
-  "hora": "12:40",
+  "updated": "2026-11-29T12:50:57.841579-04:00",
+  "hora": "12:50",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -14,7 +14,7 @@
     },
     {
       "termino": "barca",
-      "trafico": "500+",
+      "trafico": "200+",
       "noticia": "Barcelona s Lamine Yamal and Rodri fit for LaLiga clash at Deportivo A Coruña",
       "enlace": "https://www.espn.com/soccer/story/_/id/50620729/lamine-yamal-rodri-barcelona-laliga",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRZxFRQEMuSic4iLn0x4pU0jXcCcv7NAUUl2BjhXUK55trfL1n-KZIWotiKqE"
@@ -22,9 +22,9 @@
     {
       "termino": "sunderland afc - tottenham",
       "trafico": "100+",
-      "noticia": "Tottenham predicted team vs Sunderland - Williams-Barnett, Bentancur and Maddison decisions made",
-      "enlace": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-predicted-team-vs-sunderland-34981716",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2RcLOsrci32Wm10inKjZJN9bwFVxq7mw7EppBUFRS_PwiKAU4-6Tf8KLmpK8"
+      "noticia": "Confirmed line-ups: Sunderland vs Spurs",
+      "enlace": "https://www.tottenhamhotspur.com/news/1269123/confirmed-line-ups-sunderland-vs-spurs-premier-league-november-2026",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsRs_J8j3AfqrAnCPRPgn7PlPNIYcrN92AziC89e0e_xja1VaWzhfkglF31TI"
     },
     {
       "termino": "elecciones en españa",
@@ -43,9 +43,9 @@
     {
       "termino": "deportivo – barcelone",
       "trafico": "2000+",
-      "noticia": "La Corogne - Barcelone : les compositions officielles",
-      "enlace": "https://www.footmercato.net/a6707521411625820611-la-corogne-barcelone-les-compositions-officielles",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEvL8inRQMwK1WICNc9soNvNWfKFQpaMdtenC-fcXzIwH68PjLyx82ew0k2uY"
+      "noticia": "Barça : le retour de Rodri est confirmé",
+      "enlace": "https://www.footmercato.net/a100007230652200430-barcelone-rodri-est-tres-proche-dun-retour",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZkjNwNraCOhvnRzt6uhC46RZYV2m6haDM3QoJIqJkyvoAU36yP7UGU1ajGlk"
     },
     {
       "termino": "valencia c. f. - osasuna",
@@ -53,13 +53,6 @@
       "noticia": "Javier Aguirre: no he perdido el hambre de ganar en España",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17573340/javier-aguirre-valencia-vs-osasuna-sin-perder-hambre-ganar",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDJS0fwERajz6EiznXbtEyIZKcD84XTG315qyN9a1NsgLpKBKvohVX7239SA"
-    },
-    {
-      "termino": "brisita navideña",
-      "trafico": "100+",
-      "noticia": "A la espera de Leonel: comienza concentración de la Fuerza del Pueblo",
-      "enlace": "https://elnacional.com.do/nacionales/espera-leonel-comienza-concentracion-fuerza-pueblo_587491.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkFqTPBTugxip7AvOUQyLl8sADROaOhT47qJdfJCYGlOlQbNYoRkM6ddgVnYA"
     },
     {
       "termino": "liga de béisbol profesional de la república dominicana",
@@ -74,6 +67,13 @@
       "noticia": "La Brisita Navideña 2026 impactará a más de 2.7 millones de personas con bono económico",
       "enlace": "https://presidencia.gob.do/noticias/la-brisita-navidena-2026-impactara-mas-de-27-millones-de-personas-con-bono-economico",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJlu83Gq29FFpF13zQqt-kKfGpvczvgU02wLcjSQ8__qfKigNRDtpfV8q413M"
+    },
+    {
+      "termino": "everton - liverpool",
+      "trafico": "500+",
+      "noticia": "Premier League: Newcastle, Tottenham, Bournemouth and Hull all win",
+      "enlace": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqPK-beeu84DRTxwMzcjyzkoC_aNmOB2Qqy2cfH46BGP6e_m1BDAB64d8_EGk"
     }
   ]
 }
