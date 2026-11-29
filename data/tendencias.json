@@ -1,16 +1,23 @@
 {
-  "updated": "2026-11-29T11:58:53.525937-04:00",
-  "hora": "11:58",
+  "updated": "2026-11-29T12:09:18.066240-04:00",
+  "hora": "12:09",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "barca",
+      "trafico": "200+",
+      "noticia": "Barcelona s Lamine Yamal and Rodri fit for LaLiga clash at Deportivo A Coruña",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50620729/lamine-yamal-rodri-barcelona-laliga",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRZxFRQEMuSic4iLn0x4pU0jXcCcv7NAUUl2BjhXUK55trfL1n-KZIWotiKqE"
+    },
+    {
       "termino": "sunderland afc - tottenham",
       "trafico": "100+",
-      "noticia": "Brighton vs Newcastle LIVE! Premier League match updates, free highlights, news and score",
-      "enlace": "https://www.skysports.com/football/live-blog/13610992/brighton-vs-newcastle-live-premier-league-match-updates-free-highlights-news-and-score",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4AIODpbLjemZjE-Jw00XcbVm4xkdKNMt4TxdU-R8tJthbC3PFqTXu38Tob-g"
+      "noticia": "Sunderland 0-2 Tottenham: Black Cats rue early red as Spurs win on Wearside",
+      "enlace": "https://www.bbc.com/sport/football/live/cm3egnvne1dyt",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbMjvLx0P67pGkZtS94Qg-aTGwI81mENkM__nawoMaVq-0uCaiGAGIwrSs8xg"
     },
     {
       "termino": "deportivo - barcelona",
@@ -36,9 +43,9 @@
     {
       "termino": "premier league",
       "trafico": "100+",
-      "noticia": "Premier League: Hull put three past Palace, Spurs, Newcastle and Bournemouth lead",
-      "enlace": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgmiLVs2wYwgpAciMNCZ-51rHNDfumnmW3AYoAaOogWqFb5Z9blhh1Fuq0ats"
+      "noticia": "Crystal Palace shuffle seven starters for Hull City clash",
+      "enlace": "https://www.tufutbolero.com/en/news/crystal-palace-shuffle-seven-starters-for-hull-city-clash-ee4a5f",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJHzNcoLWD1Ul3oAt75vMZ08QWhAyjwaen6OEwMTvojZU2wLc9F2SfGSlRu58"
     },
     {
       "termino": "brisita navideña",
@@ -56,7 +63,7 @@
     },
     {
       "termino": "bono navideño",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "La Brisita Navideña 2026 impactará a más de 2.7 millones de personas con bono económico",
       "enlace": "https://presidencia.gob.do/noticias/la-brisita-navidena-2026-impactara-mas-de-27-millones-de-personas-con-bono-economico",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJlu83Gq29FFpF13zQqt-kKfGpvczvgU02wLcjSQ8__qfKigNRDtpfV8q413M"
@@ -67,13 +74,6 @@
       "noticia": "Everton 1-1 Liverpool: Jeremie Frimpong own goal hands Tofees derby draw",
       "enlace": "https://www.bbc.com/sport/football/live/cwm25mem27lnt",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2rt6VSxGJHiQm-rOHa9pvKEenc0qNL6oRMTvf9F4xGoscyFCD-vxTwG-1LvU"
-    },
-    {
-      "termino": "american airlines",
-      "trafico": "200+",
-      "noticia": "2 American Airlines planes clip wings at Reagan National Airport, FAA says",
-      "enlace": "https://www.wusa9.com/article/travel/2-american-airlines-planes-clip-wings-reagan-national-airport-faa-says-thanskgiving-travel-delays/65-e793742c-c455-4a54-b46a-ad1672905cc7",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6qQShOVcUDw1KiIWYDcuDD0DHfHZjhVOEkFnAcQtiOnpNZ8y_Q7pix5ey92A"
     }
   ]
 }
