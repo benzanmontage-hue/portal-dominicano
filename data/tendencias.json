@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-29T13:13:03.113634-04:00",
-  "hora": "13:13",
+  "updated": "2026-11-29T13:23:38.256421-04:00",
+  "hora": "13:23",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "arsenal - manchester city",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Arsenal v Man City: The title showdown that probably doesn t matter",
       "enlace": "https://www.bbc.com/sport/football/articles/ck9q8yj9893do",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOIKRygGQzPA5RasGHZUwMK-0oLsGAgqq4gkYUJsmjseKitXCIuEH1_JDD9w"
@@ -22,7 +22,7 @@
     {
       "termino": "sunderland afc - tottenham",
       "trafico": "100+",
-      "noticia": "Tottenham players ratings vs Sunderland - Maddison and Robertson the difference makers after red",
+      "noticia": "Tottenham player ratings vs Sunderland - Maddison and Robertson the difference makers after red",
       "enlace": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-players-ratings-vs-sunderland-34982876",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3p1qt2lPEdGBvKWPzB0TqnFmeshsiGFTGjfhOXMKBK7SqBsXdORaWMHh2czg"
     },
@@ -55,18 +55,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDJS0fwERajz6EiznXbtEyIZKcD84XTG315qyN9a1NsgLpKBKvohVX7239SA"
     },
     {
-      "termino": "premier league",
-      "trafico": "100+",
-      "noticia": "Premier League: Newcastle, Tottenham, Bournemouth and Hull all win",
-      "enlace": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgmiLVs2wYwgpAciMNCZ-51rHNDfumnmW3AYoAaOogWqFb5Z9blhh1Fuq0ats"
-    },
-    {
       "termino": "liga de béisbol profesional de la república dominicana",
       "trafico": "200+",
-      "noticia": "Partidos de hoy en Lidom: Licey recibe a Gigantes, Águilas enfrentan al Escogido y Estrellas buscan su victoria 11 seguida",
-      "enlace": "https://acento.com.do/deportes/partidos-de-hoy-en-lidom-licey-recibe-a-gigantes-aguilas-enfrentan-al-escogido-y-estrellas-buscan-su-victoria-11-seguida-9798181.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNpCWhp66q-7TX6qKHCb5aNhAhJEn85H9AOOpU1LPJldPEZjy5IB-Qa6KWMio"
+      "noticia": "¿Cómo ha sido el primer mes de Trevor Bauer junto a Estrellas en LIDOM?",
+      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17577833/lidom-estrellas-primer-mes-trevor-bauer-temporada",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZjC27LH7hVaWuKtmWVsSoQNYElb_AtoinUuYwiOo7QUTzvzpko-6ktQKFXwo"
     },
     {
       "termino": "bono navideño",
@@ -74,6 +67,13 @@
       "noticia": "La Brisita Navideña 2026 impactará a más de 2.7 millones de personas con bono económico",
       "enlace": "https://presidencia.gob.do/noticias/la-brisita-navidena-2026-impactara-mas-de-27-millones-de-personas-con-bono-economico",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJlu83Gq29FFpF13zQqt-kKfGpvczvgU02wLcjSQ8__qfKigNRDtpfV8q413M"
+    },
+    {
+      "termino": "everton - liverpool",
+      "trafico": "500+",
+      "noticia": "Premier League: Newcastle, Tottenham, Bournemouth and Hull all win",
+      "enlace": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgmiLVs2wYwgpAciMNCZ-51rHNDfumnmW3AYoAaOogWqFb5Z9blhh1Fuq0ats"
     }
   ]
 }
