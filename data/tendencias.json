@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T09:33:03.647070-04:00",
-  "hora": "09:33",
+  "updated": "2026-11-29T09:43:28.595042-04:00",
+  "hora": "09:43",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "liga de béisbol profesional de la república dominicana",
+      "trafico": "100+",
+      "noticia": "Partidos de hoy en Lidom: Licey recibe a Gigantes, Águilas enfrentan al Escogido y Estrellas buscan su victoria 11 seguida",
+      "enlace": "https://acento.com.do/deportes/partidos-de-hoy-en-lidom-licey-recibe-a-gigantes-aguilas-enfrentan-al-escogido-y-estrellas-buscan-su-victoria-11-seguida-9798181.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNpCWhp66q-7TX6qKHCb5aNhAhJEn85H9AOOpU1LPJldPEZjy5IB-Qa6KWMio"
+    },
     {
       "termino": "bono navideño",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "¿Qué busca realizar Viettel en República Dominicana?",
       "enlace": "https://listindiario.com/la-republica/ciudad/20261129/que-busca-realizar-viettel-republica-dominicana-manana_931893.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcDRQyBA4jcIdJbFSkKm5feKSrkpk6fzFyftWs5tAMf-yzolNKexCTKvtpGbI"
-    },
-    {
-      "termino": "uasd",
-      "trafico": "500+",
-      "noticia": "Plantean soluciones a desafíos de comunicación del sector empresarial dominicano",
-      "enlace": "https://hoy.com.do/vivir/plantean-soluciones-desafios-comunicacion-sector-empresarial-dominicano_1110171.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDZhlaX8LnOv48WQcGNdyt1qsanFljwS2DEbqsYrWBz4GD9OWz1iNIkXu9OSM"
     }
   ]
 }
