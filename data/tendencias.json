@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-28T21:26:42.386963-04:00",
-  "hora": "21:26",
+  "updated": "2026-11-28T21:37:01.345176-04:00",
+  "hora": "21:37",
   "fecha": "28/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rockets - 76ers",
+      "trafico": "500+",
+      "noticia": "Rockets test dominant rebounding against surging 76ers",
+      "enlace": "https://www.cbssports.com/nba/news/rockets-test-dominant-rebounding-against-surging-76ers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
+    },
     {
       "termino": "hornets - nets",
       "trafico": "200+",
@@ -64,16 +71,9 @@
     {
       "termino": "laliga",
       "trafico": "200+",
-      "noticia": "LaLiga - Real Madrid v Deportivo Alaves",
-      "enlace": "https://www.reutersconnect.com/item/laliga-real-madrid-v-deportivo-alaves/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlMxTFBKSFc",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUccUKghXTzPIQE3NOrx-T-WcIuVRde1YbAuIYKP-axhqY7I-N6QFQukQl0dU"
-    },
-    {
-      "termino": "inter - genoa",
-      "trafico": "200+",
-      "noticia": "L Inter travolge il Genoa e tiene il passo della Lazio",
-      "enlace": "https://www.mattinopadova.it/italia/linter-travolge-il-genoa-e-tiene-il-passo-della-lazio-gdj4dgng",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyP8SrKfweXqqfN6RzKg930udhWyYmN3nIoYkvKJqKlFZc3oQlNLV7Jha8vkY"
+      "noticia": "Licensable picture: Serie A - Inter Milan v Genoa",
+      "enlace": "https://www.reutersconnect.com/item/serie-a-inter-milan-v-genoa/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlMxS1pLR1Q",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6ob9xwpki0nI9ak125pm-M---d0KWSDlAXABFSLjIoYfWGzmhmTO4S7Irn18"
     }
   ]
 }
