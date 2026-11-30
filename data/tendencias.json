@@ -1,16 +1,30 @@
 {
-  "updated": "2026-11-30T16:37:10.084011-04:00",
-  "hora": "16:37",
+  "updated": "2026-11-30T16:47:35.656899-04:00",
+  "hora": "16:47",
   "fecha": "30/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "cagliari - milan",
+      "trafico": "100+",
+      "noticia": "LIVE Cagliari-Milan 0-1 Serie A 2026/2027: Nzola e Cisse pronti a entrare",
+      "enlace": "https://www.virgilio.it/sport/dirette/live/serie-a/30-11-2026/cagliari-milan/2638242/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtx4oAW6YUxg0FuRq8yLjAaqY6UxqF6CBNhYpg9Mch-XtJ8iL0LkHWx2CPj10"
+    },
     {
       "termino": "criptox",
       "trafico": "200+",
       "noticia": "MP y DNCD desmantelan a Glizzy Zaza, una estructura de narcotráfico y lavado de activos que se apoyaba en plataformas digitales",
       "enlace": "https://n.com.do/2026/11/30/mp-y-dncd-desmantelan-a-glizzy-zaza-una-estructura-de-narcotrafico-y-lavado-de-activos-que-se-apoyaba-en-plataformas-digitales/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqnTlKIYucPcGMRiPMmueZ7YelFtMn8WqOWuUs_dmPHve2U3t8J5_gX9HbB6U"
+    },
+    {
+      "termino": "factura electrónica",
+      "trafico": "200+",
+      "noticia": "Nuevos plazos para facturar electrónicamente en colmados, pymes y otros sectores serán anunciados en primer trimestre del 2027",
+      "enlace": "https://www.diariolibre.com/economia/finanzas/2026/11/30/facturacion-electronica-en-republica-dominicana-nuevos-plazos-anuncia/3735693",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2-nlkIUjNFCI3SOfcjTbgBHb0m2_LU48gwH3X09PH96BSAtJhU7aZ94ZitIk"
     },
     {
       "termino": "ahorro",
@@ -36,9 +50,9 @@
     {
       "termino": "vladimir guerrero jr.",
       "trafico": "2000+",
-      "noticia": "Blue Jays Designate Shawn Ross For Assignment",
-      "enlace": "https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfHegPoXeW6CLRRA6D31aWHunQaXtVya15P_IdmOQ6omFT9es1TlU-wnbTPZk"
+      "noticia": "Jazz Chisholm Jr. Says Biological Dad Will See Him Play MLB for 1st Time After Blue Jays Contract",
+      "enlace": "https://bleacherreport.com/articles/25539613-jazz-chisholm-jr-says-biological-dad-will-see-him-play-mlb-1st-time-after-blue-jays-contract",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqycC6in-B6n4pjsWB5KrRLVvxaViEW2Hoo3rlhcfHPd1ATgiysv7G1C5qzRY"
     },
     {
       "termino": "remolacha net",
@@ -60,20 +74,6 @@
       "noticia": "Afro-Latino and amazing: the one and only Yaxel Lendeborg",
       "enlace": "https://www.michigandaily.com/michigan-in-color/afro-latino-and-amazing-the-one-and-only-yaxel-lendeborg/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT68n503S3nc3mAMHduUpYYprw0iL6JOfQPOQ_YXXIEdhL9M31IUS3VDHzC24A"
-    },
-    {
-      "termino": "kings - timberwolves",
-      "trafico": "200+",
-      "noticia": "Chris Finch calls Ayo Dosunmu a ‘lifesaver’ for Timberwolves",
-      "enlace": "https://www.talkbasket.net/230997-chris-finch-calls-ayo-dosunmu-a-lifesaver-for-timberwolves",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQIQMXVZKSo39ITqf2vgg2TrlrLNkM7BOyy0Aj8xn5dMRFX2Z1GMETVXyZ1I"
-    },
-    {
-      "termino": "trail blazers - pelicans",
-      "trafico": "100+",
-      "noticia": "Ja Morant returns, Blazers stage late comeback to beat Pelicans",
-      "enlace": "https://www.cbssports.com/nba/news/ja-morant-returns-blazers-stage-late-comeback-to-beat-pelicans/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmCSM7JDB74pMLhwa_U-Y_4cXRX8LtSSpDyyLdN9fKOLra0Fi2m6R1scNq7Kk"
     }
   ]
 }
