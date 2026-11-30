@@ -1,23 +1,30 @@
 {
-  "updated": "2026-11-29T21:11:46.431521-04:00",
-  "hora": "21:11",
+  "updated": "2026-11-29T21:22:05.991354-04:00",
+  "hora": "21:22",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "quien gano las elecciones en españa",
-      "trafico": "1000+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
+      "termino": "warriors - clippers",
+      "trafico": "200+",
+      "noticia": "Warriors eye ninth straight home win against road-winless Clippers",
+      "enlace": "https://www.cbssports.com/nba/news/warriors-eye-ninth-straight-home-win-against-road-winless-clippers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
+    },
+    {
+      "termino": "feminicidio agravado",
+      "trafico": "100+",
+      "noticia": "Ministerio Público arresta a Eliezel Salvador (el Chey) por feminicidio agravado",
+      "enlace": "https://pgr.gob.do/ministerio-publico-arresta-a-eliezel-salvador-el-chey-por-feminicidio-agravado/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeEtLdmfiBouBHNRqtFaTvSwQSEn2TEL6QGqkQvMHjA7VfH87V9lvCfun85XA"
     },
     {
       "termino": "boca juniors - gimnasia",
       "trafico": "200+",
       "noticia": "Boca vs. Gimnasia (LP), por el Torneo Apertura: seguilo EN VIVO",
       "enlace": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-boca-juniors-vs-gimnasia-llave-4-id773332.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4Czbvt9Ki_jw11htn_Wtt--JZxg4Mn7Jd8k_or3_41WyypGnrNd9_zjlE7Qk"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYtyiHRt3GpgUgLqQW1KOjpbEoI4LsZUo1S91xFpRPXsyu-Mhg0_sMoIrr7JM"
     },
     {
       "termino": "protesta",
@@ -67,13 +74,6 @@
       "noticia": "Valentino, uno de los hijos de Ricky Martin, tiene novia y posó junto a ella",
       "enlace": "https://eldia.com.do/valentino-uno-de-los-hijos-de-ricky-martin-tiene-novia-y-poso-junto-a-ella/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4Zoudrc_uT9pxlglqjuuig8xYu7Joaoh_2ahzDppYeghLZnLpm3sDOr4X96A"
-    },
-    {
-      "termino": "spurs - celtics",
-      "trafico": "500+",
-      "noticia": "Keys to the Game: Spurs 126, Celtics 105",
-      "enlace": "https://www.nba.com/celtics/news/gamerecap-keys-20261129-bossas",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBfykCPVqRwb4O8RV1K4OywqCkzJfk1h640s8oXOCmA6UpsWIx1uyMwJwDYcM"
     }
   ]
 }
