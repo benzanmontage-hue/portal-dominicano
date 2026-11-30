@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T19:59:13.213863-04:00",
-  "hora": "19:59",
+  "updated": "2026-11-29T20:09:31.576291-04:00",
+  "hora": "20:09",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "boca juniors - gimnasia",
+      "trafico": "200+",
+      "noticia": "Boca vs. Gimnasia (LP), por el Torneo Apertura: seguilo EN VIVO",
+      "enlace": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-boca-juniors-vs-gimnasia-llave-4-id773332.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZK7Wkau5Qjn3e2AjtpriTjmNZgrOW0mddIMTbvp0W1sDedVfeFZJuSJVbT6o"
+    },
     {
       "termino": "luis arráez",
       "trafico": "100+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "puerto rico",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Grammy Winning Rapper PJ Sin Suela Joins Puerto Rico’s Black Friday Day Of Outrage",
       "enlace": "https://allhiphop.com/?p=6164787",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQTun4qJdCWw_ZblhfhHFy5zTp22qoRWnH0XhCz1GHB0SOpCL34eYYkdnWsAM"
@@ -64,16 +71,9 @@
     {
       "termino": "cavaliers - heat",
       "trafico": "500+",
-      "noticia": "Heat s Giannis Antetokounmpo late scratch from starting 5 due to achilles discomfort v. Cavaliers",
-      "enlace": "https://hothothoops.com/2026/11/29/giannis-antetokounmpo-late-scratch-starting-5-achilles-discomfort-cavaliers/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHFR00oH1oTYhmt5kSbO9trxDkkUHv9n_5DcjohWZUhQTzvQ_i_zksGn-J7No"
-    },
-    {
-      "termino": "como - juventus",
-      "trafico": "500+",
-      "noticia": "VIDEO: resumen de Como vs. Juventus por la Serie A",
-      "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17579891/video-resumen-como-vs-juventus-por-la-serie-a",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbHpeONniK0RUFAnf2V9x7PJDHTWbwfS16DsU8XhzigY8ypd53ThHAZiD8BQg"
+      "noticia": "Giannis Antetokounmpo scores 36 off bench as Heat top Cavaliers",
+      "enlace": "https://www.cbssports.com/nba/news/giannis-antetokounmpo-scores-36-off-bench-as-heat-top-cavaliers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
     }
   ]
 }

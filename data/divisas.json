@@ -1,25 +1,25 @@
 {
-  "updated": "2026-11-29T19:59:14.959544-04:00",
-  "hora": "19:59",
+  "updated": "2026-11-29T20:09:33.485746-04:00",
+  "hora": "20:09",
   "fecha": "29/11/2026",
-  "fuente_updated": "Sun, 29 Nov 2026 00:02:31 +0000",
-  "dop_por_usd": 60.04,
+  "fuente_updated": "Mon, 30 Nov 2026 00:02:32 +0000",
+  "dop_por_usd": 60.12,
   "conversiones": [
     {
       "moneda": "Dólar (USD)",
       "codigo": "USD",
       "bandera": "🇺🇸",
       "a": "DOP",
-      "valor": 60.04,
-      "texto": "1 USD = 60.04 DOP"
+      "valor": 60.12,
+      "texto": "1 USD = 60.12 DOP"
     },
     {
       "moneda": "Euro (EUR)",
       "codigo": "EUR",
       "bandera": "🇪🇺",
       "a": "DOP",
-      "valor": 65.71,
-      "texto": "1 EUR = 65.71 DOP"
+      "valor": 65.75,
+      "texto": "1 EUR = 65.75 DOP"
     },
     {
       "moneda": "Dólar (USD)",
@@ -42,16 +42,16 @@
       "codigo": "CAD",
       "bandera": "🇨🇦",
       "a": "DOP",
-      "valor": 42.15,
-      "texto": "1 CAD = 42.15 DOP"
+      "valor": 42.19,
+      "texto": "1 CAD = 42.19 DOP"
     },
     {
       "moneda": "Libra (GBP)",
       "codigo": "GBP",
       "bandera": "🇬🇧",
       "a": "DOP",
-      "valor": 78.67,
-      "texto": "1 GBP = 78.67 DOP"
+      "valor": 78.75,
+      "texto": "1 GBP = 78.75 DOP"
     },
     {
       "moneda": "Peso colombiano (COP)",
