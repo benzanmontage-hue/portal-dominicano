@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-30T10:19:54.685524-04:00",
-  "hora": "10:19",
+  "updated": "2026-11-30T10:30:19.924055-04:00",
+  "hora": "10:30",
   "fecha": "30/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "irán",
+      "trafico": "100+",
+      "noticia": "EU: Trump niega luz verde a Netanyahu para atacar Irán",
+      "enlace": "https://almomento.net/eu-trump-niega-luz-verde-a-netanyahu-para-atacar-iran/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzWO5GL8dSPIvrZAqLoo9sCdia0N5SbD36by0r6XJLxW7WP6KXyZB9QHj87_w"
+    },
     {
       "termino": "vladimir guerrero jr.",
       "trafico": "500+",
@@ -22,9 +29,9 @@
     {
       "termino": "kings - timberwolves",
       "trafico": "200+",
-      "noticia": "Darius Acuff s best scoring half of season keeps Kings in game vs. Timberwolves",
-      "enlace": "https://sports.yahoo.com/general/videos/darius-acuffs-best-scoring-half-114455902.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEO-i4fYRM7eZATG9rYfyWrJW1izwkivtpPaL4xLfQ5axK-L23TLf38Z4IVIw"
+      "noticia": "Doug Christie, Darius Acuff Jr. react to Kings  loss against Timberwolves",
+      "enlace": "https://sports.yahoo.com/general/videos/doug-christie-darius-acuff-jr-133508293.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO3hoo49PERR3F8GmsROQ5o233VZHi5EZio4_ZhI3p88YV99yNhLpaNLcpUH0"
     },
     {
       "termino": "trail blazers - pelicans",
@@ -67,13 +74,6 @@
       "noticia": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez (sources)",
       "enlace": "https://www.mlb.com/news/luis-arraez-yankees-contract",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjgDr3gabhRBsReqi98-dyS3ZmGezcA8c0ziAH8ZajQaiF_n2wtg8JPGt78NY"
-    },
-    {
-      "termino": "knicks - hawks",
-      "trafico": "500+",
-      "noticia": "Jalen Johnson News: Stuffs stat sheet in win",
-      "enlace": "https://www.rotowire.com/basketball/headlines/jalen-johnson-news-stuffs-stat-sheet-in-win-541572",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfXm-fJKxSfvN4JDANMkD0wFZ0P6isNY82VIbvE-C_O2clkizORWmGDZ7YUnY"
     }
   ]
 }
