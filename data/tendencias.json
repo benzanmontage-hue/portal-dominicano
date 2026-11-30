@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T20:19:53.762844-04:00",
-  "hora": "20:19",
+  "updated": "2026-11-29T20:30:17.265707-04:00",
+  "hora": "20:30",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -13,11 +13,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZK7Wkau5Qjn3e2AjtpriTjmNZgrOW0mddIMTbvp0W1sDedVfeFZJuSJVbT6o"
     },
     {
+      "termino": "protesta",
+      "trafico": "100+",
+      "noticia": "Leonel marcha contra el costo de la vida: “Las ollas están vacías y la estufa apagada”",
+      "enlace": "https://www.diariolibre.com/politica/partidos/2026/11/29/leonel-las-ollas-estan-vacias-y-la-estufa-apagada/3735014",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKLUEAs0b1Exrs7rHf5LLEzqIOsKWet0l0oxtMTiE0QE0S4iU7-c1d0RoM1yQ"
+    },
+    {
       "termino": "luis arráez",
       "trafico": "100+",
-      "noticia": "Arráez firma con los Yankees por tres años y US$45 millones",
-      "enlace": "https://elnuevodiario.com.do/arraez-firma-con-los-yankees-por-tres-anos-y-us45-millones/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUFLJM_PA5sD00s4HKKnPrBPgNr7saMPTa5FcYqfo3FezwH0wFrhZzb40yyXY"
+      "noticia": "Reacting to Luis Arraez s reported deal with Yankees",
+      "enlace": "https://www.mlb.com/es/video/reacting-to-luis-arraez-s-reported-deal-with-yankees",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz2lm5CIAa2OtHWNxBvSCB4Q6xXJ-WIW-wcV51F9SOLYxWiip1vGrPoDrMjp8"
     },
     {
       "termino": "knicks - hawks",
@@ -67,13 +74,6 @@
       "noticia": "Dolorosa derrota en casa ante el Sevilla: las notas de Mikel Recalde",
       "enlace": "https://www.noticiasdegipuzkoa.eus/reala/2026/11/29/dolorosa-derrota-casa-sevilla-notas-mikel-recalde-11809060.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTa1lJl5irkR2dN0JePe9upWngGqBltMc4Uy_ND5ZVC9nXF1Yl7W9XGaE6I0mw"
-    },
-    {
-      "termino": "cavaliers - heat",
-      "trafico": "500+",
-      "noticia": "Giannis Antetokounmpo scores 36 off bench as Heat top Cavaliers",
-      "enlace": "https://www.cbssports.com/nba/news/giannis-antetokounmpo-scores-36-off-bench-as-heat-top-cavaliers/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
     }
   ]
 }
