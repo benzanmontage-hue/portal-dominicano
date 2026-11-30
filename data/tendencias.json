@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-30T08:56:46.722480-04:00",
-  "hora": "08:56",
+  "updated": "2026-11-30T09:07:09.444003-04:00",
+  "hora": "09:07",
   "fecha": "30/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "vladimir guerrero jr.",
+      "trafico": "200+",
+      "noticia": "Escogido intentaría que anulen cambio de Vladdy Jr. a Licey",
+      "enlace": "https://listindiario.com/el-deporte/beisbol/20261130/escogido-intentaria-anulen-cambio-vladdy-jr-licey_931982.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKGPETGjYcB4hdQ3cfXi_Flgw8HFdHVAORSQtEym_RyNhezmqfbwSXC-Xd8bc"
+    },
     {
       "termino": "estadio cibao",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "kings - timberwolves",
       "trafico": "200+",
-      "noticia": "Chris Finch calls Ayo Dosunmu a ‘lifesaver’ for Timberwolves",
-      "enlace": "https://www.talkbasket.net/230997-chris-finch-calls-ayo-dosunmu-a-lifesaver-for-timberwolves",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQIQMXVZKSo39ITqf2vgg2TrlrLNkM7BOyy0Aj8xn5dMRFX2Z1GMETVXyZ1I"
+      "noticia": "Darius Acuff s best scoring half of season keeps Kings in game vs. Timberwolves",
+      "enlace": "https://sports.yahoo.com/general/videos/darius-acuffs-best-scoring-half-114455902.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEO-i4fYRM7eZATG9rYfyWrJW1izwkivtpPaL4xLfQ5axK-L23TLf38Z4IVIw"
     },
     {
       "termino": "trail blazers - pelicans",
@@ -67,13 +74,6 @@
       "noticia": "La proyección del presidente de YPF Horacio Marín para la próxima década: “La Argentina va a ser parecida a Kuwait”",
       "enlace": "https://www.lanacion.com.ar/economia/la-proyeccion-del-presidente-de-ypf-horacio-marin-para-la-proxima-decada-la-argentina-va-a-ser-nid30112026/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDksfIBk8uuaYrW2U3VCJe2Uw6XeyjtKjVyL0kL-h68rEr8rByZsB0xyYsm7U"
-    },
-    {
-      "termino": "puerto rico",
-      "trafico": "500+",
-      "noticia": "Puerto Rico Residents Face Record Electricity Rates Despite Unreliable Power and Water Services",
-      "enlace": "https://www.yahoo.com/news/us/articles/puerto-rico-residents-face-record-120019885.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8YWSXRCAcP9VO4ePLWrhka1NPM-1r9G-kB91h4npIcc8SLCJfrWEJZJ6POXE"
     }
   ]
 }
