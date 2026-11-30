@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-30T14:00:40.790253-04:00",
-  "hora": "14:00",
+  "updated": "2026-11-30T14:11:16.204756-04:00",
+  "hora": "14:11",
   "fecha": "30/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "ahorro",
+      "trafico": "100+",
+      "noticia": "La cultura del ahorro pierde terreno entre los dominicanos",
+      "enlace": "https://www.diariolibre.com/economia/finanzas/2026/11/30/cultura-del-ahorro-en-republica-dominicana-pierde-terreno/3735362",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVrCcsKRCkaw6T-DYl2MHZs0S2ALqFZDOFqU34Ehpf0Dj_4OTcpwifGwOGtsc"
+    },
     {
       "termino": "irán",
       "trafico": "500+",
@@ -67,13 +74,6 @@
       "noticia": "Carlos Guzmán se juramenta en el PRM tras salir de la Fuerza del Pueblo",
       "enlace": "https://www.diariolibre.com/politica/partidos/2026/11/29/carlos-guzman-ingresa-al-prm-tras-salir-de-la-fuerza-del-pueblo/3735069",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt2ufEPV7x3t3JyVt33C-dH7oLB4yxRj2rN9zKMLiUHBF1ujKM_Jbt4zTLjMA"
-    },
-    {
-      "termino": "boca juniors - gimnasia",
-      "trafico": "500+",
-      "noticia": "Boca lo ganó en el alargue ante Gimnasia y se metió en semifinales del Torneo Clausura: reviví lo mejor",
-      "enlace": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-boca-juniors-vs-gimnasia-llave-4-id773332.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE79NyFJ3YGhMx7KmAYQmONe5KFbJWJFllique6JQiuxwFdkZIUCQzG63QLCY"
     }
   ]
 }
