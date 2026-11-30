@@ -1,16 +1,37 @@
 {
-  "updated": "2026-11-30T07:54:18.583840-04:00",
-  "hora": "07:54",
+  "updated": "2026-11-30T08:04:48.557894-04:00",
+  "hora": "08:04",
   "fecha": "30/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "diario libre",
+      "trafico": "200+",
+      "noticia": "Autopsia confirma la muerte violenta de Melissa Medina y apresan a Eliezer por feminicidio agravado",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/11/30/autopsia-confirma-muerte-violenta-de-melissa-medina-apresan-a-eliezer/3735346",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1GTqNfdrozZ6nCHvfM4MgVOnLFfB-hSyVLFROM8b2crj0WpIM7a30sGBfW3A"
+    },
+    {
+      "termino": "estadio cibao",
+      "trafico": "100+",
+      "noticia": "EN VIVO: Águilas Cibaeñas vs. Leones del Escogido",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-escogido-251542",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDxpFCqTGFbCY03gfN2eOXW7VncrcRympMVK8qsmjCdHolIB3TsUtgN5FQX2M"
+    },
+    {
+      "termino": "yaxel lendeborg",
+      "trafico": "200+",
+      "noticia": "Yaxel Lendeborg s mother flew down while undergoing chemotherapy to call him out on  giving up",
+      "enlace": "https://www.hitc.com/yaxel-lendeborgs-mother-flew-down-while-undergoing-chemotherapy-to-call-him-out-on-giving-up/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa-xW9pWct6evcIba6m4KY5lmCTjT_07voH-TZPSaEvtq1IeeCT_LSSTAX1ao"
+    },
+    {
       "termino": "kings - timberwolves",
       "trafico": "200+",
-      "noticia": "“I’m Just Motivated To Win.” | Ayo Dosunmu Postgame Sound | 11.29.26",
-      "enlace": "https://bvmsports.com/2026/11/30/im-just-motivated-to-win-ayo-dosunmu-postgame-sound-11-29-26/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzrwBcza_7-2oUlaMH8hKWfrw7ZbeXeOyp56uBnra2jbbqdAGfTJkRH1p2dw"
+      "noticia": "Darius Acuff s best scoring half of season keeps Kings in game vs. Timberwolves",
+      "enlace": "https://sports.yahoo.com/general/videos/darius-acuffs-best-scoring-half-114455902.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEO-i4fYRM7eZATG9rYfyWrJW1izwkivtpPaL4xLfQ5axK-L23TLf38Z4IVIw"
     },
     {
       "termino": "trail blazers - pelicans",
@@ -35,7 +56,7 @@
     },
     {
       "termino": "protesta",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Leonel marcha contra el costo de la vida: “Las ollas están vacías y la estufa apagada”",
       "enlace": "https://www.diariolibre.com/politica/partidos/2026/11/29/leonel-las-ollas-estan-vacias-y-la-estufa-apagada/3735014",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKLUEAs0b1Exrs7rHf5LLEzqIOsKWet0l0oxtMTiE0QE0S4iU7-c1d0RoM1yQ"
@@ -53,27 +74,6 @@
       "noticia": "Jalen Johnson News: Stuffs stat sheet in win",
       "enlace": "https://www.rotowire.com/basketball/headlines/jalen-johnson-news-stuffs-stat-sheet-in-win-541572",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfXm-fJKxSfvN4JDANMkD0wFZ0P6isNY82VIbvE-C_O2clkizORWmGDZ7YUnY"
-    },
-    {
-      "termino": "inversión",
-      "trafico": "100+",
-      "noticia": "RIGI: Milei participa de la firma de acuerdo de US$ 51.000 millones de YPF",
-      "enlace": "https://www.lanoticia1.com/noticia/rigi-milei-participa-de-la-firma-de-acuerdo-de-us-51000-millones-de-ypf",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeS3jiTAkpGPA3Dao7BzCJrFi323QZn_Qak1vXqmSDNyPO4fp8gL7IZEF-wHg"
-    },
-    {
-      "termino": "puerto rico",
-      "trafico": "500+",
-      "noticia": "Grammy Winning Rapper PJ Sin Suela Joins Puerto Rico’s Black Friday Day Of Outrage",
-      "enlace": "https://allhiphop.com/?p=6164787",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQTun4qJdCWw_ZblhfhHFy5zTp22qoRWnH0XhCz1GHB0SOpCL34eYYkdnWsAM"
-    },
-    {
-      "termino": "nacional noche de hoy",
-      "trafico": "200+",
-      "noticia": "¿Cuáles números salieron este 28 de noviembre de 2026 en la lotería? Aquí están los resultados",
-      "enlace": "https://eldia.com.do/cuales-numeros-salieron-este-28-de-noviembre-de-2026-en-la-loteria-aqui-estan-los-resultados/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7dbs-YiSI0F5HTm4gEcI24ucVTnQTjPtUJH_PmIeRiUF_F7m4n5MLyM3YJwU"
     }
   ]
 }
