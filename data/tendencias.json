@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29T22:58:48.785578-04:00",
-  "hora": "22:58",
+  "updated": "2026-11-29T23:09:48.822092-04:00",
+  "hora": "23:09",
   "fecha": "29/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "kings - timberwolves",
+      "trafico": "100+",
+      "noticia": "LaMelo Ball injures left ankle in win over Thunder, in good spirits afterward - The Athletic",
+      "enlace": "https://www.nytimes.com/athletic/7813533/2026/11/25/lamelo-ball-left-ankle-timberwolves-thunder-nba/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLumCkGBHSJx2TiRfLd5L0q7wK3hw6mTSoAnQySx72cz0XLb0qHqdOe8tZfPg"
+    },
     {
       "termino": "trail blazers - pelicans",
       "trafico": "100+",
@@ -64,16 +71,9 @@
     {
       "termino": "puerto rico",
       "trafico": "500+",
-      "noticia": "Thousands of protesters take to streets in Puerto Rico s capital",
-      "enlace": "https://www.telegraphherald.com/ap/international/article_a3e1a994-e0df-5d9a-b207-89c2e439bb59.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh28L1bbXAqL24p1EivxP7Oy9uK6Pu8Fiwakg5xRO85aPc5GZGxqW_anIesk8"
-    },
-    {
-      "termino": "nacional noche de hoy",
-      "trafico": "200+",
-      "noticia": "¿Cuáles números salieron este 28 de noviembre de 2026 en la lotería? Aquí están los resultados",
-      "enlace": "https://eldia.com.do/cuales-numeros-salieron-este-28-de-noviembre-de-2026-en-la-loteria-aqui-estan-los-resultados/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7dbs-YiSI0F5HTm4gEcI24ucVTnQTjPtUJH_PmIeRiUF_F7m4n5MLyM3YJwU"
+      "noticia": "Grammy Winning Rapper PJ Sin Suela Joins Puerto Rico’s Black Friday Day Of Outrage",
+      "enlace": "https://allhiphop.com/?p=6164787",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQTun4qJdCWw_ZblhfhHFy5zTp22qoRWnH0XhCz1GHB0SOpCL34eYYkdnWsAM"
     }
   ]
 }
