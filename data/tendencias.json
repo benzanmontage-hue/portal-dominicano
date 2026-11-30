@@ -1,17 +1,10 @@
 {
-  "updated": "2026-11-30T07:43:41.655798-04:00",
-  "hora": "07:43",
+  "updated": "2026-11-30T07:54:18.583840-04:00",
+  "hora": "07:54",
   "fecha": "30/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "diario libre",
-      "trafico": "200+",
-      "noticia": "Eliezer Salvador podría enfrentar hasta 60 años de prisión por el caso Melissa Medina",
-      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/11/30/que-penas-podria-enfrentar-eliezer-salvador-en-caso-melissa-medina/3735363",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWgkkHcuC5P5h_Kog4MHvyzueAFeNkxZx4wben58uCMC65IQHgIWnTJcGq-V8"
-    },
     {
       "termino": "kings - timberwolves",
       "trafico": "200+",
@@ -32,13 +25,6 @@
       "noticia": "Fantastic Finish: Gui Santos prevents overtime in the Bay on the buzzer-beater",
       "enlace": "https://www.nba.com/watch/video/fantastic-finish-gui-santos-prevents-overtime-in-the-bay-on-the-buzzer-beater",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlDjSUezZM8QTyRNgxshi9_FJuwL9QpIau1JJvSfC2P30Jkp8zZRIQ2Q82Kmo"
-    },
-    {
-      "termino": "quien gano las elecciones en españa",
-      "trafico": "100+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     },
     {
       "termino": "boca juniors - gimnasia",
@@ -71,9 +57,23 @@
     {
       "termino": "inversión",
       "trafico": "100+",
-      "noticia": "El presidente de YPF Horacio Marín explicó los alcances de la firma por el proyecto Argentina LNG:  Argentina pasa de ser hoy un país con petróleo a ser un país petrolero",
-      "enlace": "https://radiomitre.cienradios.com/sociedad/el-presidente-de-ypf-horacio-marin-explico-los-alcances-de-la-firma-por-el-proyecto-argentina-lng-argentina-pasa-de-ser-hoy-un-pais-con-petroleo-a-ser-un-pais-petrolero/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQehE3OTLLVEeYiki6LG_Rw1r2zwKSEo6VBeR4KtsQ-6yaquWNmkaDeBqOkQEA"
+      "noticia": "RIGI: Milei participa de la firma de acuerdo de US$ 51.000 millones de YPF",
+      "enlace": "https://www.lanoticia1.com/noticia/rigi-milei-participa-de-la-firma-de-acuerdo-de-us-51000-millones-de-ypf",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeS3jiTAkpGPA3Dao7BzCJrFi323QZn_Qak1vXqmSDNyPO4fp8gL7IZEF-wHg"
+    },
+    {
+      "termino": "puerto rico",
+      "trafico": "500+",
+      "noticia": "Grammy Winning Rapper PJ Sin Suela Joins Puerto Rico’s Black Friday Day Of Outrage",
+      "enlace": "https://allhiphop.com/?p=6164787",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQTun4qJdCWw_ZblhfhHFy5zTp22qoRWnH0XhCz1GHB0SOpCL34eYYkdnWsAM"
+    },
+    {
+      "termino": "nacional noche de hoy",
+      "trafico": "200+",
+      "noticia": "¿Cuáles números salieron este 28 de noviembre de 2026 en la lotería? Aquí están los resultados",
+      "enlace": "https://eldia.com.do/cuales-numeros-salieron-este-28-de-noviembre-de-2026-en-la-loteria-aqui-estan-los-resultados/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7dbs-YiSI0F5HTm4gEcI24ucVTnQTjPtUJH_PmIeRiUF_F7m4n5MLyM3YJwU"
     }
   ]
 }
