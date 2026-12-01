@@ -1,21 +1,9 @@
 {
-  "updated": "2026-12-01T09:29:50.574134-04:00",
-  "hora": "09:29",
+  "updated": "2026-12-01T09:40:18.518180-04:00",
+  "hora": "09:40",
   "fecha": "01/12/2026",
   "total": 12,
   "eventos": [
-    {
-      "titulo": "Romeo Santos y Prince Royce anuncian segundo concierto en Santiago - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUFjdVFyb2xneU9yNmlhMnJDM0gyTTJYRlkwQzhBMlhsV2Q1M1VwRHpmMHFFcDVUZjMyLWdRLVd2QlMxV0xFNXdlZzZrWHJKVmZneENkaFpFRVFRZ3dORmtFYkRDLWxSWDA5UFFiVC14eG50UkdtVjc5ekhib2FnbVQ4YkcxMXd3SWY3WllkTEtKa3VacWJsYllOYU9NcHd6NzRHYUxDVEl2QVpPVFdmQzZGMl9NczJYYV9lM3B4MlpLVzhzdExrVERVWlPSAdIBQVVfeXFMTkNFVTZRRm8wdE9ObXZZb094djBTcDNjM3llSk12aVNzTjBLNC03ZFYwRldUcG9uRzAySkhKZDE0eEtnYzNlWENac2RhSnZGRjFKSFpWSTF5TTBLVjdoVkwwRW1fRUs2TkUyRnJWZjd3cmF5WU1YRzdZaE9vX1FHZFhXeUJfVWlFZk15eEowNUxoMkU2VEtFU2dvQXhNZWZvVVBnMUgyS1JfWWJfYUoxcU05SDNsUG5xbDBXanV2SjE3RHF0TC1YTnRtaWs0aGV5QlBB?oc=5",
-      "fecha": "Fri, 27 Nov 2026 17:35:00 GMT"
-    },
-    {
-      "titulo": "Karol G aplaza su concierto en República Dominicana y anuncia nueva fecha para abril de 2027 - El Universo",
-      "fuente": "El Universo",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUkNKWjNFLWVPVWJqRDhKekZuWVRtVUl1TVgtcGFDWUJsS2lVOEo3S0VPWU5ZMnpqR1hZQTdoQy1EeTVucnQ5TlZ0djlway1sRGVCRkplWV80NVFGT0g1azNoMFl3aXFSOUU3NVFuMndQUTZGSG5Db0pucTIwVk56eFZDeVM1aWtBV3JvWnkwaXlYdFdYSHJ1czBtNGpIVi1vbUk1bFJ5ZFJHS2h3azVXajFnaHFhNkE0VzRQNEhCQmNqU3k4aXZVNUhtZ0RqZC1kSUtGcmFUbVVmZkplYUo5anN30gH2AUFVX3lxTE5iNlBNSUtrZFFXeVowSFJWS3g1bm5WNDFlc0dSN1hnd3FoSHRRY18zUHoxWW9HSGttMzlTbnJqV3JWcFBNdFZ3U0o5Y1FYUHRiZEFDY1BnejBQWW9oS2hYMDNYUDdHT29nSS03YmpPRXRrVVE3UmVDWnl5cXlsUTJoTlNzZDU5dVJQZ3ROc2RzT1l2SXl0c0RuR2JNRE9tSWctMkJoMHdRUTlmejUzMGVYOV9qSkNOclh4cGRKMEZBald4czBFdThlUmg4clpWVi02MmtnTXc1U25nRnI3V0dDQ0ZvelVxWTVZUE4wZHF5UVZWdE1HUQ?oc=5",
-      "fecha": "Thu, 19 Nov 2026 08:00:00 GMT"
-    },
     {
       "titulo": "Wason Brazobán suma conciertos agotados en su recorrido por varias ciudades de Estados Unidos - N Digital",
       "fuente": "N Digital",
@@ -29,22 +17,22 @@
       "fecha": "Fri, 27 Nov 2026 20:03:22 GMT"
     },
     {
+      "titulo": "Karol G aplaza su concierto en República Dominicana y anuncia nueva fecha para abril de 2027 - El Universo",
+      "fuente": "El Universo",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUkNKWjNFLWVPVWJqRDhKekZuWVRtVUl1TVgtcGFDWUJsS2lVOEo3S0VPWU5ZMnpqR1hZQTdoQy1EeTVucnQ5TlZ0djlway1sRGVCRkplWV80NVFGT0g1azNoMFl3aXFSOUU3NVFuMndQUTZGSG5Db0pucTIwVk56eFZDeVM1aWtBV3JvWnkwaXlYdFdYSHJ1czBtNGpIVi1vbUk1bFJ5ZFJHS2h3azVXajFnaHFhNkE0VzRQNEhCQmNqU3k4aXZVNUhtZ0RqZC1kSUtGcmFUbVVmZkplYUo5anN30gH2AUFVX3lxTE5iNlBNSUtrZFFXeVowSFJWS3g1bm5WNDFlc0dSN1hnd3FoSHRRY18zUHoxWW9HSGttMzlTbnJqV3JWcFBNdFZ3U0o5Y1FYUHRiZEFDY1BnejBQWW9oS2hYMDNYUDdHT29nSS03YmpPRXRrVVE3UmVDWnl5cXlsUTJoTlNzZDU5dVJQZ3ROc2RzT1l2SXl0c0RuR2JNRE9tSWctMkJoMHdRUTlmejUzMGVYOV9qSkNOclh4cGRKMEZBald4czBFdThlUmg4clpWVi02MmtnTXc1U25nRnI3V0dDQ0ZvelVxWTVZUE4wZHF5UVZWdE1HUQ?oc=5",
+      "fecha": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
       "titulo": "Festival Minutos Escénicos: Una muestra del potencial del teatro corto en la República Dominicana - Acento",
       "fuente": "Acento",
       "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUmdXWDFGOWRWOTZwaVNNdHhwelBQM0dVR2hZZzlzNFRMWE5aLUpMcU1jV0NHLXJBY2VUWEktQjBEQlBRUmI1X0RrdGxBbFNhTlpfS2o3UnBiYmVmcWRvQ0tvWVRvRi02UU91NDhzQjEycldqWURFODBueUhNMWl0cnZVSTJWOEpBQnBHdm1KN2N4Rk9CNUtlRWF4T0lURC04RkJuT3ZHMTRXOXFYZDFsZXBXYU4tbmhSYXVYS0JZLWNtcE15dHZFU2NLcjBVNFo4blpBNzhR0gHWAUFVX3lxTE9SZ1dYMUY5ZFY5NnBpU010eHB6UFAzR1VHaFlnOXM0VExYTlotSkxxTWNXQ0ctckFjZVRYSS1CMERCUFFSYjVfRGt0bEFsU2FOWl9LajdScGJiZWZxZG9DS29ZVG9GLTZRT3U0OHNCMTJyV2pZREU4MG55SE0xaXRydlVJMlY4SkFCcEd2bUo3Y3hGT0I1S2VFYXhPSVRELThGQm5PdkcxNFc5cVhkMWxlcFdhTi1uaFJhdVhLQlktY21wTXl0dkVTY0tyMFU0WjhuWkE3OFE?oc=5",
       "fecha": "Mon, 30 Nov 2026 09:59:04 GMT"
     },
     {
-      "titulo": "Katy Perry debuta en República Dominicana en Festival Presidente - Diario Las Américas",
-      "fuente": "Diario Las Américas",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0FtWl8yS25zTWNuQ3dLM3IxQk84czd4d21Ybm1kWHVtWXk2RWRBd2xKeHRJTVdDUnNBcWVfNGVaSWUxZ0lidGFsdzYtUld4dl9jQjVBRi10Tk1wLXp5Y29vVW93OG4yTlJfRzBzNUdkU0V5c2lZT2RvVTdpS1pkSFhBRUpXUkZ6YWRmS3o2S2NLVGdmTHo4RXdNS2MyaFdVVFpPT2hUd19URjEwLXfSAbMBQVVfeXFMTkt0U29QdUt6SHhGd2ZZVmh5dFg0MGlnRTh4RUZxX2NwZ0xVaUJNelZ2ZlRQWFhSMDJ4QTZ0UFc5c3g1aVdueEoyd29CLVFsTkxlZDRYSDRwb0c1UHM4RWlscFF1V2Znay1SY0RBZUIwaEJweUhia19pbndncFdtdnhJTS1rQk84TDBLNXZCWXp5ZDRiSUhhd2hzTFJZVHc1dllRUmZXZkhrMjVLR2tLem1DSWM?oc=5",
-      "fecha": "Sun, 09 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "titulo": "Cultura en el Sur cierra con homenaje a Dionisio Blanco y concierto de la Big Band Dominicana - Presidencia de la República Dominicana",
-      "fuente": "Presidencia de la República Dominicana",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2ZNVGVMdEQxNl9VNEgzOXM3SU43Yy1lVHVnUzdJOUZQdjBGbHJIdVZfSnpndTY3WHBqd3F4dEpQQmtiOWRCRm9URFFORlU2X0FOQ1lQN3ROMlFXSVlGN21BRWlReUlIT2haTWhna1lWcEJQQ2dKc182TzZuUHpzZVdpaGVlY0JMQjBHcElSWVBqVVpzX0I5RDZUcEZsRmY2T0VuUzFZTVhqSmQyM2NRRFIwY0U3ZUE?oc=5",
-      "fecha": "Mon, 16 Nov 2026 08:00:00 GMT"
+      "titulo": "Romeo Santos y Prince Royce anuncian segundo concierto en Santiago - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUFjdVFyb2xneU9yNmlhMnJDM0gyTTJYRlkwQzhBMlhsV2Q1M1VwRHpmMHFFcDVUZjMyLWdRLVd2QlMxV0xFNXdlZzZrWHJKVmZneENkaFpFRVFRZ3dORmtFYkRDLWxSWDA5UFFiVC14eG50UkdtVjc5ekhib2FnbVQ4YkcxMXd3SWY3WllkTEtKa3VacWJsYllOYU9NcHd6NzRHYUxDVEl2QVpPVFdmQzZGMl9NczJYYV9lM3B4MlpLVzhzdExrVERVWlPSAdIBQVVfeXFMTkNFVTZRRm8wdE9ObXZZb094djBTcDNjM3llSk12aVNzTjBLNC03ZFYwRldUcG9uRzAySkhKZDE0eEtnYzNlWENac2RhSnZGRjFKSFpWSTF5TTBLVjdoVkwwRW1fRUs2TkUyRnJWZjd3cmF5WU1YRzdZaE9vX1FHZFhXeUJfVWlFZk15eEowNUxoMkU2VEtFU2dvQXhNZWZvVVBnMUgyS1JfWWJfYUoxcU05SDNsUG5xbDBXanV2SjE3RHF0TC1YTnRtaWs0aGV5QlBB?oc=5",
+      "fecha": "Fri, 27 Nov 2026 17:35:00 GMT"
     },
     {
       "titulo": "Villa Navidad en Santo Domingo inaugura luces, conciertos y ferias - ABC",
@@ -53,10 +41,22 @@
       "fecha": "Fri, 27 Nov 2026 02:21:18 GMT"
     },
     {
+      "titulo": "Katy Perry debuta en República Dominicana en Festival Presidente - Diario Las Américas",
+      "fuente": "Diario Las Américas",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0FtWl8yS25zTWNuQ3dLM3IxQk84czd4d21Ybm1kWHVtWXk2RWRBd2xKeHRJTVdDUnNBcWVfNGVaSWUxZ0lidGFsdzYtUld4dl9jQjVBRi10Tk1wLXp5Y29vVW93OG4yTlJfRzBzNUdkU0V5c2lZT2RvVTdpS1pkSFhBRUpXUkZ6YWRmS3o2S2NLVGdmTHo4RXdNS2MyaFdVVFpPT2hUd19URjEwLXfSAbMBQVVfeXFMTkt0U29QdUt6SHhGd2ZZVmh5dFg0MGlnRTh4RUZxX2NwZ0xVaUJNelZ2ZlRQWFhSMDJ4QTZ0UFc5c3g1aVdueEoyd29CLVFsTkxlZDRYSDRwb0c1UHM4RWlscFF1V2Znay1SY0RBZUIwaEJweUhia19pbndncFdtdnhJTS1rQk84TDBLNXZCWXp5ZDRiSUhhd2hzTFJZVHc1dllRUmZXZkhrMjVLR2tLem1DSWM?oc=5",
+      "fecha": "Sun, 09 Aug 2026 07:00:00 GMT"
+    },
+    {
       "titulo": "La ola coreana conquista el Malecón en la cuarta edición del Festival Coreano - El Caribe",
       "fuente": "El Caribe",
       "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd1U4elhyYmZqSG1kb2l2UFA2UDA5dENYZVBsODVEWTA3NDlmVTVHX2ZYckFjS083QmtpTDdpdjhmaUZadE15T2ZrbkhiREItc0lVMjBOM0ZOVFFzMF95c3ZKMGk5bkJnNThvZ1NacFhBZS1rRThEMjRrSXpnaFI1Rko3Z2I4RHBP?oc=5",
       "fecha": "Sun, 29 Nov 2026 19:46:17 GMT"
+    },
+    {
+      "titulo": "Cultura en el Sur cierra con homenaje a Dionisio Blanco y concierto de la Big Band Dominicana - Presidencia de la República Dominicana",
+      "fuente": "Presidencia de la República Dominicana",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2ZNVGVMdEQxNl9VNEgzOXM3SU43Yy1lVHVnUzdJOUZQdjBGbHJIdVZfSnpndTY3WHBqd3F4dEpQQmtiOWRCRm9URFFORlU2X0FOQ1lQN3ROMlFXSVlGN21BRWlReUlIT2haTWhna1lWcEJQQ2dKc182TzZuUHpzZVdpaGVlY0JMQjBHcElSWVBqVVpzX0I5RDZUcEZsRmY2T0VuUzFZTVhqSmQyM2NRRFIwY0U3ZUE?oc=5",
+      "fecha": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
       "titulo": "Una historia de tres décadas: “El Potrillo” regresa a República Dominicana con un show de alto nivel en Punta Cana - Infobae",
