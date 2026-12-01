@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T15:06:18.224023-04:00",
-  "hora": "15:06",
+  "updated": "2026-12-01T15:16:43.743203-04:00",
+  "hora": "15:16",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "temblor de tierra hoy rd",
+      "trafico": "100+",
+      "noticia": "Se reporta temblor de 4.2 grados en La Romana",
+      "enlace": "https://listindiario.com/la-republica/20261201/reporta-temblor-4-2-grados-romana_932229.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-Z11BoZ08jwPJItw0N0ICqdCupIqUQzzMWGdxDoZcFw--SCmbKjZQJMQdkw"
+    },
     {
       "termino": "michael caine",
       "trafico": "2000+",
@@ -43,9 +50,9 @@
     {
       "termino": "powerball",
       "trafico": "100+",
-      "noticia": "Winning Powerball ticket worth $100K sold in Allegheny County",
-      "enlace": "https://www.wpxi.com/news/local/winning-powerball-ticket-worth-100k-sold-allegheny-county/DWJG74QQJBBHBFMMSUMQJ7VMJA/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpAJCCcut3RNDUXfL2Gt9eQ6fLajAJv68N4BnNsBXvNPw57APcfGYIX3xY_eQ"
+      "noticia": "Powerball lottery ticket worth $100,000 sold in Western Pa.",
+      "enlace": "https://www.wtae.com/article/pennsylvania-lottery-powerball-allegheny-county-ben-avon/74579481",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqKAaMjVTZ5lSFZcg488_TC2tiqHyy0-81B-n7h8f0K2iHBz_vtm5hms-ebXA"
     },
     {
       "termino": "dazn",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "consulta bono navideno",
-      "trafico": "500+",
-      "noticia": "Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional",
-      "enlace": "https://www.superate.gob.do/noticias/gobierno-entrega-bono-navideno-a-mas-de-2753781-personas-en-todo-el-territorio-nacional/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXyzEbgnPABXsgV4KdZ9ODs_Fz2KsrPvRFrFB-eo4jj4Y_AQLoN63FJcSZWGI"
     }
   ]
 }
