@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T19:18:29.354302-04:00",
-  "hora": "19:18",
+  "updated": "2026-12-01T19:29:00.399793-04:00",
+  "hora": "19:29",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "warren buffett",
+      "trafico": "200+",
+      "noticia": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+      "enlace": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwEBOldCYEMwgi4yjdIIRZCWgH3_vgREO23Fq1FXkxN2Uj6OnxbRfGn6ecqn8"
+    },
     {
       "termino": "la romana",
       "trafico": "1000+",
@@ -15,7 +22,7 @@
     {
       "termino": "europa - rayo vallecano",
       "trafico": "100+",
-      "noticia": "Europa - Rayo en directo: prórroga | Última hora de Copa del Rey en vivo hoy",
+      "noticia": "Europa - Rayo: resumen, resultado y goles | Última hora de Copa del Rey en vivo hoy",
       "enlace": "https://www.marca.com/futbol/copa-del-rey/europa-rayo/2026/12/01/01_0105_20261201_2503_184-directo.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdb0EuKqXQFhXP6LEG0XeNidsTqilrtuHhc-Mxqj6e15fhOtK2W2FMGoFfckw"
     },
@@ -43,9 +50,9 @@
     {
       "termino": "dólar estadounidense",
       "trafico": "500+",
-      "noticia": "El dólar tocó máximos de 2025 en noviembre: las monedas de América Latina que más cayeron",
-      "enlace": "https://revistamercado.do/market-brief/finanzas/el-dolar-toco-maximos-de-2025-en-noviembre-las-monedas-de-america-latina-que-mas-cayeron/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS698KErx2CRavYuEiL0Nq_8Wr0Cf9TlY0ALmRMI5XSYZEVPqlpSFovzPM9TaU"
+      "noticia": "¿A cómo está el dólar hoy en República Dominicana? Precio para este martes 1 de diciembre de 2026",
+      "enlace": "https://acento.com.do/economia/a-como-esta-el-dolar-hoy-en-republica-dominicana-precio-para-este-martes-1-de-diciembre-de-2026-9799602.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu5WquOnS_A_lB135-coVbKae4-XLy07ToSI0s_uwTMh8bk62dFi7ZX1WigVM"
     },
     {
       "termino": "extremadura - real betis",
@@ -57,8 +64,8 @@
     {
       "termino": "bayern – hertha bsc",
       "trafico": "200+",
-      "noticia": "Bayern fegt Hertha BSC weg und sorgt sich um Urbig und Upamecano",
-      "enlace": "https://www.bild.de/sport/fussball/bayern-fegt-hertha-bsc-weg-und-sorgt-sich-um-urbig-und-upamecano-6b0f082839eb86163fa3248c",
+      "noticia": "FC Bayern: Zwei Stars verletzt bei Sieg im Pokal gegen Hertha",
+      "enlace": "https://www.bild.de/sport/fussball/fc-bayern-zwei-stars-verletzt-bei-sieg-im-pokal-gegen-hertha-6b0f082839eb86163fa3248c",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm0aclbaXZvk9jlJ9tkD3W9Hl-qFwEhmY_zEd1pCwC13qoN3sSWOEKraRzjFE"
     },
     {
@@ -66,14 +73,7 @@
       "trafico": "200+",
       "noticia": "Segna Pavard, Provedel fa l eroe e para il rigore a Messias al 94 . Inter ai quarti, Genoa a casa",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/01-12-2026/inter-genoa-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRU5J69evnRofA54gz3svilGx-5Qwci5p-tX_wviZOzyHC81sRKEUX83iY4RYI"
-    },
-    {
-      "termino": "fernando tatís jr",
-      "trafico": "200+",
-      "noticia": "¿Podría Tatis Jr. volver al campo corto ante la llegada de Suzuki?",
-      "enlace": "https://www.mlb.com/es/news/podria-tatis-volver-al-campo-corto-en-padres",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUgyFtCFy_s3ifgZkbWjtY1NE4eK9HmG2xYGSdqe7MqgaP5iEkY-T0T_KiglE"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeI6-JDQiiyEzSt6eJVEnnia3xesTiaxBAw8lxg7R6MtkhxIt8OvhOafwW3ZY"
     }
   ]
 }
