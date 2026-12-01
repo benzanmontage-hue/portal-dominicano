@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T18:47:13.964688-04:00",
-  "hora": "18:47",
+  "updated": "2026-12-01T18:57:38.685979-04:00",
+  "hora": "18:57",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "europa - rayo vallecano",
+      "trafico": "100+",
+      "noticia": "Europa - Rayo en directo: prórroga | Última hora de Copa del Rey en vivo hoy",
+      "enlace": "https://www.marca.com/futbol/copa-del-rey/europa-rayo/2026/12/01/01_0105_20261201_2503_184-directo.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdb0EuKqXQFhXP6LEG0XeNidsTqilrtuHhc-Mxqj6e15fhOtK2W2FMGoFfckw"
+    },
     {
       "termino": "noticia",
       "trafico": "200+",
@@ -27,18 +34,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvTl5s90AxmoLYIYYZkHurPbGc4VFm486UNe_fih7fGJmTo432eaO-LWJjUYA"
     },
     {
-      "termino": "extremadura - real betis",
-      "trafico": "200+",
-      "noticia": "El presidente del Extremadura justifica los altos precios ante el Betis: «El objetivo no era llenar el estadio»",
-      "enlace": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/presidente-extremadura-justifica-altos-precios-ante-betis-20261201175357-nts.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHha5AaFCwlGFAYPwJKOr4pDAakTdTU02ch3H89NBfn6yfds2fqLvLZlA-lAc"
-    },
-    {
       "termino": "dólar estadounidense",
       "trafico": "200+",
       "noticia": "El dólar tocó máximos de 2025 en noviembre: las monedas de América Latina que más cayeron",
       "enlace": "https://revistamercado.do/market-brief/finanzas/el-dolar-toco-maximos-de-2025-en-noviembre-las-monedas-de-america-latina-que-mas-cayeron/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS698KErx2CRavYuEiL0Nq_8Wr0Cf9TlY0ALmRMI5XSYZEVPqlpSFovzPM9TaU"
+    },
+    {
+      "termino": "extremadura - real betis",
+      "trafico": "200+",
+      "noticia": "El presidente del Extremadura justifica los altos precios ante el Betis: «El objetivo no era llenar el estadio»",
+      "enlace": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/presidente-extremadura-justifica-altos-precios-ante-betis-20261201175357-nts.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHha5AaFCwlGFAYPwJKOr4pDAakTdTU02ch3H89NBfn6yfds2fqLvLZlA-lAc"
     },
     {
       "termino": "bayern – hertha bsc",
@@ -64,16 +71,9 @@
     {
       "termino": "temblor de tierra hoy",
       "trafico": "1000+",
-      "noticia": "Temblor de magnitud 4.2 se registra al norte de La Romana este martes",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/01/temblor-la-romana-de-magnitud-42-se-registra-en-republica-dominicana/3737127",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEl9XHMaXmpol-ssuwLXLAg3gUe7o7IOmax3fIkdJBT_U3sVKUp7C7F420AMY"
-    },
-    {
-      "termino": "michael caine",
-      "trafico": "2000+",
-      "noticia": "Michael Caine Dead: Oscar-Winning Actor Of  Hannah And Her Sisters ,  Alfie  Was 93.",
-      "enlace": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys"
+      "noticia": "Se reporta temblor de 4.2 grados en La Romana",
+      "enlace": "https://listindiario.com/la-republica/20261201/reporta-temblor-4-2-grados-romana_932229.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-Z11BoZ08jwPJItw0N0ICqdCupIqUQzzMWGdxDoZcFw--SCmbKjZQJMQdkw"
     }
   ]
 }
