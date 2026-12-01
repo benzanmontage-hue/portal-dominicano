@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T13:00:57.474397-04:00",
-  "hora": "13:00",
+  "updated": "2026-12-01T13:11:25.444654-04:00",
+  "hora": "13:11",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "vladimir guerrero jr",
+      "trafico": "100+",
+      "noticia": "Jazz Chisholm Jr. Heads to Canada",
+      "enlace": "https://fantasy.fangraphs.com/jazz-chisholm-jr-heads-to-canada/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm4j-4yRB5nQ5lPPW6f6VR_HGEtuZM628nFrdspD2rJwqe0Y67wabAQfQb204"
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
@@ -57,9 +64,9 @@
     {
       "termino": "tormenta",
       "trafico": "500+",
-      "noticia": "Tormenta avivada por El Niño en el sur de California, en vivo: alerta por inundaciones, evacuaciones y más noticias",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/01/eeuu/live-news/en-vivo-tormenta-el-nino-california-inundaciones-trax",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVaTpmohEQR-r7WLNIK4UM_3pMUanlKH2F2hOkE4lKJASJMqsMGeNa4z3EAsI"
+      "noticia": "Alerta máxima en Los Ángeles por una tormenta que amenaza con causar inundaciones “potencialmente mortales” y hasta tornados",
+      "enlace": "https://elpais.com/us/2026-12-01/alerta-maxima-en-los-angeles-por-una-tormenta-que-amenaza-con-causar-inundaciones-potencialmente-mortales-y-hasta-tornados.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb9KxZj9c8NEXAPpV2bFGnZWXzeRIlKCipOxjqpKsr91qUFhrYAkuWuZBRHl4"
     },
     {
       "termino": "nets - thunder",
@@ -67,13 +74,6 @@
       "noticia": "NBA roundup: Gilgeous-Alexander leads Thunder comeback from 20 down, Zion Williamson and John Collins shine",
       "enlace": "https://sportstar.thehindu.com/basketball/nba-roundup-thunder-rally-from-20-down-beat-nets-gilgeous-alexander-zion-williamson/article71764697.ece",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvBfDzKXIEBRZjCu8K7cvbxBGXXnR7F5j4u9vek17d_flNklG21bdUF_3TPRA"
-    },
-    {
-      "termino": "bucks - spurs",
-      "trafico": "500+",
-      "noticia": "Kel el Ware News: Double-doubles with four stocks",
-      "enlace": "https://www.rotowire.com/basketball/headlines/kelel-ware-news-double-doubles-with-four-stocks-541817",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBTCTeWW5CIE8OWbB-0q-zN46-oJqnNnAijKJOyUxUeAmjWtLVM3ltFxQv3o"
     }
   ]
 }
