@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T19:08:03.551271-04:00",
-  "hora": "19:08",
+  "updated": "2026-12-01T19:18:29.354302-04:00",
+  "hora": "19:18",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la romana",
+      "trafico": "1000+",
+      "noticia": "Se reporta temblor de 4.2 grados en La Romana",
+      "enlace": "https://listindiario.com/la-republica/20261201/reporta-temblor-4-2-grados-romana_932229.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-Z11BoZ08jwPJItw0N0ICqdCupIqUQzzMWGdxDoZcFw--SCmbKjZQJMQdkw"
+    },
     {
       "termino": "europa - rayo vallecano",
       "trafico": "100+",
@@ -13,18 +20,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdb0EuKqXQFhXP6LEG0XeNidsTqilrtuHhc-Mxqj6e15fhOtK2W2FMGoFfckw"
     },
     {
-      "termino": "noticia",
-      "trafico": "200+",
-      "noticia": "Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito : Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica",
-      "enlace": "https://www.bbc.com/mundo/articles/cqwy4wwde8l4o",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj8JBgPRR8olcIP4j85NaLTl_oR14uHhBDSehIKW_kDwiVN3-4O9j6LBGUnm4"
-    },
-    {
       "termino": "cartagena - elche c. f.",
       "trafico": "100+",
       "noticia": "Kevín Lomónaco es titular en la visita de Elche a Cartagena por Copa del Rey",
       "enlace": "https://es-us.noticias.yahoo.com/deportes/kev%C3%ADn-lom%C3%B3naco-titular-visita-elche-205800891.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh9KJe9ZONH1AqPtCKKPEwmvVpWon6aFRzmnhqY4vQ50DLS9MlFrLOE-LkhRU"
+    },
+    {
+      "termino": "noticia",
+      "trafico": "200+",
+      "noticia": "Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito : Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica",
+      "enlace": "https://www.bbc.com/mundo/articles/cqwy4wwde8l4o",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj8JBgPRR8olcIP4j85NaLTl_oR14uHhBDSehIKW_kDwiVN3-4O9j6LBGUnm4"
     },
     {
       "termino": "selección de baloncesto de la república dominicana",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "dólar estadounidense",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "El dólar tocó máximos de 2025 en noviembre: las monedas de América Latina que más cayeron",
       "enlace": "https://revistamercado.do/market-brief/finanzas/el-dolar-toco-maximos-de-2025-en-noviembre-las-monedas-de-america-latina-que-mas-cayeron/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS698KErx2CRavYuEiL0Nq_8Wr0Cf9TlY0ALmRMI5XSYZEVPqlpSFovzPM9TaU"
@@ -67,13 +74,6 @@
       "noticia": "¿Podría Tatis Jr. volver al campo corto ante la llegada de Suzuki?",
       "enlace": "https://www.mlb.com/es/news/podria-tatis-volver-al-campo-corto-en-padres",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUgyFtCFy_s3ifgZkbWjtY1NE4eK9HmG2xYGSdqe7MqgaP5iEkY-T0T_KiglE"
-    },
-    {
-      "termino": "temblor de tierra hoy",
-      "trafico": "1000+",
-      "noticia": "Se reporta temblor de 4.2 grados en La Romana",
-      "enlace": "https://listindiario.com/la-republica/20261201/reporta-temblor-4-2-grados-romana_932229.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-Z11BoZ08jwPJItw0N0ICqdCupIqUQzzMWGdxDoZcFw--SCmbKjZQJMQdkw"
     }
   ]
 }
