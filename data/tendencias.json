@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T09:50:40.478879-04:00",
-  "hora": "09:50",
+  "updated": "2026-12-01T10:01:06.315475-04:00",
+  "hora": "10:01",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -14,17 +14,10 @@
     },
     {
       "termino": "emmanuel clase",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Fiscalía expone pruebas finales en juicio vs. Clase",
       "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17584917/emmanuel-clase-juicio-fiscalia-expone-pruebas-finales",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo_8nAX9RrEPRgrioq9-zX7ZkDyM8AG6_lUBI1LLorzvUtTdkJDJtvYZFC3G8"
-    },
-    {
-      "termino": "diario libre",
-      "trafico": "100+",
-      "noticia": "Exdirigentes de la ADP advierten que los paros podrían conducir a la destrucción del sindicato",
-      "enlace": "https://www.diariolibre.com/actualidad/educacion/2026/12/01/exdirigentes-de-adp-dicen-paros-pueden-llevar-a-destruccion-del-gremio/3736329",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-RCzI7stlEpQ0yWGB8K3es0oIjShs4_3M3kOv_fgiDwnW7rkjP6POsMbhrn8"
     },
     {
       "termino": "consulta bono navideno",
@@ -36,9 +29,9 @@
     {
       "termino": "tormenta",
       "trafico": "200+",
-      "noticia": "Se aproxima un frente frío que traerá tormentas eléctricas, ráfagas de hasta 50 km/h y brusco descenso térmico: las zonas afectadas",
-      "enlace": "https://www.lanacion.com.ar/sociedad/se-aproxima-un-frente-frio-que-traera-tormentas-electricas-rafagas-de-hasta-50-kmh-y-brusco-descenso-nid30112026/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJkvJ0uzgm0Hqk9LyoOTV43aBnb18doyC40jtbysA9Ooqvb9GPYGNhkuddO74"
+      "noticia": "Tormenta avivada por El Niño en el sur de California, en vivo: alerta por inundaciones, evacuaciones y más noticias",
+      "enlace": "https://cnnespanol.cnn.com/2026/12/01/eeuu/live-news/en-vivo-tormenta-el-nino-california-inundaciones-trax",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8XyAj0ZHzaFqYXz3lRqoCiPfTbc348NiHtgRi_OSiX5Xw6XUK7mC4Kp_oSpQ"
     },
     {
       "termino": "nets - thunder",
@@ -74,6 +67,13 @@
       "noticia": "NBA roundup: Sengun beats Doncic, Jokic’s double-double in a loss",
       "enlace": "https://www.eurohoops.net/en/nba-news/2043293/nba-roundup-sengun-beats-doncic-jokics-double-double-in-a-loss/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVE3gtVK_4P8xSn9aglbFwToskj79LFuqK-TkLeSK-_YFW4jXdrer19d3BjNA"
+    },
+    {
+      "termino": "puerto príncipe",
+      "trafico": "1000+",
+      "noticia": "Haití anuncia la toma de un bastión de la banda de Ti Lapli en una ofensiva conjunta",
+      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/11/30/haiti-anuncia-la-toma-de-un-bastion-de-la-banda-de-ti-lapli/3735765",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFUPBKmZvx4EC0Ckst0MMWwc3p2fVCBoBKy9Cw-blWzj0fkmLqj4LSv2Ikd4U"
     }
   ]
 }
