@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T18:15:55.589841-04:00",
-  "hora": "18:15",
+  "updated": "2026-12-01T18:26:21.650167-04:00",
+  "hora": "18:26",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "selección de baloncesto de la república dominicana",
+      "trafico": "500+",
+      "noticia": "Dominicana vence a Chile y logra su pase al Mundial de Catar 2027",
+      "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/11/30/catar-2027-dominicana-vence-a-chile-y-logra-su-pase-al-mundial/3736281",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvTl5s90AxmoLYIYYZkHurPbGc4VFm486UNe_fih7fGJmTo432eaO-LWJjUYA"
+    },
     {
       "termino": "extremadura - real betis",
       "trafico": "200+",
@@ -22,14 +29,14 @@
     {
       "termino": "bayern – hertha bsc",
       "trafico": "200+",
-      "noticia": "20:17 Kompany mit Olise-Überraschung beim FC Bayern",
-      "enlace": "https://www.n-tv.de/sport/der_sport_tag/Der-Sport-Tag-am-Dienstag-den-1-Dezember-2026-id31596566.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxcK_rY5CnFDimXpTdxyQ5HZleGdQS4MDHuPyelNvcHeLS53exHq5cxK1SYiM"
+      "noticia": "Bayern fegt Hertha BSC weg und sorgt sich um Urbig und Upamecano",
+      "enlace": "https://www.bild.de/sport/fussball/bayern-fegt-hertha-bsc-weg-und-sorgt-sich-um-urbig-und-upamecano-6b0f082839eb86163fa3248c",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm0aclbaXZvk9jlJ9tkD3W9Hl-qFwEhmY_zEd1pCwC13qoN3sSWOEKraRzjFE"
     },
     {
       "termino": "inter - genoa",
       "trafico": "200+",
-      "noticia": "Eroe Provedel: para il rigore a Messias al 94  e manda l Inter ai quarti",
+      "noticia": "Segna Pavard, Provedel fa l eroe e para il rigore a Messias al 94 . Inter ai quarti, Genoa a casa",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/01-12-2026/inter-genoa-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUG4x7Y_6voB6TB1GqTX2zaMrdYRCPOGHxENtt4bqjUUNEb7N4UkiZfcwHiw8"
     },
@@ -67,13 +74,6 @@
       "noticia": "Superintendencia de Electricidad crea la primera Mesa de Compliance del sector eléctrico",
       "enlace": "https://z101digital.com/superintendencia-de-electricidad-crea-la-primera-mesa-de-compliance-del-sector-electrico/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWK-99vTzZWm1e2_ioMIMdAcnFoFQhalae7qn3Y9tXcm40KxT1q7R75-IfzJA"
-    },
-    {
-      "termino": "leones del escogido",
-      "trafico": "500+",
-      "noticia": "Boletín de Prensa No.38 – Águilas Cibaeñas – Serie Regular 2026-27",
-      "enlace": "https://aguilas.com.do/boletin-de-prensa-no-38-aguilas-cibaenas-serie-regular-2026-27/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMj-UBx72IZGkyUxTJlj_UHuXTDb2ItxdpkWqokRgMJaXUj9V2SiX93ltAh18"
     }
   ]
 }
