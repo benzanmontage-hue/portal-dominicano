@@ -1,21 +1,9 @@
 {
-  "updated": "2026-11-30T20:28:45.103051-04:00",
-  "hora": "20:28",
+  "updated": "2026-11-30T20:39:08.950286-04:00",
+  "hora": "20:39",
   "fecha": "30/11/2026",
   "total": 12,
   "eventos": [
-    {
-      "titulo": "Romeo Santos y Prince Royce anuncian segundo concierto en Santiago - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUFjdVFyb2xneU9yNmlhMnJDM0gyTTJYRlkwQzhBMlhsV2Q1M1VwRHpmMHFFcDVUZjMyLWdRLVd2QlMxV0xFNXdlZzZrWHJKVmZneENkaFpFRVFRZ3dORmtFYkRDLWxSWDA5UFFiVC14eG50UkdtVjc5ekhib2FnbVQ4YkcxMXd3SWY3WllkTEtKa3VacWJsYllOYU9NcHd6NzRHYUxDVEl2QVpPVFdmQzZGMl9NczJYYV9lM3B4MlpLVzhzdExrVERVWlPSAdIBQVVfeXFMTkNFVTZRRm8wdE9ObXZZb094djBTcDNjM3llSk12aVNzTjBLNC03ZFYwRldUcG9uRzAySkhKZDE0eEtnYzNlWENac2RhSnZGRjFKSFpWSTF5TTBLVjdoVkwwRW1fRUs2TkUyRnJWZjd3cmF5WU1YRzdZaE9vX1FHZFhXeUJfVWlFZk15eEowNUxoMkU2VEtFU2dvQXhNZWZvVVBnMUgyS1JfWWJfYUoxcU05SDNsUG5xbDBXanV2SjE3RHF0TC1YTnRtaWs0aGV5QlBB?oc=5",
-      "fecha": "Fri, 27 Nov 2026 17:35:00 GMT"
-    },
-    {
-      "titulo": "Karol G aplaza su concierto en República Dominicana y anuncia nueva fecha para abril de 2027 - El Universo",
-      "fuente": "El Universo",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUkNKWjNFLWVPVWJqRDhKekZuWVRtVUl1TVgtcGFDWUJsS2lVOEo3S0VPWU5ZMnpqR1hZQTdoQy1EeTVucnQ5TlZ0djlway1sRGVCRkplWV80NVFGT0g1azNoMFl3aXFSOUU3NVFuMndQUTZGSG5Db0pucTIwVk56eFZDeVM1aWtBV3JvWnkwaXlYdFdYSHJ1czBtNGpIVi1vbUk1bFJ5ZFJHS2h3azVXajFnaHFhNkE0VzRQNEhCQmNqU3k4aXZVNUhtZ0RqZC1kSUtGcmFUbVVmZkplYUo5anN30gH2AUFVX3lxTE5iNlBNSUtrZFFXeVowSFJWS3g1bm5WNDFlc0dSN1hnd3FoSHRRY18zUHoxWW9HSGttMzlTbnJqV3JWcFBNdFZ3U0o5Y1FYUHRiZEFDY1BnejBQWW9oS2hYMDNYUDdHT29nSS03YmpPRXRrVVE3UmVDWnl5cXlsUTJoTlNzZDU5dVJQZ3ROc2RzT1l2SXl0c0RuR2JNRE9tSWctMkJoMHdRUTlmejUzMGVYOV9qSkNOclh4cGRKMEZBald4czBFdThlUmg4clpWVi02MmtnTXc1U25nRnI3V0dDQ0ZvelVxWTVZUE4wZHF5UVZWdE1HUQ?oc=5",
-      "fecha": "Thu, 19 Nov 2026 08:00:00 GMT"
-    },
     {
       "titulo": "Wason Brazobán suma conciertos agotados en su recorrido por varias ciudades de Estados Unidos - N Digital",
       "fuente": "N Digital",
@@ -29,16 +17,22 @@
       "fecha": "Mon, 30 Nov 2026 09:59:04 GMT"
     },
     {
+      "titulo": "Karol G aplaza su concierto en República Dominicana y anuncia nueva fecha para abril de 2027 - El Universo",
+      "fuente": "El Universo",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUkNKWjNFLWVPVWJqRDhKekZuWVRtVUl1TVgtcGFDWUJsS2lVOEo3S0VPWU5ZMnpqR1hZQTdoQy1EeTVucnQ5TlZ0djlway1sRGVCRkplWV80NVFGT0g1azNoMFl3aXFSOUU3NVFuMndQUTZGSG5Db0pucTIwVk56eFZDeVM1aWtBV3JvWnkwaXlYdFdYSHJ1czBtNGpIVi1vbUk1bFJ5ZFJHS2h3azVXajFnaHFhNkE0VzRQNEhCQmNqU3k4aXZVNUhtZ0RqZC1kSUtGcmFUbVVmZkplYUo5anN30gH2AUFVX3lxTE5iNlBNSUtrZFFXeVowSFJWS3g1bm5WNDFlc0dSN1hnd3FoSHRRY18zUHoxWW9HSGttMzlTbnJqV3JWcFBNdFZ3U0o5Y1FYUHRiZEFDY1BnejBQWW9oS2hYMDNYUDdHT29nSS03YmpPRXRrVVE3UmVDWnl5cXlsUTJoTlNzZDU5dVJQZ3ROc2RzT1l2SXl0c0RuR2JNRE9tSWctMkJoMHdRUTlmejUzMGVYOV9qSkNOclh4cGRKMEZBald4czBFdThlUmg4clpWVi02MmtnTXc1U25nRnI3V0dDQ0ZvelVxWTVZUE4wZHF5UVZWdE1HUQ?oc=5",
+      "fecha": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
       "titulo": "Romeo Santos y Prince Royce anuncian tercer concierto en RD el 14 de febrero - El Caribe",
       "fuente": "El Caribe",
       "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWE5GNTdnRlJZNjhOVVlXS1ItcVdXSVYydDdFbDRjdWE1OE41d25jeXFLbjJYMFFBajRWTnVLMWFQZWtoeVFwUmpMcGZGVGp6YUdzUC1XNVFWYk8tRWsyWHRwSHVVWGp0RnY1eTIwVkxCQmZUSmEwd2M1c2FRUmczX2RkYk00MzlOZnNPNEpzdlEtYmxIVGRnZkY3NG1ucTNQaXo0UE92NjRZeHFJN2d2MW85N3BTZnl1?oc=5",
       "fecha": "Sat, 28 Nov 2026 01:51:48 GMT"
     },
     {
-      "titulo": "Romeo Santos y Prince Royce anuncian tercer y último concierto en RD para el 14 de febrero - El Nuevo Diario",
-      "fuente": "El Nuevo Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZnY2Yms4MERzcXNqTmRSQjRxMV8tdTZTUGg4S0o0WUI5WVRldldmQ0lib3BDUC1HbzlBcWdVRXJ5aHBMYzRYbHFZc09BZjMtZ1F1YlhGeFJiYURFSmtmQ1pEWTBER2p4eHgtOXEtNFdVWlBuMXFVS2pocDVYZEsxcEp3SUlTejZPQVE0Wi0taUhZN3VPdlgtcFNFLXBsMnJlQmhOdWhPakdPZTlFallPVkhTUF9MMk45U00zbA?oc=5",
-      "fecha": "Sat, 28 Nov 2026 00:14:52 GMT"
+      "titulo": "Romeo Santos y Prince Royce anuncian segundo concierto en Santiago - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUFjdVFyb2xneU9yNmlhMnJDM0gyTTJYRlkwQzhBMlhsV2Q1M1VwRHpmMHFFcDVUZjMyLWdRLVd2QlMxV0xFNXdlZzZrWHJKVmZneENkaFpFRVFRZ3dORmtFYkRDLWxSWDA5UFFiVC14eG50UkdtVjc5ekhib2FnbVQ4YkcxMXd3SWY3WllkTEtKa3VacWJsYllOYU9NcHd6NzRHYUxDVEl2QVpPVFdmQzZGMl9NczJYYV9lM3B4MlpLVzhzdExrVERVWlPSAdIBQVVfeXFMTkNFVTZRRm8wdE9ObXZZb094djBTcDNjM3llSk12aVNzTjBLNC03ZFYwRldUcG9uRzAySkhKZDE0eEtnYzNlWENac2RhSnZGRjFKSFpWSTF5TTBLVjdoVkwwRW1fRUs2TkUyRnJWZjd3cmF5WU1YRzdZaE9vX1FHZFhXeUJfVWlFZk15eEowNUxoMkU2VEtFU2dvQXhNZWZvVVBnMUgyS1JfWWJfYUoxcU05SDNsUG5xbDBXanV2SjE3RHF0TC1YTnRtaWs0aGV5QlBB?oc=5",
+      "fecha": "Fri, 27 Nov 2026 17:35:00 GMT"
     },
     {
       "titulo": "Una historia de tres décadas: “El Potrillo” regresa a República Dominicana con un show de alto nivel en Punta Cana - Infobae",
@@ -47,16 +41,28 @@
       "fecha": "Sat, 15 Aug 2026 07:00:00 GMT"
     },
     {
+      "titulo": "Romeo Santos y Prince Royce anuncian tercer y último concierto en RD para el 14 de febrero - El Nuevo Diario",
+      "fuente": "El Nuevo Diario",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZnY2Yms4MERzcXNqTmRSQjRxMV8tdTZTUGg4S0o0WUI5WVRldldmQ0lib3BDUC1HbzlBcWdVRXJ5aHBMYzRYbHFZc09BZjMtZ1F1YlhGeFJiYURFSmtmQ1pEWTBER2p4eHgtOXEtNFdVWlBuMXFVS2pocDVYZEsxcEp3SUlTejZPQVE0Wi0taUhZN3VPdlgtcFNFLXBsMnJlQmhOdWhPakdPZTlFallPVkhTUF9MMk45U00zbA?oc=5",
+      "fecha": "Sat, 28 Nov 2026 00:14:52 GMT"
+    },
+    {
+      "titulo": "Romeo Santos aparece como invitado sorpresa en concierto de Bad Bunny en Dominicana - Billboard",
+      "fuente": "Billboard",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXRSVDNVTm9hMlNwODFYXzVNVWhvaGdfbHNSbzYxaXQwc040WVN4MHg5MWd4RHdCeS1vd2R2UEFmdXlOVmZGZnFiY1pMWVg1WlFXOVlENTZzRUFidE1fQm82QmdMZkRodktpcmlVd1JhcnBXRTFwb25taEhVVm92T2R4SmhTU0dmSFVaN1hGRWxxNHpVSjhTVENnaVpKSHZEdzJzUzg0aXJKZw?oc=5",
+      "fecha": "Sun, 23 Nov 2025 08:00:00 GMT"
+    },
+    {
       "titulo": "Villa Navidad en Santo Domingo inaugura luces, conciertos y ferias - ABC",
       "fuente": "ABC",
       "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYTFQYTlfVWlXcUdJQUpId3NqZS1uYXlvbE9MdGlraHpENHBxR0FHdklzR3lBNXFNNGt2VjJDbU1hNllkQlRmNVExV3J3QmJOTFctLUlSOWpIZFpZbEkxc0FJblpkdzZHTDIweS01RDVFQ2laSGpDTm1fRi1ITnB3MEJyTUFUTmotQVZuQkJJZDNZZi1MSFNVcklnZWlCY1JUS2QwbEpmUdIBrAFBVV95cUxOZ3poUWRZTjQ0clotLTlEcTNReHZrMjhWME5XRmQ3RDAzUTN1eHJyVjA2emMyT1E5Y0txRE8wU3Rfckh3MURrRzJXckJZYU5yR24wcnlsOUVaek03SE1mS2Vud2JKZjBOaWxHMnVVYTEtVjdVb1Nfa1Q1QThVblpaSEJzQkFUZ0pIRmJITEc1N1NuQTBCTmFiYUh2dVZvaTFnNnUyMFVidS13cTlk?oc=5",
       "fecha": "Fri, 27 Nov 2026 02:21:18 GMT"
     },
     {
-      "titulo": "Cultura en el Sur cierra con homenaje a Dionisio Blanco y concierto de la Big Band Dominicana - Presidencia de la República Dominicana",
-      "fuente": "Presidencia de la República Dominicana",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2ZNVGVMdEQxNl9VNEgzOXM3SU43Yy1lVHVnUzdJOUZQdjBGbHJIdVZfSnpndTY3WHBqd3F4dEpQQmtiOWRCRm9URFFORlU2X0FOQ1lQN3ROMlFXSVlGN21BRWlReUlIT2haTWhna1lWcEJQQ2dKc182TzZuUHpzZVdpaGVlY0JMQjBHcElSWVBqVVpzX0I5RDZUcEZsRmY2T0VuUzFZTVhqSmQyM2NRRFIwY0U3ZUE?oc=5",
-      "fecha": "Mon, 16 Nov 2026 08:00:00 GMT"
+      "titulo": "Ni la crisis frena la música: los conciertos siguen llenándose en República Dominicana - El Dia.com.do",
+      "fuente": "El Dia.com.do",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY1Z6TG9XYVRQU3lFMTh2aTNldzJSbUNnVGdLYkRTX09mbkNFVm02SlZxWG83VkZXVjR0MEw1cGUyT3JwSlVsVEVmNkg4cW10Mk90OENwX0xobFYzcVdtYXJUMzM5T0s4YUVxMjg3WnV1Rk9zdFZBOWx0RXU1MVFuZGhsNjlIMTNfZU9obmxPSWxpOGkxaThFd1VZbFI2b3RFU0djczBlMlk3ek1yeXhhQ29UTk5WOWp6dEVzTTlrWkk?oc=5",
+      "fecha": "Thu, 04 Jun 2026 07:00:00 GMT"
     },
     {
       "titulo": "Kapo anuncia concierto en República Dominicana - Listín Diario",
@@ -65,16 +71,10 @@
       "fecha": "Mon, 14 Sep 2026 07:00:00 GMT"
     },
     {
-      "titulo": "29.° Festival Internacional de Piano En Blanco y Negro en el Cenart - Gob MX",
-      "fuente": "Gob MX",
-      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZXRKV002SDE0MWRkcU9TZXUtMVFBcU9IeWsxNGhYdnNWTnRJcTl5LXJwdkFNWXZvOFJpbkxLaDNIOXZWS1pxMHNSWk4tZlA3dVN5dWhmODF0c3NZYm5mOGFZSDA3cHFkLVllRkRZWEttTXZhU1ZhaFlkLWROVlBxUVlZN081SHk3YXlmN2ZXM2MzNFZRQ2FiTndENktJZjY0bFVWMA?oc=5",
-      "fecha": "Tue, 10 Nov 2026 00:09:40 GMT"
-    },
-    {
-      "titulo": "Festival Presidente 2026: artistas, fechas y precios de las boletas - Revista Mercado",
-      "fuente": "Revista Mercado",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTThSNktkcDY2Nkt4SXZsa1R2bnhqdE1mS1RpV295NGh6VTRpRnJjM0ZVUER0NGdGQi1qMHJUbDliTkdCYkhNSFBCdTN6bDVHMEp4OXloeGtWRlIydUNQbmZUa0Y4bXZXX041clc4NmtTZjNZVktzblZCT3BjSVQ4aWFHOUx6RFhha2R1SzAxVVVFZWluUEpfMDFRZjdoc0UyNE9ZaldR?oc=5",
-      "fecha": "Mon, 17 Aug 2026 07:00:00 GMT"
+      "titulo": "Lo que nos trae abril en República Dominicana: Semana Santa, conciertos, ferias del libro y eventos marcan la agenda del mes - Acento",
+      "fuente": "Acento",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaTFOc01CRmp6OGxKcEozNk94RHB5bDRMTjlqR1NuWG1xSzRvUnVuajkxRnJ4ZE55R2Z1NWpoV2EtcjVkV25TMUo4T3lKQWZUUGRfQzdoWUtNZWdzWkhwTE8ySE0ySVhrb2JuZkpsZENreUFrZng4SWtOU2ljOTdKWjRhckFMZ041LXBQdTBvVnpxOTBnT29qejFScGVhWTZad0lMOUFBZXRpMTY5LVdqQ09CSklHZXktU0ZfdDd6c1E0LTBRZlJTLXg2VkIxVUpsa0ZiY3BSRnFhVjk4cmRNRjlrTElkYTJnOUFwc3FHWDBYTExwVWl0S0JrUdIB-wFBVV95cUxNaTFOc01CRmp6OGxKcEozNk94RHB5bDRMTjlqR1NuWG1xSzRvUnVuajkxRnJ4ZE55R2Z1NWpoV2EtcjVkV25TMUo4T3lKQWZUUGRfQzdoWUtNZWdzWkhwTE8ySE0ySVhrb2JuZkpsZENreUFrZng4SWtOU2ljOTdKWjRhckFMZ041LXBQdTBvVnpxOTBnT29qejFScGVhWTZad0lMOUFBZXRpMTY5LVdqQ09CSklHZXktU0ZfdDd6c1E0LTBRZlJTLXg2VkIxVUpsa0ZiY3BSRnFhVjk4cmRNRjlrTElkYTJnOUFwc3FHWDBYTExwVWl0S0JrUQ?oc=5",
+      "fecha": "Sat, 04 Apr 2026 07:00:00 GMT"
     }
   ]
 }
