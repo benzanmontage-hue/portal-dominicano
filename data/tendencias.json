@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T10:22:07.734739-04:00",
-  "hora": "10:22",
+  "updated": "2026-12-01T10:32:33.868429-04:00",
+  "hora": "10:32",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "powerball",
+      "trafico": "100+",
+      "noticia": "The winning Powerball numbers and results for Tuesday 1 December",
+      "enlace": "https://www.independent.co.uk/bulletin/news/powerball-results-numbers-1-december-lottery-b3094429.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQw1H8_Xj9Y0wT6GgCsvniWe3D_6644IJCMpjsk1pfV2IHUhNoQDhwmvlxCHQ"
+    },
     {
       "termino": "dazn",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "NBA roundup: Sengun beats Doncic, Jokic’s double-double in a loss",
       "enlace": "https://www.eurohoops.net/en/nba-news/2043293/nba-roundup-sengun-beats-doncic-jokics-double-double-in-a-loss/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVE3gtVK_4P8xSn9aglbFwToskj79LFuqK-TkLeSK-_YFW4jXdrer19d3BjNA"
-    },
-    {
-      "termino": "puerto príncipe",
-      "trafico": "1000+",
-      "noticia": "Haití anuncia la toma de un bastión de la banda de Ti Lapli en una ofensiva conjunta",
-      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/11/30/haiti-anuncia-la-toma-de-un-bastion-de-la-banda-de-ti-lapli/3735765",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFUPBKmZvx4EC0Ckst0MMWwc3p2fVCBoBKy9Cw-blWzj0fkmLqj4LSv2Ikd4U"
     }
   ]
 }
