@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T12:08:35.953885-04:00",
-  "hora": "12:08",
+  "updated": "2026-12-01T12:19:10.358918-04:00",
+  "hora": "12:19",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "leones del escogido",
+      "trafico": "100+",
+      "noticia": "El caso de Vladimir Guerrero Jr. pone a prueba el reglamento de Lidom",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/11/30/lidom-el-caso-de-vladimir-guerrero-jr-pone-a-prueba-el-reglamento/3736112",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwF7s_pHTELlPItGxgdu1WdzvFXbDt0eBnQmO5hNPZs_bN7bnAkWFPnHHHw8A"
+    },
     {
       "termino": "eclipse solar",
       "trafico": "100+",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "consulta bono navideno",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional",
       "enlace": "https://www.superate.gob.do/noticias/gobierno-entrega-bono-navideno-a-mas-de-2753781-personas-en-todo-el-territorio-nacional/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXyzEbgnPABXsgV4KdZ9ODs_Fz2KsrPvRFrFB-eo4jj4Y_AQLoN63FJcSZWGI"
@@ -64,16 +71,9 @@
     {
       "termino": "mavericks - celtics",
       "trafico": "500+",
-      "noticia": "Celtics rout Mavericks 125-101 to snap Dallas  five-game streak",
-      "enlace": "https://www.cbssports.com/nba/news/celtics-rout-mavericks-125-101-to-snap-dallas-five-game-streak/",
+      "noticia": "Boston Celtics vs. Dallas Mavericks Live Score and Stats - November 30, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261130_BOS@DAL/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
-    },
-    {
-      "termino": "hotel",
-      "trafico": "1000+",
-      "noticia": "Former Tomah hotel clerk sentenced to 25 years in prison for sexually assaulting guests",
-      "enlace": "https://www.weau.com/2026/11/30/former-tomah-hotel-clerk-sentenced-25-years-prison-sexually-assaulting-guests/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsnCBKcpPr4DQV2vxsVVFH14CJ-7Yesf_Ei9gAwDP8rbe-IVWs1PwIAc0iVfs"
     }
   ]
 }
