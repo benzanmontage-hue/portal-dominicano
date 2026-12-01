@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-01T16:19:11.537765-04:00",
-  "hora": "16:19",
+  "updated": "2026-12-01T16:29:37.151588-04:00",
+  "hora": "16:29",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "inter - genoa",
+      "trafico": "100+",
+      "noticia": "LIVE Alle 21 Inter-Genoa, le ufficiali: Stankovic titolare. De Rossi con El Shaarawy e Venturino dal 1",
+      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/01-12-2026/inter-genoa-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5p0eSeIpvh-CpF7D_ES4LWl9bEKqWM6q_If9IEG4-T1W5oXBE_Ogwzh4sS3g"
+    },
+    {
+      "termino": "fernando tatís jr",
+      "trafico": "100+",
+      "noticia": "Tatis back to infield? Here s how Padres could work Seiya into mix",
+      "enlace": "https://www.mlb.com/news/seiya-suzuki-fernando-tatis-jr-fit-for-padres-2027",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUgyFtCFy_s3ifgZkbWjtY1NE4eK9HmG2xYGSdqe7MqgaP5iEkY-T0T_KiglE"
+    },
     {
       "termino": "temblor de tierra hoy",
       "trafico": "1000+",
@@ -60,20 +74,6 @@
       "noticia": "DAZN continue Japanese expansion through Junto Nakatani and Teiken Promotions",
       "enlace": "https://www.boxingscene.com/articles/dazn-continue-japanese-expansion-through-junto-nakatani-and-teiken-promotions",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNun35EYUWSJNxbkM61BkY8gCCnO-XLTDTCvfOnmeEgID9rdisE_H68DOC2x0"
-    },
-    {
-      "termino": "emmanuel clase",
-      "trafico": "200+",
-      "noticia": "Fiscalía expone pruebas finales en juicio vs. Clase",
-      "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17584917/emmanuel-clase-juicio-fiscalia-expone-pruebas-finales",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo_8nAX9RrEPRgrioq9-zX7ZkDyM8AG6_lUBI1LLorzvUtTdkJDJtvYZFC3G8"
-    },
-    {
-      "termino": "consulta bono navideno",
-      "trafico": "1000+",
-      "noticia": "Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional",
-      "enlace": "https://www.superate.gob.do/noticias/gobierno-entrega-bono-navideno-a-mas-de-2753781-personas-en-todo-el-territorio-nacional/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXyzEbgnPABXsgV4KdZ9ODs_Fz2KsrPvRFrFB-eo4jj4Y_AQLoN63FJcSZWGI"
     }
   ]
 }
