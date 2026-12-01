@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:58:45-04:00",
+ "updated": "2026-12-01T00:09:08-04:00",
  "temporada": "2026",
  "inicio": "2026-10-15",
  "fin_regular": "2026-12-16",
@@ -73,51 +73,6 @@
   }
  ],
  "juegos": [
-  {
-   "id": 851483,
-   "fecha": "2026-11-20",
-   "hora": "19:15",
-   "estado": "Final",
-   "detalle": "Final",
-   "visitante": "Gigantes del Cibao",
-   "visitante_id": 670,
-   "carreras_v": 3,
-   "local": "Leones del Escogido",
-   "local_id": 671,
-   "carreras_l": 0,
-   "estadio": "Estadio Quisqueya Juan Marichal",
-   "serie": "Regular Season"
-  },
-  {
-   "id": 851554,
-   "fecha": "2026-11-20",
-   "hora": "19:30",
-   "estado": "Final",
-   "detalle": "Final",
-   "visitante": "Estrellas Orientales",
-   "visitante_id": 669,
-   "carreras_v": 9,
-   "local": "Aguilas Cibaenas",
-   "local_id": 667,
-   "carreras_l": 2,
-   "estadio": "Estadio Cibao",
-   "serie": "Regular Season"
-  },
-  {
-   "id": 851429,
-   "fecha": "2026-11-20",
-   "hora": "19:30",
-   "estado": "Final",
-   "detalle": "Final",
-   "visitante": "Tigres del Licey",
-   "visitante_id": 672,
-   "carreras_v": 8,
-   "local": "Toros del Este",
-   "local_id": 668,
-   "carreras_l": 4,
-   "estadio": "Estadio Francisco Micheli",
-   "serie": "Regular Season"
-  },
   {
    "id": 851502,
    "fecha": "2026-11-21",
@@ -582,6 +537,21 @@
    "carreras_l": null,
    "estadio": "Estadio Quisqueya Juan Marichal",
    "serie": "Regular Season"
+  },
+  {
+   "id": 874113,
+   "fecha": "2026-12-05",
+   "hora": "17:00",
+   "estado": "Preview",
+   "detalle": "Scheduled",
+   "visitante": "LIDOM All-Stars",
+   "visitante_id": 4088,
+   "carreras_v": null,
+   "local": "LBPRC All-Stars",
+   "local_id": 4089,
+   "carreras_l": null,
+   "estadio": "Hiram Bithorn Stadium",
+   "serie": "All-Star Game"
   }
  ],
  "fuente": "MLB Stats API (statsapi.mlb.com)"
