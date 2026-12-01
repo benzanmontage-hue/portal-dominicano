@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T11:35:31.156538-04:00",
-  "hora": "11:35",
+  "updated": "2026-12-01T11:46:06.593076-04:00",
+  "hora": "11:46",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "eclipse solar",
+      "trafico": "100+",
+      "noticia": "2027 eclipse calendar: Total solar eclipse on Aug. 2 will darken more than 10 countries",
+      "enlace": "https://www.cronista.com/en/weather/2027-eclipse-calendar-total-solar-eclipse-on-aug-2-will-darken-more-than-10-countries/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBYOHd6zeym3rdZtqS29wXYvRyaflFn0LfLz8mhept7fuOABq5v2RuaAGbR34"
+    },
     {
       "termino": "powerball",
       "trafico": "100+",
@@ -43,16 +50,16 @@
     {
       "termino": "nets - thunder",
       "trafico": "100+",
-      "noticia": "The Oklahoma City Thunder Earn the Win",
-      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600314",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL_XpOZXmB4jv8lnP6E0NlktweGoztfVNTeNNgjrrEWyzaVmwmOmOgbDYTCs4"
+      "noticia": "NBA roundup: Gilgeous-Alexander leads Thunder comeback from 20 down, Zion Williamson and John Collins shine",
+      "enlace": "https://sportstar.thehindu.com/basketball/nba-roundup-thunder-rally-from-20-down-beat-nets-gilgeous-alexander-zion-williamson/article71764697.ece",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvBfDzKXIEBRZjCu8K7cvbxBGXXnR7F5j4u9vek17d_flNklG21bdUF_3TPRA"
     },
     {
       "termino": "bucks - spurs",
       "trafico": "500+",
-      "noticia": "The Milwaukee Bucks Earn the Win",
-      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600317",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbbRahhZZwXuEr_06JcoS6HwOJN3pH1-9Wp7Z2MFOBkN45v042cma7IpqP-cA"
+      "noticia": "Kel el Ware News: Double-doubles with four stocks",
+      "enlace": "https://www.rotowire.com/basketball/headlines/kelel-ware-news-double-doubles-with-four-stocks-541817",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBTCTeWW5CIE8OWbB-0q-zN46-oJqnNnAijKJOyUxUeAmjWtLVM3ltFxQv3o"
     },
     {
       "termino": "mavericks - celtics",
@@ -67,13 +74,6 @@
       "noticia": "Former Tomah hotel clerk sentenced to 25 years in prison for sexually assaulting guests",
       "enlace": "https://www.weau.com/2026/11/30/former-tomah-hotel-clerk-sentenced-25-years-prison-sexually-assaulting-guests/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsnCBKcpPr4DQV2vxsVVFH14CJ-7Yesf_Ei9gAwDP8rbe-IVWs1PwIAc0iVfs"
-    },
-    {
-      "termino": "rockets - lakers",
-      "trafico": "1000+",
-      "noticia": "NBA roundup: Sengun beats Doncic, Jokic’s double-double in a loss",
-      "enlace": "https://www.eurohoops.net/en/nba-news/2043293/nba-roundup-sengun-beats-doncic-jokics-double-double-in-a-loss/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVE3gtVK_4P8xSn9aglbFwToskj79LFuqK-TkLeSK-_YFW4jXdrer19d3BjNA"
     }
   ]
 }
