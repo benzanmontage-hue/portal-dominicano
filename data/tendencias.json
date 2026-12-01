@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-01T13:21:56.977259-04:00",
-  "hora": "13:21",
+  "updated": "2026-12-01T13:32:23.159921-04:00",
+  "hora": "13:32",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "michael caine",
+      "trafico": "200+",
+      "noticia": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’   Batman Franchise Was 93",
+      "enlace": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys"
+    },
+    {
       "termino": "vladimir guerrero jr",
       "trafico": "100+",
-      "noticia": "Jazz Chisholm Jr. Says Biological Dad Will See Him Play MLB for 1st Time After Blue Jays Contract",
-      "enlace": "https://bleacherreport.com/articles/25539613-jazz-chisholm-jr-says-biological-dad-will-see-him-play-mlb-1st-time-after-blue-jays-contract",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqycC6in-B6n4pjsWB5KrRLVvxaViEW2Hoo3rlhcfHPd1ATgiysv7G1C5qzRY"
+      "noticia": "Jazz, Blue Jays agree to one-year deal with player option for  28",
+      "enlace": "https://www.mlb.com/news/jazz-chisholm-blue-jays-contract",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbnoHoUVssmEgJIwx-7PlYzaNv76WT0Odux8x-3clrQLJXihKNvzLlznHmwv8"
     },
     {
       "termino": "la primera",
@@ -43,9 +50,9 @@
     {
       "termino": "dazn",
       "trafico": "100+",
-      "noticia": "DAZN   FIBA Unveil The New Home of Basketball: BasketballTV",
-      "enlace": "https://dazngroup.com/press-room/dazn-fiba-unveil-the-new-home-of-basketball-basketballtv/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCLiGBMnpbPAoXcX9CHsTIe5ntzZ-W0LPR_X-vFgbpwi24C-2Y4xRUt95oeVY"
+      "noticia": "DAZN continue Japanese expansion through Junto Nakatani and Teiken Promotions",
+      "enlace": "https://www.boxingscene.com/articles/dazn-continue-japanese-expansion-through-junto-nakatani-and-teiken-promotions",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNun35EYUWSJNxbkM61BkY8gCCnO-XLTDTCvfOnmeEgID9rdisE_H68DOC2x0"
     },
     {
       "termino": "emmanuel clase",
@@ -67,13 +74,6 @@
       "noticia": "Tormenta avivada por El Niño en el sur de California, en vivo: alerta por inundaciones, evacuaciones y más noticias",
       "enlace": "https://cnnespanol.cnn.com/2026/12/01/eeuu/live-news/en-vivo-tormenta-el-nino-california-inundaciones-trax",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVaTpmohEQR-r7WLNIK4UM_3pMUanlKH2F2hOkE4lKJASJMqsMGeNa4z3EAsI"
-    },
-    {
-      "termino": "nets - thunder",
-      "trafico": "100+",
-      "noticia": "The Oklahoma City Thunder Earn the Win",
-      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600314",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL_XpOZXmB4jv8lnP6E0NlktweGoztfVNTeNNgjrrEWyzaVmwmOmOgbDYTCs4"
     }
   ]
 }
