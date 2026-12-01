@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-01T19:29:00.399793-04:00",
-  "hora": "19:29",
+  "updated": "2026-12-01T19:39:26.470291-04:00",
+  "hora": "19:39",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "servicio geológico colombiano",
+      "trafico": "100+",
+      "noticia": "Temblor en Colombia HOY | Fuerte sismo sacude a Pereira, Armenia, Manizales, Medellín y más ciudades hoy martes primero de diciembre",
+      "enlace": "https://redmas.com.co/colombia/temblor-en-colombia-hoy--fuerte-sismo-sacude-a-pereira-armenia-manizales-medellin-y-mas-ciudades-hoy-martes-primero-de-diciembre-20261201-0009.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYroJNBDP33rgcED7aHHHnRKHPpz8quDqhCMm30LBUe0zDhwKyBBkQGYXs9R4"
+    },
+    {
       "termino": "warren buffett",
-      "trafico": "200+",
-      "noticia": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
-      "enlace": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwEBOldCYEMwgi4yjdIIRZCWgH3_vgREO23Fq1FXkxN2Uj6OnxbRfGn6ecqn8"
+      "trafico": "500+",
+      "noticia": "Warren Buffett Dead at 96",
+      "enlace": "https://www.tmz.com/2026/12/01/warren-buffett-dead/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-UuAnDnsxTIj94gZfAzzySCF94uFdNrMgwV795N1LyZCWH7qxxadsDzJAghw"
     },
     {
       "termino": "la romana",
@@ -28,7 +35,7 @@
     },
     {
       "termino": "cartagena - elche c. f.",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Kevín Lomónaco es titular en la visita de Elche a Cartagena por Copa del Rey",
       "enlace": "https://es-us.noticias.yahoo.com/deportes/kev%C3%ADn-lom%C3%B3naco-titular-visita-elche-205800891.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh9KJe9ZONH1AqPtCKKPEwmvVpWon6aFRzmnhqY4vQ50DLS9MlFrLOE-LkhRU"
@@ -55,13 +62,6 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu5WquOnS_A_lB135-coVbKae4-XLy07ToSI0s_uwTMh8bk62dFi7ZX1WigVM"
     },
     {
-      "termino": "extremadura - real betis",
-      "trafico": "200+",
-      "noticia": "Betis volvió al triunfo y avanzó sufriendo en Copa del Rey",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17588028/betis-volvio-al-triunfo-y-avanzo-sufriendo-en-copa-del-rey",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhU5ki4EfG0eszwv_t7WqnyjRCdLS4xrsXZAZJbM4Y6lG71DJR9cItwhyQU7M"
-    },
-    {
       "termino": "bayern – hertha bsc",
       "trafico": "200+",
       "noticia": "FC Bayern: Zwei Stars verletzt bei Sieg im Pokal gegen Hertha",
@@ -69,11 +69,11 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm0aclbaXZvk9jlJ9tkD3W9Hl-qFwEhmY_zEd1pCwC13qoN3sSWOEKraRzjFE"
     },
     {
-      "termino": "inter - genoa",
+      "termino": "extremadura - real betis",
       "trafico": "200+",
-      "noticia": "Segna Pavard, Provedel fa l eroe e para il rigore a Messias al 94 . Inter ai quarti, Genoa a casa",
-      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/01-12-2026/inter-genoa-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeI6-JDQiiyEzSt6eJVEnnia3xesTiaxBAw8lxg7R6MtkhxIt8OvhOafwW3ZY"
+      "noticia": "El Betis de Pellegrini le ganó a Extremadura y pasó de ronda en la Copa del Rey",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17588087/betis-pellegrini-extremadura-paso-de-ronda-en-la-copa-del-rey",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBq45xLxtpEJguidrRbozy-QEA_QVX1Kq2bsHuW_3kJXz4qCMoRMDR-bFXf3Q"
     }
   ]
 }
