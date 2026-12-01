@@ -1,37 +1,58 @@
 {
-  "updated": "2026-12-01T00:50:48.220689-04:00",
-  "hora": "00:50",
+  "updated": "2026-12-01T07:01:55.524930-04:00",
+  "hora": "07:01",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "diario libre",
+      "trafico": "100+",
+      "noticia": "Exdirigentes de la ADP advierten que los paros podrían conducir a la destrucción del sindicato",
+      "enlace": "https://www.diariolibre.com/actualidad/educacion/2026/12/01/exdirigentes-de-adp-dicen-paros-pueden-llevar-a-destruccion-del-gremio/3736329",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-RCzI7stlEpQ0yWGB8K3es0oIjShs4_3M3kOv_fgiDwnW7rkjP6POsMbhrn8"
+    },
+    {
+      "termino": "tormenta",
+      "trafico": "100+",
+      "noticia": "Alerta máxima en Los Ángeles por una tormenta que amenaza con causar inundaciones “potencialmente mortales” y hasta tornados",
+      "enlace": "https://elpais.com/us/2026-12-01/alerta-maxima-en-los-angeles-por-una-tormenta-que-amenaza-con-causar-inundaciones-potencialmente-mortales-y-hasta-tornados.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb9KxZj9c8NEXAPpV2bFGnZWXzeRIlKCipOxjqpKsr91qUFhrYAkuWuZBRHl4"
+    },
+    {
       "termino": "nets - thunder",
       "trafico": "100+",
-      "noticia": "Slumping Thunder aim to snap four-game skid against Nets",
-      "enlace": "https://www.cbssports.com/nba/news/slumping-thunder-aim-to-snap-four-game-skid-against-nets/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmCSM7JDB74pMLhwa_U-Y_4cXRX8LtSSpDyyLdN9fKOLra0Fi2m6R1scNq7Kk"
+      "noticia": "Oklahoma City Thunder vs. Brooklyn Nets Live Score and Stats - November 30, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261130_OKC@BKN/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-gnTYWjGnYSkNE-NCZP9Is3V1D8cZFUA2TRs6lrXtkXnpITWZzlnf2D7Ws_w"
     },
     {
       "termino": "mavericks - celtics",
-      "trafico": "200+",
-      "noticia": "Celtics rout Mavericks 125-101 to snap Dallas  five-game streak",
-      "enlace": "https://www.cbssports.com/nba/news/celtics-rout-mavericks-125-101-to-snap-dallas-five-game-streak/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVjGck0sgX95QWKo8aDhGX6KT72_uwuA6mkBBHBBQy0lkZfmCM3E3tX0Wz-Zk"
+      "trafico": "500+",
+      "noticia": "Boston Celtics vs. Dallas Mavericks Live Score and Stats - November 30, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261130_BOS@DAL/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
     },
     {
       "termino": "bucks - spurs",
       "trafico": "500+",
-      "noticia": "Bucks hold off short-handed Spurs 132-125 for second straight win",
-      "enlace": "https://www.cbssports.com/nba/news/bucks-hold-off-short-handed-spurs-132-125-for-second-straight-win/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1xkxv_PsGKlxNDQW-0nGAt6XkxkxRt1_9OaEwMOfT5ndzj-fPZzLw5UvdZ_I"
+      "noticia": "San Antonio’s fourth-quarter run isn’t enough in loss to the Bucks",
+      "enlace": "https://www.poundingtherock.com/game-recaps/111149/san-antonios-fourth-quarter-run-isnt-enough-in-loss-to-the-bucks",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0dfFw0428B44_aQKSh-OzB6tpxezu3XqBhyyPfPF4FjqXLX3YSilda-GbiME"
+    },
+    {
+      "termino": "hotel",
+      "trafico": "1000+",
+      "noticia": "Former Tomah hotel clerk sentenced to 25 years in prison for sexually assaulting guests",
+      "enlace": "https://www.weau.com/2026/11/30/former-tomah-hotel-clerk-sentenced-25-years-prison-sexually-assaulting-guests/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsnCBKcpPr4DQV2vxsVVFH14CJ-7Yesf_Ei9gAwDP8rbe-IVWs1PwIAc0iVfs"
     },
     {
       "termino": "rockets - lakers",
       "trafico": "1000+",
-      "noticia": "Rockets top Lakers to win fourth straight, tie for second in West",
-      "enlace": "https://www.cbssports.com/nba/news/rockets-top-lakers-to-win-fourth-straight-tie-for-second-in-west/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVjGck0sgX95QWKo8aDhGX6KT72_uwuA6mkBBHBBQy0lkZfmCM3E3tX0Wz-Zk"
+      "noticia": "NBA roundup: Sengun beats Doncic, Jokic’s double-double in a loss",
+      "enlace": "https://www.eurohoops.net/en/nba-news/2043293/nba-roundup-sengun-beats-doncic-jokics-double-double-in-a-loss/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVE3gtVK_4P8xSn9aglbFwToskj79LFuqK-TkLeSK-_YFW4jXdrer19d3BjNA"
     },
     {
       "termino": "puerto príncipe",
@@ -41,39 +62,18 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFUPBKmZvx4EC0Ckst0MMWwc3p2fVCBoBKy9Cw-blWzj0fkmLqj4LSv2Ikd4U"
     },
     {
+      "termino": "glizzy zaza",
+      "trafico": "2000+",
+      "noticia": "Autoridades capturan a Edwin Almánzar Reyes (Lil Naay), vinculado a la Operación Criptox",
+      "enlace": "https://pgr.gob.do/autoridades-capturan-a-edwin-almanzar-reyes-lil-naay-vinculado-a-la-operacion-criptox/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi7mGzGTeS5d41JbmvFKDCG5wcrQyb2hSG3o6Hx8v3uRt6qtWHPcC4Tkc-v8s"
+    },
+    {
       "termino": "chile - república dominicana",
       "trafico": "500+",
       "noticia": "Dominicana vence a Chile y logra su pase al Mundial de Catar 2027",
       "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/11/30/catar-2027-dominicana-vence-a-chile-y-logra-su-pase-al-mundial/3736281",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvTl5s90AxmoLYIYYZkHurPbGc4VFm486UNe_fih7fGJmTo432eaO-LWJjUYA"
-    },
-    {
-      "termino": "frente frío",
-      "trafico": "1000+",
-      "noticia": "Clima hoy 30 de noviembre de 2026: Frío intenso en el norte y centro del país, además de lluvias fuertes en 7 estados",
-      "enlace": "https://lopezdoriga.com/nacional/clima-hoy-30-de-noviembre-de-2026-frio-intenso-en-el-norte-y-centro-del-pais-ademas-de-lluvias-fuertes-en-7-estados/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz4XVwsVPwaSNILA_IfViar97PCFv9j2XXhLGT6eo3QIqZOL7BbR-QarhpIYk"
-    },
-    {
-      "termino": "lil naay",
-      "trafico": "2000+",
-      "noticia": "MP busca a dos artistas urbanos por vínculos con red que vendía drogas por redes sociales",
-      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/11/30/red-de-narcotrafico-usa-artistas-urbanos-para-vender-drogas/3736073",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh3nVAFSOYofqmGwTzOYqSBlkhi_kBDS9UkevdM_t3JluI49Bt4EYtYObcmsU"
-    },
-    {
-      "termino": "chiquinquirá delgado",
-      "trafico": "200+",
-      "noticia": "Chiqui Delgado y su look en la boda de su hija:  ¡La mamá de la novia más espectacular!",
-      "enlace": "https://www.univision.com/famosos/chiqui-delgado-vestido-boda-hija",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRts3rjmsu3lScdhMRBNFcZYRZykkUc_06YFo-WDD7nEkc4Qmh4vlU4yOxGZ2Q"
-    },
-    {
-      "termino": "rcd espanyol - getafe",
-      "trafico": "200+",
-      "noticia": "El Getafe recupera su ADN",
-      "enlace": "https://www.marca.com/futbol/primera-division/cronica/2026/11/30/getafe-recupera-adn.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGWADYI_GJu5BC7b69QHKXC3wrBXXJmp292Po7TvQsaG0qGNxSvMXUXR0h5ZA"
     }
   ]
 }
