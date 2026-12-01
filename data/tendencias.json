@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T08:06:13.273583-04:00",
-  "hora": "08:06",
+  "updated": "2026-12-01T08:16:41.021502-04:00",
+  "hora": "08:16",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -13,6 +13,13 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-RCzI7stlEpQ0yWGB8K3es0oIjShs4_3M3kOv_fgiDwnW7rkjP6POsMbhrn8"
     },
     {
+      "termino": "consulta bono navideno",
+      "trafico": "100+",
+      "noticia": "Gobierno entrega Bono Navideño a más de 2,753,781 personas en todo el territorio nacional",
+      "enlace": "https://www.superate.gob.do/noticias/gobierno-entrega-bono-navideno-a-mas-de-2753781-personas-en-todo-el-territorio-nacional/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXyzEbgnPABXsgV4KdZ9ODs_Fz2KsrPvRFrFB-eo4jj4Y_AQLoN63FJcSZWGI"
+    },
+    {
       "termino": "tormenta",
       "trafico": "200+",
       "noticia": "Tormenta avivada por El Niño en el sur de California, en vivo: alerta por inundaciones, evacuaciones y más noticias",
@@ -22,9 +29,9 @@
     {
       "termino": "nets - thunder",
       "trafico": "100+",
-      "noticia": "Game Recap: Thunder 109, Nets 101 (Nov. 30)",
-      "enlace": "https://www.nba.com/watch/video/game-recap-thunder-109-nets-101-nov-30",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV9vF_VtWtR86_BaTK0pDn-PIpNbEEwgSH3i2EQ3iUkwo7cheNPBX5W1sImoc"
+      "noticia": "NBA roundup: Gilgeous-Alexander leads Thunder comeback from 20 down, Zion Williamson and John Collins shine",
+      "enlace": "https://sportstar.thehindu.com/basketball/nba-roundup-thunder-rally-from-20-down-beat-nets-gilgeous-alexander-zion-williamson/article71764697.ece",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvBfDzKXIEBRZjCu8K7cvbxBGXXnR7F5j4u9vek17d_flNklG21bdUF_3TPRA"
     },
     {
       "termino": "bucks - spurs",
@@ -67,13 +74,6 @@
       "noticia": "Dominicana vence a Chile y logra su pase al Mundial de Catar 2027",
       "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/11/30/catar-2027-dominicana-vence-a-chile-y-logra-su-pase-al-mundial/3736281",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvTl5s90AxmoLYIYYZkHurPbGc4VFm486UNe_fih7fGJmTo432eaO-LWJjUYA"
-    },
-    {
-      "termino": "frente frío",
-      "trafico": "1000+",
-      "noticia": "Diciembre comienza con frío: estados con heladas, caída de nieve o aguanieve y lluvias este martes",
-      "enlace": "https://www.unotv.com/clima/pronostico-clima-mexico-primero-diciembre/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBnIEe049QI5e-caanO_9KT9SLUucQMqeRcLxP_nltA7fLsu-pV3lWtcSDVpk"
     }
   ]
 }
