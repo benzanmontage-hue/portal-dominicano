@@ -1,10 +1,24 @@
 {
-  "updated": "2026-11-30T21:53:05.985301-04:00",
-  "hora": "21:53",
+  "updated": "2026-11-30T22:03:46.465034-04:00",
+  "hora": "22:03",
   "fecha": "30/11/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bucks - spurs",
+      "trafico": "200+",
+      "noticia": "Victor Wembanyama leads red-hot Spurs against Bucks",
+      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-leads-red-hot-spurs-against-bucks/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVjGck0sgX95QWKo8aDhGX6KT72_uwuA6mkBBHBBQy0lkZfmCM3E3tX0Wz-Zk"
+    },
+    {
+      "termino": "mavericks - celtics",
+      "trafico": "100+",
+      "noticia": "Cooper Flagg leads surging Mavericks against struggling Celtics",
+      "enlace": "https://www.cbssports.com/nba/news/cooper-flagg-leads-surging-mavericks-against-struggling-celtics/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVjGck0sgX95QWKo8aDhGX6KT72_uwuA6mkBBHBBQy0lkZfmCM3E3tX0Wz-Zk"
+    },
     {
       "termino": "rockets - lakers",
       "trafico": "500+",
@@ -29,9 +43,9 @@
     {
       "termino": "frente frío",
       "trafico": "500+",
-      "noticia": "CNPC INSTA A LA POBLACIÓN A REDOBLAR MEDIDAS DE AUTOCUIDADO ANTE LOS EFECTOS DE LOS FRENTES FRÍOS 9 Y 10",
-      "enlace": "https://www.gob.mx/sspc/prensa/cnpc-insta-a-la-poblacion-a-redoblar-medidas-de-autocuidado-ante-los-efectos-de-los-frentes-frios-9-y-10",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_8QV67bqCRvl-7OscMWnyA7KDvnPnQFaIj1rM4NDwA_Xlrr0xwAFUMBS84Dg"
+      "noticia": "Clima hoy 30 de noviembre de 2026: Frío intenso en el norte y centro del país, además de lluvias fuertes en 7 estados",
+      "enlace": "https://lopezdoriga.com/nacional/clima-hoy-30-de-noviembre-de-2026-frio-intenso-en-el-norte-y-centro-del-pais-ademas-de-lluvias-fuertes-en-7-estados/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz4XVwsVPwaSNILA_IfViar97PCFv9j2XXhLGT6eo3QIqZOL7BbR-QarhpIYk"
     },
     {
       "termino": "lil naay",
@@ -60,20 +74,6 @@
       "noticia": "Per Caprile è già Natale: Rabiot scarta il regalo e il Milan vince a Cagliari",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Milan/30-11-2026/cagliari-milan-live-risultato-e-gol-in-diretta-serie-a.shtml",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3MrnEloMDv3lM1j1Uu_A43vdlzjjsbjVvjFyFsb7fwFPUBU91Qx54V8T9yq8"
-    },
-    {
-      "termino": "factura electrónica",
-      "trafico": "2000+",
-      "noticia": "Nuevos plazos para facturar electrónicamente en colmados, pymes y otros sectores serán anunciados en primer trimestre del 2027",
-      "enlace": "https://www.diariolibre.com/economia/finanzas/2026/11/30/facturacion-electronica-en-republica-dominicana-nuevos-plazos-anuncia/3735693",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2-nlkIUjNFCI3SOfcjTbgBHb0m2_LU48gwH3X09PH96BSAtJhU7aZ94ZitIk"
-    },
-    {
-      "termino": "ahorro",
-      "trafico": "100+",
-      "noticia": "Fellito Suberví llama a convertir el ahorro de agua en un hábito permanente",
-      "enlace": "https://elnuevodiario.com.do/fellito-subervi-llama-a-convertir-el-ahorro-de-agua-en-un-habito-permanente/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7fwt7O2PLReMinzeREs6mie9iOMFEV57VmdwrKwc4wyKWSIM-EFTSjfCFKRc"
     }
   ]
 }
