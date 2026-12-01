@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T12:40:02.393119-04:00",
-  "hora": "12:40",
+  "updated": "2026-12-01T12:50:30.325713-04:00",
+  "hora": "12:50",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Superintendencia de Electricidad crea la primera Mesa de Compliance del sector eléctrico",
+      "enlace": "https://z101digital.com/superintendencia-de-electricidad-crea-la-primera-mesa-de-compliance-del-sector-electrico/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWK-99vTzZWm1e2_ioMIMdAcnFoFQhalae7qn3Y9tXcm40KxT1q7R75-IfzJA"
+    },
     {
       "termino": "leones del escogido",
       "trafico": "100+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "eclipse solar",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "2027 eclipse calendar: Total solar eclipse on Aug. 2 will darken more than 10 countries",
       "enlace": "https://www.cronista.com/en/weather/2027-eclipse-calendar-total-solar-eclipse-on-aug-2-will-darken-more-than-10-countries/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBYOHd6zeym3rdZtqS29wXYvRyaflFn0LfLz8mhept7fuOABq5v2RuaAGbR34"
@@ -50,9 +57,9 @@
     {
       "termino": "tormenta",
       "trafico": "500+",
-      "noticia": "Alerta máxima en Los Ángeles por una tormenta que amenaza con causar inundaciones “potencialmente mortales” y hasta tornados",
-      "enlace": "https://elpais.com/us/2026-12-01/alerta-maxima-en-los-angeles-por-una-tormenta-que-amenaza-con-causar-inundaciones-potencialmente-mortales-y-hasta-tornados.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb9KxZj9c8NEXAPpV2bFGnZWXzeRIlKCipOxjqpKsr91qUFhrYAkuWuZBRHl4"
+      "noticia": "Tormenta avivada por El Niño en el sur de California, en vivo: alerta por inundaciones, evacuaciones y más noticias",
+      "enlace": "https://cnnespanol.cnn.com/2026/12/01/eeuu/live-news/en-vivo-tormenta-el-nino-california-inundaciones-trax",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVaTpmohEQR-r7WLNIK4UM_3pMUanlKH2F2hOkE4lKJASJMqsMGeNa4z3EAsI"
     },
     {
       "termino": "nets - thunder",
@@ -67,13 +74,6 @@
       "noticia": "Kel el Ware News: Double-doubles with four stocks",
       "enlace": "https://www.rotowire.com/basketball/headlines/kelel-ware-news-double-doubles-with-four-stocks-541817",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBTCTeWW5CIE8OWbB-0q-zN46-oJqnNnAijKJOyUxUeAmjWtLVM3ltFxQv3o"
-    },
-    {
-      "termino": "mavericks - celtics",
-      "trafico": "500+",
-      "noticia": "Boston Celtics vs. Dallas Mavericks Live Score and Stats - November 30, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261130_BOS@DAL/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
     }
   ]
 }
