@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T22:48:51.707660-04:00",
-  "hora": "22:48",
+  "updated": "2026-12-01T22:59:16.465796-04:00",
+  "hora": "22:59",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "warriors - jazz",
+      "trafico": "200+",
+      "noticia": "Warriors seek 10th straight home win against Jazz",
+      "enlace": "https://www.cbssports.com/nba/news/warriors-seek-10th-straight-home-win-against-jazz/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+    },
     {
       "termino": "rockets - raptors",
       "trafico": "100+",
@@ -43,8 +50,8 @@
     {
       "termino": "76ers - grizzlies",
       "trafico": "1000+",
-      "noticia": "76ers host Grizzlies as both teams look to bounce back",
-      "enlace": "https://www.cbssports.com/nba/news/76ers-host-grizzlies-as-both-teams-look-to-bounce-back/",
+      "noticia": "Tyrese Maxey scores 29 as 76ers rally past Grizzlies",
+      "enlace": "https://www.cbssports.com/nba/news/tyrese-maxey-scores-29-as-76ers-rally-past-grizzlies/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
     },
     {
@@ -63,17 +70,10 @@
     },
     {
       "termino": "warren buffett",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "US billionaire investing magnate Warren Buffett dies aged 96",
       "enlace": "https://www.bbc.com/news/live/cq62p4jm5nmrt",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRptCPwGEmiOYDBxmLLzrGfuV-22ahe0wpBFSLxVgyY3i-zppY7l0cMo5P8Y6A"
-    },
-    {
-      "termino": "la romana",
-      "trafico": "2000+",
-      "noticia": "Se reporta temblor de 4.2 grados en La Romana",
-      "enlace": "https://listindiario.com/la-republica/20261201/reporta-temblor-4-2-grados-romana_932229.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-Z11BoZ08jwPJItw0N0ICqdCupIqUQzzMWGdxDoZcFw--SCmbKjZQJMQdkw"
     }
   ]
 }
