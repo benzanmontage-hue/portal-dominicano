@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T20:31:43.865515-04:00",
-  "hora": "20:31",
+  "updated": "2026-12-01T20:42:10.128624-04:00",
+  "hora": "20:42",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "justicia",
+      "trafico": "100+",
+      "noticia": "Familiares de Licairis denuncian tácticas dilatorias en juicio por miembro del Ejército",
+      "enlace": "https://listindiario.com/la-republica/20261201/familiares-joven-ultimada-miembro-ejercito-denuncian-tacticas-dilatorias-juicio_932209.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSucZU6VqztIy5I5v7o809tFcSpj30Nk2DMdnfZSWHOyZa9Zo3r0HI0_pCVSL0"
+    },
     {
       "termino": "cavaliers - pacers",
       "trafico": "100+",
@@ -50,30 +57,23 @@
     {
       "termino": "europa - rayo vallecano",
       "trafico": "200+",
-      "noticia": "Europa - Rayo: resumen, resultado y goles | Última hora de Copa del Rey en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/copa-del-rey/europa-rayo/2026/12/01/01_0105_20261201_2503_184-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdb0EuKqXQFhXP6LEG0XeNidsTqilrtuHhc-Mxqj6e15fhOtK2W2FMGoFfckw"
+      "noticia": "Europa 4 (4) - 4 (3) Rayo Vallecano: resumen, resultado y goles",
+      "enlace": "https://as.com/futbol/copa_del_rey/europa-rayo-vallecano-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAc1fbosi7ez_1J4ZOYy8eSiw3jPpbapX9z-_spG9RCppWv80qKT7td3L4pko"
     },
     {
       "termino": "cartagena - elche c. f.",
       "trafico": "200+",
       "noticia": "4-3. El Cartagena remonta un 0-3 ante el Elche y pasa en la prórroga",
-      "enlace": "https://holanews.com/4-3-el-cartagena-remonta-un-0-3-ante-el-elche-y-pasa-en-la-prorroga/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk-iWX-QANomaEqDpIFXTbAYuLlf41ZNVmTS6nwr4O_J28EHGKhHXXOmBkdaY"
+      "enlace": "https://es-us.noticias.yahoo.com/deportes/4-3-cartagena-remonta-0-225454922.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSH8H_pECKE-Cq9mEnktlH95mVzzPBkuI54rGzT5smQ5Cbrv6givVRafRPuRM"
     },
     {
       "termino": "noticia",
       "trafico": "200+",
-      "noticia": "Ni EE.UU. llegó tan lejos : por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
-      "enlace": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7s7c5GMsWXjU2CFEk5gflyhFAnviQqeQBadbhaY6Ors21nvaA8hV85WumnBs"
-    },
-    {
-      "termino": "selección de baloncesto de la república dominicana",
-      "trafico": "100+",
-      "noticia": "Dominicana vence a Chile y logra su pase al Mundial de Catar 2027",
-      "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/11/30/catar-2027-dominicana-vence-a-chile-y-logra-su-pase-al-mundial/3736281",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvTl5s90AxmoLYIYYZkHurPbGc4VFm486UNe_fih7fGJmTo432eaO-LWJjUYA"
+      "noticia": "Un informe de la ONU acusa a Israel de crímenes de guerra y lesa humanidad en Líbano",
+      "enlace": "https://elnuevodiario.com.do/un-informe-de-la-onu-acusa-a-israel-de-crimenes-de-guerra-y-lesa-humanidad-en-libano/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS90f2cyNFWnybP6YmE5Y8SrJii6DHYT2DmTu1kwMt6PZScoVXU_l_QE4wPLps"
     }
   ]
 }
