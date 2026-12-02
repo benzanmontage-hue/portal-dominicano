@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T20:00:20.831320-04:00",
-  "hora": "20:00",
+  "updated": "2026-12-01T20:10:50.683259-04:00",
+  "hora": "20:10",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "76ers - grizzlies",
+      "trafico": "200+",
+      "noticia": "76ers host Grizzlies as both teams look to bounce back",
+      "enlace": "https://www.cbssports.com/nba/news/76ers-host-grizzlies-as-both-teams-look-to-bounce-back/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+    },
     {
       "termino": "servicio geológico colombiano",
       "trafico": "100+",
@@ -57,9 +64,9 @@
     {
       "termino": "dólar estadounidense",
       "trafico": "500+",
-      "noticia": "¿A cómo está el dólar hoy en República Dominicana? Precio para este martes 1 de diciembre de 2026",
-      "enlace": "https://acento.com.do/economia/a-como-esta-el-dolar-hoy-en-republica-dominicana-precio-para-este-martes-1-de-diciembre-de-2026-9799602.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu5WquOnS_A_lB135-coVbKae4-XLy07ToSI0s_uwTMh8bk62dFi7ZX1WigVM"
+      "noticia": "El dólar tocó máximos de 2025 en noviembre: las monedas de América Latina que más cayeron",
+      "enlace": "https://revistamercado.do/market-brief/finanzas/el-dolar-toco-maximos-de-2025-en-noviembre-las-monedas-de-america-latina-que-mas-cayeron/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS698KErx2CRavYuEiL0Nq_8Wr0Cf9TlY0ALmRMI5XSYZEVPqlpSFovzPM9TaU"
     },
     {
       "termino": "bayern – hertha bsc",
@@ -67,13 +74,6 @@
       "noticia": "FC Bayern: Zwei Stars verletzt bei Sieg im Pokal gegen Hertha",
       "enlace": "https://www.bild.de/sport/fussball/fc-bayern-zwei-stars-verletzt-bei-sieg-im-pokal-gegen-hertha-6b0f082839eb86163fa3248c",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm0aclbaXZvk9jlJ9tkD3W9Hl-qFwEhmY_zEd1pCwC13qoN3sSWOEKraRzjFE"
-    },
-    {
-      "termino": "extremadura - real betis",
-      "trafico": "200+",
-      "noticia": "El Betis de Pellegrini le ganó a Extremadura y pasó de ronda en la Copa del Rey",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17588087/betis-pellegrini-extremadura-paso-de-ronda-en-la-copa-del-rey",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBq45xLxtpEJguidrRbozy-QEA_QVX1Kq2bsHuW_3kJXz4qCMoRMDR-bFXf3Q"
     }
   ]
 }
