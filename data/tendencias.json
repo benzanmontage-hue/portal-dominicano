@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-02T13:23:45.330153-04:00",
-  "hora": "13:23",
+  "updated": "2026-12-02T13:34:10.891654-04:00",
+  "hora": "13:34",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "real sociedad - real madrid",
+      "trafico": "200+",
+      "noticia": "Real Sociedad - Real Madrid, en directo: última hora de LaLiga EA Sports",
+      "enlace": "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzaudm14ucTIPKBqA6yOTKUpTVlBkP4k8aJIurUU2ViVz6o9PUXm_n5kO67xM"
+    },
+    {
       "termino": "policía",
       "trafico": "100+",
-      "noticia": "Policía identifica y persigue a hombre por robo en el hospital Cabral y Báez",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/02/policia-identifica-a-sospechoso-de-robo-en-hospital-cabral-y-baez/3737863",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6BIh0aIRJ2fHWZXq4hAbvJuxyXqHf7_dZUdIuC9FE7QxyvKdPVfoEJTESCfU"
+      "noticia": "Policía recupera dos motocicletas en La Romana e incauta máquinas tragamonedas en Miches",
+      "enlace": "https://elnacional.com.do/nacionales/policiales/policia-nacional-recupera-dos-motocicletas-romana-e-incauta-maquinas-tragamonedas-miches_587758.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQy_ehwrHgVj6XnBdmHPm_gjP2EIfQiz_5aFHvUVZGeJ4yE4w1Ce-gIbJb30QU"
     },
     {
       "termino": "jarren durán",
@@ -57,9 +64,9 @@
     {
       "termino": "warriors - jazz",
       "trafico": "2000+",
-      "noticia": "Ace Bailey drops 26 points Tuesday",
-      "enlace": "https://www.fantasypros.com/nba/news/624009/ace-bailey-drops-26-points-tuesday.php",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxiLUo_bgRIUtyDnjTMpdDfdFu7ua0bofVcX6bsCX1iSs8A-Z02y8M7jleJL0"
+      "noticia": "Jazz 114-110 Warriors (Dec 1, 2026) Game Recap",
+      "enlace": "https://www.espn.com/nba/recap?gameId=401910075",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFnDXADT5ONs0HJ2T1RMUBzypAIaHC-Q2Wk25vv6CTWvhd1JR7ZB-O0tKdm5Q"
     },
     {
       "termino": "rockets - raptors",
@@ -67,13 +74,6 @@
       "noticia": "Toronto Raptors vs. Houston Rockets Live Score and Stats - December 1, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261201_TOR@HOU/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZEK8n7o43khcX0bxwYm4Vv-yZFxqaIAvq7Ytw8XqxdJsA2XDprlYGSHnkAj8"
-    },
-    {
-      "termino": "dominick barlow",
-      "trafico": "100+",
-      "noticia": "Dominick Barlow News: Flirts with double-double Tuesday",
-      "enlace": "https://www.rotowire.com/basketball/headlines/dominick-barlow-news-flirts-with-double-double-tuesday-542025",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTf5z9uaKrWVmdnddfP81hJrt3r0Qrkkks4D21tNXbOUjd3M49lAg7J7zTj2yI"
     }
   ]
 }
