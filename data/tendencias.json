@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-02T16:54:05.575506-04:00",
-  "hora": "16:54",
+  "updated": "2026-12-02T17:04:35.729459-04:00",
+  "hora": "17:04",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "newcastle - manchester united",
+      "trafico": "100+",
+      "noticia": "(1) Newcastle United v Manchester United: Premier League – live",
+      "enlace": "https://www.theguardian.com/football/live/2026/dec/02/newcastle-united-v-manchester-united-premier-league-live",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJ_B_tNENVO_qj6x13HhGDcbYtQMML73VJI0ADkmfip1yMdXmFUa8Q6QRLTYo"
+    },
     {
       "termino": "classement real sociedad – real madrid",
       "trafico": "200+",
@@ -24,7 +31,7 @@
       "trafico": "2000+",
       "noticia": "Barcelona - Atlético de Madrid, en directo: última hora de LaLiga EA Sports, hoy en vivo",
       "enlace": "https://as.com/futbol/primera/barcelona-atletico-de-madrid-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkbbkMPbxNP3agY8sV0-_lvWKX7n7rGOLshXmXXmIIB13orZtsnD4zCoLRSqA"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1bb7FHjuIjj5NHzPQABdawhSVUPf41fktfrOGAMxlN82jiuBeNaoeb7DEFlc"
     },
     {
       "termino": "liverpool - sunderland afc",
@@ -52,7 +59,7 @@
       "trafico": "10000+",
       "noticia": "Real Sociedad 0-4 Real Madrid: resumen, goles y resultado",
       "enlace": "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUkWiwv4ubKVuPMOeNOExM5h0yajEKnyZgnlpHQS98vK2eGvnKXA6BQDJ-aDg"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB01w-cleR0eRHnXrurvvNeUKs5ItIOifKN6IPu3mc75MEDcgM392U23GEDQc"
     },
     {
       "termino": "policía",
@@ -67,13 +74,6 @@
       "noticia": "Padres adquirieron a Jarren Durán desde Boston por tres prospectos",
       "enlace": "https://www.mlb.com/es/news/jarren-duran-pasaria-de-los-medias-rojas-a-los-padres-via-cambio-fuente",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZbO2pmh1HV-4pB13NoWDX1PA8mxj2qm3n354y-N4yuXF8gjTi7amAG5_baYs"
-    },
-    {
-      "termino": "yeni berenice reynoso",
-      "trafico": "200+",
-      "noticia": "Procuradora General resalta avances en la persecución de la corrupción en la República Dominicana",
-      "enlace": "https://pgr.gob.do/procuradora-general-resalta-avances-en-la-persecucion-de-la-corrupcion-en-la-republica-dominicana/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsg3RoF1k_NoGQBGTwnoKIiByBxyMoOiiNlKktrtESQ3FVWELjMn1RBcrjuQg"
     }
   ]
 }
