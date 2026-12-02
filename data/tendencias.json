@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-01T21:25:22.457302-04:00",
-  "hora": "21:25",
+  "updated": "2026-12-01T21:35:55.830244-04:00",
+  "hora": "21:35",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "justicia",
+      "termino": "heat - hawks",
       "trafico": "100+",
+      "noticia": "Surging Heat host red-hot Hawks in East showdown",
+      "enlace": "https://www.cbssports.com/nba/news/surging-heat-host-red-hot-hawks-in-east-showdown/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+    },
+    {
+      "termino": "justicia",
+      "trafico": "200+",
       "noticia": "Familiares de Licairis denuncian tácticas dilatorias en juicio por miembro del Ejército",
       "enlace": "https://listindiario.com/la-republica/20261201/familiares-joven-ultimada-miembro-ejercito-denuncian-tacticas-dilatorias-juicio_932209.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSucZU6VqztIy5I5v7o809tFcSpj30Nk2DMdnfZSWHOyZa9Zo3r0HI0_pCVSL0"
@@ -67,13 +74,6 @@
       "noticia": "Kevín Lomónaco es titular en la visita de Elche a Cartagena por Copa del Rey",
       "enlace": "https://es-us.noticias.yahoo.com/deportes/kev%C3%ADn-lom%C3%B3naco-titular-visita-elche-205800891.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh9KJe9ZONH1AqPtCKKPEwmvVpWon6aFRzmnhqY4vQ50DLS9MlFrLOE-LkhRU"
-    },
-    {
-      "termino": "noticia",
-      "trafico": "200+",
-      "noticia": "Un informe de la ONU acusa a Israel de crímenes de guerra y lesa humanidad en Líbano",
-      "enlace": "https://elnuevodiario.com.do/un-informe-de-la-onu-acusa-a-israel-de-crimenes-de-guerra-y-lesa-humanidad-en-libano/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS90f2cyNFWnybP6YmE5Y8SrJii6DHYT2DmTu1kwMt6PZScoVXU_l_QE4wPLps"
     }
   ]
 }
