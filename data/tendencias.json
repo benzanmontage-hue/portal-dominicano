@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-02T16:01:49.150075-04:00",
-  "hora": "16:01",
+  "updated": "2026-12-02T16:12:25.904407-04:00",
+  "hora": "16:12",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "la liga",
+      "trafico": "200+",
+      "noticia": "Yan Diomande, LALIGA EA SPORTS Goal of the Month for November",
+      "enlace": "https://www.laliga.com/en-GB/news/yan-diomande-laliga-ea-sports-goal-of-the-month-for-november",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdKg4wEs4bHrkPq3-7FmLKix6SSZ5OKl1Ituh4p0_zrF3Dq_ZFmLODaxElzVA"
+    },
+    {
       "termino": "barcelona - atlético madrid",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Barcelona - Atlético de Madrid, en directo: última hora de LaLiga EA Sports, hoy en vivo",
       "enlace": "https://as.com/futbol/primera/barcelona-atletico-de-madrid-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-hoy-en-vivo-f202612-d/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRAtybkLKqf2w451R9HLtxmmTYIdtGo6NEs3n6bI7G-h4GrA2aR4NvOLi_HCM"
@@ -38,7 +45,7 @@
       "trafico": "10000+",
       "noticia": "Real Sociedad - Real Madrid, en directo: última hora de LaLiga EA Sports",
       "enlace": "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgZaKLJYOXdmKWBx4R_ogeKhgYVRbwfX_P0dflRzyZSrwm_r_fVKTHK57f4eI"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5e6EyxQmB6ax14Gswl8EQ1o0YtOQcStI577zi__JAQC9yy0c2wBl8F-6FQwM"
     },
     {
       "termino": "policía",
@@ -67,13 +74,6 @@
       "noticia": "Michael Caine Dead: Oscar-Winning Actor Of  Hannah And Her Sisters ,  Alfie  Was 93.",
       "enlace": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys"
-    },
-    {
-      "termino": "trail blazers - timberwolves",
-      "trafico": "200+",
-      "noticia": "Minnesota Timberwolves vs. Portland Trail Blazers Live Score and Stats - December 1, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261201_MIN@POR/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
     }
   ]
 }
