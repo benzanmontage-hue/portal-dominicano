@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T17:46:24.101877-04:00",
-  "hora": "17:46",
+  "updated": "2026-12-02T17:56:47.684622-04:00",
+  "hora": "17:56",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -15,9 +15,9 @@
     {
       "termino": "chelsea - crystal palace",
       "trafico": "200+",
-      "noticia": "Chelsea fans’ preferred lineup against Crystal Palace: Players in their places",
-      "enlace": "https://weaintgotnohistory.sbnation.com/premier-league/174507/chelsea-fans-preferred-lineup-against-crystal-palace-players-in-their-places",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbTTZyr4CrODptMUKufZl1bEMNvd_U3_68NGJGfyJkb_ooe8QxO3SeJTV3dqo"
+      "noticia": "Chelsea strike twice in stoppage time to secure dramatic win against Palace",
+      "enlace": "https://www.bbc.com/sport/football/live/cqn0drl8yezzt",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRToPvb2KaLQpInSZRYqzwpl4TKs0e9dzxCetDgB0v9D3MVpZckcojz0yF_EQ"
     },
     {
       "termino": "barca",
@@ -28,10 +28,17 @@
     },
     {
       "termino": "newcastle - manchester united",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "(1) Newcastle United v Manchester United: Premier League – live",
       "enlace": "https://www.theguardian.com/football/live/2026/dec/02/newcastle-united-v-manchester-united-premier-league-live",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJ_B_tNENVO_qj6x13HhGDcbYtQMML73VJI0ADkmfip1yMdXmFUa8Q6QRLTYo"
+    },
+    {
+      "termino": "barcelona vs atlético",
+      "trafico": "500+",
+      "noticia": "González Fuertes:  Penalti claro, Koke deja el pie atrás y derriba a Lamine",
+      "enlace": "https://www.marca.com/radio/2026/12/02/gonzalez-fuertes-penalti-claro-koke-deja-pie-atras-derriba-lamine.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNF9GPIvpNccba6UT4A0I-bZ1jMOzsKFXA63uWqVQa-9rPkMgoTKFtaU1eY-4"
     },
     {
       "termino": "classement real sociedad – real madrid",
@@ -45,14 +52,14 @@
       "trafico": "5000+",
       "noticia": "Barcelona - Atlético de Madrid, en directo: última hora de LaLiga EA Sports, hoy en vivo",
       "enlace": "https://as.com/futbol/primera/barcelona-atletico-de-madrid-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpfQG69xnkGI7DDR5frTCwUqC9Pl8h1L5jMB6NHfnWHGvYqcW9dBkFHg7OMfU"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOWAYJQQjhoD23eKjDq2xXOzUGf09KHmepMoIPX0d7EdoY-YARYA30YB-eVhI"
     },
     {
       "termino": "liverpool - sunderland afc",
       "trafico": "500+",
       "noticia": "Newcastle United vs Manchester United: Premier League preview, team news, stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTljvvOJFhTHDuwK7o-t4Yzf53EEF7bZrCP4dNBzMIqrTHU5fxilD6DwvPOoI"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWEC9gzYNYiMt8g0DwFe0ePbLa77UKeQjbdAsUUZQP3M78v8NbgGCIL9NUme4"
     },
     {
       "termino": "laliga",
@@ -67,13 +74,6 @@
       "noticia": "City unchanged for Leeds clash - with Semenyo back in the matchday squad",
       "enlace": "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-team-news-63931825",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQsJujJUy-vpr4GGQwp7CyuBqv7LvzXFCdIvJtp7TSOSfb94AEeONjKdRQzbg"
-    },
-    {
-      "termino": "real sociedad - real madrid",
-      "trafico": "10000+",
-      "noticia": "Real Sociedad 0-4 Real Madrid: resumen, goles y resultado",
-      "enlace": "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUkWiwv4ubKVuPMOeNOExM5h0yajEKnyZgnlpHQS98vK2eGvnKXA6BQDJ-aDg"
     }
   ]
 }
