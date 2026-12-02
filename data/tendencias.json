@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-02T15:39:26.072296-04:00",
-  "hora": "15:39",
+  "updated": "2026-12-02T15:49:52.587759-04:00",
+  "hora": "15:49",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "manchester city - leeds",
+      "trafico": "200+",
+      "noticia": "City unchanged for Leeds clash - with Semenyo back in the matchday squad",
+      "enlace": "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-team-news-63931825",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFEDEP8U6b1SM04b_LPLPTIIaHOpzA10cuDJ00dRzPIAuX4U0fdXyr3Df0ERg"
+    },
+    {
       "termino": "real sociedad - real madrid",
       "trafico": "10000+",
       "noticia": "Real Sociedad - Real Madrid, en directo: última hora de LaLiga EA Sports",
       "enlace": "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7gCV2C2JlmZX6EKxUQoCfow8DHVoQRzoQyheHK8PriEN95Q9XbbAl4XYcaAw"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgZaKLJYOXdmKWBx4R_ogeKhgYVRbwfX_P0dflRzyZSrwm_r_fVKTHK57f4eI"
     },
     {
       "termino": "policía",
@@ -67,13 +74,6 @@
       "noticia": "Jazz 114-110 Warriors (Dec 1, 2026) Game Recap",
       "enlace": "https://www.espn.com/nba/recap?gameId=401910075",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFnDXADT5ONs0HJ2T1RMUBzypAIaHC-Q2Wk25vv6CTWvhd1JR7ZB-O0tKdm5Q"
-    },
-    {
-      "termino": "rockets - raptors",
-      "trafico": "200+",
-      "noticia": "Toronto Raptors vs. Houston Rockets Live Score and Stats - December 1, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261201_TOR@HOU/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZEK8n7o43khcX0bxwYm4Vv-yZFxqaIAvq7Ytw8XqxdJsA2XDprlYGSHnkAj8"
     }
   ]
 }
