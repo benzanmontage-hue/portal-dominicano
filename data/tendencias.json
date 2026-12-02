@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T22:38:27.128765-04:00",
-  "hora": "22:38",
+  "updated": "2026-12-01T22:48:51.707660-04:00",
+  "hora": "22:48",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rockets - raptors",
+      "trafico": "100+",
+      "noticia": "Surging Rockets host Scottie Barnes and Raptors",
+      "enlace": "https://www.cbssports.com/nba/news/surging-rockets-host-scottie-barnes-and-raptors/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+    },
     {
       "termino": "bulls - knicks",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "justicia",
       "trafico": "200+",
-      "noticia": "Familiares de Licairis denuncian tácticas dilatorias en juicio por miembro del Ejército",
-      "enlace": "https://listindiario.com/la-republica/20261201/familiares-joven-ultimada-miembro-ejercito-denuncian-tacticas-dilatorias-juicio_932209.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSucZU6VqztIy5I5v7o809tFcSpj30Nk2DMdnfZSWHOyZa9Zo3r0HI0_pCVSL0"
+      "noticia": "Denuncian aplazamientos de audiencias por abogado que alega enfermedad, pero sigue litigando en tribunales",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/01/aplazamientos-del-juicio-afectan-caso-de-licairis-yalibes-diaz-en-tribunales/3736943",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEGXW_PucuzrPcU3xY-PkSUiYxu_e_TUWi4Ul8NB8_mFZKFP0Jh_noh58uJKQ"
     },
     {
       "termino": "cavaliers - pacers",
@@ -49,7 +56,7 @@
     },
     {
       "termino": "servicio geológico colombiano",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Temblor movió a Colombia hoy 1 de diciembre: se conoce dónde fue el epicentro y qué magnitud tuvo",
       "enlace": "https://www.pulzo.com/nacion/temblor-hoy-11226-santander-magnitud-23-epicentro-reporte-sgc-PP5369333",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGo6q1JpT3TR-NKvI3oY4TBvWpy1CoiVbQX8Gb2BqAZ07zDYuZUq6lZo1MQCk"
@@ -67,13 +74,6 @@
       "noticia": "Se reporta temblor de 4.2 grados en La Romana",
       "enlace": "https://listindiario.com/la-republica/20261201/reporta-temblor-4-2-grados-romana_932229.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-Z11BoZ08jwPJItw0N0ICqdCupIqUQzzMWGdxDoZcFw--SCmbKjZQJMQdkw"
-    },
-    {
-      "termino": "europa - rayo vallecano",
-      "trafico": "200+",
-      "noticia": "Europa 4 (4) - 4 (3) Rayo Vallecano: resumen, resultado y goles",
-      "enlace": "https://as.com/futbol/copa_del_rey/europa-rayo-vallecano-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSni9MOcO63beLbdfEj-F5cpUH-xSLMS3TSO07uGbl1NuTEBTro3YdEGnDR89k"
     }
   ]
 }
