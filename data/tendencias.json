@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01T23:20:07.958046-04:00",
-  "hora": "23:20",
+  "updated": "2026-12-01T23:30:33.350777-04:00",
+  "hora": "23:30",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "warriors - jazz",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Warriors seek 10th straight home win against Jazz",
       "enlace": "https://www.cbssports.com/nba/news/warriors-seek-10th-straight-home-win-against-jazz/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
@@ -18,6 +18,13 @@
       "noticia": "Surging Rockets host Scottie Barnes and Raptors",
       "enlace": "https://www.cbssports.com/nba/news/surging-rockets-host-scottie-barnes-and-raptors/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+    },
+    {
+      "termino": "emergencia",
+      "trafico": "200+",
+      "noticia": "¿Qué hacer si un ciudadano estadounidense tiene una emergencia en RD?, la embajada lo explica",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/01/embajada-de-ee-uu-en-rd-explica-que-hacer-en-emergencia/3736042",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLnp8htxvJCdypitVm_KCXXxyi1_pdmXeSuvEEXtCy2aPcYV9Hn4RRsJP3aEM"
     },
     {
       "termino": "bulls - knicks",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "servicio geológico colombiano",
-      "trafico": "500+",
-      "noticia": "Temblor movió a Colombia hoy 1 de diciembre: se conoce dónde fue el epicentro y qué magnitud tuvo",
-      "enlace": "https://www.pulzo.com/nacion/temblor-hoy-11226-santander-magnitud-23-epicentro-reporte-sgc-PP5369333",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGo6q1JpT3TR-NKvI3oY4TBvWpy1CoiVbQX8Gb2BqAZ07zDYuZUq6lZo1MQCk"
     }
   ]
 }
