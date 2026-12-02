@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-02T17:35:56.561316-04:00",
-  "hora": "17:35",
+  "updated": "2026-12-02T17:46:24.101877-04:00",
+  "hora": "17:46",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "premier league",
-      "trafico": "200+",
-      "noticia": "Premier League Match Round 11 Key Match Incidents Panel Outcomes",
-      "enlace": "https://www.premierleague.com/en/news/4778078/premier-league-match-round-11-key-match-incidents-panel-outcomes",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRojwg408FAetad34Mehz-g0yMl_73sED-v5vonOaGC66VJNeeiRhwobt66r2I"
+      "termino": "brentford - arsenal",
+      "trafico": "100+",
+      "noticia": "Team news: Saliba back in as one of five changes",
+      "enlace": "https://www.arsenal.com/news/team-news-saliba-back-in-as-one-of-five-changes-avLkm6A5J4OX",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkVaqqbm1_OtoljFUNCyHeyf2rRJut-xDpEFlc3z9wtHekTppEmWYFQDefB94"
     },
     {
       "termino": "chelsea - crystal palace",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Chelsea fans’ preferred lineup against Crystal Palace: Players in their places",
       "enlace": "https://weaintgotnohistory.sbnation.com/premier-league/174507/chelsea-fans-preferred-lineup-against-crystal-palace-players-in-their-places",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbTTZyr4CrODptMUKufZl1bEMNvd_U3_68NGJGfyJkb_ooe8QxO3SeJTV3dqo"
+    },
+    {
+      "termino": "barca",
+      "trafico": "100+",
+      "noticia": "Barcelona vs Atlético Madrid: Spanish La Liga stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/crp3ev58j54lt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     },
     {
       "termino": "newcastle - manchester united",
@@ -34,36 +41,29 @@
       "imagen": ""
     },
     {
-      "termino": "la liga",
-      "trafico": "200+",
+      "termino": "barcelona - atlético madrid",
+      "trafico": "5000+",
+      "noticia": "Barcelona - Atlético de Madrid, en directo: última hora de LaLiga EA Sports, hoy en vivo",
+      "enlace": "https://as.com/futbol/primera/barcelona-atletico-de-madrid-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpfQG69xnkGI7DDR5frTCwUqC9Pl8h1L5jMB6NHfnWHGvYqcW9dBkFHg7OMfU"
+    },
+    {
+      "termino": "liverpool - sunderland afc",
+      "trafico": "500+",
+      "noticia": "Newcastle United vs Manchester United: Premier League preview, team news, stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/cm0l3k8ezed6t",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTljvvOJFhTHDuwK7o-t4Yzf53EEF7bZrCP4dNBzMIqrTHU5fxilD6DwvPOoI"
+    },
+    {
+      "termino": "laliga",
+      "trafico": "500+",
       "noticia": "Arda Güler breaks Real Madrid s long free-kick drought in La Liga",
       "enlace": "https://www.tufutbolero.com/en/news/arda-guler-breaks-real-madrid-s-long-free-kick-drought-in-la-affe62",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvY5lD2sErEbieUXUAAuYUhIalRME6mjkWtIsolUtydm_6rRdpk6V1Qy6xvtg"
     },
     {
-      "termino": "barcelona - atlético madrid",
-      "trafico": "5000+",
-      "noticia": "Barcelona - Atlético de Madrid, en directo: última hora de LaLiga EA Sports, hoy en vivo",
-      "enlace": "https://as.com/futbol/primera/barcelona-atletico-de-madrid-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJuvoCT6OzqqR-ubQd4JrV-oYYAqfQV5jy-x_BVZSKZga6CJP3r8cjz4NpBAs"
-    },
-    {
-      "termino": "liverpool - sunderland afc",
-      "trafico": "200+",
-      "noticia": "Team news: Confirmed Liverpool line-up v Sunderland",
-      "enlace": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYoKCy1mUBsgKqm_iEoNlPjP5ibQNc-ELYm-rqXoCcpzzt1pJCF8qcacS-z-A"
-    },
-    {
-      "termino": "laliga",
-      "trafico": "500+",
-      "noticia": "Barcelona vs Atlético Madrid: Spanish La Liga stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/crp3ev58j54lt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-    },
-    {
       "termino": "manchester city - leeds",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "City unchanged for Leeds clash - with Semenyo back in the matchday squad",
       "enlace": "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-team-news-63931825",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQsJujJUy-vpr4GGQwp7CyuBqv7LvzXFCdIvJtp7TSOSfb94AEeONjKdRQzbg"
