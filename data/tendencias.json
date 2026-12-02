@@ -1,44 +1,72 @@
 {
-  "updated": "2026-12-02T00:53:42.723877-04:00",
-  "hora": "00:53",
+  "updated": "2026-12-02T07:05:44.490721-04:00",
+  "hora": "07:05",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "trail blazers - timberwolves",
+      "trafico": "200+",
+      "noticia": "Licensable picture: NBA: Minnesota Timberwolves at Portland Trail Blazers",
+      "enlace": "https://www.reutersconnect.com/item/nba-minnesota-timberwolves-at-portland-trail-blazers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0OTMwMDI",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTu3tu1paXzI959leZv4UdlAj6oetsrm-50OQ5kihw7gxGczEoAnjECdpA2XWc"
+    },
+    {
+      "termino": "spotify wrapped 2026",
+      "trafico": "100+",
+      "noticia": "Spotify drops cryptic teasers for Wrapped 2026",
+      "enlace": "https://www.creativebloq.com/news/is-spotify-wrappeds-latest-teaser-enough-to-keep-up-the-hype",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt2T0_KoG2ALx7CnVyId71DTzpklN7gkP2wRU20AwoWZWfZBDytIa_-eOj794"
+    },
+    {
+      "termino": "nba hoy",
+      "trafico": "200+",
+      "noticia": "Adam Silver: Miami, sede perfecta del All-Star Weekend 2028",
+      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17584046/nba-miami-all-star-weekend-asg-adam-silver",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkt5KDSM4lW0ppF6_ZIEV3dIQ5r2KHDtEn8Ae-KWXntbN38zvCrXCKVKAvZOY"
+    },
+    {
       "termino": "warriors - jazz",
-      "trafico": "1000+",
-      "noticia": "Warriors seek 10th straight home win against Jazz",
-      "enlace": "https://www.cbssports.com/nba/news/warriors-seek-10th-straight-home-win-against-jazz/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+      "trafico": "2000+",
+      "noticia": "Utah Jazz 114, Golden State Warriors 110: Key Takeaways",
+      "enlace": "https://www.nba.com/jazz/news/utah-jazz-114-golden-state-warriors-110-key-takeaways",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlZhKJ_eFjQZUXzseul7T1ITpwypAoO_iXLRHg1TtiHtjveRdh9MhNWtxx-c0"
     },
     {
       "termino": "rockets - raptors",
       "trafico": "200+",
-      "noticia": "Rockets beat Raptors for fifth straight win, tie for West lead",
-      "enlace": "https://www.cbssports.com/nba/news/rockets-beat-raptors-for-fifth-straight-win-tie-for-west-lead/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaDRUs-WLi3PZKte5LhGm0N0f4B4q9lDGS72XBWxaN46x6WmH56LWReHXaHx4"
+      "noticia": "Toronto Raptors vs. Houston Rockets Live Score and Stats - December 1, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261201_TOR@HOU/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZEK8n7o43khcX0bxwYm4Vv-yZFxqaIAvq7Ytw8XqxdJsA2XDprlYGSHnkAj8"
     },
     {
       "termino": "dominick barlow",
       "trafico": "100+",
-      "noticia": "LeBron James, Dominick Barlow forming dynamic partnership for Sixers:  We’re going to make some plays",
-      "enlace": "https://www.phillyvoice.com/sixers-news-76ers-analysis-lebron-james-press-conference-dominick-barlow-highlights-vs-heat-nba-stats/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQMR4NkdTiZBUyhz9yPHvqi8UHemAb_Iy7lE3-Bf5vn7pBrLP6_BYY9xxIfaw"
+      "noticia": "Dominick Barlow is already showing how important he can be for Sixers",
+      "enlace": "https://www.libertyballers.com/76ers-analysis/99064/dominick-barlow-injury-sixers-lebron-james-joel-embiid-nba",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHTjdmhkuC3S_gb1WMqQkPOpHlOjx7g6b6umt_effhwE5_YfjBLpbIh9k1EXo"
+    },
+    {
+      "termino": "emergencia",
+      "trafico": "200+",
+      "noticia": "¿Qué hacer si un ciudadano estadounidense tiene una emergencia en RD?, la embajada lo explica",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/01/embajada-de-ee-uu-en-rd-explica-que-hacer-en-emergencia/3736042",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLnp8htxvJCdypitVm_KCXXxyi1_pdmXeSuvEEXtCy2aPcYV9Hn4RRsJP3aEM"
     },
     {
       "termino": "bulls - knicks",
       "trafico": "500+",
-      "noticia": "Bulls rally from 17 down to beat Knicks for fourth straight win",
-      "enlace": "https://www.cbssports.com/nba/news/bulls-rally-from-17-down-to-beat-knicks-for-fourth-straight-win/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+      "noticia": "Matas Buzelis News: Another quality game Tuesday",
+      "enlace": "https://www.rotowire.com/basketball/headlines/matas-buzelis-news-another-quality-game-tuesday-541979",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfEqxHsxI9lovlKSWEkwyipmPYYxnd7anFNQYioae-F4mcpVusb27Wqhi0uco"
     },
     {
       "termino": "heat - hawks",
       "trafico": "200+",
-      "noticia": "Giannis Antetokounmpo, Heat snap Hawks  six-game winning streak",
-      "enlace": "https://www.cbssports.com/nba/news/giannis-antetokounmpo-heat-snap-hawks-six-game-winning-streak/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+      "noticia": "Atlanta Hawks vs. Miami Heat Live Score and Stats - December 1, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261201_ATL@MIA/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaDRUs-WLi3PZKte5LhGm0N0f4B4q9lDGS72XBWxaN46x6WmH56LWReHXaHx4"
     },
     {
       "termino": "justicia",
@@ -46,34 +74,6 @@
       "noticia": "Denuncian aplazamientos de audiencias por abogado que alega enfermedad, pero sigue litigando en tribunales",
       "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/01/aplazamientos-del-juicio-afectan-caso-de-licairis-yalibes-diaz-en-tribunales/3736943",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEGXW_PucuzrPcU3xY-PkSUiYxu_e_TUWi4Ul8NB8_mFZKFP0Jh_noh58uJKQ"
-    },
-    {
-      "termino": "cavaliers - pacers",
-      "trafico": "200+",
-      "noticia": "Pascal Siakam scores season-high 38, leads Pacers past Cavaliers",
-      "enlace": "https://www.cbssports.com/nba/news/pascal-siakam-scores-season-high-38-leads-pacers-past-cavaliers/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
-    },
-    {
-      "termino": "76ers - grizzlies",
-      "trafico": "1000+",
-      "noticia": "Tyrese Maxey scores 29 as 76ers rally past Grizzlies",
-      "enlace": "https://www.cbssports.com/nba/news/tyrese-maxey-scores-29-as-76ers-rally-past-grizzlies/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
-    },
-    {
-      "termino": "deuda",
-      "trafico": "200+",
-      "noticia": "A un mes de terminar el año, Abinader busca elevar más de RD$75,000 millones el límite para emitir deuda",
-      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/01/abinader-busca-aumentar-limite-de-deuda-en-rd75000-millones/3736935",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR12LuXIa_NMRAPHS1874G3ux0jT3-hp_v7QKDVplVZygQCm1-Hp0seRadwBiE"
-    },
-    {
-      "termino": "límites de velocidad",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
