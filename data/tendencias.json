@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-01T21:35:55.830244-04:00",
-  "hora": "21:35",
+  "updated": "2026-12-01T21:46:23.134129-04:00",
+  "hora": "21:46",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bulls - knicks",
+      "trafico": "200+",
+      "noticia": "Knicks aim to sweep surging Bulls after lopsided loss",
+      "enlace": "https://www.cbssports.com/nba/news/knicks-aim-to-sweep-surging-bulls-after-lopsided-loss/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+    },
     {
       "termino": "heat - hawks",
       "trafico": "100+",
@@ -50,9 +57,9 @@
     {
       "termino": "warren buffett",
       "trafico": "2000+",
-      "noticia": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-      "enlace": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDEq9sWJG3KiI85HVUws_zB4X6xsJd_SD8YMtzOH3ymMoHB6AjmjIm_VzO8fU"
+      "noticia": "Warren Buffett, legendary investor, dies at 96",
+      "enlace": "https://www.cnn.com/2026/12/01/economy/warren-buffett-obituary",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB8YoYir-7EOAe_6SEb0gi7wTIAtYSOLqIj86sL4bzWLSfZ-CBywkSsGhSwSI"
     },
     {
       "termino": "la romana",
@@ -67,13 +74,6 @@
       "noticia": "Europa 4 (4) - 4 (3) Rayo Vallecano: resumen, resultado y goles",
       "enlace": "https://as.com/futbol/copa_del_rey/europa-rayo-vallecano-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAc1fbosi7ez_1J4ZOYy8eSiw3jPpbapX9z-_spG9RCppWv80qKT7td3L4pko"
-    },
-    {
-      "termino": "cartagena - elche c. f.",
-      "trafico": "200+",
-      "noticia": "Kevín Lomónaco es titular en la visita de Elche a Cartagena por Copa del Rey",
-      "enlace": "https://es-us.noticias.yahoo.com/deportes/kev%C3%ADn-lom%C3%B3naco-titular-visita-elche-205800891.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh9KJe9ZONH1AqPtCKKPEwmvVpWon6aFRzmnhqY4vQ50DLS9MlFrLOE-LkhRU"
     }
   ]
 }
