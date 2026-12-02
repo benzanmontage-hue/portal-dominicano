@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-02T17:25:30.836475-04:00",
-  "hora": "17:25",
+  "updated": "2026-12-02T17:35:56.561316-04:00",
+  "hora": "17:35",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "premier league",
+      "trafico": "200+",
+      "noticia": "Premier League Match Round 11 Key Match Incidents Panel Outcomes",
+      "enlace": "https://www.premierleague.com/en/news/4778078/premier-league-match-round-11-key-match-incidents-panel-outcomes",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRojwg408FAetad34Mehz-g0yMl_73sED-v5vonOaGC66VJNeeiRhwobt66r2I"
+    },
+    {
+      "termino": "chelsea - crystal palace",
+      "trafico": "100+",
+      "noticia": "Chelsea fans’ preferred lineup against Crystal Palace: Players in their places",
+      "enlace": "https://weaintgotnohistory.sbnation.com/premier-league/174507/chelsea-fans-preferred-lineup-against-crystal-palace-players-in-their-places",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbTTZyr4CrODptMUKufZl1bEMNvd_U3_68NGJGfyJkb_ooe8QxO3SeJTV3dqo"
+    },
     {
       "termino": "newcastle - manchester united",
       "trafico": "100+",
@@ -14,7 +28,7 @@
     },
     {
       "termino": "classement real sociedad – real madrid",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "",
       "enlace": "",
       "imagen": ""
@@ -42,10 +56,10 @@
     },
     {
       "termino": "laliga",
-      "trafico": "200+",
-      "noticia": "PREVIEW | FC Barcelona v Atlético Madrid",
-      "enlace": "https://www.fcbarcelona.com/en/football/first-team/news/4616648/preview-fc-barcelona-v-atletico-madrid",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHg9xJOTIi2tejArpsn8gzcAuL4rnq2H3VkjEk2vMt-0Be2-AFK2yAKKE49Rw"
+      "trafico": "500+",
+      "noticia": "Barcelona vs Atlético Madrid: Spanish La Liga stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/crp3ev58j54lt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     },
     {
       "termino": "manchester city - leeds",
@@ -60,20 +74,6 @@
       "noticia": "Real Sociedad 0-4 Real Madrid: resumen, goles y resultado",
       "enlace": "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUkWiwv4ubKVuPMOeNOExM5h0yajEKnyZgnlpHQS98vK2eGvnKXA6BQDJ-aDg"
-    },
-    {
-      "termino": "policía",
-      "trafico": "100+",
-      "noticia": "Policía recupera dos motocicletas en La Romana e incauta máquinas tragamonedas en Miches",
-      "enlace": "https://elnacional.com.do/nacionales/policiales/policia-nacional-recupera-dos-motocicletas-romana-e-incauta-maquinas-tragamonedas-miches_587758.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQy_ehwrHgVj6XnBdmHPm_gjP2EIfQiz_5aFHvUVZGeJ4yE4w1Ce-gIbJb30QU"
-    },
-    {
-      "termino": "jarren durán",
-      "trafico": "200+",
-      "noticia": "Padres adquirieron a Jarren Durán desde Boston por tres prospectos",
-      "enlace": "https://www.mlb.com/es/news/jarren-duran-pasaria-de-los-medias-rojas-a-los-padres-via-cambio-fuente",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZbO2pmh1HV-4pB13NoWDX1PA8mxj2qm3n354y-N4yuXF8gjTi7amAG5_baYs"
     }
   ]
 }
