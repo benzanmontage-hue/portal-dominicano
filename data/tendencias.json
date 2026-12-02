@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-01T20:21:17.517875-04:00",
-  "hora": "20:21",
+  "updated": "2026-12-01T20:31:43.865515-04:00",
+  "hora": "20:31",
   "fecha": "01/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "cavaliers - pacers",
+      "trafico": "100+",
+      "noticia": "Tyrese Haliburton set to return as Pacers visit Cavaliers",
+      "enlace": "https://www.cbssports.com/nba/news/tyrese-haliburton-set-to-return-as-pacers-visit-cavaliers/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+    },
     {
       "termino": "76ers - grizzlies",
       "trafico": "200+",
       "noticia": "76ers host Grizzlies as both teams look to bounce back",
       "enlace": "https://www.cbssports.com/nba/news/76ers-host-grizzlies-as-both-teams-look-to-bounce-back/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+    },
+    {
+      "termino": "deuda",
+      "trafico": "100+",
+      "noticia": "A un mes de terminar el año, Abinader busca elevar más de RD$75,000 millones el límite para emitir deuda",
+      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/01/abinader-busca-aumentar-limite-de-deuda-en-rd75000-millones/3736935",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR12LuXIa_NMRAPHS1874G3ux0jT3-hp_v7QKDVplVZygQCm1-Hp0seRadwBiE"
     },
     {
       "termino": "servicio geológico colombiano",
@@ -22,9 +36,9 @@
     {
       "termino": "warren buffett",
       "trafico": "2000+",
-      "noticia": "Warren Buffett, legendary investor and the  Oracle of Omaha,  dies at 96",
-      "enlace": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe_kBg9leuJYcm8Vba7KNxxtJeeZCHWsRcGVw9n_Mok4AHt2Fbk5BTTZjtbPM"
+      "noticia": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+      "enlace": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeWqsK2TrXfm7qu8bvGorYp-lqn4aDuQX9OhN0OhAEm-EFHYvopmHICOmbN2Y"
     },
     {
       "termino": "la romana",
@@ -43,16 +57,16 @@
     {
       "termino": "cartagena - elche c. f.",
       "trafico": "200+",
-      "noticia": "Kevín Lomónaco es titular en la visita de Elche a Cartagena por Copa del Rey",
-      "enlace": "https://es-us.noticias.yahoo.com/deportes/kev%C3%ADn-lom%C3%B3naco-titular-visita-elche-205800891.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh9KJe9ZONH1AqPtCKKPEwmvVpWon6aFRzmnhqY4vQ50DLS9MlFrLOE-LkhRU"
+      "noticia": "4-3. El Cartagena remonta un 0-3 ante el Elche y pasa en la prórroga",
+      "enlace": "https://holanews.com/4-3-el-cartagena-remonta-un-0-3-ante-el-elche-y-pasa-en-la-prorroga/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk-iWX-QANomaEqDpIFXTbAYuLlf41ZNVmTS6nwr4O_J28EHGKhHXXOmBkdaY"
     },
     {
       "termino": "noticia",
       "trafico": "200+",
-      "noticia": "Un informe de la ONU acusa a Israel de crímenes de guerra y lesa humanidad en Líbano",
-      "enlace": "https://elnuevodiario.com.do/un-informe-de-la-onu-acusa-a-israel-de-crimenes-de-guerra-y-lesa-humanidad-en-libano/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS90f2cyNFWnybP6YmE5Y8SrJii6DHYT2DmTu1kwMt6PZScoVXU_l_QE4wPLps"
+      "noticia": "Ni EE.UU. llegó tan lejos : por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
+      "enlace": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7s7c5GMsWXjU2CFEk5gflyhFAnviQqeQBadbhaY6Ors21nvaA8hV85WumnBs"
     },
     {
       "termino": "selección de baloncesto de la república dominicana",
@@ -60,20 +74,6 @@
       "noticia": "Dominicana vence a Chile y logra su pase al Mundial de Catar 2027",
       "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/11/30/catar-2027-dominicana-vence-a-chile-y-logra-su-pase-al-mundial/3736281",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvTl5s90AxmoLYIYYZkHurPbGc4VFm486UNe_fih7fGJmTo432eaO-LWJjUYA"
-    },
-    {
-      "termino": "francisco javier garcía",
-      "trafico": "100+",
-      "noticia": "El impedimento de viaje de Francisco Javier García reabre debate sobre visas de EE. UU. a políticos",
-      "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/01/francisco-javier-garcia-y-otros-politicos-con-restricciones-en-ee-uu/3737068",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfOF43rI9P0i4K2owv7FyA6FAmdN7fLc8XAuY7WAC_TV5FRY4gAGmYJLPVouI"
-    },
-    {
-      "termino": "dólar estadounidense",
-      "trafico": "500+",
-      "noticia": "El dólar tocó máximos de 2025 en noviembre: las monedas de América Latina que más cayeron",
-      "enlace": "https://revistamercado.do/market-brief/finanzas/el-dolar-toco-maximos-de-2025-en-noviembre-las-monedas-de-america-latina-que-mas-cayeron/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS698KErx2CRavYuEiL0Nq_8Wr0Cf9TlY0ALmRMI5XSYZEVPqlpSFovzPM9TaU"
     }
   ]
 }
