@@ -1,23 +1,44 @@
 {
-  "updated": "2026-12-02T15:51:08.600493-04:00",
-  "hora": "15:51",
+  "updated": "2026-12-02T16:01:49.150075-04:00",
+  "hora": "16:01",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "barcelona - atlético madrid",
+      "trafico": "500+",
+      "noticia": "Barcelona - Atlético de Madrid, en directo: última hora de LaLiga EA Sports, hoy en vivo",
+      "enlace": "https://as.com/futbol/primera/barcelona-atletico-de-madrid-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRAtybkLKqf2w451R9HLtxmmTYIdtGo6NEs3n6bI7G-h4GrA2aR4NvOLi_HCM"
+    },
+    {
+      "termino": "liverpool - sunderland afc",
+      "trafico": "100+",
+      "noticia": "Team news: Confirmed Liverpool line-up v Sunderland",
+      "enlace": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYoKCy1mUBsgKqm_iEoNlPjP5ibQNc-ELYm-rqXoCcpzzt1pJCF8qcacS-z-A"
+    },
+    {
+      "termino": "laliga",
+      "trafico": "200+",
+      "noticia": "Real Madrid announce squad for La Liga match against Real Sociedad",
+      "enlace": "https://www.managingmadrid.com/116166/real-madrid-announce-squad-for-la-liga-match-against-real-sociedad",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDpsHFI3GsRT3XyK7WsomUIpg5E_UIX1xHLaVy5Q0oK1lvFBfyBuDdWYNhxBw"
+    },
+    {
       "termino": "manchester city - leeds",
       "trafico": "200+",
       "noticia": "City unchanged for Leeds clash - with Semenyo back in the matchday squad",
       "enlace": "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-team-news-63931825",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFEDEP8U6b1SM04b_LPLPTIIaHOpzA10cuDJ00dRzPIAuX4U0fdXyr3Df0ERg"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQsJujJUy-vpr4GGQwp7CyuBqv7LvzXFCdIvJtp7TSOSfb94AEeONjKdRQzbg"
     },
     {
       "termino": "real sociedad - real madrid",
       "trafico": "10000+",
       "noticia": "Real Sociedad - Real Madrid, en directo: última hora de LaLiga EA Sports",
       "enlace": "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxXPwFTU88yP65AZi1ESVNvTxDHBlgBpTNwmzSNOSCEGXeFU7yU-frpwOMnwo"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgZaKLJYOXdmKWBx4R_ogeKhgYVRbwfX_P0dflRzyZSrwm_r_fVKTHK57f4eI"
     },
     {
       "termino": "policía",
@@ -53,27 +74,6 @@
       "noticia": "Minnesota Timberwolves vs. Portland Trail Blazers Live Score and Stats - December 1, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261201_MIN@POR/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
-    },
-    {
-      "termino": "spotify wrapped 2026",
-      "trafico": "1000+",
-      "noticia": "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
-      "enlace": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRciid2qxzAl3n4RKjHQCyRVol6XiVOMrYyCuLyDSuvIi5WEbXf8qlZMzWZ9nE"
-    },
-    {
-      "termino": "nba hoy",
-      "trafico": "200+",
-      "noticia": "NBA hoy, resultados y tabla de posiciones. Siakam anota 38 puntos, Chicago remonta ante Nueva York y Utah sorprende a Golden State",
-      "enlace": "https://acento.com.do/deportes/nba-hoy-resultados-y-tabla-de-posiciones-siakam-anota-38-puntos-chicago-remonta-ante-nueva-york-y-utah-sorprende-a-golden-state-9801012.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7W7K8YKkteJL3soxdZtJpGYk2Kdjti_is-cQVUduttai8b0m4_VkohtJdh4o"
-    },
-    {
-      "termino": "warriors - jazz",
-      "trafico": "2000+",
-      "noticia": "Jazz 114-110 Warriors (Dec 1, 2026) Game Recap",
-      "enlace": "https://www.espn.com/nba/recap?gameId=401910075",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFnDXADT5ONs0HJ2T1RMUBzypAIaHC-Q2Wk25vv6CTWvhd1JR7ZB-O0tKdm5Q"
     }
   ]
 }
