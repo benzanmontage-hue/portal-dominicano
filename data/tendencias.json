@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-02T11:28:40.143099-04:00",
-  "hora": "11:28",
+  "updated": "2026-12-02T11:39:14.602614-04:00",
+  "hora": "11:39",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "policía",
+      "trafico": "100+",
+      "noticia": "Policía apresa dos tiktokers por simular allanamientos y grabarlos para redes sociales",
+      "enlace": "https://elnuevodiario.com.do/policia-apresa-dos-tiktokers-por-simular-allanamientos-y-grabarlos-para-redes-sociales/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrgSimhuQ8MyNM7D6SjnJz1cgJTGvF7rrWuK5fjkUe6vXUHeCqIf_dNLruAgw"
+    },
     {
       "termino": "jarren durán",
       "trafico": "200+",
@@ -29,9 +36,9 @@
     {
       "termino": "trail blazers - timberwolves",
       "trafico": "200+",
-      "noticia": "Timberwolves Keep Season Record Perfect vs. Trail Blazers",
-      "enlace": "https://www.blazersedge.com/gameday-coverage/119180/portland-trail-blazers-minnesota-timberwolves-final-score-boxscore-stats",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXyUVdIiURljWDCzzgTqa5XppgOce61uFWH5WWK88wVeNRp_DL376KeFlQcig"
+      "noticia": "Shorthanded Timberwolves deliver another eye-opening statement to the NBA",
+      "enlace": "https://bringmethesports.com/shorthanded-timberwolves-deliver-another-eye-opening-statement-to-the-nba",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC9ReOYe5C3vWPnn42NPVUecy3B5127AvihilPOp5sJR_N6iSGz3aI1AgyOQ8"
     },
     {
       "termino": "spotify wrapped 2026",
@@ -67,13 +74,6 @@
       "noticia": "76ers’ LeBron James unleashes mean poster dunk less than a month before turning 42",
       "enlace": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-lebron-james-unleashes-mean-poster-dunk-month-turning-42",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ93UBb-2ESCf5PZjlmSRXiiE2RANkU8X13Jl3Z750NarXid1wHQbssKI3JmFU"
-    },
-    {
-      "termino": "dominick barlow",
-      "trafico": "100+",
-      "noticia": "Sixers’ Dominick Barlow reminds Tyrese Maxey of ... VJ Edgecombe? ‘He’s a 6-9 version of VJ’",
-      "enlace": "https://www.inquirer.com/sixers/76ers-tyrese-maxey-lebron-james-memphis-grizzlies-dominick-barlow-vj-edgecombe-20261202.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtgimQfAVDhgNPwuBFweWlSiYqoElIKdwIdKN3pD5mmXgTcZJj1v9tkLdEChc"
     }
   ]
 }
