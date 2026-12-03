@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T09:58:26.907354-04:00",
-  "hora": "09:58",
+  "updated": "2026-12-03T10:09:05.845531-04:00",
+  "hora": "10:09",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "extradición",
+      "trafico": "100+",
+      "noticia": "Suprema Corte autoriza extradición de excandidato a alcalde señalado por narcotráfico",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/01/suprema-corte-autoriza-extradicion-de-noe-martin-sterling-villalon/3737210",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREtW53MYjtgJD2Rk6A_2FqkXaz5PXLMk3572GTa0WHtP67YF4ciOYk4rrR6F8"
+    },
     {
       "termino": "vladimir guerrero jr",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "clippers - timberwolves",
       "trafico": "200+",
-      "noticia": "Fantastic Finish: Bones Hyland caps off Wolves  24-point comeback",
-      "enlace": "https://www.nba.com/watch/video/fantastic-finish-bones-hyland-caps-off-24-point-wolves-comeback",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmXuXOZItyKlmeAxMDnZBYIKcnIWytS6GqA8G-MmRzTzAbPxs5AjUnIRwIDOM"
+      "noticia": "Timberwolves 124-122 Clippers (Dec 2, 2026) Game Recap",
+      "enlace": "https://www.espn.com/nba/recap/_/gameId/401910084",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTeatk5rno34s1vcwxPDiu6IaabW6sdf51vvQ0ItPKC5MZHM5gQdKUW9IZh9k"
     },
     {
       "termino": "adem bona",
@@ -67,13 +74,6 @@
       "noticia": "Why did the 76ers send Justin Edwards to the G League? He scored 27 there and was recalled",
       "enlace": "https://www.nacionale.com/en/articles/why-did-76ers-send-justin-edwards-g-league-recalled-27-points-blue-coats",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOsgowzzcugHIUJpIWo-Q2-CWi23dI_L-Mgno0fXZLnCYBx9QtGKe3Dp5Ua0M"
-    },
-    {
-      "termino": "celtics - hornets",
-      "trafico": "100+",
-      "noticia": "Licensable picture: NBA: Charlotte Hornets at Boston Celtics",
-      "enlace": "https://www.reutersconnect.com/item/nba-charlotte-hornets-at-boston-celtics/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0OTc3OTc",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP9Wk1El4Fj1ixNUL0iCnkd3E4LqDl4igl5A7AfYJNhttQjZEncdyw8trxqmw"
     }
   ]
 }
