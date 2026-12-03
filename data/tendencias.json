@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-02T21:37:29.726646-04:00",
-  "hora": "21:37",
+  "updated": "2026-12-02T21:47:55.867733-04:00",
+  "hora": "21:47",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "celtics - hornets",
+      "trafico": "100+",
+      "noticia": "Celtics host Hornets as both teams look to build momentum",
+      "enlace": "https://www.cbssports.com/nba/news/celtics-host-hornets-as-both-teams-look-to-build-momentum/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
+    },
     {
       "termino": "pelicans - lakers",
       "trafico": "200+",
@@ -15,13 +22,13 @@
     {
       "termino": "santos - botafogo",
       "trafico": "100+",
-      "noticia": "Obras na Vila: Santos interdita arquibancada Cosmo Damião para jogo contra o Botafogo",
-      "enlace": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/02/obras-na-vila-santos-interdita-arquibancada-cosmo-damiao-para-jogo-contra-o-botafogo.ghtml",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrefN4FOTtz7RbMoRggxnQlP4Do8SOeqVTFfSS6uN1eMcsuhCNO0UW0wu5oX4"
+      "noticia": "Ao vivo: Santos x Botafogo | Rodada 38 | Campeonato Brasileiro",
+      "enlace": "https://ge.globo.com/sp/santos-e-regiao/futebol/brasileirao-serie-a/jogo/02-12-2026/santos-botafogo.ghtml",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQzE5wmpk7T5whluFzCwz2H2Yl3obf6ajCybt0RaojkMcc_bTXeJCVNJFYSZM"
     },
     {
       "termino": "premio",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Emiten resolución que fija los precios de los premios de loterías; prohíben sorteos no autorizados",
       "enlace": "https://listindiario.com/la-republica/20261202/fijan-gana-persona-peso-apostado-quiniela-pale-tripleta-super-pale_932332.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcvuJ6AVrCIPABhnD-R6AJnsE9OyX1McsqoDHYHVpOfpDGsuXXEhCW_MU92Zc"
@@ -67,13 +74,6 @@
       "noticia": "Eintracht schießt BVB aus dem Pokal: Dortmund fährt nach Frankfurt und lässt sich 90 Minuten lang herumschubsen",
       "enlace": "https://www.spiegel.de/sport/fussball/dfb-pokal-eintracht-frankfurt-nach-sieg-ueber-borussia-dortmund-im-viertelfinale-dreierpack-younes-ebnoutalib-a-97660572-fdf3-4b08-8656-4502230fc41f",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXWkPeXcs8D_OHznZ3XIuKZWvklaNtZg_ej5bfeYl_mjoO4DZ2A4Oz0TxewWA"
-    },
-    {
-      "termino": "detención",
-      "trafico": "1000+",
-      "noticia": "Exalumno de la Accademia Vivarium Novum relata abusos y control",
-      "enlace": "https://www.excelsior.com.mx/nacional/exalumno-accademia-vivarium-novum-relata-abusos-y-control",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuO1RSSEQAOe1aInvlSIhOKpPSgKTv2kfBu9JEYhZA2aS5jHQyCcdF6GZhpyg"
     }
   ]
 }
