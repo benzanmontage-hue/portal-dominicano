@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-03T08:33:59.785041-04:00",
-  "hora": "08:33",
+  "updated": "2026-12-03T08:44:31.827386-04:00",
+  "hora": "08:44",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "vladimir guerrero jr",
+      "trafico": "100+",
+      "noticia": "Vladimir Guerrero Jr. makes surprise career move amid MLB lockout",
+      "enlace": "https://sports.yahoo.com/mlb/articles/vladimir-guerrero-jr-makes-surprise-060912741.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToOuNKprjiJ5wfT67gs8YWTmPnCq1ClQ-9396N9FYhWQ7FQnmP-aUnvbpPE4A"
+    },
+    {
+      "termino": "haraca kiko",
+      "trafico": "100+",
+      "noticia": "Secretario de Seguridad Nacional de EE. UU. difunde fotos de deportados con Haraca Kiko al frente",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/02/secretario-dhs-publica-foto-de-deportados-con-haraca-kiko-posando/3737802",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGEllqQMOh1wGIA3b7sSshFneiJuer5FXADgfUpAZ7TcrZzmYcE3YE6tK8Qtc"
+    },
     {
       "termino": "clippers - timberwolves",
       "trafico": "200+",
@@ -60,20 +74,6 @@
       "noticia": "Licensable picture: NBA: Charlotte Hornets at Boston Celtics",
       "enlace": "https://www.reutersconnect.com/item/nba-charlotte-hornets-at-boston-celtics/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0OTc3OTc",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP9Wk1El4Fj1ixNUL0iCnkd3E4LqDl4igl5A7AfYJNhttQjZEncdyw8trxqmw"
-    },
-    {
-      "termino": "pelicans - lakers",
-      "trafico": "1000+",
-      "noticia": "Luka Doncic s 45-point triple-double powers Lakers past Pelicans",
-      "enlace": "https://www.cbssports.com/nba/news/luka-doncics-45-point-triple-double-powers-lakers-past-pelicans/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_dSBN5wbdJGJnXECPptFo0MdzJjWBzGl15sv0DwrkC_YmuX1sKY2V-CoY-Y4"
-    },
-    {
-      "termino": "santos - botafogo",
-      "trafico": "200+",
-      "noticia": "Júnior Santos quer ficar no Botafogo; empréstimo tem opção de compra",
-      "enlace": "https://www.brasileirao.com.br/junior-santos-quer-ficar-no-botafogo-emprestimo-tem-opcao-de-compra?completa=1",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfBsj091N8nNaLYXAiNFg50Tnw3iuqx20vrZJnVKtfgfnOOMqOvRqtt4MNG9w"
     }
   ]
 }
