@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-03T16:47:57.751178-04:00",
-  "hora": "16:47",
+  "updated": "2026-12-03T16:58:21.402468-04:00",
+  "hora": "16:58",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "juventus - sassuolo",
+      "trafico": "100+",
+      "noticia": "LIVE Alle 21 Juve-Sassuolo: Spalletti conferma Kolo Muani, D Aversa con Bowie e Dominguez",
+      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/03-12-2026/juve-sassuolo-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNkmGfS9nALulq5JPrYBMU82kpYP5stFg_pNQw6guLB_gRPRKvR6dEZtIZ4-4"
+    },
+    {
       "termino": "lotería de hoy",
       "trafico": "500+",
-      "noticia": "Números ganadores de las loterías de este 30/11/2026: ¿Te llevas el premio?",
-      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-30-11-2026-te-llevas-premio_1110350.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+      "noticia": "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
+      "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-jueves-directo-comprobar-resultados-numeros-sorteo-20261203183000-di.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStJYJ8qo-ke3_oW63c5FZ0J6Qi8i4nK6lXeJgkO2Gp420CHkfQ72CY93ecS4U"
     },
     {
       "termino": "atlético paso - sevilla",
       "trafico": "500+",
-      "noticia": "Se viraliza la queja del entrenador del Sevilla sobre el formato de la Copa: «No entiendo que haya equipos que jueguen menos partidos»",
-      "enlace": "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/viraliza-queja-entrenador-sevilla-sobre-formato-copa-20261203133311-nts.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD-YwuNgrEFT23er1p3zbmQBNI2MEyshxa9vPHLSn4dNj8ZhnYFA7nGZN8sAs"
+      "noticia": "Ure y Ejuke lideran el trámite",
+      "enlace": "https://as.com/futbol/copa_del_rey/ure-y-ejuke-lideran-el-tramite-f202612-n/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5Nrn4fAoKX435Rj1PnjUoDKuYd9_sDwVOkWVnNDSpX0SUf3QmBCfVVsE2Tfo"
     },
     {
       "termino": "brayan bello",
@@ -64,16 +71,9 @@
     {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "Rain Showers Set to Return in NE Wisconsin",
-      "enlace": "https://www.yahoo.com/news/weather-news/articles/rain-showers-set-return-ne-113106624.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTay_IJB35-QTn5QbRb2hrI2dBdZUHeeHwLpxXZV68-dI2kdToANbrZPANJgyk"
-    },
-    {
-      "termino": "clippers - timberwolves",
-      "trafico": "200+",
-      "noticia": "Game Recap: Timberwolves 124, Clippers 122 (Dec. 2)",
-      "enlace": "https://www.nba.com/watch/video/game-recap-timberwolves-124-clippers-122-dec-2",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_ejbtWTM6mfMbhbp-cRJ5eikr_FqQZRV39MqENR6qENoCeYLRUqC6hcToaMI"
+      "noticia": "First Alert: Showers and a few strong storms build this afternoon, heavy rain possible",
+      "enlace": "https://www.fox8live.com/2026/12/03/first-alert-showers-few-strong-storms-build-this-afternoon-heavy-rain-possible/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzzbuU_tCEzSowGiapMjo3Cu2096-3ZzWA12Fc-RHFFteXpWaL_xunPRRq_Tw"
     }
   ]
 }
