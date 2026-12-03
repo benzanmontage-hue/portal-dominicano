@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T07:07:35.410790-04:00",
-  "hora": "07:07",
+  "updated": "2026-12-03T07:19:52.746423-04:00",
+  "hora": "07:19",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "weather",
+      "trafico": "200+",
+      "noticia": "Record-breaking El Niño pushes global temperatures to new heights",
+      "enlace": "https://www.bbc.com/news/articles/cklyexwdev96o",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBqTlnGNm6JH_SFC34G6TE938H0_W1B5-kl141dZRK7RAUK9e_vMby-TfnSD8"
+    },
     {
       "termino": "clippers - timberwolves",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Head coach JJ Redick sat his star earlier than usual …",
       "enlace": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/head-coach-jj-redick-sat-his-star-earlier-than-usual/93064813007/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8l3Iv7bEf9ygCJJG3CHr-UkzUNt69eINjQrgvyLCyhrTplsWffVTbLclPnhA"
-    },
-    {
-      "termino": "santos - botafogo",
-      "trafico": "200+",
-      "noticia": "Santos 4 x 0 Botafogo | Campeonato Brasileiro: melhores momentos",
-      "enlace": "https://ge.globo.com/sp/santos-e-regiao/futebol/brasileirao-serie-a/jogo/02-12-2026/santos-botafogo.ghtml",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjw0-T5OIdFQSYdIHnF1GLrYainvLpzU8eGNmqgkWzHwBI_Y7DCnAyAi25238"
     }
   ]
 }
