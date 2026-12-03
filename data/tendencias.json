@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T17:19:08.847800-04:00",
-  "hora": "17:19",
+  "updated": "2026-12-03T17:29:30.766775-04:00",
+  "hora": "17:29",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tottenham - fulham",
+      "trafico": "100+",
+      "noticia": "Spurs vs Fulham LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+      "enlace": "https://www.skysports.com/football/live-blog/13618459/spurs-vs-fulham-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsqgTviFF4i6gUTHdp5PIu-YmT8NIxDOlwTQN4S6keFyILXbfexmAo8Z1-mtU"
+    },
     {
       "termino": "juventus - sassuolo",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Secretario de Seguridad Nacional de EE. UU. difunde fotos de deportados con Haraca Kiko al frente",
       "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/02/secretario-dhs-publica-foto-de-deportados-con-haraca-kiko-posando/3737802",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGEllqQMOh1wGIA3b7sSshFneiJuer5FXADgfUpAZ7TcrZzmYcE3YE6tK8Qtc"
-    },
-    {
-      "termino": "weather",
-      "trafico": "500+",
-      "noticia": "First Alert: Showers and a few strong storms build this afternoon, heavy rain possible",
-      "enlace": "https://www.fox8live.com/2026/12/03/first-alert-showers-few-strong-storms-build-this-afternoon-heavy-rain-possible/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzzbuU_tCEzSowGiapMjo3Cu2096-3ZzWA12Fc-RHFFteXpWaL_xunPRRq_Tw"
     }
   ]
 }
