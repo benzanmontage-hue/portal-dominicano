@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-03T07:30:49.285267-04:00",
-  "hora": "07:30",
+  "updated": "2026-12-03T07:41:19.862907-04:00",
+  "hora": "07:41",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "weather",
-      "trafico": "200+",
-      "noticia": "Record-breaking El Niño pushes global temperatures to new heights",
-      "enlace": "https://www.bbc.com/news/articles/cklyexwdev96o",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBqTlnGNm6JH_SFC34G6TE938H0_W1B5-kl141dZRK7RAUK9e_vMby-TfnSD8"
-    },
     {
       "termino": "clippers - timberwolves",
       "trafico": "200+",
@@ -29,9 +22,9 @@
     {
       "termino": "tacko fall",
       "trafico": "100+",
-      "noticia": "Tacko Fall Makes NBA Career-High Impact as 76ers Dominate Nuggets in Philadelphia",
-      "enlace": "https://speaks.co.in/sports/tacko-fall-career-high-eight-points-76ers-vs-nuggets/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeq9KPyUyT-yLUA9GYwx7OA0RgkX_TTo3LsnJGFXrssFUE33XPmaAI4VhYoPU"
+      "noticia": "Tacko Fall embraces his moment with career-high performance as shorthanded Sixers rout Nuggets",
+      "enlace": "https://www.basketballnetwork.net/latest-news/tacko-fall-embraces-his-moment-with-career-high-performance-as-shorthanded-sixers-rout-nuggets",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtkEBbrXZln2_8ulIKLCxUSPfkz0zTsX5SnMbsAQuGEQ_TSjCJD14-x06H2rk"
     },
     {
       "termino": "chi mcbride",
@@ -74,6 +67,13 @@
       "noticia": "Head coach JJ Redick sat his star earlier than usual …",
       "enlace": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/head-coach-jj-redick-sat-his-star-earlier-than-usual/93064813007/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8l3Iv7bEf9ygCJJG3CHr-UkzUNt69eINjQrgvyLCyhrTplsWffVTbLclPnhA"
+    },
+    {
+      "termino": "santos - botafogo",
+      "trafico": "200+",
+      "noticia": "Santos 4 x 0 Botafogo | Campeonato Brasileiro: melhores momentos",
+      "enlace": "https://ge.globo.com/sp/santos-e-regiao/futebol/brasileirao-serie-a/jogo/02-12-2026/santos-botafogo.ghtml",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjw0-T5OIdFQSYdIHnF1GLrYainvLpzU8eGNmqgkWzHwBI_Y7DCnAyAi25238"
     }
   ]
 }
