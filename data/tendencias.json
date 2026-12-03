@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-02T23:21:31.850122-04:00",
-  "hora": "23:21",
+  "updated": "2026-12-02T23:31:55.141074-04:00",
+  "hora": "23:31",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "bucks - knicks",
+      "trafico": "200+",
+      "noticia": "Knicks look to snap three-game skid against Bucks",
+      "enlace": "https://www.cbssports.com/nba/news/knicks-look-to-snap-three-game-skid-against-bucks/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
+    },
+    {
       "termino": "spurs - raptors",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Victor Wembanyama expected to return as Spurs host Raptors",
       "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-expected-to-return-as-spurs-host-raptors/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
     },
     {
-      "termino": "bucks - knicks",
+      "termino": "chi mcbride",
       "trafico": "100+",
-      "noticia": "Knicks look to snap three-game skid against Bucks",
-      "enlace": "https://www.cbssports.com/nba/news/knicks-look-to-snap-three-game-skid-against-bucks/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
+      "noticia": "Hawaii Five-0  Actor Chi McBride Dead at 65",
+      "enlace": "https://www.tmz.com/2026/12/02/chi-mcbride-dead/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE-R-vaOipA8SI_TgIHRqMkmhzQ0tmxU5Tp-fXA8qL4jrLbANMgV16dBJtkok"
     },
     {
       "termino": "justin edwards",
@@ -29,8 +36,8 @@
     {
       "termino": "celtics - hornets",
       "trafico": "100+",
-      "noticia": "Celtics host Hornets as both teams look to build momentum",
-      "enlace": "https://www.cbssports.com/nba/news/celtics-host-hornets-as-both-teams-look-to-build-momentum/",
+      "noticia": "Paul George leads Celtics past Hornets for second straight win",
+      "enlace": "https://www.cbssports.com/nba/news/paul-george-leads-celtics-past-hornets-for-second-straight-win/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
     },
     {
@@ -50,9 +57,9 @@
     {
       "termino": "premio",
       "trafico": "200+",
-      "noticia": "Gustavo Olivo Peña recibe el Premio Anual de Cuento José Ramón López 2026",
-      "enlace": "https://acento.com.do/cultura/gustavo-olivo-pena-recibe-el-premio-anual-de-cuento-jose-ramon-lopez-2026-9801283.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGAb-HcqlztR36sGQCOj146SwZ0O6pPPy74YqJcsMd4PWl-tC00sptGkkAotY"
+      "noticia": "Emiten resolución que fija los precios de los premios de loterías; prohíben sorteos no autorizados",
+      "enlace": "https://listindiario.com/la-republica/20261202/fijan-gana-persona-peso-apostado-quiniela-pale-tripleta-super-pale_932332.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcvuJ6AVrCIPABhnD-R6AJnsE9OyX1McsqoDHYHVpOfpDGsuXXEhCW_MU92Zc"
     },
     {
       "termino": "76ers - nuggets",
@@ -67,13 +74,6 @@
       "noticia": "LIVE: Gigantes del Cibao @ Águilas Cibaeñas | 01/12/2026",
       "enlace": "https://www.mlb.com/es/video/lidom-live-gigantes-vs-aguilas-251573",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQClshEn5Y-Rg8E_Y2TB_j1mviTMKu_S6w2htZ2JYmguRihYYJvVHbsVw1g7Jc"
-    },
-    {
-      "termino": "boca juniors - platense",
-      "trafico": "500+",
-      "noticia": "Boca vs. Platense, EN VIVO por la final de la Copa Argentina: el Xeneize gana con gol de Villa",
-      "enlace": "https://www.ole.com.ar/copa-argentina/boca-vs-platense-vivo-final-copa-argentina-2026-hora-tv-formaciones-mam-minuto-minuto_0_iMRLLUokB1.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw3H8Y8hp0px7FRir5Pid_1TpjtWBDhNY961IvHy9t1-Evc4fhps52CZJ-MiE"
     }
   ]
 }
