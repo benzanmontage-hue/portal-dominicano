@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T14:20:36.932792-04:00",
-  "hora": "14:20",
+  "updated": "2026-12-03T14:31:01.883040-04:00",
+  "hora": "14:31",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "albert pujols",
+      "trafico": "100+",
+      "noticia": "¿Podría Tatis Jr. volver al campo corto ante la llegada de Suzuki?",
+      "enlace": "https://www.mlb.com/es/news/podria-tatis-volver-al-campo-corto-en-padres",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUgyFtCFy_s3ifgZkbWjtY1NE4eK9HmG2xYGSdqe7MqgaP5iEkY-T0T_KiglE"
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
@@ -15,16 +22,16 @@
     {
       "termino": "extradición",
       "trafico": "200+",
-      "noticia": "Arrestan a excandidato a alcalde de Barahona solicitado en extradición por narcotráfico",
-      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/11/30/arrestan-a-excandidato-a-alcalde-de-barahona-solicitado-en-extradicion/3735886",
+      "noticia": "Suprema Corte autoriza extradición de excandidato a alcalde señalado por narcotráfico",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/01/suprema-corte-autoriza-extradicion-de-noe-martin-sterling-villalon/3737210",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREtW53MYjtgJD2Rk6A_2FqkXaz5PXLMk3572GTa0WHtP67YF4ciOYk4rrR6F8"
     },
     {
       "termino": "vladimir guerrero jr",
       "trafico": "200+",
-      "noticia": "Vladimir Guerrero Jr. Makes Personal Decision Amid MLB Lockout",
-      "enlace": "https://sports.yahoo.com/mlb/articles/vladimir-guerrero-jr-makes-personal-165819035.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBEr-c51lugrp4sd6-1cmuN598CRqz_de9AfrbcbX12BOlTJXw4zPMvZ7Qq68"
+      "noticia": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout News",
+      "enlace": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk"
     },
     {
       "termino": "haraca kiko",
@@ -36,9 +43,9 @@
     {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
-      "enlace": "https://www.bbc.com/news/articles/cj752xd45702o",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDEvguMY5uS0vPNZP1kYnza5EVcZV1Wd3h5wilMj4y9a6PUqLDvKYyrO81kus"
+      "noticia": "EU Losses From 2026’s Extreme Summer Weather Top $120 Billion, Study Says",
+      "enlace": "https://www.wsj.com/world/europe/eu-losses-from-2026s-extreme-summer-weather-top-120-billion-study-says-d7b76ce1",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgVk1nqfjyGjwInoG-r_MMQrkN-HXrgPWB5AqXf5WvPz91CVymMMYd4Sy8-aA"
     },
     {
       "termino": "clippers - timberwolves",
@@ -46,13 +53,6 @@
       "noticia": "Timberwolves 124-122 Clippers (Dec 2, 2026) Game Recap",
       "enlace": "https://www.espn.com/nba/recap/_/gameId/401910084",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTeatk5rno34s1vcwxPDiu6IaabW6sdf51vvQ0ItPKC5MZHM5gQdKUW9IZh9k"
-    },
-    {
-      "termino": "adem bona",
-      "trafico": "100+",
-      "noticia": "76ers  Adem Bona: Starting sans Embiid",
-      "enlace": "https://www.cbssports.com/fantasy/basketball/news/76ers-adem-bona-starting-sans-embiid-542120/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPd3KPzJicDEtIJ8p9nwjmFM0GnXlSkuBC6ktaV7anBljx-tt-wEiyW-gLKog"
     },
     {
       "termino": "tacko fall",
