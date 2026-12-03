@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-03T18:42:21.090345-04:00",
-  "hora": "18:42",
+  "updated": "2026-12-03T18:52:44.428087-04:00",
+  "hora": "18:52",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "fraude fiscal",
+      "termino": "el niño",
       "trafico": "100+",
+      "noticia": "El Niño más fuerte jamás registrado se extenderá hasta mayo ampliando su rastro devastador",
+      "enlace": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/el-nino-mas-fuerte-jamas-registrado-se-extendera-hasta-mayo-ampliando-su-rastro-devastador.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRKfH5aiFJ4P4SXJyA97sBYNRn6gZh5qXFMJrs8Z1IcHVDoMEz0fN3ShYRISs"
+    },
+    {
+      "termino": "fraude fiscal",
+      "trafico": "200+",
       "noticia": "El Estado dominicano se querella contra minera Falconbridge por estafa y defraudación",
       "enlace": "https://www.diariolibre.com/economia/negocios/2026/12/03/el-estado-se-querella-contra-la-minera-falconbridge/3739100",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdVc2EOOgwcVynlhEdIPNdhn0yTZ9yddxhvm8M-8z9mv0ggQTLjQ1ikiUH3ts"
@@ -15,7 +22,7 @@
     {
       "termino": "tottenham - fulham",
       "trafico": "200+",
-      "noticia": "Tottenham 1-1 Fulham LIVE: Reaction as Spurs come from behind to draw at home",
+      "noticia": "Tottenham 1-1 Fulham: Spurs come from behind to draw at home",
       "enlace": "https://www.bbc.com/sport/football/live/cmkgkq10klqlt",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRn5i8yCohQgeiQav8bMLOszcs03OnuCYOZDJ07_NcxFizWHScIh2DF3UF4zgE"
     },
@@ -36,9 +43,9 @@
     {
       "termino": "atlético paso - sevilla",
       "trafico": "500+",
-      "noticia": "“El césped es una alfombra: no le valdrá de excusa al Sevilla”",
-      "enlace": "https://as.com/futbol/primera/el-cesped-es-una-alfombra-no-le-valdra-de-excusa-al-sevilla-f202612-n/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKM1PYPoutc5fDUjSsSAHsvq9d29S1gGM6ZYy0_qHUa8N9hxc-Jws6bx4_byM"
+      "noticia": "Segunda mayor goleada a domicilio en la historia del Sevilla",
+      "enlace": "https://www.infobae.com/espana/agencias/2026/12/03/segunda-mayor-goleada-a-domicilio-en-la-historia-del-sevilla/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
     },
     {
       "termino": "albert pujols",
@@ -67,13 +74,6 @@
       "noticia": "Suprema Corte autoriza extradición a Estados Unidos de dominicano vinculado al narcotráfico internacional",
       "enlace": "https://pgr.gob.do/suprema-corte-autoriza-extradicion-a-estados-unidos-de-dominicano-vinculado-al-narcotrafico-internacional/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQroW5C06k8MFWJ1-OOIK1494fWQefMpxbOOAxB-AveVr7nslHVTLZCUM4BGs8"
-    },
-    {
-      "termino": "vladimir guerrero jr",
-      "trafico": "200+",
-      "noticia": "Guerrero Jr. Joins Tigres del Licey During MLB Lockout",
-      "enlace": "https://cwibc.co.id/en/guerrero-joins-tigres-licey",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0Bq1kvzviRItKERNNW6n1Xy4ktOzk0KEilC-M-Nrt2JWzi3Y3B0bfr2jyVy8"
     }
   ]
 }
