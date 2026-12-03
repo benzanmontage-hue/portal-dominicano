@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T14:31:01.883040-04:00",
-  "hora": "14:31",
+  "updated": "2026-12-03T14:41:26.496130-04:00",
+  "hora": "14:41",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "atlético paso - sevilla",
+      "trafico": "200+",
+      "noticia": "“El césped es una alfombra: no le valdrá de excusa al Sevilla”",
+      "enlace": "https://as.com/futbol/primera/el-cesped-es-una-alfombra-no-le-valdra-de-excusa-al-sevilla-f202612-n/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKM1PYPoutc5fDUjSsSAHsvq9d29S1gGM6ZYy0_qHUa8N9hxc-Jws6bx4_byM"
+    },
     {
       "termino": "albert pujols",
       "trafico": "100+",
@@ -63,17 +70,10 @@
     },
     {
       "termino": "chi mcbride",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Hawaii Five-0  Actor Chi McBride Dead at 65",
       "enlace": "https://www.tmz.com/2026/12/02/chi-mcbride-dead/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE-R-vaOipA8SI_TgIHRqMkmhzQ0tmxU5Tp-fXA8qL4jrLbANMgV16dBJtkok"
-    },
-    {
-      "termino": "spurs - raptors",
-      "trafico": "200+",
-      "noticia": "Dylan Harper s rim pressure is turning him into a lethal clutch weapon for the Spurs",
-      "enlace": "https://airalamo.com/dylan-harper-s-rim-pressure-is-turning-him-into-a-lethal-clutch-weapon-for-the-spurs",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqraLH9vw8rBrNS7Bm4EN6150mrTVs31WjMQF_tcHY3LHGfJ8PtJaEkClpo2E"
     }
   ]
 }
