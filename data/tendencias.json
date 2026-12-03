@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T15:24:27.301664-04:00",
-  "hora": "15:24",
+  "updated": "2026-12-03T15:34:57.205794-04:00",
+  "hora": "15:34",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lotería de hoy",
+      "trafico": "500+",
+      "noticia": "Números ganadores de las loterías de este 29/11/2026: ¿Te llevas el premio?",
+      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-29-11-2026-te-llevas-premio_1110350.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+    },
     {
       "termino": "atlético paso - sevilla",
       "trafico": "200+",
@@ -18,6 +25,13 @@
       "noticia": "¿Podría Tatis Jr. volver al campo corto ante la llegada de Suzuki?",
       "enlace": "https://www.mlb.com/es/news/podria-tatis-volver-al-campo-corto-en-padres",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUgyFtCFy_s3ifgZkbWjtY1NE4eK9HmG2xYGSdqe7MqgaP5iEkY-T0T_KiglE"
+    },
+    {
+      "termino": "brayan bello",
+      "trafico": "100+",
+      "noticia": "Brayan Bello abrirá con el Licey; no desea volver a ser relevista en la MLB",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/03/brayan-bello-abrira-con-el-licey-pero-no-quiere-volver-a-relevar/3738509",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsRnH3GCBz_K9oHYBWKysCH7iwPKBqf5Kj0v1aOklDNaujLCQ4AhDDbCDt_fs"
     },
     {
       "termino": "la primera",
@@ -50,9 +64,9 @@
     {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "When could storms affect the Thursday drive home around New Orleans?",
-      "enlace": "https://www.wdsu.com/article/severe-weather-possible-thursday-and-friday-along-the-gulf-coast-louisiana-rain/74599968",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNVNPNeB3mGPjLjGk2Zh36V9HcAAVPIiVOEf-NYeVNy7XKRE0yEbsRGbPut8U"
+      "noticia": "EU Losses From 2026’s Extreme Summer Weather Top $120 Billion, Study Says",
+      "enlace": "https://www.wsj.com/world/europe/eu-losses-from-2026s-extreme-summer-weather-top-120-billion-study-says-d7b76ce1",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgVk1nqfjyGjwInoG-r_MMQrkN-HXrgPWB5AqXf5WvPz91CVymMMYd4Sy8-aA"
     },
     {
       "termino": "clippers - timberwolves",
@@ -60,20 +74,6 @@
       "noticia": "Timberwolves 124-122 Clippers (Dec 2, 2026) Game Recap",
       "enlace": "https://www.espn.com/nba/recap/_/gameId/401910084",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3JsG2QpKwgvwQy4Be3aOUWA-1UErpt1oXPC01cNIpXehfctfKhBUdEtlrCGA"
-    },
-    {
-      "termino": "tacko fall",
-      "trafico": "100+",
-      "noticia": "Yet another shorthanded Sixers victory energizes a team riding a magical wave",
-      "enlace": "https://www.phillyvoice.com/sixers-nuggets-76ers-news-analysis-nick-nurse-tacko-fall-justin-edwards-tyrese-maxey-vj-edgecombe-adem-bona/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFyJR5jGd47ybTkASwgQSxNvI5ioz3h9HaM1pPyR9NGensJ3VQCzY7QvMNDbk"
-    },
-    {
-      "termino": "chi mcbride",
-      "trafico": "1000+",
-      "noticia": "Hawaii Five-0  Actor Chi McBride Dead at 65",
-      "enlace": "https://www.tmz.com/2026/12/02/chi-mcbride-dead/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE-R-vaOipA8SI_TgIHRqMkmhzQ0tmxU5Tp-fXA8qL4jrLbANMgV16dBJtkok"
     }
   ]
 }
