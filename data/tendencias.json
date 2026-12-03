@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-03T00:13:39.475882-04:00",
-  "hora": "00:13",
+  "updated": "2026-12-03T00:24:04.522672-04:00",
+  "hora": "00:24",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "adem bona",
+      "trafico": "100+",
+      "noticia": "Sixers mailbag: Adem Bona s ideal role and most valuable tradable draft picks",
+      "enlace": "https://www.phillyvoice.com/sixers-news-76ers-draft-picks-analysis-adem-bona-nick-nurse-depth-chart-rotation-nba-trade-rumors/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjmgaEtepAydE4oM8jk8cE06TsQQjafFSeDTjlZNOLhAC6sp3DqbW5FK9LRLQ"
+    },
+    {
       "termino": "spurs - raptors",
       "trafico": "200+",
-      "noticia": "Victor Wembanyama expected to return as Spurs host Raptors",
-      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-expected-to-return-as-spurs-host-raptors/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
+      "noticia": "Victor Wembanyama, Dylan Harper rally Spurs past Raptors",
+      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-dylan-harper-rally-spurs-past-raptors/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXZPVPoN8kHLdngIaipkArffrdNybJp1R-EbE3Y7MVhIcyaSOelRMwPJI6dgE"
     },
     {
       "termino": "bucks - knicks",
@@ -67,13 +74,6 @@
       "noticia": "Licensable picture: NBA: Denver Nuggets at Philadelphia 76ers",
       "enlace": "https://www.reutersconnect.com/item/nba-denver-nuggets-at-philadelphia-76ers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0OTg3Mjk",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJkzJgdlp8NujDI4qXgcVmO7izvzm9SwZZwbV9Zd5nCQ_8Zs1trTn9ZxyoprQ"
-    },
-    {
-      "termino": "noelvi marte",
-      "trafico": "500+",
-      "noticia": "LIVE: Gigantes del Cibao @ Águilas Cibaeñas | 01/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-gigantes-vs-aguilas-251573",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQClshEn5Y-Rg8E_Y2TB_j1mviTMKu_S6w2htZ2JYmguRihYYJvVHbsVw1g7Jc"
     }
   ]
 }
