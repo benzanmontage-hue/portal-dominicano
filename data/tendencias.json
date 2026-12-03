@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-02T21:58:19.452307-04:00",
-  "hora": "21:58",
+  "updated": "2026-12-02T22:08:41.868345-04:00",
+  "hora": "22:08",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "justin edwards",
+      "trafico": "100+",
+      "noticia": "76ers Make Roster Move Before Facing Grizzlies",
+      "enlace": "https://heavy.com/sports/nba/philadelphia-76ers/make-roster-move-justin-edwards-grizzlies/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQy23pdRzJFB96GmcjP8eUVEakweImwI5rO0yXHmk_AugpkyXtaDkMxJ09ZKTs"
+    },
     {
       "termino": "celtics - hornets",
       "trafico": "100+",
@@ -63,17 +70,10 @@
     },
     {
       "termino": "posiciones de fc barcelona contra atlético de madrid",
-      "trafico": "1000+",
-      "noticia": "Knicks vs. Bucks (Dec 2, 2026) Odds and Spread",
-      "enlace": "https://www.espn.com/nba/odds/_/gameId/401910080",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQySFlCnoJmdLhrK-CvrXfSkMbPlDw6wyPr9MPhy6At-ekmXximkGfUYSAJSjI"
-    },
-    {
-      "termino": "frankfurt - dortmund",
-      "trafico": "200+",
-      "noticia": "Eintracht schießt BVB aus dem Pokal: Dortmund fährt nach Frankfurt und lässt sich 90 Minuten lang herumschubsen",
-      "enlace": "https://www.spiegel.de/sport/fussball/dfb-pokal-eintracht-frankfurt-nach-sieg-ueber-borussia-dortmund-im-viertelfinale-dreierpack-younes-ebnoutalib-a-97660572-fdf3-4b08-8656-4502230fc41f",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXWkPeXcs8D_OHznZ3XIuKZWvklaNtZg_ej5bfeYl_mjoO4DZ2A4Oz0TxewWA"
+      "trafico": "2000+",
+      "noticia": "Simeone wonders  what would happen  if Yamal could play for Atlético",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50668930/simeone-wonders-yamal-atletico-madrid",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-HBg6iX_liqYryWEE5_CNzjPEXfLE9KdoCVX0xdkVGC9LEA7Q7BxisPqyjF4"
     }
   ]
 }
