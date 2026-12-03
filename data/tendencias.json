@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-02T21:16:44.219105-04:00",
-  "hora": "21:16",
+  "updated": "2026-12-02T21:27:07.213740-04:00",
+  "hora": "21:27",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pelicans - lakers",
+      "trafico": "100+",
+      "noticia": "Licensable picture: NBA: Los Angeles Lakers at New Orleans Pelicans",
+      "enlace": "https://www.reutersconnect.com/item/nba-los-angeles-lakers-at-new-orleans-pelicans/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0OTc1NzI",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyo4qHW118b0aCgSwkZfSi6enmZBSg5YFtcXzpiAwZPc3FCKdIe7dVM7iZse0"
+    },
     {
       "termino": "santos - botafogo",
       "trafico": "100+",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "boca juniors - platense",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Boca vs. Platense, EN VIVO por la final de la Copa Argentina: el Xeneize gana con gol de Villa",
       "enlace": "https://www.ole.com.ar/copa-argentina/boca-vs-platense-vivo-final-copa-argentina-2026-hora-tv-formaciones-mam-minuto-minuto_0_iMRLLUokB1.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw3H8Y8hp0px7FRir5Pid_1TpjtWBDhNY961IvHy9t1-Evc4fhps52CZJ-MiE"
@@ -64,16 +71,9 @@
     {
       "termino": "detención",
       "trafico": "1000+",
-      "noticia": "Migrantes recluidos en centro de detención de EE. UU. demandan a ICE por  condiciones inhumanas",
-      "enlace": "https://elnuevodiario.com.do/migrantes-recluidos-en-centro-de-detencion-de-ee-uu-demandan-a-ice-por-condiciones-inhumanas/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3YPdDCSFm26WTqaaohNNMIus62-ib9o6-ytzyLzcqQbLKu9iamcMDPUe3jN8"
-    },
-    {
-      "termino": "como - cremonese",
-      "trafico": "100+",
-      "noticia": "Como 1907-Cremonese 0-2 | Match Report Coppa Italia",
-      "enlace": "https://comofootball.com/como-1907-cremonese-0-2-match-report-coppa-italia/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuYIu3HnC9LYQHDhPd4cWwqud1C7lbkMeXV2t2lZjI6Sr0zM6XrHky4KlT10Y"
+      "noticia": "Exalumno de la Accademia Vivarium Novum relata abusos y control",
+      "enlace": "https://www.excelsior.com.mx/nacional/exalumno-accademia-vivarium-novum-relata-abusos-y-control",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuO1RSSEQAOe1aInvlSIhOKpPSgKTv2kfBu9JEYhZA2aS5jHQyCcdF6GZhpyg"
     }
   ]
 }
