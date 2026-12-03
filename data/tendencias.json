@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T12:46:56.725701-04:00",
-  "hora": "12:46",
+  "updated": "2026-12-03T12:57:21.130646-04:00",
+  "hora": "12:57",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Gustavo Olivo Peña recibe el Premio Anual de Cuento José Ramón López 2026",
+      "enlace": "https://acento.com.do/cultura/gustavo-olivo-pena-recibe-el-premio-anual-de-cuento-jose-ramon-lopez-2026-9801283.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGAb-HcqlztR36sGQCOj146SwZ0O6pPPy74YqJcsMd4PWl-tC00sptGkkAotY"
+    },
     {
       "termino": "extradición",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Wemby realizes Harper could be Olympics foe: “Hasn’t crossed my mind”",
       "enlace": "https://www.eurohoops.net/en/olympic-games/2043997/victor-wembanyama-talks-dylan-harper-san-antonio-spurs-olympic-games/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl4_ButRcHyNx_eaSe8zTG_In0syD53ghX9A9EeC35novPep69Wj6Z4FfuaP4"
-    },
-    {
-      "termino": "bucks - knicks",
-      "trafico": "200+",
-      "noticia": "New York Knicks vs. Milwaukee Bucks Live Score and Stats - December 2, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_NY@MIL/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPd3KPzJicDEtIJ8p9nwjmFM0GnXlSkuBC6ktaV7anBljx-tt-wEiyW-gLKog"
     }
   ]
 }
