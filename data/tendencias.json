@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T19:34:13.876211-04:00",
-  "hora": "19:34",
+  "updated": "2026-12-03T19:44:36.216240-04:00",
+  "hora": "19:44",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "grand theft auto vi",
+      "trafico": "100+",
+      "noticia": "The fastest bikes in GTA 6 and where to find them",
+      "enlace": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-bikes/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj3BAsV8Wz7nPZ7taBbd4GUTv5LVl_vtDn3GP8wxmY5W4cfgqp4rvTnNEEjhw"
+    },
     {
       "termino": "el niño",
       "trafico": "200+",
@@ -43,9 +50,9 @@
     {
       "termino": "atlético paso - sevilla",
       "trafico": "500+",
-      "noticia": "Segunda mayor goleada a domicilio en la historia del Sevilla",
-      "enlace": "https://www.infobae.com/espana/agencias/2026/12/03/segunda-mayor-goleada-a-domicilio-en-la-historia-del-sevilla/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
+      "noticia": "“El césped es una alfombra: no le valdrá de excusa al Sevilla”",
+      "enlace": "https://as.com/futbol/primera/el-cesped-es-una-alfombra-no-le-valdra-de-excusa-al-sevilla-f202612-n/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKM1PYPoutc5fDUjSsSAHsvq9d29S1gGM6ZYy0_qHUa8N9hxc-Jws6bx4_byM"
     },
     {
       "termino": "albert pujols",
@@ -67,13 +74,6 @@
       "noticia": "La reina Camila tendrá por primera vez una moneda británica para celebrar su 80 cumpleaños",
       "enlace": "https://www.diariolibre.com/revista/cultura/2026/12/02/la-reina-camila-tendra-por-primera-vez-una-moneda-britanica/3737845",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR8TBucpx92oXjyWlKnDDAK7K_e0KwZgZUY8sxqBiE9guHOPKQ4s5N02cPsnc"
-    },
-    {
-      "termino": "extradición",
-      "trafico": "200+",
-      "noticia": "Suprema Corte autoriza extradición a Estados Unidos de dominicano vinculado al narcotráfico internacional",
-      "enlace": "https://pgr.gob.do/suprema-corte-autoriza-extradicion-a-estados-unidos-de-dominicano-vinculado-al-narcotrafico-internacional/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQroW5C06k8MFWJ1-OOIK1494fWQefMpxbOOAxB-AveVr7nslHVTLZCUM4BGs8"
     }
   ]
 }
