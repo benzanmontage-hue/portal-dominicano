@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-02T20:34:39.633571-04:00",
-  "hora": "20:34",
+  "updated": "2026-12-02T20:45:23.899087-04:00",
+  "hora": "20:45",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "premio",
+      "trafico": "100+",
+      "noticia": "Emiten resolución que fija los precios de los premios de loterías; prohíben sorteos no autorizados",
+      "enlace": "https://listindiario.com/la-republica/20261202/fijan-gana-persona-peso-apostado-quiniela-pale-tripleta-super-pale_932332.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcvuJ6AVrCIPABhnD-R6AJnsE9OyX1McsqoDHYHVpOfpDGsuXXEhCW_MU92Zc"
+    },
     {
       "termino": "76ers - nuggets",
       "trafico": "500+",
@@ -55,25 +62,18 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3YPdDCSFm26WTqaaohNNMIus62-ib9o6-ytzyLzcqQbLKu9iamcMDPUe3jN8"
     },
     {
+      "termino": "como - cremonese",
+      "trafico": "100+",
+      "noticia": "Como 1907-Cremonese 0-2 | Match Report Coppa Italia",
+      "enlace": "https://comofootball.com/como-1907-cremonese-0-2-match-report-coppa-italia/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuYIu3HnC9LYQHDhPd4cWwqud1C7lbkMeXV2t2lZjI6Sr0zM6XrHky4KlT10Y"
+    },
+    {
       "termino": "brentford - arsenal",
       "trafico": "100+",
       "noticia": "Brentford 1-1 Arsenal: Dango Ouattara cancels out Eberechi Eze opener",
       "enlace": "https://www.bbc.com/sport/football/live/cw7v215qdq8yt",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq-Gu4OGzaD8yy4Z87UCd-Nn2U2mHHxDZtZBdJzbsgImOL_4VyN-Qk_rV_hIg"
-    },
-    {
-      "termino": "premier league",
-      "trafico": "200+",
-      "noticia": "Watch highlights as Arsenal draw, Man Utd lose and Liverpool, Villa, Chelsea and Man City win",
-      "enlace": "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStCGWoS9DzuiF7eQOXFMr-AIODeS8-4clb47fppQkvcjJgak3Yh-XbBxGz_6I"
-    },
-    {
-      "termino": "chelsea - crystal palace",
-      "trafico": "100+",
-      "noticia": "Chelsea strike twice in stoppage time to secure dramatic win against Palace",
-      "enlace": "https://www.bbc.com/sport/football/live/cqn0drl8yezzt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQroXCrdZE_Jc4Y4mTFWfE3IhpI6ZMRRP3VwCSb92AsiLWHeF7C6KCqfQYrLeo"
     }
   ]
 }
