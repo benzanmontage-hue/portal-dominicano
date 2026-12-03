@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T17:39:53.174910-04:00",
-  "hora": "17:39",
+  "updated": "2026-12-03T17:50:19.132817-04:00",
+  "hora": "17:50",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "fraude fiscal",
+      "trafico": "100+",
+      "noticia": "El Estado dominicano se querella contra minera Falconbridge por estafa y defraudación",
+      "enlace": "https://www.diariolibre.com/economia/negocios/2026/12/03/el-estado-se-querella-contra-la-minera-falconbridge/3739100",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdVc2EOOgwcVynlhEdIPNdhn0yTZ9yddxhvm8M-8z9mv0ggQTLjQ1ikiUH3ts"
+    },
     {
       "termino": "tottenham - fulham",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "juventus - sassuolo",
       "trafico": "100+",
-      "noticia": "Formazioni ufficiali Juve-Sassuolo: la scelta di Spalletti su Kolo Muani",
-      "enlace": "https://www.tuttosport.com/foto/calcio/serie-a/juventus/2026/12/03-152991881/formazioni_ufficiali_juve-sassuolo_la_scelta_di_spalletti_su_kolo_muani",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReHtEo3M3XXgC4N2yACmacMqCVF373FvketEnpBuAzAxhlcE7ZrT-0GjGNqcE"
+      "noticia": "LIVE Juve-Sassuolo 2-1: gol di Douglas Luiz e Kolo Muani. Autorete di Cabal, miracolo di Vicario su Bowie",
+      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/03-12-2026/juve-sassuolo-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Utvx7fX1RVFzyRVWeWagC9pSR2kCSPOrWVXDKQ8rKFUeQ4hNYc1SjFsKeNA"
     },
     {
       "termino": "lotería de hoy",
@@ -67,13 +74,6 @@
       "noticia": "Guerrero Jr. Joins Tigres del Licey During MLB Lockout",
       "enlace": "https://cwibc.co.id/en/guerrero-joins-tigres-licey",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0Bq1kvzviRItKERNNW6n1Xy4ktOzk0KEilC-M-Nrt2JWzi3Y3B0bfr2jyVy8"
-    },
-    {
-      "termino": "haraca kiko",
-      "trafico": "200+",
-      "noticia": "Secretario de Seguridad Nacional de EE. UU. difunde fotos de deportados con Haraca Kiko al frente",
-      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/02/secretario-dhs-publica-foto-de-deportados-con-haraca-kiko-posando/3737802",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGEllqQMOh1wGIA3b7sSshFneiJuer5FXADgfUpAZ7TcrZzmYcE3YE6tK8Qtc"
     }
   ]
 }
