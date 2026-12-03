@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-02T22:19:05.550337-04:00",
-  "hora": "22:19",
+  "updated": "2026-12-02T22:29:28.438514-04:00",
+  "hora": "22:29",
   "fecha": "02/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "spurs - raptors",
+      "trafico": "100+",
+      "noticia": "Victor Wembanyama expected to return as Spurs host Raptors",
+      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-expected-to-return-as-spurs-host-raptors/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
+    },
+    {
+      "termino": "bucks - knicks",
+      "trafico": "100+",
+      "noticia": "Knicks look to snap three-game skid against Bucks",
+      "enlace": "https://www.cbssports.com/nba/news/knicks-look-to-snap-three-game-skid-against-bucks/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
+    },
     {
       "termino": "justin edwards",
       "trafico": "100+",
@@ -36,9 +50,9 @@
     {
       "termino": "premio",
       "trafico": "200+",
-      "noticia": "Emiten resolución que fija los precios de los premios de loterías; prohíben sorteos no autorizados",
-      "enlace": "https://listindiario.com/la-republica/20261202/fijan-gana-persona-peso-apostado-quiniela-pale-tripleta-super-pale_932332.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcvuJ6AVrCIPABhnD-R6AJnsE9OyX1McsqoDHYHVpOfpDGsuXXEhCW_MU92Zc"
+      "noticia": "Gustavo Olivo Peña recibe el Premio Anual de Cuento José Ramón López 2026",
+      "enlace": "https://acento.com.do/cultura/gustavo-olivo-pena-recibe-el-premio-anual-de-cuento-jose-ramon-lopez-2026-9801283.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGAb-HcqlztR36sGQCOj146SwZ0O6pPPy74YqJcsMd4PWl-tC00sptGkkAotY"
     },
     {
       "termino": "76ers - nuggets",
@@ -60,20 +74,6 @@
       "noticia": "Boca vs. Platense, por la Copa Argentina: hora, TV, formaciones confirmadas y más",
       "enlace": "https://www.tycsports.com/copa-argentina/argentina-copa-argentina-2026-boca-juniors-vs-platense-final-id773631.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP0STrbEv-igc-TgmY0UoilRa3890p7jQTgzwsPYIsZxhPxZtfptrDUF6B5ZY"
-    },
-    {
-      "termino": "classement fc barcelone – atlético madrid",
-      "trafico": "500+",
-      "noticia": "Barça : Lamine Yamal est sorti sur blessure",
-      "enlace": "https://www.footmercato.net/a2276454800353795186-barca-lamine-yamal-est-sorti-sur-blessure",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjMi7EBR62QDI0UKZJ5I0LXgg7LUL13u0KO0nKuCUA_uwYI_P3UI4GsYyazAo"
-    },
-    {
-      "termino": "posiciones de fc barcelona contra atlético de madrid",
-      "trafico": "2000+",
-      "noticia": "Simeone wonders  what would happen  if Yamal could play for Atlético",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50668930/simeone-wonders-yamal-atletico-madrid",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-HBg6iX_liqYryWEE5_CNzjPEXfLE9KdoCVX0xdkVGC9LEA7Q7BxisPqyjF4"
     }
   ]
 }
