@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T14:41:25.503839-04:00",
+  "updated": "2026-12-03T14:51:48.753195-04:00",
   "fecha": "03/12/2026",
-  "hora": "14:41",
+  "hora": "14:51",
   "total_juegos": 53,
   "juegos": [
     {
@@ -19,18 +19,22 @@
       "compania": "Nacional",
       "juego": "Gana Más",
       "numeros": [
-        "85",
-        "57",
-        "47"
+        "02",
+        "64",
+        "90"
       ],
-      "fecha": "2026-12-02T04:00:00.000Z",
+      "fecha": "2026-12-03T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d482"
     },
     {
       "compania": "Nacional",
       "juego": "Juega + Pega +",
       "numeros": [
-        "12"
+        "12",
+        "13",
+        "10",
+        "11",
+        "19"
       ],
       "fecha": "2026-12-03T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d48e"
@@ -155,10 +159,10 @@
       "compania": "Loteria Real",
       "juego": "Super Palé",
       "numeros": [
-        "96",
-        "85"
+        "82",
+        "02"
       ],
-      "fecha": "2026-12-02T04:00:00.000Z",
+      "fecha": "2026-12-03T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4b4"
     },
     {
