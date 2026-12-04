@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T11:24:51.327033-04:00",
-  "hora": "11:24",
+  "updated": "2026-12-04T11:35:19.517078-04:00",
+  "hora": "11:35",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -15,9 +15,9 @@
     {
       "termino": "météo",
       "trafico": "500+",
-      "noticia": "Bilan climatique de l’année 2026, année la plus chaude jamais enregistrée en France",
-      "enlace": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDkXIEU_Vod5JPrkQiU3uhD_rNxM_cCDJW7YsMR4wUKWP8TDhFOHJFQQz79cM"
+      "noticia": "Le réseau TCL fortement perturbé pendant la Fête des Lumières à Lyon en raison d un mouvement social interne",
+      "enlace": "https://www.bfmtv.com/lyon/le-reseau-tcl-fortement-perturbe-pendant-la-fete-des-lumieres-a-lyon-en-raison-d-un-mouvement-social-interne_AV-202612040361.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO2v2TlAPKUp06OCSC4edTvCb8eANkgCc5fwwJMUA-1FfowvXEk4VoKxt3oTI"
     },
     {
       "termino": "festival presidente",
@@ -41,18 +41,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqt7bl5SRvqCXNx8aIkjQukc_W6BEL0UfoZ3y9OH0MJ2V8w3lxFDbK0odAWW8"
     },
     {
+      "termino": "posiciones lidom",
+      "trafico": "1000+",
+      "noticia": "EN VIVO: Toros del Este vs. Gigantes del Cibao",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-gigantes-251594",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2EmxEXgweXwgY_DalrjtdiUtUnNd5tIUeF_x4uASBIOMd2TlYm1xjORNmeuo"
+    },
+    {
       "termino": "tabla de posiciones",
       "trafico": "200+",
       "noticia": "Klay Thompson supera a Ray Allen; es tercero en la lista histórica de triples",
       "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17599121/nba-jugadores-mas-triples-klay-thompson-lista-historica",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOlBjqZUw-3UIsjXTsceYokiPrRuNfC4bPFDngr3BV6-xrGWggpmVDt-8lyeE"
-    },
-    {
-      "termino": "tigres del licey",
-      "trafico": "200+",
-      "noticia": "LIVE: Águilas Cibaeñas @ Tigres del Licey | 03/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251597",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
     },
     {
       "termino": "falconbridge dominicana",
@@ -71,9 +71,9 @@
     {
       "termino": "lidom",
       "trafico": "2000+",
-      "noticia": "EN VIVO: Toros del Este vs. Gigantes del Cibao",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-gigantes-251594",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2EmxEXgweXwgY_DalrjtdiUtUnNd5tIUeF_x4uASBIOMd2TlYm1xjORNmeuo"
+      "noticia": "LIVE: Águilas Cibaeñas @ Tigres del Licey | 03/12/2026",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251597",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
     }
   ]
 }
