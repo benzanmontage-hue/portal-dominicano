@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T21:20:58.848899-04:00",
-  "hora": "21:20",
+  "updated": "2026-12-03T21:31:23.777645-04:00",
+  "hora": "21:31",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bulls - cavaliers",
+      "trafico": "200+",
+      "noticia": "Surging Bulls host skidding Cavaliers in Thursday rematch",
+      "enlace": "https://www.cbssports.com/nba/news/surging-bulls-host-skidding-cavaliers-in-thursday-rematch/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfq0_CN7MfUgpJozOtKQPpUv3DLMPxxZ-7a4oBbXSNhhH8LL1ZpDwj8TI3CdU"
+    },
     {
       "termino": "lidom",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "Lotería Nacional: comprobar sorteo del jueves 3 de diciembre",
       "enlace": "https://elpais.com/sorteos/2026-12-03/loteria-nacional-sorteo-del-jueves-3-de-diciembre.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQub5-pKrrY8JMGDsClKZBRaxZLeh65-IfRdv2zhiBWaE5i6qaLmVNcVWh-GDc"
-    },
-    {
-      "termino": "atlético paso - sevilla",
-      "trafico": "500+",
-      "noticia": "“El césped es una alfombra: no le valdrá de excusa al Sevilla”",
-      "enlace": "https://as.com/futbol/primera/el-cesped-es-una-alfombra-no-le-valdra-de-excusa-al-sevilla-f202612-n/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKM1PYPoutc5fDUjSsSAHsvq9d29S1gGM6ZYy0_qHUa8N9hxc-Jws6bx4_byM"
     }
   ]
 }
