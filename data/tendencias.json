@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-04T15:37:31.687526-04:00",
-  "hora": "15:37",
+  "updated": "2026-12-04T15:47:57.352262-04:00",
+  "hora": "15:47",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "toulouse - psg",
+      "trafico": "200+",
+      "noticia": "Le PSG sans Fabian Ruiz, mais avec Achraf Hakimi dans le groupe pour affronter Toulouse en Ligue 1 ?",
+      "enlace": "https://www.lequipe.fr/Football/Actualites/Le-psg-sans-fabian-ruiz-mais-avec-achraf-hakimi-dans-le-groupe-pour-affronter-toulouse-en-ligue-1/1748211",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7aSC2wsGcmxICCD6LtU2jeuTUbvIoJ-_nbu1RRl4pEQmuZ1MaNLFBacb3-ek"
+    },
+    {
       "termino": "al-nassr fc – al qadisiya",
-      "trafico": "100+",
-      "noticia": "After Al-Hilal, can Ronaldo end his curse against Al-Qadsiah?",
-      "enlace": "https://www.livescore.com/en/news/football/more/after-al-hilal-can-ronaldo-end-his-curse-against-al-qadsiah-goal/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTK5n2rwnsNb9W76h-04fcajDcYUBu_effv7pDWpN_qlvTgMTaaGdc8fDKn1zY"
+      "trafico": "200+",
+      "noticia": "Al Nassr vs Al Qadsiah: Saudi Pro League stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/cq772zrzm68yt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
     },
     {
       "termino": "irán",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "robinson canó",
-      "trafico": "5000+",
+      "trafico": "2000+",
       "noticia": "Estrellas derrotan al Escogido y amplían su ventaja en la cima de la LIDOM",
       "enlace": "https://www.mlb.com/es/news/estrellas-derrotan-al-escogido-y-amplian-su-ventaja-en-la-cima-de-la-lidom",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHUCJyNOPVZCXQpMR9_1WkPLWJkxbUVhkbatN4K8EPjY1XD8AUAwOfkA8x5Hg"
@@ -63,17 +70,10 @@
     },
     {
       "termino": "dólar estadounidense",
-      "trafico": "100+",
-      "noticia": "Dólar cierra con fuerte alza a niveles de $ 1.030 tras un sólido índice de servicios en EEUU y temores globales de ciberseguridad",
-      "enlace": "https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjU-UiFq4ciqfovIFs3TFlvCfU5QQQnKoCan_MwOOyXnPhB3FB-GpEYKG7LBk"
-    },
-    {
-      "termino": "trail blazers - jazz",
-      "trafico": "500+",
-      "noticia": "Trail Blazers Die by the 3, Then Roar Back to Life With the 3 vs Jazz",
-      "enlace": "https://www.blazersedge.com/from-press-row/119299/portland-trail-blazers-utah-jazz-recap-highlights-scoot-henderson-clingan-toumani-camara-micah-nori-nba-news",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa8V81Sv_KQa3-3cJAElcpIvtnL9JTdo_XcDJlcDpCjqqHQS3J3XyRm3PJSd8"
+      "trafico": "200+",
+      "noticia": "Dólar en República Dominicana: tasas de compra y venta para este 4 de diciembre de 2026",
+      "enlace": "https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-4-diciembre-2026_1110867.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgmFa4skaKk6RO7foOIDJXxiR9GNAq3bBotRpCnb9BPs6VaIHAoqNn-pL80x4"
     }
   ]
 }
