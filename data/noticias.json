@@ -1,9 +1,81 @@
 {
-  "updated": "2026-12-04T15:58:25.627409-04:00",
-  "hora": "15:58",
+  "updated": "2026-12-04T16:08:49.452849-04:00",
+  "hora": "16:08",
   "fecha": "04/12/2026",
   "total": 15,
   "noticias": [
+    {
+      "titulo": "Poppy Bermúdez, el empresario que soñó un Santiago distinto - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS1Z5eTV3dGNtbGN2UkYxWWRQV2hoRzdSUk9YR01pMzM3WkZnZm8tYndJTVRydGtPRldxM1RBUVhnZHlHODF0dXUyalg2Z01mQi11U3E0M2I3Vzh0dUlDUTY2a2VzWndiMEpoVmwtYTdRYVNReDMxeTdTN0lPTmRGVWU0ZUVjV0pEc1g5LXNRd2QydEd3aF9BNURtQTdmM1g1WnpLY1gxeTlaakpHZF9ET2NrNWQtRUN0YzltdndQcF_SAcYBQVVfeXFMT21XVlZRYTBCNDFBWVN0bC1KcktqMnM2ZXBNRzlsa3J3U0NZdFZEOG1wa0dKdG8wNUEwTThPenIwU1hySWFzVGpqQ1V1cXg0T3ptOU1nR0VqRV94eVhhdDZKejIxcFdFUFNYUzhoMHFyYkZaVlJaTzRYYlVYcW51Z0hvRHFhUEZNempSVXZwc2Z2UEx1cmxJZzBScTFtNWNpcjd1OHBvY29WOXluR2xLODhhRmpSQTFMTnA0ck1xVUxkT2hOMktn?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 03 Dec 2026 17:04:00 GMT",
+      "imagen": "https://resources.diariolibre.com/images/2026/12/03/don-poppy-bermudez-y-su-legado-empresarial-en-republica-dominicana-e1776729-focus-0.03-0.16-1200-675.jpg"
+    },
+    {
+      "titulo": "Uruguay goleó 5-0 a República Dominicana - ESPN Deportes",
+      "fuente": "ESPN Deportes",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWFBObGt5ZW04V2dHOHBjQmpuNVprMUJwc0RId1FMazNqRkhSNEdqQ1ZoRjVBZjQtcmd0bmRkbS1GRjdwNHBmUDVheVNyX2VWT3o5U0pLaUdPMUJQZzk4NEg0NE9PLW1ETXlFaTBVRHVuazN1OGtHMEY5TlRSYjh5Q21SSnJ2UEdGOXlBYWJ4M3ZzcVBWdTB2WXVZcERBN1RBRElxaXNjN2lWVDdfSTNwUWg5ZTZyZHdndF83YmtuSjh2MDBXN2J6SkRVT0RSRVZRTjYya0gwVk1JYTNIeWxWYXdoN1ZhYnM?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "ONE establece marco estadístico para medir la corrupción en República Dominicana - Acento",
+      "fuente": "Acento",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajN4STg0M0lCckZPc2FYeXRBaXlFQVZOdXQwclpla0FkX002aC1SN1JpZmppeFBBdDZVcDdrSEZ3R2Z0Z3pGXzdkYjhFTjN3dms3MkRmYTQxODcxV1FYYkNJdHZOS0VmRDA4T3VJYmRBbHoxTGFBSTgtREZieTJROXlGSldkRHRGLW84TGlNQVRxSkJhdHZTSWphZHNYVnctc2lmRFc5blpjRGZoQ2ZGclFWSFVXMVpNUFBEU2VLUy0xVWlQ0gHEAUFVX3lxTE9qM3hJODQzSUJyRk9zYVh5dEFpeUVBVk51dDByWmVrQWRfTTZoLVI3Umlmaml4UEF0NlVwN2tIRndHZnRnekZfN2RiOEVOM3d2azcyRGZhNDE4NzFXUVhiQ0l0dk5LRWZEMDhPdUliZEFsejFMYUFJOC1ERmJ5MlE5eUZKV2REdEYtbzhMaU1BVHFKQmF0dlNJamFkc1hWdy1zaWZEVzluWmNEZmhDZkZyUVZIVVcxWk1QUERTZUtTLTFVaVA?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Fri, 04 Dec 2026 08:00:56 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana asume la presidencia del Comité Latinoamericano de Seguridad Interior - Yahoo",
+      "fuente": "Yahoo",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUROTXFRdlIyOVRtNE5jVUZELTVpUFRETUZDVlp5OE9ndVJ4Zmozdmc2eFNIMEc0M1VUU3FzbFNobmMwa2ZtZHgtR2xXeTVfamlMdXFRemN4ZWhNSG9JNnFuaXV4X19LaHcyM0ZvLVJjbTBJWEJ2N0RyVTNIbzVQZU1XV3JuelJ5b2VCT2c0Y1E2SHRLZTBxN19BZE9ld3VtTFpnaDFB?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 03 Dec 2026 19:36:27 GMT",
+      "imagen": "https://s.yimg.com/lo/mysterio/api/c5c7e2e82aedbec0897287f1812fe397a9333fb9ab0f702a52c21657c22515b2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fefe.es%2Fc59b3a2e316a3cf1d0cd4f5d9aee3c86.jpg"
+    },
+    {
+      "titulo": "Clima en Santo Domingo, República Dominicana: ¿Cómo estará el pronóstico del tiempo mañana, sábado 05 de diciembre de 2026? - Acento",
+      "fuente": "Acento",
+      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRTZKMURDc0dBd3dUS29qSE9mSFQ0dU0xTFFOS19yUHJtT3pja2hnbFlBTkFJcy13Nl9OWTVBMUVlaTlpOWF1STlrY29TRU1SeWNmbEdOTHIya3hqWHRGR1k2dExPdUUxM1Q0bFloSmVwRkhTd3FkSnFvNGRTYkRpeXFHZjFfekpaWlpiTFlUd0lfWlRFaDU3R1IwNGpzM2wtem1BZGNVdDg0a0ozMGRiX0d6M0w4M0JFclJTbFo4dVR1RHJ5OWlLRFNOODFqb3dORXZCQV90My0wOXBlaGxJUThRblIyTmhFZk92WktocjV3aGxS0gH0AUFVX3lxTE9FNkoxRENzR0F3d1RLb2pIT2ZIVDR1TTFMUU5LX3JQcm1PemNraGdsWUFOQUlzLXc2X05ZNUExRWVpOWk5YXVJOWtjb1NFTVJ5Y2ZsR05McjJreGpYdEZHWTZ0TE91RTEzVDRsWWhKZXBGSFN3cWRKcW80ZFNiRGl5cUdmMV96SlpaWmJMWVR3SV9aVEVoNTdHUjA0anMzbC16bUFkY1V0ODRrSjMwZGJfR3ozTDgzQkVyUlNsWjh1VHVEcnk5aUtEU044MWpvd05FdkJBX3QzLTA5cGVobElROFFuUjJOaEVmT3ZaS2hyNXdobFI?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Fri, 04 Dec 2026 17:00:08 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Onapi certifica cinco diseños industriales desarrollados en República Dominicana - Acento",
+      "fuente": "Acento",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNjJvUkdRNGs2WGJzYVB5NEdpTUVZVnBWUkFKSTBEM3hPcGRUWDcybmxTaXNYZEZDenF4Q1MxTUZPZ0VQbnVud2FqSGJEQ0swTTZRVzJHT1M5THVFWE5fTXJTSVUzdVo3Z3RDS3hENW1Db2lYTzAxQkJRdlRSS05wbWxhTFJXQ3BHT2kwamtWMEZUT3NOME9sakpWZWdNZmV1RGV1cy0tRGtEbkx3R1AzTmxLWW1FUWptRmdRbGxJeGV2Q1RWUjVqSzJ1VdIBywFBVV95cUxQNjJvUkdRNGs2WGJzYVB5NEdpTUVZVnBWUkFKSTBEM3hPcGRUWDcybmxTaXNYZEZDenF4Q1MxTUZPZ0VQbnVud2FqSGJEQ0swTTZRVzJHT1M5THVFWE5fTXJTSVUzdVo3Z3RDS3hENW1Db2lYTzAxQkJRdlRSS05wbWxhTFJXQ3BHT2kwamtWMEZUT3NOME9sakpWZWdNZmV1RGV1cy0tRGtEbkx3R1AzTmxLWW1FUWptRmdRbGxJeGV2Q1RWUjVqSzJ1VQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Fri, 04 Dec 2026 06:00:47 GMT",
+      "imagen": "https://media.acento.com.do/media/storage02/uploads/2026/12/DSC_9910-OG.jpg"
+    },
+    {
+      "titulo": "Clima en Santo Domingo, República Dominicana: ¿Cómo estará el tiempo el fin de semana? El pronóstico para este sábado 05 y domingo 06 - Acento",
+      "fuente": "Acento",
+      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVzNIa2J1Yl8zMWt4YjRlbjg2ZG83RHZ2RVVtV2Q5andPRFlUNnZPZzJMYjJSZTg3d0x0cjRfMDEzTU8zUmxFQk0tZzU5RUQzSWt6cHJsME1CZ3RJd2pBclpYd3NHWTNqSUNLM3FyMm9FRTZqTHVuaDl4dWhnRHBKcTRzZUFnRDc5VXhZdGtDcC1uRzlDQjJ6ZlBtUmR5YnZwQ0pveU5IZ2hvWXBkdmlkWmp3WF9yaUt2STFyaW5iYUNGQ1g4SVljOEpFb3dUQmt3bzhURTN4U1NNbVlkRkt0N2p1R1d1SUk0c2VDVGRkYjE4bVl4MHpBdkpwc19EbnFBWTE1T3pR0gGGAkFVX3lxTE5XM0hrYnViXzMxa3hiNGVuODZkbzdEdnZFVW1XZDlqd09EWVQ2dk9nMkxiMlJlODd3THRyNF8wMTNNTzNSbEVCTS1nNTlFRDNJa3pwcmwwTUJndEl3akFyWlh3c0dZM2pJQ0szcXIyb0VFNmpMdW5oOXh1aGdEcEpxNHNlQWdENzlVeFl0a0NwLW5HOUNCMnpmUG1SZHlidnBDSm95TkhnaG9ZcGR2aWRaandYX3JpS3ZJMXJpbmJhQ0ZDWDhJWWM4SkVvd1RCa3dvOFRFM3hTU01tWWRGS3Q3anVHV3VJSTRzZUNUZGRiMThtWXgwekF2SnBzX0RucUFZMTVPelE?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 03 Dec 2026 19:00:05 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Pronóstico del tiempo en Santo Domingo, República Dominicana: clima de hoy, viernes 04 de diciembre de 2026 - Acento",
+      "fuente": "Acento",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNU11NnVYSG1ITElTV1o2NWVsQWswTTBNTC05Tk1xd2plUFRqTlhELVVtREpKeGtsRzhKclhhbmpxZ0Z3UGktQ2dId1ppcnJ3Y3hQTURQa1dBZjBMcmhHQ3VDbGU4Z0NRcUh5OEJCVVhCVm1xczBpMVlXU1NLTGZoWUxuTnFrVWtBRGVvc2tEWjRQamlKbGdSQXJLOWt4bnRsVjkzYkwyaTNLSEtGdXpDRkVUUDlwR3ptRnRZbkRQeUxQNmVDNFZJQ3JoWTdTRFhmY3FEWENUTzkwbkx2VC1SeVpR0gHiAUFVX3lxTFA1TXU2dVhIbUhMSVNXWjY1ZWxBazBNME1MLTlOTXF3amVQVGpOWEQtVW1ESkp4a2xHOEpyWGFuanFnRndQaS1DZ0h3WmlycndjeFBNRFBrV0FmMExyaEdDdUNsZThnQ1FxSHk4QkJVWEJWbXFzMGkxWVdTU0tMZmhZTG5OcWtVa0FEZW9za0RaNFBqaUpsZ1JBcks5a3hudGxWOTNiTDJpM0tIS0Z1ekNGRVRQOXBHem1GdFluRFB5TFA2ZUM0VklDcmhZN1NEWGZjcURYQ1RPOTBuTHZULVJ5WlE?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Fri, 04 Dec 2026 08:00:06 GMT",
+      "imagen": "https://media.acento.com.do/media/storage02/uploads/2026/05/Clima-3-OG.jpg"
+    },
+    {
+      "titulo": "La República Dominicana supera los 10 millones de visitantes en un nuevo récord turístico - Presidencia de la República Dominicana",
+      "fuente": "Presidencia de la República Dominicana",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ1JPekRGTGRNTlZyNDE4ZGJ1RUw2MnZJLWFyVEdJbFg2bDRFb1RXR3o2ZXFORThhVVIycWdfYk5IR3NLV1pILXg1X0xTcnhrMGlvN3ZQSDZ1dzlaSlNnTHo1akxfRmthMjVHOUl6UXFQZy1RMERfck12YWNMcXlSeGlzcWUwTW4yZWd4YXVzQU1oaGhsb05BcjFSVUpDRkFVRzUza1Fzc1N3ajQ3SU84Mkxna3ZnMm8tUVlWNVEtcTV6eGc?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "imagen": ""
+    },
     {
       "titulo": "Siete estudiantes intoxicados por gomitas con cannabis en Dominicana - Jambalaya News Louisiana",
       "fuente": "Jambalaya News Louisiana",
@@ -19,14 +91,6 @@
       "dominio": "news.google.com",
       "fecha": "Fri, 04 Dec 2026 15:03:00 GMT",
       "imagen": "https://www.infobae.com/resizer/v2/7GOXWOHZUVFGPPSCU4LKZTF3FE.png?auth=7eaba3cdc62e14d02d45d3c9d0d691486157aaf59a41c02498379a3fc1c4fd89&smart=true&width=1200&height=630&quality=85"
-    },
-    {
-      "titulo": "Llegan a República Dominicana otros 35 deportados por EE.UU. - AlMomento.net",
-      "fuente": "AlMomento.net",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVUZCd3oyS1g3Ykt5YlJYa0NabHpITUNZb3ZKRDhfMlZiU2pLWVppV2ZpWFhHMTFIejVaTTBqX0I0Z0ZxdE16NkRJWEkwYmpLRG1yVnpsMXItNVkzd2lxTFNBZnVxLTItLV8td0hfMUsyb18xd0xQWHFnelpqWHJBWWJpMUhueUVXMHc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Fri, 04 Dec 2026 15:36:34 GMT",
-      "imagen": "https://almomento.net/wp-content/uploads/2026/12/202304062110041.jpeg?w=611"
     },
     {
       "titulo": "La licitación de 900 MW “tomó por sorpresa al sector” de Dominicana y abre una carrera por ganar tiempo a 2028 - Energía Estratégica",
@@ -53,76 +117,12 @@
       "imagen": ""
     },
     {
-      "titulo": "República Dominicana asume la presidencia del Comité Latinoamericano de Seguridad Interior - Impacto Media",
-      "fuente": "Impacto Media",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTXo4UHljaWQ2cXVQRG9wOWtXaEV4cU00V2Y0YWF4NDh4TFBMaTZqMEhaNjBFcDFSNXF1M0h6Tm43bVB1al9Ua1lQa29mMlpaVEJNc1gyY0tLRzFfYjZCc2g4Rm01ckdKZGlEaU96STM2TVEyblVJdzRYZllRM0NPNTBpeXFuZHN6RjZSclNBeHBPMjFRRzl0TWJFLWJsdGh2YmNnel82eFpCOWVwLTZva1BnNl9tcnZWUGI0ejNwUjItZUZaSFdEN2ZIclpNVW80YXhmajU0SzNuanp0SFRNRXU4RXlRS1N4R1QtSVN3?oc=5",
+      "titulo": "Llegan a República Dominicana otros 35 deportados por EE.UU. - AlMomento.net",
+      "fuente": "AlMomento.net",
+      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVUZCd3oyS1g3Ykt5YlJYa0NabHpITUNZb3ZKRDhfMlZiU2pLWVppV2ZpWFhHMTFIejVaTTBqX0I0Z0ZxdE16NkRJWEkwYmpLRG1yVnpsMXItNVkzd2lxTFNBZnVxLTItLV8td0hfMUsyb18xd0xQWHFnelpqWHJBWWJpMUhueUVXMHc?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 22:00:00 GMT",
-      "imagen": "https://www.impactomedia.com/internacionales/republica-dominicana/republica-dominicana-asume-la-presidencia-del-comite-latinoamericano-de-seguridad-interior/social-image.jpg/"
-    },
-    {
-      "titulo": "La fotovoltaica lidera la generación eléctrica renovable en República Dominicana hasta septiembre - pv magazine Latinoamérica",
-      "fuente": "pv magazine Latinoamérica",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb3kyZTVmUWoxd2lmdTFPTU14Q254bTNKT3BMT3FVUlI1M0hwU0xfR2s0V1EzR2RaY0YzRThyakRHcVd4X2JKbkFsdmI3RHVBcl96amY1TnUxTElJZWxXYlBOSmZRcDhfYWJUbm9MNUM1Z21mU2IyTFFOb0N6b19ZdVRyeDZxOGI5TU5mVjdvMHdjUXVjUjJLX3Q0UVBpRDFqVjdJNmtWT3ZlMDNUTndEcEt6OVRKRmZZdWQwVFBLMXBPd0NfbWlWTHBEalRTVTVham5TX0xHcFdPcWc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 19:56:59 GMT",
-      "imagen": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "titulo": "Centroamérica y República Dominicana registran 17,600 ataques de ransomware en 12 meses - Revista SUMMA",
-      "fuente": "Revista SUMMA",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbFVaV1pnVDR1dGpReEF5WkluR0h1OTZCdkpfUUo3SGktQWV3OFM2LUd6TVdHS0M0SzR1ZTV2b1BIMkdKSGpuVE9WNXRJNGVhTDZtdjlfRHlvMWxjTkI4V2VObXBzRDRNQm5rY1hxRXJST2Nqb055dnpPTTUyX1Q0NUJaV0ZEcU9nR2lRODE2bVpVTjBXTFZVcWRGVUJEX1V3b3NRTG1ELXJVR2c0R0E5MThB?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Fri, 04 Dec 2026 14:41:12 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Ley 30-26: República Dominicana elimina el impuesto a la constitución de sociedades y los aumentos de capital - LexLatin",
-      "fuente": "LexLatin",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORE1STy1RRnk5SmxUWVdFWTJLN1JMXzlHNWlPQ0FqdElpcFVoeV9OTUZGVkdmSGJrOTJveV9zdDZEOUhsYTh0R2VqczVBLTQzOWlzSDZOdkFvUlhnaW00S1laT01hMy0yMkdYUGZLZXFMbUtlOWpETDRkOUlnMVNhN0k2Z0FvWHk0SDRCeHZTVUY3LVlCcnJBUlpOQXcxX0NiZFVTTmRkR0V2MFFyak1ZcjdSWm5Gb21j?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 23:56:27 GMT",
-      "imagen": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-    },
-    {
-      "titulo": "República Dominicana reconoce trayectoria de artistas y escritores - Prensa Latina",
-      "fuente": "Prensa Latina",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUUteGNPMEhlaEw2RnkzSWd5ckJ3aEhoZk1rTlNpNEgzdF82aUFELTE5b25jTGxUM3RIVUpYOC0tVnEzYm9SejdiSG5oMXVvQ3VnYTNwZERpQnpXMUprclF5R1lSWkg1azdzWGhDdHNTQmtzNDJPTGprUGF4Y2pFOVFuN0stOHA4UFZCSXJ5RVJXWlEwR282S1ZtUHdPdUZOdTVMQzVGVndOYWM?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Fri, 04 Dec 2026 13:43:00 GMT",
-      "imagen": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-    },
-    {
-      "titulo": "Dólar en República Dominicana: tasas de compra y venta para este 4 de diciembre de 2026 - Hoy Digital",
-      "fuente": "Hoy Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGhfLXh1NGJXVktsMnVvSnBtSlkxQWNvZVFuTXozNmNZVjNZYUtiWU1aUDUzZE5MSEhlQjRYQzlrLUMxc1BUT1VZTUJ5eXRrVGVwYzBqczZfMFpZbXRlUHgySTZROUt4ZmZaektpT3R2M0NJR3NiWk1xSElsZDBMbE5PejFOUFdjS1p2ZjJSYlhmOXVmT0huUmZrRHpsVmluby1KMzF30gGrAUFVX3lxTE9SWFlBR3NrSU9VUDlXYks4VU5jQ25fcHlOT0lkZGx5TFIxU29FYlJQbmdXR0tpNERDdG05aVhOYjlZa0pPTWx0M0NBUEV0dGpDeERheEVZd1V2VTRzZjFtVWJwYXRBUFd6elhISWxtOVFBbGVNWE5yblZMZjBTSF9BbWNXdnNxWXUxQ2poZktsUFdiLTRzTUYwUlc4S1N0WDd1bzYxb3gxeFZHUQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Fri, 04 Dec 2026 12:50:24 GMT",
-      "imagen": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-    },
-    {
-      "titulo": "República Dominicana registra 90 feminicidios hasta noviembre, 35 más que en 2025 - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUUM5QWZJQ0NJbHJENUh6dE44ZFBGeXJ2VnFya1RfZXZqMjFsUEF5a2xJaWp5TVJFQmpYM3A0MDNabFFtSEF3YmhSeTVnM0xtUG83bGdKM0dPZzllWFRwenVLM3dtSnNxZEJnbU5lbnVnOW52LWtnZlpMeGtLRW13RzJiN2tyVThsU184SVlZb3BmMTRkU3ZwcXhhcW43amY0bmZWc3RKUE1PNUJLT2lmWkxJbmVFLURpa0J6NUJ2THFwNURnT2hYLVRrVE12VGJzUExz0gHuAUFVX3lxTFBDTjNrTmNPWTcyZ1JJSTgxUlVZenFMaUtMU1BieDUyNDhFT3l4VnNUWVdHLU9ySDJmSDkxcVhTNl9iem93bWZlZDdzRG12YUNzV3VTNWV1LUE4aTFueFkxNjVWaUdiSV9tSk1Mb2t5ektvV09YdDZSbGhhSGZaNXY4SE94NHA3WjNNTHRkUVNyZ0JuMlF0cXcxcnlobXRSdzVOeGRxMDRTTVp1alc5VVBGUWZ6TEozaVZyM04wZDlZeXlRelJQaE1wNFN1QzdWMHdQY09CSGh1X0dXM3o1MEtTckxTcFFmZHhVangwalE?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Fri, 04 Dec 2026 19:45:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Dominicana enfrenta a Uruguay con los ojos puestos en la Copa Oro - ESPN Deportes",
-      "fuente": "ESPN Deportes",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEd4VjNKUFBRN0ZUVmhISC1MWkNqSFQyRVhEUW9aNUZKYVR3MW5qcGlmd044MlRFSHEwZU82VEQ5ZkVpTFlncTNFbUpFbThKNXlfbTZlQl9IMnVscy1YeTB0VmZWRW9hT0JqcV9yamd3dVJzY2tzWERnYzZ3T3pDclR5OF95RmJLbHpDQk9JOXVZdUJPV29KNC1ZZ0xnSmVzVGhTNlRXTjl6X3ZtU3dIY1RCelFJdjQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Peloteros estrellas de Puerto Rico y República Dominicana se van en un duelo en San Juan - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSlM0T2tXVFJzajI3Qmk3eWFqN0xITVlSU24tZG5GUU9lUFpEZ3NsM1RLOXFNYTVQajMyQTExdWludkpXMDN6RnBteE9CeldOWUdSVl9sZzFTSHNZdzR1UExnWGQ3M0xFRUtIaktZelJDLTZiS2RIVXFnOUpHc0NqTWwwaVAwZF83ZlJoSFhmam5Fb0ZTM0ZrTnZWeW9yejh3Vm8tMzAzQ0R5RUl1d1lzbzVaMjRSRG5vWUdLSGRZbDNFYmprd3FURzRaNDh1Z2JMeFJYcVFIZWbSAfMBQVVfeXFMT2hOb0NDSWxhcms4M2Q2Y0tNbVNycE5aY0V6UE5PU2VFaDZXc0Rtc3c4SWFhOW13eHpoaVRyRWFiWWlDbURPbklEZnpGSTBWT0dnYUxQekVqTGpnYTFyWGVWLUpZdzlMajZfaXhVYnM1V0ZhR01nVXFqcVZqbDR4aXhGVWJYQWVxUkgzOFJXUEIxMGFacndVbXM5WW9hRm40OXhuc3lFa0VDVDBHWk9JR3VmbC0tdC1mWjJYa1Zja185ZG9LMEtIN0FyYnkybURlVGpRQ0g0TDN6TkxaaC1iWjIwUEJwdDRURTgwemNJRmxpMW5J?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Fri, 04 Dec 2026 17:48:00 GMT",
-      "imagen": ""
+      "fecha": "Fri, 04 Dec 2026 15:36:34 GMT",
+      "imagen": "https://almomento.net/wp-content/uploads/2026/12/202304062110041.jpeg?w=611"
     }
   ]
 }
