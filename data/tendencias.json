@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T08:36:20.052174-04:00",
-  "hora": "08:36",
+  "updated": "2026-12-04T08:46:45.210572-04:00",
+  "hora": "08:46",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -55,6 +55,13 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHUCJyNOPVZCXQpMR9_1WkPLWJkxbUVhkbatN4K8EPjY1XD8AUAwOfkA8x5Hg"
     },
     {
+      "termino": "tigres del licey",
+      "trafico": "200+",
+      "noticia": "LIVE: Águilas Cibaeñas @ Tigres del Licey | 03/12/2026",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251597",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
+    },
+    {
       "termino": "falconbridge dominicana",
       "trafico": "1000+",
       "noticia": "Falcondo: el socio que habría estafado al Estado dominicano con RD$13,000 millones",
@@ -67,13 +74,6 @@
       "noticia": "The Cleveland Cavaliers Earn the Win",
       "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600338",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6G3-rxNTUfPoqXr00ES3w_vIvU9yaWxPx0uL7d7ybnTGOCvcSfv0z5BUqlbs"
-    },
-    {
-      "termino": "lidom",
-      "trafico": "2000+",
-      "noticia": "LIVE: Águilas Cibaeñas @ Tigres del Licey | 03/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251597",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
     }
   ]
 }
