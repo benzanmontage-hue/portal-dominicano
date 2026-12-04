@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T14:01:42.825554-04:00",
-  "hora": "14:01",
+  "updated": "2026-12-04T14:12:10.275697-04:00",
+  "hora": "14:12",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -8,9 +8,9 @@
     {
       "termino": "irán",
       "trafico": "100+",
-      "noticia": "Irán realiza cumbre con vecinos regionales para impulsar el comercio pese a sanciones de EEUU",
-      "enlace": "https://es-us.noticias.yahoo.com/ir%C3%A1n-realiza-cumbre-vecinos-regionales-144007320.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkRnuZrJ5DrEN5Zg2yX09L1K0P-Ju-TMGBZJ_E0KwqgVxr2NaaIiAVO7bwFu0"
+      "noticia": "Chips de Nvidia ayudaron a entrenar la IA del satélite chino usado por Irán contra EE.UU.",
+      "enlace": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/03/chips-nvidia-ayudaron-a-entrenar-la-ia-satelite-chino-usado-por-iran/3739069",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8nfe3HawTpSKk5UxwZ8hpf0WUECvSe8yK4mjuuJMFQAYfKhx2loA3x98TPDw"
     },
     {
       "termino": "allanamiento",
@@ -55,6 +55,13 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSv_O6CRs76_nuDxbHjYfpGiKi2Od5OZtHXdJrIUvSmiXmFFKl6i7ny5pcqhts"
     },
     {
+      "termino": "dólar estadounidense",
+      "trafico": "100+",
+      "noticia": "Dólar en República Dominicana: tasas de compra y venta para este 4 de diciembre de 2026",
+      "enlace": "https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-4-diciembre-2026_1110867.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgmFa4skaKk6RO7foOIDJXxiR9GNAq3bBotRpCnb9BPs6VaIHAoqNn-pL80x4"
+    },
+    {
       "termino": "trail blazers - jazz",
       "trafico": "500+",
       "noticia": "Trail Blazers Die by the 3, Then Roar Back to Life With the 3 vs Jazz",
@@ -67,13 +74,6 @@
       "noticia": "EN VIVO: Toros del Este vs. Gigantes del Cibao",
       "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-gigantes-251594",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2EmxEXgweXwgY_DalrjtdiUtUnNd5tIUeF_x4uASBIOMd2TlYm1xjORNmeuo"
-    },
-    {
-      "termino": "tabla de posiciones",
-      "trafico": "200+",
-      "noticia": "Klay Thompson supera a Ray Allen; es tercero en la lista histórica de triples",
-      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17599121/nba-jugadores-mas-triples-klay-thompson-lista-historica",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOlBjqZUw-3UIsjXTsceYokiPrRuNfC4bPFDngr3BV6-xrGWggpmVDt-8lyeE"
     }
   ]
 }
