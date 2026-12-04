@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-04T12:58:53.666091-04:00",
-  "hora": "12:58",
+  "updated": "2026-12-04T13:09:19.050011-04:00",
+  "hora": "13:09",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "allanamiento",
+      "termino": "irán",
       "trafico": "100+",
+      "noticia": "Irán realiza cumbre con vecinos regionales para impulsar el comercio pese a sanciones de EEUU",
+      "enlace": "https://es-us.noticias.yahoo.com/ir%C3%A1n-realiza-cumbre-vecinos-regionales-144007320.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkRnuZrJ5DrEN5Zg2yX09L1K0P-Ju-TMGBZJ_E0KwqgVxr2NaaIiAVO7bwFu0"
+    },
+    {
+      "termino": "allanamiento",
+      "trafico": "200+",
       "noticia": "Ministerio Público cuenta con pruebas suficientes para que sea enviado prisión Eliezel Salvador (el Chey), vinculado a feminicidio agravado",
       "enlace": "https://pgr.gob.do/ministerio-publico-cuenta-con-pruebas-suficientes-para-que-sea-enviado-prision-eliezel-salvador-el-chey-vinculado-a-feminicidio-agravado/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSgLPJlPhksLMX1Q_gRVbDBgvP1O6s81AU5jaiSRoT53fJSpatyhuSXVhvjGU"
@@ -67,13 +74,6 @@
       "noticia": "EN VIVO: Toros del Este vs. Gigantes del Cibao",
       "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-gigantes-251594",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2EmxEXgweXwgY_DalrjtdiUtUnNd5tIUeF_x4uASBIOMd2TlYm1xjORNmeuo"
-    },
-    {
-      "termino": "tabla de posiciones",
-      "trafico": "200+",
-      "noticia": "Klay Thompson supera a Ray Allen; es tercero en la lista histórica de triples",
-      "enlace": "https://www.espn.com.do/basquetbol/nota/_/id/17599121/nba-jugadores-mas-triples-klay-thompson-lista-historica",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOlBjqZUw-3UIsjXTsceYokiPrRuNfC4bPFDngr3BV6-xrGWggpmVDt-8lyeE"
     }
   ]
 }
