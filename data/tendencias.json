@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-04T07:54:26.909886-04:00",
-  "hora": "07:54",
+  "updated": "2026-12-04T08:04:59.515727-04:00",
+  "hora": "08:04",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "météo",
+      "trafico": "500+",
+      "noticia": "Bilan climatique de l’année 2026, année la plus chaude jamais enregistrée en France",
+      "enlace": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDkXIEU_Vod5JPrkQiU3uhD_rNxM_cCDJW7YsMR4wUKWP8TDhFOHJFQQz79cM"
+    },
     {
       "termino": "festival presidente",
       "trafico": "100+",
@@ -25,6 +32,20 @@
       "noticia": "Jazz Develop Young Core Ahead of Portland Road Matchup",
       "enlace": "https://cwibc.co.id/en/jazz-young-core-portland-matchup",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe7cy_aGlzqGHed3F8uLgLmYe0vBpk-9QEgNrbjfZk_Si3MzUP4g_Oj3xbwWs"
+    },
+    {
+      "termino": "tabla de posiciones lidom",
+      "trafico": "10000+",
+      "noticia": "J.C. Mejía sella el triunfo del Licey",
+      "enlace": "https://www.mlb.com/es/video/j-c-mejia-sella-el-triunfo-del-licey",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhp8SArjGXmkBguLmmWpZfy0Jj313Ec0lSZ5sQNRBSVgRWL0wZK4iNQnjTPdg"
+    },
+    {
+      "termino": "tabla de posiciones",
+      "trafico": "200+",
+      "noticia": "NBA: ¿Qué jugadores tienen más triples en la historia?",
+      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17596254/nba-jugadores-mas-triples-carrera-lista-historica",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfm-MZzNP-dbnTC1g4ArbUgY5CCVrX4-rA185Z7cOi5VniDc1_rlxw0Et2tC8"
     },
     {
       "termino": "juegos de hoy lidom",
@@ -53,27 +74,6 @@
       "noticia": "The Cleveland Cavaliers Earn the Win",
       "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600338",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6G3-rxNTUfPoqXr00ES3w_vIvU9yaWxPx0uL7d7ybnTGOCvcSfv0z5BUqlbs"
-    },
-    {
-      "termino": "lidom",
-      "trafico": "2000+",
-      "noticia": "LIVE: Águilas Cibaeñas @ Tigres del Licey | 03/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251597",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
-    },
-    {
-      "termino": "pelota invernal",
-      "trafico": "10000+",
-      "noticia": "J.C. Mejía sella el triunfo del Licey",
-      "enlace": "https://www.mlb.com/es/video/j-c-mejia-sella-el-triunfo-del-licey",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhp8SArjGXmkBguLmmWpZfy0Jj313Ec0lSZ5sQNRBSVgRWL0wZK4iNQnjTPdg"
-    },
-    {
-      "termino": "heat - wizards",
-      "trafico": "500+",
-      "noticia": "Washington Wizards vs. Miami Heat Live Score and Stats - December 3, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261203_WAS@MIA/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLXjF8tDo-Sn4VaFANzNgBq7JJ3D4qu0kIjZEZsJKTTNgxynOTsAmJJbHWZL8"
     }
   ]
 }
