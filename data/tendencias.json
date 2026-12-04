@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04T09:28:32.964498-04:00",
-  "hora": "09:28",
+  "updated": "2026-12-04T09:38:56.243674-04:00",
+  "hora": "09:38",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "robinson canó",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "Estrellas derrotan al Escogido y amplían su ventaja en la cima de la LIDOM",
       "enlace": "https://www.mlb.com/es/news/estrellas-derrotan-al-escogido-y-amplian-su-ventaja-en-la-cima-de-la-lidom",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHUCJyNOPVZCXQpMR9_1WkPLWJkxbUVhkbatN4K8EPjY1XD8AUAwOfkA8x5Hg"
@@ -15,9 +15,9 @@
     {
       "termino": "météo",
       "trafico": "500+",
-      "noticia": "Bilan climatique de l’année 2026, année la plus chaude jamais enregistrée en France",
-      "enlace": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDkXIEU_Vod5JPrkQiU3uhD_rNxM_cCDJW7YsMR4wUKWP8TDhFOHJFQQz79cM"
+      "noticia": "Météo week-end : vers un temps froid et brumeux",
+      "enlace": "https://www.meteoconsult.fr/actualites-meteo/2026-09-28/92722-meteo-week-end-vers-un-temps-froid-et-brumeux",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgkYiX9hkU7ls0-AJ14lAdbkjz7SV2cQ_-rldPYSNpu8BZ2P3is-f03kKXetk"
     },
     {
       "termino": "festival presidente",
@@ -41,6 +41,20 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe7cy_aGlzqGHed3F8uLgLmYe0vBpk-9QEgNrbjfZk_Si3MzUP4g_Oj3xbwWs"
     },
     {
+      "termino": "tabla de posiciones",
+      "trafico": "200+",
+      "noticia": "Klay Thompson supera a Ray Allen; es tercero en la lista histórica de triples",
+      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17599121/nba-jugadores-mas-triples-klay-thompson-lista-historica",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOlBjqZUw-3UIsjXTsceYokiPrRuNfC4bPFDngr3BV6-xrGWggpmVDt-8lyeE"
+    },
+    {
+      "termino": "tigres del licey",
+      "trafico": "200+",
+      "noticia": "LIVE: Águilas Cibaeñas @ Tigres del Licey | 03/12/2026",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251597",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
+    },
+    {
       "termino": "falconbridge dominicana",
       "trafico": "1000+",
       "noticia": "Falcondo: el socio que habría estafado al Estado dominicano con RD$13,000 millones",
@@ -55,25 +69,11 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6G3-rxNTUfPoqXr00ES3w_vIvU9yaWxPx0uL7d7ybnTGOCvcSfv0z5BUqlbs"
     },
     {
-      "termino": "lidom",
-      "trafico": "2000+",
-      "noticia": "LIVE: Águilas Cibaeñas @ Tigres del Licey | 03/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251597",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
-    },
-    {
       "termino": "pelota invernal",
       "trafico": "10000+",
       "noticia": "J.C. Mejía sella el triunfo del Licey",
       "enlace": "https://www.mlb.com/es/video/j-c-mejia-sella-el-triunfo-del-licey",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhp8SArjGXmkBguLmmWpZfy0Jj313Ec0lSZ5sQNRBSVgRWL0wZK4iNQnjTPdg"
-    },
-    {
-      "termino": "heat - wizards",
-      "trafico": "500+",
-      "noticia": "Washington Wizards vs. Miami Heat Live Score and Stats - December 3, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261203_WAS@MIA/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLXjF8tDo-Sn4VaFANzNgBq7JJ3D4qu0kIjZEZsJKTTNgxynOTsAmJJbHWZL8"
     }
   ]
 }
