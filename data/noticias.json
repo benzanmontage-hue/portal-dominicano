@@ -1,87 +1,15 @@
 {
-  "updated": "2026-12-04T00:28:35.007464-04:00",
-  "hora": "00:28",
+  "updated": "2026-12-04T00:38:56.646123-04:00",
+  "hora": "00:38",
   "fecha": "04/12/2026",
   "total": 15,
   "noticias": [
     {
-      "titulo": "“Atlas de hongos de la República Dominicana” - Listín Diario",
-      "fuente": "Listín Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZXcyV0ZEMXo3eGFWZS1OMmxoNFYwWkxxWkktSkE4T2plRkFnMzRWeWNOVFNmenJKemk4ekFZZXhaT2h1aDI4bG5RQ0JpOVFhYm93d3o0U1ZOWm1fSVF4RDR4TEYxd3RIRmprSjZVTHlMRGRwbzYtdU1kbmpXTHpUcEFfVWppa2NmLUFRdGtlNnN5UFNtZ05qYmdJbHlNRGs?oc=5",
+      "titulo": "República Dominicana asume la presidencia del Comité Latinoamericano de Seguridad Interior - Impacto Media",
+      "fuente": "Impacto Media",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTXo4UHljaWQ2cXVQRG9wOWtXaEV4cU00V2Y0YWF4NDh4TFBMaTZqMEhaNjBFcDFSNXF1M0h6Tm43bVB1al9Ua1lQa29mMlpaVEJNc1gyY0tLRzFfYjZCc2g4Rm01ckdKZGlEaU96STM2TVEyblVJdzRYZllRM0NPNTBpeXFuZHN6RjZSclNBeHBPMjFRRzl0TWJFLWJsdGh2YmNnel82eFpCOWVwLTZva1BnNl9tcnZWUGI0ejNwUjItZUZaSFdEN2ZIclpNVW80YXhmajU0SzNuanp0SFRNRXU4RXlRS1N4R1QtSVN3?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 04:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Uruguay goleó 5-0 a República Dominicana - ESPN Deportes",
-      "fuente": "ESPN Deportes",
-      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWFBObGt5ZW04V2dHOHBjQmpuNVprMUJwc0RId1FMazNqRkhSNEdqQ1ZoRjVBZjQtcmd0bmRkbS1GRjdwNHBmUDVheVNyX2VWT3o5U0pLaUdPMUJQZzk4NEg0NE9PLW1ETXlFaTBVRHVuazN1OGtHMEY5TlRSYjh5Q21SSnJ2UEdGOXlBYWJ4M3ZzcVBWdTB2WXVZcERBN1RBRElxaXNjN2lWVDdfSTNwUWg5ZTZyZHdndF83YmtuSjh2MDBXN2J6SkRVT0RSRVZRTjYya0gwVk1JYTNIeWxWYXdoN1ZhYnM?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Poppy Bermúdez, el empresario que soñó un Santiago distinto - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS1Z5eTV3dGNtbGN2UkYxWWRQV2hoRzdSUk9YR01pMzM3WkZnZm8tYndJTVRydGtPRldxM1RBUVhnZHlHODF0dXUyalg2Z01mQi11U3E0M2I3Vzh0dUlDUTY2a2VzWndiMEpoVmwtYTdRYVNReDMxeTdTN0lPTmRGVWU0ZUVjV0pEc1g5LXNRd2QydEd3aF9BNURtQTdmM1g1WnpLY1gxeTlaakpHZF9ET2NrNWQtRUN0YzltdndQcF_SAcYBQVVfeXFMT21XVlZRYTBCNDFBWVN0bC1KcktqMnM2ZXBNRzlsa3J3U0NZdFZEOG1wa0dKdG8wNUEwTThPenIwU1hySWFzVGpqQ1V1cXg0T3ptOU1nR0VqRV94eVhhdDZKejIxcFdFUFNYUzhoMHFyYkZaVlJaTzRYYlVYcW51Z0hvRHFhUEZNempSVXZwc2Z2UEx1cmxJZzBScTFtNWNpcjd1OHBvY29WOXluR2xLODhhRmpSQTFMTnA0ck1xVUxkT2hOMktn?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 17:04:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana asume la presidencia del Comité Latinoamericano de Seguridad Interior - Yahoo",
-      "fuente": "Yahoo",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUROTXFRdlIyOVRtNE5jVUZELTVpUFRETUZDVlp5OE9ndVJ4Zmozdmc2eFNIMEc0M1VUU3FzbFNobmMwa2ZtZHgtR2xXeTVfamlMdXFRemN4ZWhNSG9JNnFuaXV4X19LaHcyM0ZvLVJjbTBJWEJ2N0RyVTNIbzVQZU1XV3JuelJ5b2VCT2c0Y1E2SHRLZTBxN19BZE9ld3VtTFpnaDFB?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 19:36:27 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Clima en Santo Domingo, República Dominicana: ¿Cómo estará el pronóstico del tiempo mañana, viernes 04 de diciembre de 2026? - Acento",
-      "fuente": "Acento",
-      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNanlRNTYyZGk3enE1YWE0SFlkazB4bWJ5MlZvYnNDc1VOY1FkQmVmbDNncFh1SElBSXFackhDS0t1OGUwVC1YZHVTcWIyWmwzM0RzbWJ6ZFJVVVNHQ01sNlNPWUxBeWRNNE41VHJWQkVJNW1uQ0tQNHVWdmRDQ1R3Y3hVMWlPUW1XOENJMUxhSGg3OVJyNmt1d0hHZmVlMXpMa3VYd2F0Q083QWNPakJneVJCSEtRRTExc0pvVFBCeXhCbV9kU1dnam5VM0doazFvbW1SanZoNHBBVHFQZEpYTW1LYWVfMWJnUFoyQzFtTUZnSFFkOXfSAfYBQVVfeXFMTWp5UTU2MmRpN3pxNWFhNEhZZGsweG1ieTJWb2JzQ3NVTmNRZEJlZmwzZ3BYdUhJQUlxWnJIQ0tLdThlMFQtWGR1U3FiMlpsMzNEc21iemRSVVVTR0NNbDZTT1lMQXlkTTRONVRyVkJFSTVtbkNLUDR1VnZkQ0NUd2N4VTFpT1FtVzhDSTFMYUhoNzlScjZrdXdIR2ZlZTF6TGt1WHdhdENPN0FjT2pCZ3lSQkhLUUUxMXNKb1RQQnl4Qm1fZFNXZ2puVTNHaGsxb21tUmp2aDRwQVRxUGRKWE1tS2FlXzFiZ1BaMkMxbU1GZ0hRZDl3?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 17:00:08 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Cine en RD: 66 rodajes con inversión de más de RD$13 mil millones - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTlBZampBWE4yVWhvLXUwN1MtS25mMF8zdXdQQ0JKRk5IamJ4QVRyOXd0SkNZcWJNQ0pvV3JaajcwNmNjYUZCZVJBQ0hKOFhFMk5TQ1MyUk9qZTFrYUtIekNCMFpvVGtMemJ0b0lYb080Rmd6MXhBLW9JTGlZaUFmYlJDU0xiS09jb1pvbUMzdUljTTNDaU0zbzFxYmpwWHQ0VlV3LXRzVGtvMzZrWXE3cVB6ZWlRNzF5cTZjRDAwa3NES3c5LUHSAcsBQVVfeXFMTlFCMUNhcmVFTEQ1UkotVFRjSi1UUVVuN2ltRWVtUXpfeWVPa3FRZlhuc1dsQmdxeDJaWTR5cXlHa19lRkxValhJZ1gwSkVfc3pIdm5LUG9HbUkwNm1WLUlmcWQxaUdhXzI3dW5MZ3d3YVJPRG8wdV9YWnZtS3ZuMGc1b0tweDVUbmlxSV96THVHUDUtbnk1eEVqYWVQOURhdkpZQWtQLUwtM3MtQ3Bidi1WNnJScGFyYWJpWTZHY3BpVjhwRm04Y2NWOUE?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 04:01:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "¿Qué libertad tiene el pelotero dominicano antes de firmar? - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVDl1RnRBRVlmUGxGV19WeVR6bDVXa2NhYWF3ZnA2b2JlOW1BQVk3SXhCSC1vZFoyUHE3NWFycTZJSmE0MmIzZVJvSGZwbXpkd3FCdFVMNk8xYUNmNi1xWWotQk9TTHNoZ041S25RTFNtVUxrWW5pM3pxSC1mRXV2aW8ydDAxRl9KZ090T3piY0tkeElHU1MwUTZ6NzFubkwwNV9DU3o4eDh0bi1LSFFMQkh2M2M4T2xIRi1seVVncGkwdnR50gHKAUFVX3lxTE9UOUNUbnJRVnJNaHVTeXdBX2stUXhMM2RZVDM2akx0TVNkeVZGcUFDX3VsemZMM1AwTTJCNTloN1V3cjZCM2ZBdnktT0FvV3E2MVBMQVBPUlQxaVAybndYcmQ2cGtQdmlIVXdVSzV3Ty15TkpLTDNaNVBVbGZ6YnhkTGhLNGE3NzVzUXFWUnZnQVlMQURaN2NHMVhGQXFRRVlxS0NvU0pZRmhvR0xYS3FjZkFCTTFSQkVKcmVVWVZPVnpmNEFiZ2p1X1E?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 03:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "La fortuna de Buffett y sus ramificaciones filantrópicas en República Dominicana - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZk5VRzViczIyNVdVUjhZczl2alBOdnFncUJDVlhEb0RDREkzWmhxVmlVYzk1YUVzeWJ2QldVT0ZQSEl4bGhmTW5iS1o5SGp2TndybTFEX0dZVlJEZHdWM3dxM0hndTkwV0tBNTNSNE0zU1dEdTQ0alpxeDEzWUNGZFdHakJBQS1HWjlyMDk4enR5UjFMMFZlYmVlVk95S1AtWVNJS1VSS1VJemFNQWRUMlNmQnhDVHVWOGZmc1N6enZGcUxNQ0HSAcsBQVVfeXFMTW56eHVXVmFpWElkU1MtSVdvMEl0SUJQanVsckZWcTNZdU5ueTVJbm4tS2Y3VVhCWFBpbEotRTROTWlIMGRBcnNoV1ZGZkpwQXhOXzVFSUZwaFBvYWVvUGNiekNMMWNFNTZGeWJGNmdIT3dnX0RzamQyTHk5aGR6VlBWWDJXWENsQnpTN21VQkY2Qmc0UTMxZHV2a012Y0JpaWkwMklnUWJrRFhHZGdTbDJOaDdvSnhyQUx2R3M1bUVUTm5TSjAwdHJQdVU?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 16:56:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Gobierno dispone extradición de cuatro personas a EE. UU., Panamá y Países Bajos - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa1ZXRkRFY2Y0QWZ3SGRic3pDT2RQcnlFbFFtSFI4bVY3RHpaUm9jNFNXZDZVSFNuZ0dFY3dZVXBkNG5kQk9mMVVPZjhuNUItTGFkak9CRFNwY2tISnhFcFhXQm5ETzRCalpiak82aXVPa2l3TURDWXVRLU8yU1Q4dV82bDVPU2xrLUhvWmVDSVNzZVN0OHMyMG9KV085cEFNYmxINi0tMVJBSENIR21Dc24xNXlRTDVDdEtGWE5haUtfSDRtRnF3b2Q4U0RpZ9IB0wFBVV95cUxOdmZnbV9LVHM5OTVObmdmbGdpampjX3p2NDk0X3BPbV8wUWtSZXJaVGY0TktwMUlqdnlwM1l6NlYtb0xqMDZfNml6UUJfWkRNcEZyM0MzQjVTTGh6c0pBdThtMVNoLWxpN3ZuR3g0QmhUcGdRcWQ3cUQ3M0V3X0ROMXc1WFlsY2k2ZTUzRzUzdWxhLWM0d1p4RFBkb3NlN3ZDaWRDdS15OW9IZzdtMmRXSUlGQUp6WGxwb2t0T3Zvbk1ZeGRVZm9CS004QTFBVVRidHlz?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 02 Dec 2026 22:21:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Transportar un contenedor en RD cuesta más por kilómetro que traerlo de Miami - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUnZIbzNqeGdnUkczUVJBbmx2cUNOc0NiWXFyWGY5aTBrYURKaHpRUllQeEw0X2NyeVFMWHZwcTZsemdCdkxjTGdqckRwNWFoZkxVM2VhbW04WnRDUlBkN0JMVjhMOVpvMFh6Yklfa3J3Y0R5cGgtb091RHNyc09NdFJOLVJrMktQd2VTVE9sb1NlTnJiQlV3ZVF4bUM2Qk5jRXMwTjFYeUlPaEl6QlHSAbMBQVVfeXFMT2Nzd0JpTU9pWlJCWlBENGo1ZTJaNVpscnBUeTQwQkJLUGR1WjVncTVSaDU2cEhsZ0c3eG9QMHVUTGUtdVNyVnJkNlhod0NQNTF3QVpiVVBqLU1zejJxb2hyc3Z5OWhEN09GZzZBUkU4OXBoTVZDenRoV2Noa2xoMF9JcnAxTWVQUFA3OW84cVp1X0RDa2xHQWJxOHRVaEttV2NCbS03eVpRcWxIcjdCYmoydGM?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 04:01:00 GMT",
+      "fecha": "Thu, 03 Dec 2026 22:00:00 GMT",
       "imagen": ""
     },
     {
@@ -123,6 +51,78 @@
       "dominio": "news.google.com",
       "fecha": "Thu, 03 Dec 2026 11:48:43 GMT",
       "imagen": "https://scontent.cdninstagram.com/v/t39.30808-6/935672257_1165115656167359_1610581669059759812_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=g2GMRPtkGzQQ7kNvwFyacaK&_nc_oc=Adpl5NJ20aWAhsQEXsqPdKevLEK6UEMB5aFJ5J-RAJi6Cy3OGUw1EsXGoAUlCn5V4jU&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=zg1AGQkAhnhptNktu02u2w&_nc_ss=7b789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXgdj1LbmcWqfuo1c2Bdowh1UYIqMMnqPv91YxCsXC3Qg&oe=6B1739DD"
+    },
+    {
+      "titulo": "República Dominicana fortalece la formación judicial en libertad de expresión con nuevo módulo de capacitación - UNESCO",
+      "fuente": "UNESCO",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMTRpbnd5aUpMUHIzMy12WS15aXdVal9yRWR5VEhFSUxtcHdvckFmUG5UaVcxMFVVejhRS0h2Y256NVV1MGVpRzZhQ3p6X2M5YkhhMmhHYlN1QVlkaVBrUURSd2kzSjdMeWNyb3ZGc1NFcjZGMS1sdUcwX2dvUExRZGdnYmpLQndvck9lLXRhYjlfNGhuV0N0M1djU3FxMFhLVFRwckp1T1RleWdFS3pIcmlZQ2ZxYkQ3MWtwTnB3dVlDUzBwMTFxb2gtRmQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 30 Nov 2026 16:58:50 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Organizaciones evangélicas impulsan la alfabetización en República Dominicana - es.christiandaily.com",
+      "fuente": "es.christiandaily.com",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLXFYQllBaDdpMWdtN2xyNENFb080UXhFaXU4YWhSV00wNzVybHVJRGFWNDBMSVZFWExNazIyWExUaEk5d1FNSHhjQ2MyOTliNjktNlNDMTNyRjN4UmhkQ1h6bGpiZ3ZvRXpOSFJfM1ZTY0JBNTJ0TGFVUDJpdzJpM28xVmp5emtZYzV1SjdTNUt6U1I2QXNLdS1rbDJWRlJ4a3RGY0doMFVSNzlCcmc?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 03 Dec 2026 23:11:09 GMT",
+      "imagen": "https://es.christiandaily.com/media/original/thumbnail/0/30/3098.jpg"
+    },
+    {
+      "titulo": "República Dominicana: Romeo Santos reunirá a Abinader y David Ortiz en una gala benéfica en Hollywood - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNREpxRFp0ZWk5SF9nclBFbFZqMlV5WUw5dGpCcE1kdmhneXJOT282WkRIRDBVbGhvUy1iRXFXWFljc05KbERibGtCcDAwT2RqYUVyNUVLQTZGa3BTSDhGb3JMa0QyOVp2UmZpOWZQSVd2NXJYRjdnSkIxZk9HSkxPSzFxdjFZeTNYWjZUSmxKcF9jd3FZMktTb3BOU3J4UThmd1dnVHZXek9aSjZsZ1c5eXJKN3lSRWppekdRMEo0bTFPNFpBZ1lpYmtHX2tadVJpX29ZTGhEMEpNTnZKbU1aOEx0cHVNR0ZFYnM3aHlEeGzSAYsCQVVfeXFMTVo5NzBnR2hsNTM5MXZXLTdSa1VWaXh0WEwybWV5OEx3VmswUDdpLVlLNkdLMjlGdmFveU9YRHFyLUFPYUNnZExGTnVPUndrWnRRcmtLTnFVeFYyUWdHOS1EejB4NkVlS2swWDBiUkg3MkFrMm1yY1E3QTFQVk1XZ1JNZ1R0Ym5wUXlldzJtWFJLeWYwbG1YUmFtdlA4Y3dqT3pvYW9BbThYTS1EQ2Y1MXAyckE2TDRsNGljWlFCNTUzVTNPSmZ0ZE5mTWpSXzBKVWdMTWRZeEpOcVBvazVWUEp5U2xDRERGRS05a0NxUmRlRXFUOUYyNDNyMHlyajE2Z3BDYTV4cUNIbHZr?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Fri, 04 Dec 2026 00:41:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana es el único país del mundo donde se practican autopsias médico-legales en un cementerio, en condiciones que comprometen la conservación de los cadáveres, denunció el médico patólogo Sergio Sarita Valdez.⁣ ⁣ El problema trasc - Instagram",
+      "fuente": "Instagram",
+      "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SWHVfWEZndlY1cHF1NjRkYXpaeDhxYkVZR3Z1NnNROW90aDF4MGpXQTZ4TjB5SVlMUFZJSEdua3BvZldIVkYyZXBMTGM2clVqQW13U1B3?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 03 Dec 2026 20:56:02 GMT",
+      "imagen": "https://scontent.cdninstagram.com/v/t51.82787-15/943968412_18648254431041593_6371335554301873026_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6aFQxN7DmiYQ7kNvwHfmikD&_nc_oc=AdrJ9xz-7gVxNq_9AA60MCUh4F9aERb_jnX4M9OeDC4SM0hNk2bRzOCVD6mnM9IvZ-Y&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=i3suSiZx3uKbjI3dP7TNZA&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWxnq09E4EkCdX9GIOZygpp9Vz2GmnhmMLidrhy0PZdog&oe=6B179612"
+    },
+    {
+      "titulo": "Dominicana enfrenta a Uruguay con los ojos puestos en la Copa Oro - ESPN Deportes",
+      "fuente": "ESPN Deportes",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEd4VjNKUFBRN0ZUVmhISC1MWkNqSFQyRVhEUW9aNUZKYVR3MW5qcGlmd044MlRFSHEwZU82VEQ5ZkVpTFlncTNFbUpFbThKNXlfbTZlQl9IMnVscy1YeTB0VmZWRW9hT0JqcV9yamd3dVJzY2tzWERnYzZ3T3pDclR5OF95RmJLbHpDQk9JOXVZdUJPV29KNC1ZZ0xnSmVzVGhTNlRXTjl6X3ZtU3dIY1RCelFJdjQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana: Siete estudiantes intoxicados tras consumir gomitas que habrían tenido cannabis - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTU0wWWRFQW5YQ3d2NWwwLVBBV1F6aVR3RkpIUXFHa1lzdzRGYmFnaC11OHEzdzNqb28yTVF3V1FFWmxMdUx4aHdsSGlVT1J3X0g4SDR1Znhsd3RDREYtdkhLamZNVkUwaDRMak5odzFCVlNuMHZIVEtUY3lJYzNlaXhoWXRUYnloUkZWVUp5QkFxaWlCYmRyeVlLbUdMVjBtaU10Q3RWMzBoZ1NUTl9MUEdrU1ZtUFh0TWxsU2I1UnN5X0lVbEtNLWd5aWZCMi1DSzI2Z0F2RVhoVkdPTFEyZ1ZZWklqYmxfeVJMRnZR?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Fri, 04 Dec 2026 03:54:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Según el documento, en la reunión también abordaron aspectos de planificación, coordinación y evaluación de los servicios policiales previstos para diciembre. #operativosdeseguridad #policianacional #repúblicadominicana #elpaíshoy #hoydigital - Instagram",
+      "fuente": "Instagram",
+      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoRG9FMTNQYTBpN3hQZEp2MGlCamFUMzZ0YV9fdXZERjYzX3pPc2psMFBvT2EwdEliQXpkRmlaT3VsdFFlSmZqeDZRNWxyb1ZZd1E?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 03 Dec 2026 12:30:08 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Chile cayó ante República Dominicana y puso en riesgo avance en el Mundial Sub 17 - ESPN Deportes",
+      "fuente": "ESPN Deportes",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObkRya2tMSTBBVm9DNVRMZ3NEb3labTViNzltMWlpaHpWMWFBcF9yeElGelVKV1BIQVNodVd5MkdVcDBtRWVKcDIyeEJBZ2E5eURxNFQ1cFh0S2dTUVhiQ1pUbmpNcl9DYkV1a1BaUHZQWHRsUWxBV08wb3F5RlpJYUFfbTRuOFNKNjhVT1d4U3NhODlSVWtpR2RtUWFJaVFQNXk2R0w4SV96OHNqTjBkRER4cFpvOGlxREc4bllMMGJXeklrT19MRTg3djVYcGJUTHROU1hVYU5HQU92QkE?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 24 Nov 2026 16:55:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Black Friday elevó 25.8% el consumo con tarjetas en República Dominicana durante noviembre - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTGNRSFJ6ellHV2E3TGNHeF9QTDN4Nml3T2MwMG9ZU1RVaWdXcTJvU0FGOHg3WGNwUk5wWEpvNWctNHN4S2lacFlyMXJ2bkRXWGhPOUxHUTd3VHdfQ096V2RqQXIzY3gzcDR4S2RZRVpHdzhjRURNRTJsZkRTR3lrYUdrTmdtazZCQVRCTzhaOVl2dG9wc01PVmxzc0QzWHdpNEZmR3ZId3E1RVR5V0VXSVFMeGg1YjBUZl93OFg3NnpDUHo1RjhqQnlrMmhxNWFZS3gxVkJ0RnJlMjdZQlHSAfgBQVVfeXFMTTdhblJCTU55VGxsTFh0UGpDTGtNRGpfSnRyaHpuYTF4MDM5cmJZUHphN19ReFp6NzVFUGctQTBMTU96NU1lYXFJOG1lT2dlT3V5ZjgzNUhlbHVPX3k5ZGxvbVR3eVhTNWVCYklNYWJmNnZtTW56VWVVd3J2WXdsaEhiOEJDUXRIZTlOamNaTkFGWlBlRWN5UXZyZ2I4S0hYNHdtNGdYRzFYX2J2UW5obzdtZnFlenRZSHgzNHJNVWdvdWZ3ejFHV3pwbGpwOEdfYmxxaFBjSi1Za0xncEt4OUxsNVR5Q1Nxb3Zkd0Z5OHUtcTE1MDdWb1Y?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 03 Dec 2026 13:22:00 GMT",
+      "imagen": ""
     }
   ]
 }
