@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-04T14:55:26.705105-04:00",
-  "hora": "14:55",
+  "updated": "2026-12-04T15:05:55.544847-04:00",
+  "hora": "15:05",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "al-nassr fc – al qadisiya",
+      "trafico": "100+",
+      "noticia": "Al Nassr vs Al Qadsiah: Saudi Pro League stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/cq772zrzm68yt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+    },
+    {
       "termino": "irán",
       "trafico": "200+",
-      "noticia": "Trump valora la idea de otro primer ministro en Israel",
-      "enlace": "https://eldia.com.do/trump-valora-la-idea-de-otro-primer-ministro-en-israel/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN-aYA0HbR4Ax437Viqbt-sdSGX3GtKVPP2Bk73bE0xvcHwYw70SSoEMbmam4"
+      "noticia": "Irán realiza cumbre con vecinos regionales para impulsar el comercio pese a sanciones de EEUU",
+      "enlace": "https://es-us.noticias.yahoo.com/ir%C3%A1n-realiza-cumbre-vecinos-regionales-144007320.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkRnuZrJ5DrEN5Zg2yX09L1K0P-Ju-TMGBZJ_E0KwqgVxr2NaaIiAVO7bwFu0"
     },
     {
       "termino": "allanamiento",
@@ -67,13 +74,6 @@
       "noticia": "Trail Blazers Die by the 3, Then Roar Back to Life With the 3 vs Jazz",
       "enlace": "https://www.blazersedge.com/from-press-row/119299/portland-trail-blazers-utah-jazz-recap-highlights-scoot-henderson-clingan-toumani-camara-micah-nori-nba-news",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa8V81Sv_KQa3-3cJAElcpIvtnL9JTdo_XcDJlcDpCjqqHQS3J3XyRm3PJSd8"
-    },
-    {
-      "termino": "posiciones lidom",
-      "trafico": "500+",
-      "noticia": "EN VIVO: Toros del Este vs. Gigantes del Cibao",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-gigantes-251594",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2EmxEXgweXwgY_DalrjtdiUtUnNd5tIUeF_x4uASBIOMd2TlYm1xjORNmeuo"
     }
   ]
 }
