@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-04T12:06:39.878859-04:00",
-  "hora": "12:06",
+  "updated": "2026-12-04T12:17:07.689741-04:00",
+  "hora": "12:17",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "vladimir guerrero jr",
+      "trafico": "100+",
+      "noticia": "¿Juan Soto y Vladimir Guerrero Jr. juntos en el Licey? Lo que se sabe hasta ahora sobre su posible debut",
+      "enlace": "https://hoy.com.do/deportes/juan-soto-vladimir-guerrero-jr-licey-sobre-posible-debut_1110789.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1gJsUvbMy581VXSE1NdRXnoFPlb8rnP5l_aZYcFrPcxFrOZ4oW8m8zHKiup8"
+    },
     {
       "termino": "robinson canó",
       "trafico": "2000+",
@@ -36,9 +43,9 @@
     {
       "termino": "trail blazers - jazz",
       "trafico": "500+",
-      "noticia": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
-      "enlace": "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqt7bl5SRvqCXNx8aIkjQukc_W6BEL0UfoZ3y9OH0MJ2V8w3lxFDbK0odAWW8"
+      "noticia": "Jazz Develop Young Core Ahead of Portland Road Matchup",
+      "enlace": "https://cwibc.co.id/en/jazz-young-core-portland-matchup",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe7cy_aGlzqGHed3F8uLgLmYe0vBpk-9QEgNrbjfZk_Si3MzUP4g_Oj3xbwWs"
     },
     {
       "termino": "posiciones lidom",
@@ -67,13 +74,6 @@
       "noticia": "LIVE: Águilas Cibaeñas @ Tigres del Licey | 03/12/2026",
       "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251597",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
-    },
-    {
-      "termino": "pelota invernal",
-      "trafico": "10000+",
-      "noticia": "J.C. Mejía sella el triunfo del Licey",
-      "enlace": "https://www.mlb.com/es/video/j-c-mejia-sella-el-triunfo-del-licey",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhp8SArjGXmkBguLmmWpZfy0Jj313Ec0lSZ5sQNRBSVgRWL0wZK4iNQnjTPdg"
     }
   ]
 }
