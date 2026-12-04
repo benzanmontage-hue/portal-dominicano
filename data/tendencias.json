@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-03T20:49:28.564384-04:00",
-  "hora": "20:49",
+  "updated": "2026-12-03T21:00:02.349924-04:00",
+  "hora": "21:00",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pelota invernal",
+      "trafico": "1000+",
+      "noticia": "J.C. Mejía sella el triunfo del Licey",
+      "enlace": "https://www.mlb.com/es/video/j-c-mejia-sella-el-triunfo-del-licey",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhp8SArjGXmkBguLmmWpZfy0Jj313Ec0lSZ5sQNRBSVgRWL0wZK4iNQnjTPdg"
+    },
+    {
+      "termino": "heat - wizards",
+      "trafico": "200+",
+      "noticia": "Red-hot Heat look to keep rolling against slumping Wizards",
+      "enlace": "https://www.cbssports.com/nba/news/red-hot-heat-look-to-keep-rolling-against-slumping-wizards/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwvQGM3Uy_5o-rbGIykhXrDz_zuLszJYTEUriHV-_10DUcgWqbHJmpTmZ9vjY"
+    },
     {
       "termino": "grand theft auto vi",
       "trafico": "200+",
@@ -43,9 +57,9 @@
     {
       "termino": "lotería de hoy",
       "trafico": "500+",
-      "noticia": "Lotería Nacional: comprobar sorteo del jueves 3 de diciembre",
-      "enlace": "https://elpais.com/sorteos/2026-12-03/loteria-nacional-sorteo-del-jueves-3-de-diciembre.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQub5-pKrrY8JMGDsClKZBRaxZLeh65-IfRdv2zhiBWaE5i6qaLmVNcVWh-GDc"
+      "noticia": "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
+      "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-jueves-directo-comprobar-resultados-numeros-sorteo-20261203183000-di.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStJYJ8qo-ke3_oW63c5FZ0J6Qi8i4nK6lXeJgkO2Gp420CHkfQ72CY93ecS4U"
     },
     {
       "termino": "atlético paso - sevilla",
@@ -60,20 +74,6 @@
       "noticia": "The deafening silence of Pujols  monster HR off Lidge in 2005",
       "enlace": "https://www.mlb.com/news/albert-pujols-homer-brad-lidge-2005-nlcs",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQP30rO9vkTj_5JQ05vfB1NkWoVWzIEJS8x99lenCDlgGWBjVDwwUmaXM4RP5w"
-    },
-    {
-      "termino": "brayan bello",
-      "trafico": "200+",
-      "noticia": "Red Sox s Brayan Bello Takes Hard Stance on 2027 Role",
-      "enlace": "https://www.si.com/mlb/red-sox/onsi/red-sox-s-brayan-bello-takes-hard-stance-on-2027-role-pat3",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjSxIHWdm1MeJzQBzjGiFT31kG-zsBAa4XT33KF-UTnFDnaXdjVGveDbUl4XA"
-    },
-    {
-      "termino": "la primera",
-      "trafico": "2000+",
-      "noticia": "La reina Camila tendrá por primera vez una moneda británica para celebrar su 80 cumpleaños",
-      "enlace": "https://www.diariolibre.com/revista/cultura/2026/12/02/la-reina-camila-tendra-por-primera-vez-una-moneda-britanica/3737845",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR8TBucpx92oXjyWlKnDDAK7K_e0KwZgZUY8sxqBiE9guHOPKQ4s5N02cPsnc"
     }
   ]
 }
