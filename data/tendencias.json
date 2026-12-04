@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-04T12:48:27.222872-04:00",
-  "hora": "12:48",
+  "updated": "2026-12-04T12:58:53.666091-04:00",
+  "hora": "12:58",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "allanamiento",
+      "trafico": "100+",
+      "noticia": "Ministerio Público cuenta con pruebas suficientes para que sea enviado prisión Eliezel Salvador (el Chey), vinculado a feminicidio agravado",
+      "enlace": "https://pgr.gob.do/ministerio-publico-cuenta-con-pruebas-suficientes-para-que-sea-enviado-prision-eliezel-salvador-el-chey-vinculado-a-feminicidio-agravado/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSgLPJlPhksLMX1Q_gRVbDBgvP1O6s81AU5jaiSRoT53fJSpatyhuSXVhvjGU"
+    },
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Franco Colapinto cerró el viernes en alza y apunta a Q3 en Abu Dhabi",
+      "enlace": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17599809/franco-colapinto-cerro-el-viernes-en-alza-y-apunta-a-q3-en-abu-dhabi",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwD7nEQmqkp2KnjSe6uI-22nQmKxMKSc8jkmmzc9w9cchlQKcd7AvdMPb9fJ8"
+    },
     {
       "termino": "vladimir guerrero jr",
       "trafico": "100+",
@@ -60,20 +74,6 @@
       "noticia": "Klay Thompson supera a Ray Allen; es tercero en la lista histórica de triples",
       "enlace": "https://www.espn.com.do/basquetbol/nota/_/id/17599121/nba-jugadores-mas-triples-klay-thompson-lista-historica",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOlBjqZUw-3UIsjXTsceYokiPrRuNfC4bPFDngr3BV6-xrGWggpmVDt-8lyeE"
-    },
-    {
-      "termino": "falconbridge dominicana",
-      "trafico": "1000+",
-      "noticia": "Falcondo: el socio que habría estafado al Estado dominicano con RD$13,000 millones",
-      "enlace": "https://www.diariolibre.com/economia/negocios/2026/12/04/falcondo-habria-estafado-a-los-dominicanos-con-rd13000-mm/3739366",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkPdj6f5OiU5yiZ5CO2MWo89edDaj8xY2dPfWHUM5ZcpgzWcU_DiiIv5U5-VY"
-    },
-    {
-      "termino": "bulls - cavaliers",
-      "trafico": "500+",
-      "noticia": "Cavs held players-only film session before needed win: ‘We had to make a change’",
-      "enlace": "https://hoopswire.com/cavs-held-players-only-film-session-before-needed-win-we-had-to-make-a-change/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2-ie8hpK6Z7jDe-4sE55Lwi_nPnfo-oVpdhtoH-jJhbI99ID9lbZEC0jKhLA"
     }
   ]
 }
