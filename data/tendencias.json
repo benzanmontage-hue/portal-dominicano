@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T21:00:02.349924-04:00",
-  "hora": "21:00",
+  "updated": "2026-12-03T21:10:31.245539-04:00",
+  "hora": "21:10",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lidom",
+      "trafico": "1000+",
+      "noticia": "Licey vence a Toros y se acerca a un juego del liderato en la LIDOM",
+      "enlace": "https://www.mlb.com/es/news/licey-vence-a-toros-y-se-acerca-a-un-juego-del-liderato-en-la-lidom",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTogkqg-SMYGMwprTAySA2QkVr6JGnUVEZAdZMfZPfwfwQcOIl6bmaIZ866MBw"
+    },
     {
       "termino": "pelota invernal",
       "trafico": "1000+",
@@ -29,9 +36,9 @@
     {
       "termino": "el niño",
       "trafico": "200+",
-      "noticia": "El Niño más fuerte jamás registrado se extenderá hasta mayo ampliando su rastro devastador",
-      "enlace": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/el-nino-mas-fuerte-jamas-registrado-se-extendera-hasta-mayo-ampliando-su-rastro-devastador.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRKfH5aiFJ4P4SXJyA97sBYNRn6gZh5qXFMJrs8Z1IcHVDoMEz0fN3ShYRISs"
+      "noticia": "🔵⚪️ El Ejecutivo incrementó en S/ 1,152 millones el presupuesto público de 2026 a través de dos créditos suplementarios aprobados por el MEF sin requerir una nueva autorización del Congreso. 📸 Foto: Difusión 📲 Lea la nota completa aquí: https://shorturl.",
+      "enlace": "https://www.instagram.com/p/DgfQh3eleX3/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQREdsecpIVfjR3Vbnd0QsKnUzPBl956BKy3gac_AbXMSKeeM_2ROd5hHOaJw"
     },
     {
       "termino": "fraude fiscal",
@@ -57,9 +64,9 @@
     {
       "termino": "lotería de hoy",
       "trafico": "500+",
-      "noticia": "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
-      "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-jueves-directo-comprobar-resultados-numeros-sorteo-20261203183000-di.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStJYJ8qo-ke3_oW63c5FZ0J6Qi8i4nK6lXeJgkO2Gp420CHkfQ72CY93ecS4U"
+      "noticia": "Lotería Nacional: comprobar sorteo del jueves 3 de diciembre",
+      "enlace": "https://elpais.com/sorteos/2026-12-03/loteria-nacional-sorteo-del-jueves-3-de-diciembre.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQub5-pKrrY8JMGDsClKZBRaxZLeh65-IfRdv2zhiBWaE5i6qaLmVNcVWh-GDc"
     },
     {
       "termino": "atlético paso - sevilla",
@@ -67,13 +74,6 @@
       "noticia": "“El césped es una alfombra: no le valdrá de excusa al Sevilla”",
       "enlace": "https://as.com/futbol/primera/el-cesped-es-una-alfombra-no-le-valdra-de-excusa-al-sevilla-f202612-n/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKM1PYPoutc5fDUjSsSAHsvq9d29S1gGM6ZYy0_qHUa8N9hxc-Jws6bx4_byM"
-    },
-    {
-      "termino": "albert pujols",
-      "trafico": "200+",
-      "noticia": "The deafening silence of Pujols  monster HR off Lidge in 2005",
-      "enlace": "https://www.mlb.com/news/albert-pujols-homer-brad-lidge-2005-nlcs",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQP30rO9vkTj_5JQ05vfB1NkWoVWzIEJS8x99lenCDlgGWBjVDwwUmaXM4RP5w"
     }
   ]
 }
