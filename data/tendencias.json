@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-03T22:13:04.295487-04:00",
-  "hora": "22:13",
+  "updated": "2026-12-03T22:23:30.147392-04:00",
+  "hora": "22:23",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "resultado lidom",
-      "trafico": "100+",
+      "termino": "juegos de hoy lidom",
+      "trafico": "200+",
       "noticia": "Qué significa el paro de MLB para los agentes libres que quedan en el mercado",
       "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17595519/mlb-impacto-agentes-libres-cierre-patronal-sin-firmar",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZszxjJKYbi2lu9KNH6LaU9PLsKHe6tWNv3FLFeYprGs12PSKKG8IJKjINd_Q"
+    },
+    {
+      "termino": "lidom resultados",
+      "trafico": "500+",
+      "noticia": "Licey vence a Toros y se acerca a un juego del liderato en la LIDOM",
+      "enlace": "https://www.mlb.com/es/news/licey-vence-a-toros-y-se-acerca-a-un-juego-del-liderato-en-la-lidom",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTogkqg-SMYGMwprTAySA2QkVr6JGnUVEZAdZMfZPfwfwQcOIl6bmaIZ866MBw"
     },
     {
       "termino": "tigres del licey",
@@ -27,15 +34,8 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfq0_CN7MfUgpJozOtKQPpUv3DLMPxxZ-7a4oBbXSNhhH8LL1ZpDwj8TI3CdU"
     },
     {
-      "termino": "lidom",
-      "trafico": "2000+",
-      "noticia": "Licey vence a Toros y se acerca a un juego del liderato en la LIDOM",
-      "enlace": "https://www.mlb.com/es/news/licey-vence-a-toros-y-se-acerca-a-un-juego-del-liderato-en-la-lidom",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTogkqg-SMYGMwprTAySA2QkVr6JGnUVEZAdZMfZPfwfwQcOIl6bmaIZ866MBw"
-    },
-    {
       "termino": "pelota invernal",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "J.C. Mejía sella el triunfo del Licey",
       "enlace": "https://www.mlb.com/es/video/j-c-mejia-sella-el-triunfo-del-licey",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhp8SArjGXmkBguLmmWpZfy0Jj313Ec0lSZ5sQNRBSVgRWL0wZK4iNQnjTPdg"
@@ -48,11 +48,18 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwvQGM3Uy_5o-rbGIykhXrDz_zuLszJYTEUriHV-_10DUcgWqbHJmpTmZ9vjY"
     },
     {
+      "termino": "estudiante",
+      "trafico": "100+",
+      "noticia": "Pagos en servicentro de La Pintana y engaño: las pistas detrás de muerte de estudiante de Derecho UC",
+      "enlace": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/03/pagos-en-servicentro-de-la-pintana-y-engano-las-pistas-detras-de-muerte-de-estudiante-de-derecho-uc.shtml",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTCzCJSIHzvS0ZW36hi7JkNY3tythte5OprI2hafiWPntxbDkd04cI9c7W4_4"
+    },
+    {
       "termino": "grand theft auto vi",
       "trafico": "500+",
-      "noticia": "‘GTA 6’: How To Rob a Bank And Steal More Than $200,000",
-      "enlace": "https://www.forbes.com/sites/brianmazique/2026/12/03/gta-6-has-a-bank-vault-that-pays-out-more-than-any-other-score/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7_Me_EOpTJGVD1BItDSDOI-Q_UVrxFZ012QFl3lHouqhB3tSAbvi-FKQvsts"
+      "noticia": "Here we go again",
+      "enlace": "https://martlet.ca/here-we-go-again/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXLLgiBTCETAzlBEoxSY442q9RHOKiLHqZLj50KifvaqV7RgFmIm6HtxlDG6c"
     },
     {
       "termino": "el niño",
@@ -67,13 +74,6 @@
       "noticia": "El Estado dominicano se querella contra minera Falconbridge por estafa y defraudación",
       "enlace": "https://www.diariolibre.com/economia/negocios/2026/12/03/el-estado-se-querella-contra-la-minera-falconbridge/3739100",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdVc2EOOgwcVynlhEdIPNdhn0yTZ9yddxhvm8M-8z9mv0ggQTLjQ1ikiUH3ts"
-    },
-    {
-      "termino": "tottenham - fulham",
-      "trafico": "200+",
-      "noticia": "Every word Roberto De Zerbi said on which Tottenham player needs to improve",
-      "enlace": "https://www.football.london/tottenham-hotspur-fc/news/every-word-roberto-de-zerbi-35007796",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjyRk2CgoblJBiNmK0s0_-vzFOzU1RjP_akqV9S3qh-yprtvr7dO6SLep5fJk"
     }
   ]
 }
