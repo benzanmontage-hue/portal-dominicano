@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-04T18:35:05.930031-04:00",
-  "hora": "18:35",
+  "updated": "2026-12-04T18:45:32.941227-04:00",
+  "hora": "18:45",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "posiciones de alavés contra rcd espanyol de barcelona",
+      "trafico": "200+",
+      "noticia": "Alavés vs Espanyol: Spanish La Liga stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/c3wy07j7k14nt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+    },
+    {
       "termino": "bolonia - roma",
       "trafico": "100+",
-      "noticia": "Bologna 1-0 Roma: la parada de penalti de Skorupski hace valer el gol de Pobega",
-      "enlace": "https://www.sofascore.com/es/news/bologna-1-0-roma-la-parada-de-penalti-de-skorupski-hace-valer-el-gol-de-pobega",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2PrjBUN_ROTbI0re6zE4cthNZyAZMd79ng2ZsqKGnZzPAkp9aghF83gKOqW8"
+      "noticia": "¡Bologna vence 1-0 a Roma! Pobega marca y Donyell Malen falla un penal decisivo",
+      "enlace": "https://www.telemundo.com/deportes/serie-a/video/bologna-vence-1-0-a-roma-pobega-marca-y-donyell-malen-falla-un-penal-decisivo-tmvo13251422",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9BjhLyjC5so1UeEHbzrwawVZytTDU73iRJtHCrJqTZ_ZYtaW7JhWzdLgL6cQ"
     },
     {
       "termino": "el nacional",
@@ -42,7 +49,7 @@
     },
     {
       "termino": "toulouse - psg",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "PSG : la réaction à chaud de Ferran Torres",
       "enlace": "https://www.footmercato.net/a8464208369149593985-psg-la-reaction-a-chaud-de-ferran-torres",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_keBrjmu71i1cOLiD5sMcso-ESwe5b9SZVbV8TvD-VX_mu4aUgGoKhmBfWpw"
@@ -57,9 +64,9 @@
     {
       "termino": "irán",
       "trafico": "200+",
-      "noticia": "Irán realiza cumbre con vecinos regionales para impulsar el comercio pese a sanciones de EEUU",
-      "enlace": "https://www.audacy.com/winsnoticias/noticias/iran-turquia-cumbre-oriente-medio-comercio-9c94d7a3c495f40f7e4a8482bc4bf470",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReBOS_LQ6nD7cuHs05PX4SDfGNRaoI-smiLObQHaOkDll_nJ8YFq7q99rXhEE"
+      "noticia": "El presidente iraní reitera que está dispuesto a negociar con EE.UU.",
+      "enlace": "https://es-us.noticias.yahoo.com/presidente-iran%C3%AD-reitera-dispuesto-negociar-194413306.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE5ZAaeXolMX8e5nVjR3eXPMS5WZ6yBTU6l1-LnzJtU0Ik2K8QPGd8l0cVQuk"
     },
     {
       "termino": "allanamiento",
@@ -67,13 +74,6 @@
       "noticia": "Ministerio Público cuenta con pruebas suficientes para que sea enviado prisión Eliezel Salvador (el Chey), vinculado a feminicidio agravado",
       "enlace": "https://pgr.gob.do/ministerio-publico-cuenta-con-pruebas-suficientes-para-que-sea-enviado-prision-eliezel-salvador-el-chey-vinculado-a-feminicidio-agravado/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSgLPJlPhksLMX1Q_gRVbDBgvP1O6s81AU5jaiSRoT53fJSpatyhuSXVhvjGU"
-    },
-    {
-      "termino": "vladimir guerrero jr",
-      "trafico": "200+",
-      "noticia": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout News",
-      "enlace": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk"
     }
   ]
 }
