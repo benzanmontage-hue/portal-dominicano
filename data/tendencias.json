@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-04T17:01:08.884891-04:00",
-  "hora": "17:01",
+  "updated": "2026-12-04T17:11:35.052206-04:00",
+  "hora": "17:11",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "el nacional",
+      "trafico": "100+",
+      "noticia": "Los 4 motivos por los que Félix Hernández pertenece en el Salón de la Fama",
+      "enlace": "https://elinformadorve.com/03/12/2026/deportes/los-4-motivos-por-los-que-felix-hernandez-pertenece-en-el-salon-de-la-fama-2/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpp4nwJNOvmmNTm1t549bL6IikrmUJ2tIihYmsTK1UgFskTAcW-mN1M66mZw"
+    },
     {
       "termino": "posiciones de al-nassr contra al qadisiya",
       "trafico": "1000+",
@@ -15,23 +22,23 @@
     {
       "termino": "alavés - rcd espanyol",
       "trafico": "200+",
-      "noticia": "Eder Sarabia:  El Alavés es uno de los equipos más en forma",
-      "enlace": "https://www.marca.com/futbol/espanyol/2026/12/03/eder-sarabia-alaves-equipos-forma.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpMu5LRUBLSP1j7NXhW33h5sV8A3W4R-F7z-W_ArWbwK5El7UoV2uhTqge5HU"
+      "noticia": "Alavés - Espanyol en directo | Última hora de LALIGA EA Sports en vivo hoy",
+      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/alaves-espanyol/2026/12/04/01_0101_20261204_173_177-directo.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyBi9hycNYY7d2N2wu-tN8J_YcHQppViSIZLT49K8smE3HKELQQBdZayjOq7Y"
     },
     {
       "termino": "cuba",
-      "trafico": "100+",
-      "noticia": "Licensable picture: Cuban government denounces leaflet drop over Havana as airspace violation",
-      "enlace": "https://www.reutersconnect.com/item/cuban-government-denounces-leaflet-drop-over-havana-as-airspace-violation/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSTJFSFVT",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjtHE3ZgosPmOrtR6BZwWsG-qnodw08uBxYzWfEaHpOOlT4oxa_9XFnYWW0Hw"
+      "trafico": "200+",
+      "noticia": "Cuban president denounces airspace violation over densely populated urban areas",
+      "enlace": "https://english.news.cn/20261205/8bdb6d8c3c33412dabb33d3257313802/c.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLh_vX3H23u62mGrwu6-DrRA8vFVV77bSZL2HpSrIkEUeXc4c1trp04u8_GUM"
     },
     {
       "termino": "toulouse - psg",
       "trafico": "1000+",
-      "noticia": "Le PSG sans Fabian Ruiz, mais avec Achraf Hakimi dans le groupe pour affronter Toulouse en Ligue 1 ?",
-      "enlace": "https://www.lequipe.fr/Football/Actualites/Le-psg-sans-fabian-ruiz-mais-avec-achraf-hakimi-dans-le-groupe-pour-affronter-toulouse-en-ligue-1/1748211",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7aSC2wsGcmxICCD6LtU2jeuTUbvIoJ-_nbu1RRl4pEQmuZ1MaNLFBacb3-ek"
+      "noticia": "Match : Toulouse/PSG (0-1), le but de Ferran Torres en video",
+      "enlace": "https://www.culturepsg.com/news/match/toulouse-psg-0-1-le-but-de-ferran-torres-en-video/61776",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS5aMSbTxINPc7RIUSfyCjrFKrwLZyWeqe1wWER5sFB_ZAJ4dLwb1mVv7fJ50"
     },
     {
       "termino": "paracaidista militar",
@@ -67,13 +74,6 @@
       "noticia": "Estrellas derrotan al Escogido y amplían su ventaja en la cima de la LIDOM",
       "enlace": "https://www.mlb.com/es/news/estrellas-derrotan-al-escogido-y-amplian-su-ventaja-en-la-cima-de-la-lidom",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHUCJyNOPVZCXQpMR9_1WkPLWJkxbUVhkbatN4K8EPjY1XD8AUAwOfkA8x5Hg"
-    },
-    {
-      "termino": "météo",
-      "trafico": "500+",
-      "noticia": "METEO. Le soleil se fait rare dans le ciel Normand ce samedi.",
-      "enlace": "https://france3-regions.franceinfo.fr/normandie/meteo-le-soleil-se-fait-rare-dans-le-ciel-normand-ce-samedi-3461099.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaoiO5XKTPwB2yynSKQ80LDw6WerWIgOe0109szAVgNTiF5qBGRRezLxjg-70"
     }
   ]
 }
