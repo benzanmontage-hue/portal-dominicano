@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T19:28:48.499422-04:00",
-  "hora": "19:28",
+  "updated": "2026-12-04T19:39:15.812336-04:00",
+  "hora": "19:39",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -34,18 +34,25 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     },
     {
+      "termino": "béisbol",
+      "trafico": "100+",
+      "noticia": "MLBPA comenzará a pagar estipendios que podrían durar hasta 2028",
+      "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17599662/mlb-sindicato-jugadores-estipendios-paro-patronal-2028",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkTLwU_PSy8vhcvtiQWt056zGW9Vd4YdQAoCDsHujjqivbET55laE9HVI5YPU"
+    },
+    {
       "termino": "bolonia - roma",
       "trafico": "100+",
-      "noticia": "¡Bologna vence 1-0 a Roma! Pobega marca y Donyell Malen falla un penal decisivo",
-      "enlace": "https://www.telemundo.com/deportes/serie-a/video/bologna-vence-1-0-a-roma-pobega-marca-y-donyell-malen-falla-un-penal-decisivo-tmvo13251422",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9BjhLyjC5so1UeEHbzrwawVZytTDU73iRJtHCrJqTZ_ZYtaW7JhWzdLgL6cQ"
+      "noticia": "VIDEO resumen: Bologna vs. Roma por la Serie A",
+      "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17602346/video-resumen-bologna-vs-roma-serie-a",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9Fiul_NiuJS0-BmSXQme_kSY87F1ttTDCh9wz05E7JOx1F8_4Ugh0f_Vcj-s"
     },
     {
       "termino": "el nacional",
       "trafico": "500+",
-      "noticia": "Los 4 motivos por los que Félix Hernández pertenece en el Salón de la Fama",
-      "enlace": "https://elinformadorve.com/03/12/2026/deportes/los-4-motivos-por-los-que-felix-hernandez-pertenece-en-el-salon-de-la-fama-2/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpp4nwJNOvmmNTm1t549bL6IikrmUJ2tIihYmsTK1UgFskTAcW-mN1M66mZw"
+      "noticia": "Estados Unidos arrestó a un norteamericano solicitado en extradición por el Ministerio Público para procesarlo por la muerte de su pareja dominicana, ocurrida en Higüey",
+      "enlace": "https://pgr.gob.do/estados-unidos-arresto-a-un-norteamericano-solicitado-en-extradicion-por-el-ministerio-publico-para-procesarlo-por-la-muerte-de-su-pareja-dominicana-ocurrida-en-higuey/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzTnCAEjCGUWLoecRVnyOkGHm7BXbAHtzXOhDE4rVPZLalTeEUq1XcuzFHLz0"
     },
     {
       "termino": "alavés - rcd espanyol",
@@ -67,13 +74,6 @@
       "noticia": "PSG : la réaction à chaud de Ferran Torres",
       "enlace": "https://www.footmercato.net/a8464208369149593985-psg-la-reaction-a-chaud-de-ferran-torres",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_keBrjmu71i1cOLiD5sMcso-ESwe5b9SZVbV8TvD-VX_mu4aUgGoKhmBfWpw"
-    },
-    {
-      "termino": "al-nassr - al qadisiya",
-      "trafico": "1000+",
-      "noticia": "Al Nassr vs Al Qadsiah: Saudi Pro League stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/cq772zrzm68yt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
     }
   ]
 }
