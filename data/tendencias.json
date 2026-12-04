@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-03T22:02:40.300774-04:00",
-  "hora": "22:02",
+  "updated": "2026-12-03T22:13:04.295487-04:00",
+  "hora": "22:13",
   "fecha": "03/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "resultado lidom",
+      "trafico": "100+",
+      "noticia": "Qué significa el paro de MLB para los agentes libres que quedan en el mercado",
+      "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17595519/mlb-impacto-agentes-libres-cierre-patronal-sin-firmar",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZszxjJKYbi2lu9KNH6LaU9PLsKHe6tWNv3FLFeYprGs12PSKKG8IJKjINd_Q"
+    },
     {
       "termino": "tigres del licey",
       "trafico": "100+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "lidom",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Licey vence a Toros y se acerca a un juego del liderato en la LIDOM",
       "enlace": "https://www.mlb.com/es/news/licey-vence-a-toros-y-se-acerca-a-un-juego-del-liderato-en-la-lidom",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTogkqg-SMYGMwprTAySA2QkVr6JGnUVEZAdZMfZPfwfwQcOIl6bmaIZ866MBw"
@@ -67,13 +74,6 @@
       "noticia": "Every word Roberto De Zerbi said on which Tottenham player needs to improve",
       "enlace": "https://www.football.london/tottenham-hotspur-fc/news/every-word-roberto-de-zerbi-35007796",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjyRk2CgoblJBiNmK0s0_-vzFOzU1RjP_akqV9S3qh-yprtvr7dO6SLep5fJk"
-    },
-    {
-      "termino": "juventus - sassuolo",
-      "trafico": "200+",
-      "noticia": "La Juve non svolta ma vince: un rigore di Kolo elimina il Sassuolo, Spalletti ai quarti di Coppa Italia",
-      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/03-12-2026/juve-sassuolo-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNmN1Q2Ww19BsHEwSTJkVsX8iLGBqLib9AXuP-KuIsB7q4iZP12VPSmw3lCcM"
     }
   ]
 }
