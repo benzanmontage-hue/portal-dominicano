@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T17:11:35.052206-04:00",
-  "hora": "17:11",
+  "updated": "2026-12-04T17:22:00.146624-04:00",
+  "hora": "17:22",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -8,9 +8,9 @@
     {
       "termino": "el nacional",
       "trafico": "100+",
-      "noticia": "Los 4 motivos por los que Félix Hernández pertenece en el Salón de la Fama",
-      "enlace": "https://elinformadorve.com/03/12/2026/deportes/los-4-motivos-por-los-que-felix-hernandez-pertenece-en-el-salon-de-la-fama-2/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpp4nwJNOvmmNTm1t549bL6IikrmUJ2tIihYmsTK1UgFskTAcW-mN1M66mZw"
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "posiciones de al-nassr contra al qadisiya",
@@ -21,24 +21,24 @@
     },
     {
       "termino": "alavés - rcd espanyol",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Alavés - Espanyol en directo | Última hora de LALIGA EA Sports en vivo hoy",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/alaves-espanyol/2026/12/04/01_0101_20261204_173_177-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyBi9hycNYY7d2N2wu-tN8J_YcHQppViSIZLT49K8smE3HKELQQBdZayjOq7Y"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx02ohYaZl-9CAo7sX61lFK-Fps_CXgsQEoAtr2c7WkOadFeksWoq6PoMUMhE"
     },
     {
       "termino": "cuba",
       "trafico": "200+",
-      "noticia": "Cuban president denounces airspace violation over densely populated urban areas",
-      "enlace": "https://english.news.cn/20261205/8bdb6d8c3c33412dabb33d3257313802/c.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLh_vX3H23u62mGrwu6-DrRA8vFVV77bSZL2HpSrIkEUeXc4c1trp04u8_GUM"
+      "noticia": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+      "enlace": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnsRpLsOJ-utRdBr0QY8NYRS1E-ugKiluPdUB6B7qT76jI5hiOdaCEkGGHO4M"
     },
     {
       "termino": "toulouse - psg",
       "trafico": "1000+",
-      "noticia": "Match : Toulouse/PSG (0-1), le but de Ferran Torres en video",
-      "enlace": "https://www.culturepsg.com/news/match/toulouse-psg-0-1-le-but-de-ferran-torres-en-video/61776",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS5aMSbTxINPc7RIUSfyCjrFKrwLZyWeqe1wWER5sFB_ZAJ4dLwb1mVv7fJ50"
+      "noticia": "Le PSG sans Fabian Ruiz, mais avec Achraf Hakimi dans le groupe pour affronter Toulouse en Ligue 1 ?",
+      "enlace": "https://www.lequipe.fr/Football/Actualites/Le-psg-sans-fabian-ruiz-mais-avec-achraf-hakimi-dans-le-groupe-pour-affronter-toulouse-en-ligue-1/1748211",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7aSC2wsGcmxICCD6LtU2jeuTUbvIoJ-_nbu1RRl4pEQmuZ1MaNLFBacb3-ek"
     },
     {
       "termino": "paracaidista militar",
@@ -48,11 +48,18 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq9-0bbu-LM3Fm9UjXA4aAHa888a--Re6AzDN2i7KC4nrj6zDQximeIV5hP2s"
     },
     {
+      "termino": "al-nassr fc – al qadisiya",
+      "trafico": "200+",
+      "noticia": "Postecoglou claims ex-Celtic bragging rights as Ronaldo downs Rodgers amid VAR drama",
+      "enlace": "https://www.glasgowtimes.co.uk/sport/26791327.ronaldo-wins-ex-celtic-derby-saudi-postecoglou-pips-rodgers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVIt9pTEMBFkyF8lfJilIS6HzA49LGRtOY78ox_X1GWZCUADYZaOHcwusWphI"
+    },
+    {
       "termino": "irán",
       "trafico": "200+",
-      "noticia": "El presidente iraní reitera que está dispuesto a negociar con EE.UU.",
-      "enlace": "https://es-us.noticias.yahoo.com/presidente-iran%C3%AD-reitera-dispuesto-negociar-194413306.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE5ZAaeXolMX8e5nVjR3eXPMS5WZ6yBTU6l1-LnzJtU0Ik2K8QPGd8l0cVQuk"
+      "noticia": "Irán realiza cumbre con vecinos regionales para impulsar el comercio pese a sanciones de EEUU",
+      "enlace": "https://www.audacy.com/winsnoticias/noticias/iran-turquia-cumbre-oriente-medio-comercio-9c94d7a3c495f40f7e4a8482bc4bf470",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReBOS_LQ6nD7cuHs05PX4SDfGNRaoI-smiLObQHaOkDll_nJ8YFq7q99rXhEE"
     },
     {
       "termino": "allanamiento",
@@ -67,13 +74,6 @@
       "noticia": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout News",
       "enlace": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk"
-    },
-    {
-      "termino": "robinson canó",
-      "trafico": "2000+",
-      "noticia": "Estrellas derrotan al Escogido y amplían su ventaja en la cima de la LIDOM",
-      "enlace": "https://www.mlb.com/es/news/estrellas-derrotan-al-escogido-y-amplian-su-ventaja-en-la-cima-de-la-lidom",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHUCJyNOPVZCXQpMR9_1WkPLWJkxbUVhkbatN4K8EPjY1XD8AUAwOfkA8x5Hg"
     }
   ]
 }
