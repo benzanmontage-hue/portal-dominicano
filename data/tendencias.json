@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-04T20:00:05.641381-04:00",
-  "hora": "20:00",
+  "updated": "2026-12-04T20:10:39.226950-04:00",
+  "hora": "20:10",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "hawks - 76ers",
+      "trafico": "200+",
+      "noticia": "Sixers visit Hawks with spot in NBA Cup semifinals at stake",
+      "enlace": "https://www.cbssports.com/nba/news/sixers-visit-hawks-with-spot-in-nba-cup-semifinals-at-stake/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7YaJGYwfOTRI2eeKOJ6Dd7MkIONHG0xKmWoJiL7cSF8Jpn-6Km9DsaP-rc-c"
+    },
     {
       "termino": "uasd",
       "trafico": "2000+",
@@ -25,6 +32,13 @@
       "noticia": "Tras verlo solo un día y con urgencia, senadores elevan más de RD$75,000 millones el tope de deuda",
       "enlace": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/04/senado-aprueba-aumento-del-tope-de-deuda-en-rd75000-millones/3740152",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYxmjgJ7kcXN8blvg4mjhIZxsopBdYpZRNLoN6J25wBnf1YkJgy5IgaCQb7V0"
+    },
+    {
+      "termino": "ruth empoderada video",
+      "trafico": "100+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "posiciones de alavés contra rcd espanyol de barcelona",
@@ -50,30 +64,16 @@
     {
       "termino": "el nacional",
       "trafico": "500+",
-      "noticia": "Los 4 motivos por los que Félix Hernández pertenece en el Salón de la Fama",
-      "enlace": "https://elinformadorve.com/03/12/2026/deportes/los-4-motivos-por-los-que-felix-hernandez-pertenece-en-el-salon-de-la-fama-2/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpp4nwJNOvmmNTm1t549bL6IikrmUJ2tIihYmsTK1UgFskTAcW-mN1M66mZw"
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "alavés - rcd espanyol",
       "trafico": "1000+",
       "noticia": "Alavés - Espanyol en directo | Última hora de LALIGA EA Sports en vivo hoy",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/alaves-espanyol/2026/12/04/01_0101_20261204_173_177-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyBi9hycNYY7d2N2wu-tN8J_YcHQppViSIZLT49K8smE3HKELQQBdZayjOq7Y"
-    },
-    {
-      "termino": "cuba",
-      "trafico": "500+",
-      "noticia": "Cuba condemns plane dropping leaflets for  violation  of airspace",
-      "enlace": "https://www.bbc.com/news/articles/cm894q94xy08o",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXRZj_-fufYMPxQqKWLldl14NaLxU7m0m2k_fz-1TOS1SN86veA3HvyWZdebI"
-    },
-    {
-      "termino": "toulouse - psg",
-      "trafico": "2000+",
-      "noticia": "PSG : la réaction à chaud de Ferran Torres",
-      "enlace": "https://www.footmercato.net/a8464208369149593985-psg-la-reaction-a-chaud-de-ferran-torres",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_keBrjmu71i1cOLiD5sMcso-ESwe5b9SZVbV8TvD-VX_mu4aUgGoKhmBfWpw"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx02ohYaZl-9CAo7sX61lFK-Fps_CXgsQEoAtr2c7WkOadFeksWoq6PoMUMhE"
     }
   ]
 }
