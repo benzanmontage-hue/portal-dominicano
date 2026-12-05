@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-05T17:11:03.551383-04:00",
-  "hora": "17:11",
+  "updated": "2026-12-05T17:21:25.963222-04:00",
+  "hora": "17:21",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "contaminación",
+      "trafico": "100+",
+      "noticia": "Multan con RD$55 millones a dueño de 2 ferreterías por vender arena y cemento en la acera",
+      "enlace": "https://elnacional.com.do/economia/multan-rd-55-millones-dueno-2-ferreterias-vender-arena-cemento-acera-cielo-abierto_588043.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTknNMp2KHAh3KKlI5M1uPNAK21w5J7m5_-f9SPKvYLRauE0P84jALmaNZDoY"
+    },
     {
       "termino": "brentford - manchester city",
       "trafico": "200+",
@@ -28,7 +35,7 @@
     },
     {
       "termino": "barcelona - celta de vigo",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "Barcelona - Celta en directo: ¡gol de Gavi! | Última hora de LALIGA EA Sports en vivo hoy",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/barcelona-celta/2026/12/05/01_0101_20261205_178_176-directo.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHxQ5ECqQXDh0HgLslbuLLs-Eg4rfpejbDg469dxufO5VQXg3Njv7q5FkpzbY"
@@ -52,7 +59,7 @@
       "trafico": "500+",
       "noticia": "Frosinone-Inter è follia! Chivu sotto 4-1, super Pio entra e fa 4-4. E Spence sfiora il ribaltone al 95 !",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/05-12-2026/frosinone-inter-risultato-gol-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG3rn6_-bifneRxvdSupJmZM11UlbX47wZW_IP37O28MeD_kDWhltuMoYrX7Q"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqLuxlYATF93fA5qQyMt4BlMmXz8qzNrJTQn6IDI7KyPwjJcD2cLBgDmmocHg"
     },
     {
       "termino": "real",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "aston villa - crystal palace",
-      "trafico": "200+",
-      "noticia": "Aston Villa 3-3 Crystal Palace: Villa come from 3-0 down to rescue a draw",
-      "enlace": "https://www.bbc.com/sport/football/live/crjwj9gj7yqyt",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7jecJgFi_vb3JqIBwQhvE8rwWD8yv9obDoN3X1bZIWE4u2y5FjgyEQq7kb8w"
     }
   ]
 }
