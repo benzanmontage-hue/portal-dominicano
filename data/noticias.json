@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T17:00:43.678124-04:00",
-  "hora": "17:00",
+  "updated": "2026-12-05T17:11:05.015427-04:00",
+  "hora": "17:11",
   "fecha": "05/12/2026",
   "total": 15,
   "noticias": [
@@ -53,6 +53,14 @@
       "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/cte-fundemarpics-00-00-13-08-still002-1.jpg?c=16x9&q=w_800,c_fill"
     },
     {
+      "titulo": "‘Siente República Dominicana’ impulsa la diversidad cultural y natural - Expreso - Diario de viajes y turismo",
+      "fuente": "Expreso - Diario de viajes y turismo",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjdHZ0FjS1NGWmc4SEFwMEsxdHFuQ094SkM3bkRSVTVxQkx0aWtKOUNleURTX1ExYUV0T1dVdmhqN2hBSk5YNDNXbWxZMThQUUZVSzlDM05DcmZyMV9rdlFPRVZHQTNYMlA5M3lmaFphcXlmMjk1V2w1aVFhdzJDVmZQNTl1eVFwb2Q5Vy1mblVCY1pQYnpRcDNxM1NCMlNGZnBhdXpHdGd1R1duVG9BUVBObXBvQko1UnpWVFgyUFM?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 05 Dec 2026 21:01:58 GMT",
+      "imagen": ""
+    },
+    {
       "titulo": "Detienen en República Dominicana al nieto de Alicia Alonso, acusado de agredir sexualmente a alumnas menores - 14ymedio",
       "fuente": "14ymedio",
       "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa3NVdGFFcTJ6Z1otYjZ6ZDRzYU40cW5YWC1mbkw2aEVHbHhTVlp5bzFOU3ZrQlRXZ2tSZFhTZVkwSWpfcjlZdXF3S3NXTjhMUEloUXExRHEzQ1ZUSkNpaDRydXU1dkx5N1ZLamZoSDJrTGhRdlVtVXZMMV9HWUgyWV9GRjhVaEVqclNuOUEtNldJaUlkd1I3NFZIN09OSGtJQndJeFE2cnVqeTBpQ3NlaGJrTHpBdU5hSHJyQURHQWtJVXNsYjRn?oc=5",
@@ -67,14 +75,6 @@
       "dominio": "news.google.com",
       "fecha": "Sat, 05 Dec 2026 18:21:40 GMT",
       "imagen": ""
-    },
-    {
-      "titulo": "Cómo el brutal asesinato de las hermanas Mirabal en República Dominicana dio origen al Día Internacional de la Eliminación de la Violencia contra la Mujer - BBC",
-      "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pVEJYVkx6RkpaVjl5QlFXcjZrZGt0Qno1V0MtTG5qaW5iUmc1SmRiX1A2WlRDYmxBWVU2YnVZRjRINjVLQUtNUm1NQTZiMkdvaFBBd05iVEFPLXZJ0gFiQVVfeXFMTkdRNDVSWUJZVjJiR1ZUUnpvMVZRZDNwaFpDdThvbXBOQjlsMWRWU3p0TFppZWtsQ3UyMmYtRE5fMWR0b3dFdUJvcWgteWhVVkp1MUdvajg2bEVJeTZsdkthekE?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0f3c/live/bb4defb0-e82f-11f1-917e-35f1674fb52c.png"
     },
     {
       "titulo": "El reconocimiento a Abinader y el lugar de República Dominicana en la defensa internacional del Estado de derecho - Infobae",
@@ -109,19 +109,19 @@
       "imagen": ""
     },
     {
-      "titulo": "Grandes de Duelo de Sueño de Puerto Rico y Republica Dominicana - Howl.Link",
-      "fuente": "Howl.Link",
-      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPSFdpaGwzX09yd3JCRmFCc2xEcEdXV0MtNkVydHVUVDV1TDRIdXNNamJXTEtuWTBtZ1RR?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sat, 05 Dec 2026 17:51:08 GMT",
-      "imagen": ""
-    },
-    {
       "titulo": "El Ministerio Público dominicano ha decomisado USD 195.74 millones y ha registrado 95 condenas por corrupción desde 2020 - Infobae",
       "fuente": "Infobae",
       "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUFc3bWVMMTlfdEE1MFFwQ1VyUFJmOS1jbXlLTnMzdHd6alpyWnFpcWtjV3lGcnp5aDl2eng5RTZkSDJNU081NEc3NTljWW9MRzhLUTVvN2hFODRzYk41bnJ3ejFrWDdkY0pLT09KdmdUWXpSWVM4M2xMcWR5anYtT3dBRFFNdzEzS0dlNm4tRGZUR2NjVU44RTgwYmVHSmdaLXdZYi1oYmlFSjJXNFJGSHRQV0h3cUhPWHpyM1pfUjdvUXdoTG1oWHZXRTdxSGI2RFBKZzVZVHNRalFhQ2pDVG5qQlBxN3JEdXJoY1BYUkxWbzhlWHJ5SmRrTk9FNU4wbV9SRGVpUdIBogJBVV95cUxQb0hvYWRYSWFrcm1BQ2ZEREVFcmxWVmsyTVczSWZ3aS1QU2x1bWQwQ0RiN18ybkg5LUd0Y0ZoMlBlZWRlcFZiYW1HdDhlZTEwV1k4bzVtTkc2bFV2ckMxaEE2SG9OMTdyLTZLSm9ZaGJSNWhUaWprWDl2MnZmTGpYOUZmc2ZZbXVQa3EwczNVWjUwaEZGc2VVdnRCWDNpdnA0UXVyTEJ4OEUtNDVHeEtMM1poUUo3dWRRSEl3MjRrck9QV1RCNTZaSDZsNl9fZS12SHBwR3ZtTGF0R244Ym9wZlF1azhZVUZlWnF4QWdtN3c1THRnSFBQWnItWldmM3R1VURpNkwxeXdhM0RMSFc0TFNQVXNSQWpTck9OWkVZcWtTQQ?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sat, 05 Dec 2026 19:42:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Grandes de Duelo de Sueño de Puerto Rico y Republica Dominicana - Howl.Link",
+      "fuente": "Howl.Link",
+      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPSFdpaGwzX09yd3JCRmFCc2xEcEdXV0MtNkVydHVUVDV1TDRIdXNNamJXTEtuWTBtZ1RR?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 05 Dec 2026 17:51:08 GMT",
       "imagen": ""
     }
   ]
