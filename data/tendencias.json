@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-05T12:08:01.759090-04:00",
-  "hora": "12:08",
+  "updated": "2026-12-05T12:18:26.243229-04:00",
+  "hora": "12:18",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "aston villa - crystal palace",
+      "trafico": "100+",
+      "noticia": "Aston Villa vs Crystal Palace LIVE! Premier League match updates, news and score",
+      "enlace": "https://www.skysports.com/football/live-blog/13619580/aston-villa-vs-crystal-palace-live-premier-league-match-updates-news-and-score",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxsYXzLH7ehqQM9tFA0uAS2MYRm_T8g0RaruipjLbq6DWB2yqIX0onEcKgh3k"
+    },
     {
       "termino": "monza - como",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "manchester united - coventry city",
       "trafico": "200+",
-      "noticia": "Man Utd vs. Coventry Predictions: Mauricio Pochettino Targets Much-Needed First Win",
-      "enlace": "https://www.si.com/soccer/man-utd-vs-coventry-predictions-12-5-26",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsuaLAe8rHJGP7M4vWe7-oG951RhFr0NgIStkrCOpFwzRDuBHj3EBbZrHMSKM"
+      "noticia": "Man Utd protest LIVE: Updates as team bus blocked from leaving training ground",
+      "enlace": "https://www.bbc.com/sport/football/live/cmgqxgndg93gt",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTMBFvP_P7rdndavdYVEoCjOZQZBNOAqfBK-gNdPzToyIx7YlwyfHwJJ5sDHM"
     },
     {
       "termino": "twitch",
@@ -67,13 +74,6 @@
       "noticia": "Caso Jean Alain divide al TC sobre el deber del Estado de documentar los impedimentos de salida",
       "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/04/caso-jean-alain-divide-al-tc-sobre-el-deber-del-estado/3740644",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rgZCqcoQU6aidHTaPBkCpmtUrmB1iGBvmh3koL55jjtCod5ZeRHRz0ATX_4"
-    },
-    {
-      "termino": "jasson domínguez",
-      "trafico": "200+",
-      "noticia": "¿Cómo impacta a las Águilas la salida de Jasson Domínguez?",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/04/como-impacta-la-salida-de-jasson-dominguez/3740614",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRARGzLldhEi7TGLPY-j_2GQI8bhWPZ6cZ1Dmw9XCwQ_tPwPSIGE0J-FAm_Q4E"
     }
   ]
 }
