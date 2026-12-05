@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-05T16:29:34.328769-04:00",
-  "hora": "16:29",
+  "updated": "2026-12-05T16:39:55.866390-04:00",
+  "hora": "16:39",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "brentford - manchester city",
+      "trafico": "200+",
+      "noticia": "Brentford vs Man City LIVE! Premier League match updates, news and score",
+      "enlace": "https://www.skysports.com/football/live-blog/13619587/brentford-vs-man-city-live-premier-league-match-updates-news-and-score",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9vGPlDd0mMXP_r9R_83vPrg2XCHviTaEKcpQBoglwK6uLFJN5xY9no98NhuQ"
+    },
+    {
       "termino": "barcelone – celta vigo",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "The squad to face Celta",
       "enlace": "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT51TNz5zg5z55qqKQdrD99iuyh2HwY-Yfdz6Xgm2elDp_m4tXZm-JWxeuqYow"
@@ -50,9 +57,9 @@
     {
       "termino": "real",
       "trafico": "500+",
-      "noticia": "Mourinho: “It will be a tough match, but we’ll try to get the three points”",
-      "enlace": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-rueda-de-prensa-05-12-2026",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqTwUZA_8vN5Pt8vziRBQmSfxWz1nk6EurumyMmoT69Zz3wY3UwR1WzAO1RDA"
+      "noticia": "Real Madrid squad list against Athletic Club",
+      "enlace": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-athletic-club-05-12-2026",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFDKDmqGvu0BCbROx-RiPyTI0xtXAygF9_MN011Rh1PRwI14dsYBsyAz2h9Zw"
     },
     {
       "termino": "resultado de la real",
@@ -67,13 +74,6 @@
       "noticia": "Aston Villa 3-3 Crystal Palace: Villa come from 3-0 down to rescue a draw",
       "enlace": "https://www.bbc.com/sport/football/live/crjwj9gj7yqyt",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7jecJgFi_vb3JqIBwQhvE8rwWD8yv9obDoN3X1bZIWE4u2y5FjgyEQq7kb8w"
-    },
-    {
-      "termino": "monza - como",
-      "trafico": "100+",
-      "noticia": "Gustavo Varela completa una semana negra para el Como antes de visitar La Cartuja",
-      "enlace": "https://www.marca.com/futbol/liga-italiana/cronica/2026/12/05/gustavo-varela-completa-semana-negra-visitar-cartuja.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPAYUMTP1PGhw0g728F7nsY1rlHBTgPwhNau9DEMSWSq5TbXnYCZifNcr8zKo"
     }
   ]
 }
