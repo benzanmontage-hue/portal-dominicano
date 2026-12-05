@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-04T22:05:31.324804-04:00",
-  "hora": "22:05",
+  "updated": "2026-12-04T22:15:58.149582-04:00",
+  "hora": "22:15",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "gregory soto",
+      "trafico": "100+",
+      "noticia": "Yankees Potential Free Agent Target: Gregory Soto",
+      "enlace": "https://sports.yahoo.com/mlb/articles/yankees-potential-free-agent-target-140000213.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFO6lY5AsmKTTLYFFx7q32z2nBVlnDOdocF_3Dj_hc1fLyT_112NnPCzdZmsk"
+    },
     {
       "termino": "lotería",
       "trafico": "2000+",
@@ -67,13 +74,6 @@
       "noticia": "VIDEO resumen: Bologna vs. Roma por la Serie A",
       "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17602346/video-resumen-bologna-vs-roma-serie-a",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9Fiul_NiuJS0-BmSXQme_kSY87F1ttTDCh9wz05E7JOx1F8_4Ugh0f_Vcj-s"
-    },
-    {
-      "termino": "el nacional",
-      "trafico": "1000+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
