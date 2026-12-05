@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-05T17:21:25.963222-04:00",
-  "hora": "17:21",
+  "updated": "2026-12-05T17:32:00.669701-04:00",
+  "hora": "17:32",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "contaminación",
+      "termino": "víctor robles",
       "trafico": "100+",
+      "noticia": "Victor Robles pega jonrón solitario",
+      "enlace": "https://www.mlb.com/es/video/victor-robles-pega-jonron-solitario",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYAA25YnzFyVjhtRf4vE9619JGt-F1ZuRhZfMqPFMiBWPn_JxMXuzbvR9nxaY"
+    },
+    {
+      "termino": "contaminación",
+      "trafico": "200+",
       "noticia": "Multan con RD$55 millones a dueño de 2 ferreterías por vender arena y cemento en la acera",
       "enlace": "https://elnacional.com.do/economia/multan-rd-55-millones-dueno-2-ferreterias-vender-arena-cemento-acera-cielo-abierto_588043.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTknNMp2KHAh3KKlI5M1uPNAK21w5J7m5_-f9SPKvYLRauE0P84jALmaNZDoY"
@@ -59,7 +66,7 @@
       "trafico": "500+",
       "noticia": "Frosinone-Inter è follia! Chivu sotto 4-1, super Pio entra e fa 4-4. E Spence sfiora il ribaltone al 95 !",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/05-12-2026/frosinone-inter-risultato-gol-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqLuxlYATF93fA5qQyMt4BlMmXz8qzNrJTQn6IDI7KyPwjJcD2cLBgDmmocHg"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoC0hwp7_3MnifZMoU38uu5lWVnrJ1_2MKdXPOlz-8uVNX2LRXtCZMTMlHh8o"
     },
     {
       "termino": "real",
@@ -67,13 +74,6 @@
       "noticia": "Real Madrid squad list against Athletic Club",
       "enlace": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-athletic-club-05-12-2026",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgulmVhDbDHgerti2t3YlQu80RziioME5ZC1hwnmIEfrOjZSYMS5Cm8znDo-Q"
-    },
-    {
-      "termino": "resultado de la real",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
