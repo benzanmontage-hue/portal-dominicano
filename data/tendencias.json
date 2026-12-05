@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-05T13:31:33.235572-04:00",
-  "hora": "13:31",
+  "updated": "2026-12-05T13:41:58.056781-04:00",
+  "hora": "13:41",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "villarreal - real sociedad",
+      "trafico": "200+",
+      "noticia": "Iñigo: “Tenemos una deuda con nuestros aficionados”",
+      "enlace": "https://www.marca.com/futbol/villarreal/2026/12/04/inigo-deuda-aficionados.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ-PCXnUs5JNQwTR6l25BymM6jH6QJzzE7u5JFA8XTxoWXQtjVOGAezS-7PoY"
+    },
+    {
+      "termino": "frosinone - inter",
+      "trafico": "200+",
+      "noticia": "LIVE Alle 18 Frosinone Inter, le ufficiali: Alvini con l ex Zerbin, Chivu sceglie Stones e la ThuLa",
+      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/05-12-2026/frosinone-inter-risultato-gol-diretta-serie-a.shtml",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSL16VOvIeQ_cLl_84HdSlk8VnRfaerReVHQxDgrd6194sDvBq5HON234k2QV4"
+    },
     {
       "termino": "aston villa - crystal palace",
       "trafico": "200+",
@@ -60,20 +74,6 @@
       "noticia": "Japão suspende importação de frango do Espírito Santo após foco de gripe aviária",
       "enlace": "https://opresenterural.com.br/japao-suspende-importacao-de-frango-do-espirito-santo-apos-foco-de-gripe-aviaria/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdj5N1e2YUoTKPD55EZt-V7_NQtwfLlmvDyPDsrJVx3QvSY4msHxEdKjm6hRk"
-    },
-    {
-      "termino": "chofer",
-      "trafico": "2000+",
-      "noticia": "Chofer de camión recibe RD$43 millones de Leidsa luego de litis por el boleto con expareja",
-      "enlace": "https://elnacional.com.do/nacionales/chofer-camion-recibe-rd-43-millones-leidsa-luego-litis-boleto-expareja_587988.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhH_ZeOXSRSjohxT022oZPhC-VQDv4ej1z-X6yQb_QVt4fWHWk5AzK0KezKbY"
-    },
-    {
-      "termino": "jean alain rodríguez",
-      "trafico": "500+",
-      "noticia": "Caso Jean Alain divide al TC sobre el deber del Estado de documentar los impedimentos de salida",
-      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/04/caso-jean-alain-divide-al-tc-sobre-el-deber-del-estado/3740644",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rgZCqcoQU6aidHTaPBkCpmtUrmB1iGBvmh3koL55jjtCod5ZeRHRz0ATX_4"
     }
   ]
 }
