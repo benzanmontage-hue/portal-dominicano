@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-05T07:15:32.206380-04:00",
-  "hora": "07:15",
+  "updated": "2026-12-05T07:26:00.614117-04:00",
+  "hora": "07:26",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "jean alain rodríguez",
+      "trafico": "100+",
+      "noticia": "Caso Jean Alain divide al TC sobre el deber del Estado de documentar los impedimentos de salida",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/04/caso-jean-alain-divide-al-tc-sobre-el-deber-del-estado/3740644",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rgZCqcoQU6aidHTaPBkCpmtUrmB1iGBvmh3koL55jjtCod5ZeRHRz0ATX_4"
+    },
+    {
       "termino": "jasson domínguez",
       "trafico": "100+",
-      "noticia": "¿Cómo impacta a las Águilas la salida de Jasson Domínguez?",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/04/como-impacta-la-salida-de-jasson-dominguez/3740614",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRARGzLldhEi7TGLPY-j_2GQI8bhWPZ6cZ1Dmw9XCwQ_tPwPSIGE0J-FAm_Q4E"
+      "noticia": "Jasson Domínguez finaliza su participación con las Águilas Cibaeñas",
+      "enlace": "https://www.superregional.com/noticias/jasson-dominguez-finaliza-su-participacion-con-las-aguilas-cibaenas",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXZJ7dggMlfse41YFso2N2BzMmQxBEsBndRbvlJehXWyEX_3wRnxZL8EQ2gNk"
+    },
+    {
+      "termino": "lebron james",
+      "trafico": "200+",
+      "noticia": "Documenting every LeBron James play and decision during Sixers  NBA Cup loss",
+      "enlace": "https://www.phillyvoice.com/sixers-vs-hawks-score-nba-cup-lebron-james-dunk-highlights-stats-joel-embiid-tyrese-maxey-vj-edgecombe-atl/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZmgt7vS7ll1tRrdh15KthBzROhyk0dVGqAyv7L55xCVPNoqde6cuinnRx3Gg"
     },
     {
       "termino": "mavericks - spurs",
@@ -43,9 +57,9 @@
     {
       "termino": "hawks - 76ers",
       "trafico": "2000+",
-      "noticia": "Aaron Wiggins News: Catches fire in win",
-      "enlace": "https://www.rotowire.com/basketball/headlines/aaron-wiggins-news-catches-fire-in-win-542399",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgqpdjgHDHdwGYht0RUaLHbe1kTA9Yiltd0OexixDEzNQ29vi37InfJat3jDo"
+      "noticia": "Dyson Daniels News: Double-doubles in win",
+      "enlace": "https://www.rotowire.com/basketball/headlines/dyson-daniels-news-double-doubles-in-win-542400",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpKtFF6bh9_sBlZfQTLLXCH_I4HjZVeThUqUNog6rxAgXYBYb7rzeZW-mzEzE"
     },
     {
       "termino": "uasd",
@@ -60,20 +74,6 @@
       "noticia": "Militar sufre accidente en paracaídas durante ejercicio en Dajabón",
       "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/04/paracaidista-sufre-accidente-en-dajabon-durante-ejercicios-militares/3740020",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq9-0bbu-LM3Fm9UjXA4aAHa888a--Re6AzDN2i7KC4nrj6zDQximeIV5hP2s"
-    },
-    {
-      "termino": "deuda",
-      "trafico": "500+",
-      "noticia": "Tras verlo solo un día y con urgencia, senadores elevan más de RD$75,000 millones el tope de deuda",
-      "enlace": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/04/senado-aprueba-aumento-del-tope-de-deuda-en-rd75000-millones/3740152",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYxmjgJ7kcXN8blvg4mjhIZxsopBdYpZRNLoN6J25wBnf1YkJgy5IgaCQb7V0"
-    },
-    {
-      "termino": "ruth empoderada video",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
