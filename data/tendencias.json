@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-05T15:06:41.364098-04:00",
-  "hora": "15:06",
+  "updated": "2026-12-05T15:17:04.431056-04:00",
+  "hora": "15:17",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "frosinone - inter",
-      "trafico": "500+",
-      "noticia": "Inter travolta a Frosinone: numeri e record negativi della difesa",
-      "enlace": "https://www.fantamagazine.com/statistiche/inter-travolta-a-frosinone-numeri-e-record-negativi-della-difesa/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9r6s006ZCm7eN_DBEGOKrE1t41-J2IjyPn0dpskJSCwEo-LHZDV4omePpMP4"
+      "termino": "manchester united",
+      "trafico": "200+",
+      "noticia": "Man Utd 3-1 Coventry: Hosts overcome 95-minute delay to secure much-needed victory",
+      "enlace": "https://www.bbc.com/sport/football/live/cwvg2mj2n88yt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOnfrpPe9DvxbqN5qe8bkBxfRL4C-8ya5Fo416TYn9KvR_j-a0B4pRdA4UPfk"
     },
     {
       "termino": "villarreal - real sociedad",
@@ -18,6 +18,13 @@
       "noticia": "Iñigo: “Tenemos una deuda con nuestros aficionados”",
       "enlace": "https://www.marca.com/futbol/villarreal/2026/12/04/inigo-deuda-aficionados.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ-PCXnUs5JNQwTR6l25BymM6jH6QJzzE7u5JFA8XTxoWXQtjVOGAezS-7PoY"
+    },
+    {
+      "termino": "frosinone - inter",
+      "trafico": "500+",
+      "noticia": "Inter travolta a Frosinone: numeri e record negativi della difesa",
+      "enlace": "https://www.fantamagazine.com/statistiche/inter-travolta-a-frosinone-numeri-e-record-negativi-della-difesa/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9r6s006ZCm7eN_DBEGOKrE1t41-J2IjyPn0dpskJSCwEo-LHZDV4omePpMP4"
     },
     {
       "termino": "real",
@@ -32,13 +39,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "man utd vs coventry",
-      "trafico": "100+",
-      "noticia": "Manchester United game to take place after fan protest causes delay",
-      "enlace": "https://www.bbc.com/sport/football/articles/cqn0de2xn63wo",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzmgVmJydhGDVuDeFTscvI10vd06xxegEpF6yPQXBZWElJI0wPetDj5nbQTDA"
     },
     {
       "termino": "aston villa - crystal palace",
@@ -57,9 +57,9 @@
     {
       "termino": "manchester united - coventry city",
       "trafico": "1000+",
-      "noticia": "Man Utd 3-1 Coventry: Hosts overcome 95-minute delay to secure much-needed victory",
-      "enlace": "https://www.bbc.com/sport/football/live/cwvg2mj2n88yt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOnfrpPe9DvxbqN5qe8bkBxfRL4C-8ya5Fo416TYn9KvR_j-a0B4pRdA4UPfk"
+      "noticia": "Manchester United game to take place after fan protest causes delay",
+      "enlace": "https://www.bbc.com/sport/football/articles/cqn0de2xn63wo",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzmgVmJydhGDVuDeFTscvI10vd06xxegEpF6yPQXBZWElJI0wPetDj5nbQTDA"
     },
     {
       "termino": "twitch",
