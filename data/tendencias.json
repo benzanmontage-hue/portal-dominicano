@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-05T07:26:00.614117-04:00",
-  "hora": "07:26",
+  "updated": "2026-12-05T07:36:27.048931-04:00",
+  "hora": "07:36",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "chofer",
+      "trafico": "100+",
+      "noticia": "Chofer de camión recibe RD$43 millones de Leidsa luego de litis por el boleto con expareja",
+      "enlace": "https://elnacional.com.do/nacionales/chofer-camion-recibe-rd-43-millones-leidsa-luego-litis-boleto-expareja_587988.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhH_ZeOXSRSjohxT022oZPhC-VQDv4ej1z-X6yQb_QVt4fWHWk5AzK0KezKbY"
+    },
     {
       "termino": "jean alain rodríguez",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "UASD inaugura IX Cumbre Internacional de la Juventud y los Derechos Humanos",
       "enlace": "https://elnuevodiario.com.do/uasd-inaugura-ix-cumbre-internacional-de-la-juventud-y-los-derechos-humanos/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnpqbFokw-6CTMC0FG8nlGQCTpNsH8ZPHi79l3aK2QWCA5CIiTaWJnPesVZRs"
-    },
-    {
-      "termino": "dajabón",
-      "trafico": "1000+",
-      "noticia": "Militar sufre accidente en paracaídas durante ejercicio en Dajabón",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/04/paracaidista-sufre-accidente-en-dajabon-durante-ejercicios-militares/3740020",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq9-0bbu-LM3Fm9UjXA4aAHa888a--Re6AzDN2i7KC4nrj6zDQximeIV5hP2s"
     }
   ]
 }
