@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-05T00:53:45.114346-04:00",
-  "hora": "00:53",
+  "updated": "2026-12-05T07:04:48.503395-04:00",
+  "hora": "07:04",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "mavericks - spurs",
-      "trafico": "500+",
-      "noticia": "Spurs, Mavericks clash for spot in NBA Cup semifinals",
-      "enlace": "https://www.cbssports.com/nba/news/spurs-mavericks-clash-for-spot-in-nba-cup-semifinals/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7YaJGYwfOTRI2eeKOJ6Dd7MkIONHG0xKmWoJiL7cSF8Jpn-6Km9DsaP-rc-c"
+      "trafico": "1000+",
+      "noticia": "San Antonio Spurs vs. Dallas Mavericks Live Score and Stats - December 4, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261204_SA@DAL/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRNLHZ1EouGMtAnAIqZ7uMRVoCn6KfvI6utkspuTJWWzPXen2LzCu8-IqdsHE"
     },
     {
       "termino": "la habana",
       "trafico": "200+",
-      "noticia": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como  una clara provocación contrarrevolucionaria",
-      "enlace": "https://www.bbc.com/mundo/articles/cq143r36l35eo",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3YMtRa5amBMtnzZpFmccnCS7FEiDqSngX9yjZ5145RFyuNbXFn_ajQxMMI_s"
+      "noticia": "Con un perro y cargado de panfletos y comida: la travesía del canadiense Steve Edwin Mylrea sobre el cielo de La Habana",
+      "enlace": "https://elpais.com/us/2026-12-05/con-un-perro-y-cargado-de-panfletos-y-comida-la-travesia-del-canadiense-steve-edwin-mylrea-sobre-el-cielo-de-la-habana.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt4jbrsz5jQqQ5BGDhAVciRbqv9W9htBGNNQGr-izd0my35NGhYsGGQLJV-bQ"
     },
     {
       "termino": "gregory soto",
@@ -36,9 +36,9 @@
     {
       "termino": "hawks - 76ers",
       "trafico": "2000+",
-      "noticia": "Aaron Wiggins in the 4th quarter:",
-      "enlace": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/aaron-wiggins-in-the-4th-quarter/93097077007/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwZeH4lQQpcvztiTUJR-6Z59sxTpZaR3vddUq-RLL1_xefP0yC-Isx2SIehgc"
+      "noticia": "Tyrese Maxey: ‘I was terrible and it’s on me’",
+      "enlace": "https://www.talkbasket.net/232126-tyrese-maxey-i-was-terrible-and-its-on-me",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9Q23i-YVBlRKr1ZugARQhRdqdHp-xuf0plV8a1wLiSLfffD-B6pOI-b1-kdw"
     },
     {
       "termino": "uasd",
@@ -57,9 +57,16 @@
     {
       "termino": "deuda",
       "trafico": "500+",
-      "noticia": "Gobierno responde a cuestionamientos del PLD: destaca menor ritmo de crecimiento de la deuda externa",
-      "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/04/deuda-externa-dominicana-crece-por-debajo-del-promedio/3740456",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1iEcaiIILQmOgBnzCWA6_wHuI0WZpEVD71tvWU1YZuIcmf-GWDSAqQMLZArU"
+      "noticia": "Tras verlo solo un día y con urgencia, senadores elevan más de RD$75,000 millones el tope de deuda",
+      "enlace": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/04/senado-aprueba-aumento-del-tope-de-deuda-en-rd75000-millones/3740152",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYxmjgJ7kcXN8blvg4mjhIZxsopBdYpZRNLoN6J25wBnf1YkJgy5IgaCQb7V0"
+    },
+    {
+      "termino": "ruth empoderada video",
+      "trafico": "200+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "posiciones de alavés contra rcd espanyol de barcelona",
@@ -67,13 +74,6 @@
       "noticia": "Alavés vs Espanyol: Spanish La Liga stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/c3wy07j7k14nt",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-    },
-    {
-      "termino": "ruth empoderada video",
-      "trafico": "100+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
