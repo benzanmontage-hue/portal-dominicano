@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T11:26:22.889872-04:00",
-  "hora": "11:26",
+  "updated": "2026-12-05T11:36:47.728459-04:00",
+  "hora": "11:36",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -8,9 +8,16 @@
     {
       "termino": "manchester united - coventry city",
       "trafico": "200+",
-      "noticia": "Manchester United vs Coventry City: Premier League preview, team news, stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/cwvg2mj2n88yt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsn-TiTLTadQkcpc3q0E44udbLSNTUOD7qC1UXUnFCm0RwJvxsdY0WlT-R80w"
+      "noticia": "Pair train before Sky Blues clash",
+      "enlace": "https://www.manutd.com/en/news/shea-lacey-and-noussair-mazraoui-train-at-carrington-before-sky-blues-game",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz2a3XYq8G6WeoTVQhTIsjUAwj9UX0wwCkvGk65HGjQTgkIM5wAwk_MzY67Y0"
+    },
+    {
+      "termino": "twitch",
+      "trafico": "100+",
+      "noticia": "Twitch s new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+      "enlace": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS24CAeZScqKrHHYQBRVl7S2h550mBlRKgXgKIjYHosRMWzJCzY5zi081DnWao"
     },
     {
       "termino": "jennifer barreto",
@@ -64,16 +71,9 @@
     {
       "termino": "frontera",
       "trafico": "2000+",
-      "noticia": "Militar sufre accidente en paracaídas durante ejercicio en Dajabón",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/04/paracaidista-sufre-accidente-en-dajabon-durante-ejercicios-militares/3740020",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq9-0bbu-LM3Fm9UjXA4aAHa888a--Re6AzDN2i7KC4nrj6zDQximeIV5hP2s"
-    },
-    {
-      "termino": "mavericks - spurs",
-      "trafico": "1000+",
-      "noticia": "San Antonio Spurs vs. Dallas Mavericks Live Score and Stats - December 4, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261204_SA@DAL/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRNLHZ1EouGMtAnAIqZ7uMRVoCn6KfvI6utkspuTJWWzPXen2LzCu8-IqdsHE"
+      "noticia": "Cae militar al fallar el paracaídas durante ejercicio de las Fuerzas Armadas en Dajabón",
+      "enlace": "https://listindiario.com/la-republica/20261204/cae-militar-fallar-paracaidas-ejercicio-fuerzas-armadas-dajabon_932610.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuwjYKskhrKYIhbUH7j4SKUMyJ9EIkx9nVMKOCy1HjmT9GMoKo5DjJxWwVkOA"
     }
   ]
 }
