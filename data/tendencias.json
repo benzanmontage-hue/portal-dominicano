@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-05T10:13:28.805655-04:00",
-  "hora": "10:13",
+  "updated": "2026-12-05T10:23:52.048191-04:00",
+  "hora": "10:23",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "jennifer barreto",
+      "trafico": "100+",
+      "noticia": "Miss Universo 2026: a qué hora es la final en RD, dónde verla y cuándo desfila Melissa Núñez",
+      "enlace": "https://revistamercado.do/lifestyle/miss-universo-2026-hora-final-rd-donde-ver-melissa-nunez/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTllm6z9fGapj1oicweun0bxxnOpUcAPIRehPZgiQ8PkF8uI2boC-ghf5ilYfM"
+    },
+    {
+      "termino": "epic games",
+      "trafico": "100+",
+      "noticia": "PC users can claim a 9/10 ‘exceptional’ free game that’s one of 2025’s most underrated",
+      "enlace": "https://www.gamingbible.com/news/platform/pc/epic-games-store-pc-free-game-strange-antiquities-343831-20261204",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTz_RKpHVQ-a_zFLwLFO_AiKUdpQJDGApKHeDfqW1gLpW5UEkEWyZ_iWCVAjR0"
+    },
+    {
       "termino": "chelsea - liverpool",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Chelsea vs Liverpool: Premier League preview, team news, stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/c51k90y9wp8et",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgGe9E23IM-pVuZ2vKtTHOtaCdSFRwB8sv334QN4DXNPVllcn1PfmSFEX-aOg"
@@ -60,20 +74,6 @@
       "noticia": "Yankees Potential Free Agent Target: Gregory Soto",
       "enlace": "https://sports.yahoo.com/mlb/articles/yankees-potential-free-agent-target-140000213.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFO6lY5AsmKTTLYFFx7q32z2nBVlnDOdocF_3Dj_hc1fLyT_112NnPCzdZmsk"
-    },
-    {
-      "termino": "lotería",
-      "trafico": "2000+",
-      "noticia": "Las nuevas medidas para prevenir el lavado de activos en las bancas de lotería dispuestas por DGJA",
-      "enlace": "https://listindiario.com/la-republica/20261204/dgja-establece-nuevas-medidas-prevenir-lavado-activos-bancas-loteria_932626.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPHq9XWla0dbNt_vmx6ytZX1JGGDi6CO16hf4yYJahoxZ8EoOOvQuF1LNAUQc"
-    },
-    {
-      "termino": "hawks - 76ers",
-      "trafico": "2000+",
-      "noticia": "Dyson Daniels News: Double-doubles in win",
-      "enlace": "https://www.rotowire.com/basketball/headlines/dyson-daniels-news-double-doubles-in-win-542400",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpKtFF6bh9_sBlZfQTLLXCH_I4HjZVeThUqUNog6rxAgXYBYb7rzeZW-mzEzE"
     }
   ]
 }
