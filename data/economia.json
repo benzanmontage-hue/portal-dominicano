@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:31:33.547699-04:00",
+  "updated": "2026-12-04T20:41:57.653779-04:00",
   "fecha": "04/12/2026",
   "indicadores": [
     {
@@ -76,36 +76,8 @@
       "clave": "pib_pc",
       "nombre": "PIB per cápita",
       "unidad": "USD",
-      "ultimo": {
-        "año": "2025",
-        "valor": 11059.0
-      },
-      "historial": [
-        {
-          "año": "2025",
-          "valor": 11059.0
-        },
-        {
-          "año": "2024",
-          "valor": 10876.0
-        },
-        {
-          "año": "2023",
-          "valor": 10630.0
-        },
-        {
-          "año": "2022",
-          "valor": 10104.0
-        },
-        {
-          "año": "2021",
-          "valor": 8527.0
-        },
-        {
-          "año": "2020",
-          "valor": 7135.0
-        }
-      ]
+      "ultimo": null,
+      "historial": []
     },
     {
       "clave": "inflacion",
