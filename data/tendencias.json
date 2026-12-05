@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-05T19:06:36.844251-04:00",
-  "hora": "19:06",
+  "updated": "2026-12-05T19:16:59.852543-04:00",
+  "hora": "19:16",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "uasd",
+      "trafico": "1000+",
+      "noticia": "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana",
+      "enlace": "https://elnuevodiario.com.do/uasd-fortalece-su-presencia-en-el-este-con-la-inauguracion-de-su-subcentro-en-punta-cana/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbg3W_btQPpv9Mwhb-ijNB53D1_lv2GNTbjyOj8IbHnBTfw2-4i3ciP-jb9fg"
+    },
     {
       "termino": "classement fc barcelone – celta vigo",
       "trafico": "500+",
       "noticia": "FC Barcelone - Celta Vigo : les compositions officielles",
       "enlace": "https://www.footmercato.net/a4649357639792653859-fc-barcelone-celta-vigo-les-compositions-officielles",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQy8T8Fi7wubLL_2V5Ln7LQ--0SD6qdLWR4Nu0agoOWJW1Q8a_5k7sdzrmrMt8"
+    },
+    {
+      "termino": "posiciones de fc barcelona contra celta de vigo",
+      "trafico": "2000+",
+      "noticia": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star s best so far?",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEZZGovapuXoCV0nOFav6KSpK0klKj4mV_jd7rt50TFdBUkfGJaiVQeuHiQsA"
     },
     {
       "termino": "víctor robles",
@@ -29,9 +43,9 @@
     {
       "termino": "brentford - manchester city",
       "trafico": "500+",
-      "noticia": "Brentford 1-1 Man City: Igor Thiago hits late equaliser as Enzo Maresca s side miss chance to cut Arsenal s lead to one point",
-      "enlace": "https://www.skysports.com/football/news/13619632/brentford-0-1-man-city-erling-haalands-first-half-penalty-cuts-arsenals-lead-at-top-of-premier-league-to-one-point",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSf2SJO7D-yPd4AliD_lCoLIGCIPZbRR_vbfci6FLv50eCcxF6aTVluALYqH1o"
+      "noticia": "Brentford 1-1 Manchester City: Igor Thiago s late equaliser cancels out Erling Haaland s penalty",
+      "enlace": "https://www.bbc.com/sport/football/live/c69q8128neeet",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0vV5t_FqDFPa-BlAtUA1m1abNMuEORRhSvCzHyokvcOzvH_z1fFEOIeHEZFE"
     },
     {
       "termino": "precio de los combustibles",
@@ -39,13 +53,6 @@
       "noticia": "El problema de la caída de los precios del petróleo y la inflación dominicana",
       "enlace": "https://elnuevodiario.com.do/el-problema-de-la-caida-de-los-precios-del-petroleo-y-la-inflacion-dominicana/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR8Xtu0Dicrdlt5ZmugNbYkJ5VBBMc60NGskCZpG1LDkPzWIENO3LsOLsOBXQ"
-    },
-    {
-      "termino": "barcelone – celta vigo",
-      "trafico": "2000+",
-      "noticia": "Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead",
-      "enlace": "https://www.bbc.com/sport/football/live/cwdr1z4162p2t",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb1sfOWxvEmKuOqXld14_u6D4FAlX5vbW-3z9m7jSOvtjt916aw3kdN9FbJXo"
     },
     {
       "termino": "barcelona - celta de vigo",
@@ -67,13 +74,6 @@
       "noticia": "La Real Sociedad agranda su nubarrón ante el Villarreal y ya encadena cinco derrotas seguidas",
       "enlace": "https://elpais.com/deportes/futbol/2026-12-05/la-real-sociedad-agranda-su-nubarron-a-domicilio-ante-el-villarreal.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOxSoEpD-2laM-9Q0e53YCpLfiZFhEwdxzqNJr52wuLDWuYLFdcinYOMIA2JQ"
-    },
-    {
-      "termino": "frosinone - inter",
-      "trafico": "500+",
-      "noticia": "Frosinone-Inter è follia! Chivu sotto 4-1, super Pio entra e fa 4-4. E Spence sfiora il ribaltone al 95 !",
-      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/05-12-2026/frosinone-inter-risultato-gol-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqLuxlYATF93fA5qQyMt4BlMmXz8qzNrJTQn6IDI7KyPwjJcD2cLBgDmmocHg"
     }
   ]
 }
