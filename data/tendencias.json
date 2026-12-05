@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-05T07:04:48.503395-04:00",
-  "hora": "07:04",
+  "updated": "2026-12-05T07:15:32.206380-04:00",
+  "hora": "07:15",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "jasson domínguez",
+      "trafico": "100+",
+      "noticia": "¿Cómo impacta a las Águilas la salida de Jasson Domínguez?",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/04/como-impacta-la-salida-de-jasson-dominguez/3740614",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRARGzLldhEi7TGLPY-j_2GQI8bhWPZ6cZ1Dmw9XCwQ_tPwPSIGE0J-FAm_Q4E"
+    },
     {
       "termino": "mavericks - spurs",
       "trafico": "1000+",
@@ -36,9 +43,9 @@
     {
       "termino": "hawks - 76ers",
       "trafico": "2000+",
-      "noticia": "Tyrese Maxey: ‘I was terrible and it’s on me’",
-      "enlace": "https://www.talkbasket.net/232126-tyrese-maxey-i-was-terrible-and-its-on-me",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9Q23i-YVBlRKr1ZugARQhRdqdHp-xuf0plV8a1wLiSLfffD-B6pOI-b1-kdw"
+      "noticia": "Aaron Wiggins News: Catches fire in win",
+      "enlace": "https://www.rotowire.com/basketball/headlines/aaron-wiggins-news-catches-fire-in-win-542399",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgqpdjgHDHdwGYht0RUaLHbe1kTA9Yiltd0OexixDEzNQ29vi37InfJat3jDo"
     },
     {
       "termino": "uasd",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "posiciones de alavés contra rcd espanyol de barcelona",
-      "trafico": "200+",
-      "noticia": "Alavés vs Espanyol: Spanish La Liga stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/c3wy07j7k14nt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     }
   ]
 }
