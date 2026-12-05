@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-04T22:26:20.634966-04:00",
-  "hora": "22:26",
+  "updated": "2026-12-04T22:36:48.573719-04:00",
+  "hora": "22:36",
   "fecha": "04/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "mavericks - spurs",
+      "trafico": "200+",
+      "noticia": "Spurs, Mavericks clash for spot in NBA Cup semifinals",
+      "enlace": "https://www.cbssports.com/nba/news/spurs-mavericks-clash-for-spot-in-nba-cup-semifinals/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7YaJGYwfOTRI2eeKOJ6Dd7MkIONHG0xKmWoJiL7cSF8Jpn-6Km9DsaP-rc-c"
+    },
+    {
+      "termino": "la habana",
+      "trafico": "100+",
+      "noticia": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como  una clara provocación contrarrevolucionaria",
+      "enlace": "https://www.bbc.com/mundo/articles/cq143r36l35eo",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3YMtRa5amBMtnzZpFmccnCS7FEiDqSngX9yjZ5145RFyuNbXFn_ajQxMMI_s"
+    },
     {
       "termino": "gregory soto",
       "trafico": "100+",
@@ -60,20 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "béisbol",
-      "trafico": "100+",
-      "noticia": "¿Rumbo a Cooperstown? Cinco razones por las que Utley merece el Salón de la Fama",
-      "enlace": "https://www.mlb.com/es/news/chase-utley-argumentos-salon-de-la-fama",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBBdMMSFlMLmGU28BjlURKclPGlWHBM6qB97X84si6eyALASrxxwIW2pyiiLg"
-    },
-    {
-      "termino": "bolonia - roma",
-      "trafico": "100+",
-      "noticia": "VIDEO resumen: Bologna vs. Roma por la Serie A",
-      "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17602346/video-resumen-bologna-vs-roma-serie-a",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9Fiul_NiuJS0-BmSXQme_kSY87F1ttTDCh9wz05E7JOx1F8_4Ugh0f_Vcj-s"
     }
   ]
 }
