@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-05T15:37:48.914734-04:00",
-  "hora": "15:37",
+  "updated": "2026-12-05T15:48:08.836333-04:00",
+  "hora": "15:48",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "barcelona - celta de vigo",
+      "termino": "barcelone – celta vigo",
       "trafico": "200+",
+      "noticia": "The squad to face Celta",
+      "enlace": "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT51TNz5zg5z55qqKQdrD99iuyh2HwY-Yfdz6Xgm2elDp_m4tXZm-JWxeuqYow"
+    },
+    {
+      "termino": "barcelona - celta de vigo",
+      "trafico": "500+",
       "noticia": "Barcelona, sin Lamine Yamal y con otras 5 bajas vs Celta",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17604314/barcelona-vs-celta-laliga-convocatoria-bajas",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSISvZpUebCeNcBZojkBjdq-FaX8aFoK3Deu4yZBehIwZ5j8-ZCPOh6VNgYBXA"
@@ -31,7 +38,7 @@
       "trafico": "500+",
       "noticia": "Frosinone-Inter è follia! Chivu sotto 4-1, super Pio entra e fa 4-4. E Spence sfiora il ribaltone al 95 !",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/05-12-2026/frosinone-inter-risultato-gol-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG3rn6_-bifneRxvdSupJmZM11UlbX47wZW_IP37O28MeD_kDWhltuMoYrX7Q"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSco2T1tTpwC0ZKTmeTEsh54E6-BoJl2PaN0XX7_l39a4ss8R1tv-jlKDN-2DI"
     },
     {
       "termino": "real",
@@ -48,13 +55,6 @@
       "imagen": ""
     },
     {
-      "termino": "man utd vs coventry",
-      "trafico": "100+",
-      "noticia": "Manchester United game to take place after fan protest causes delay",
-      "enlace": "https://www.bbc.com/sport/football/articles/cqn0de2xn63wo",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzmgVmJydhGDVuDeFTscvI10vd06xxegEpF6yPQXBZWElJI0wPetDj5nbQTDA"
-    },
-    {
       "termino": "aston villa - crystal palace",
       "trafico": "200+",
       "noticia": "Aston Villa 3-3 Crystal Palace: Villa come from 3-0 down to rescue a draw",
@@ -64,8 +64,8 @@
     {
       "termino": "monza - como",
       "trafico": "100+",
-      "noticia": "El Como de Nico Paz sufrió un duro golpe ante Monza y se aleja de la cima",
-      "enlace": "https://www.espn.com.do/futbol/italia/nota/_/id/17603949/monza-vs-como-serie-a-fecha-14-italia-equipo-fecha-hora-y-tv-en-vivo",
+      "noticia": "VIDEO: resumen de Monza vs. Como por la Serie A",
+      "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17604405/video-resumen-monza-vs-como-serie-a-italia",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuIpcz3wnwHGJIa91hb62VrPAoaWUMnT01cifTvkd-xbO2L6KEHoYyz4SjMOI"
     },
     {
