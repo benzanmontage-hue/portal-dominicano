@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-05T16:39:57.287148-04:00",
-  "hora": "16:39",
+  "updated": "2026-12-05T16:50:22.059572-04:00",
+  "hora": "16:50",
   "fecha": "05/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "La isla que hoy comparten República Dominicana y Haití no siempre fue conocida como La Española. Antes de la llegada de Cristóbal Colón, en 1492, estaba habitada por pueblos indígenas que tenían sus propias formas de organización política, económic - Instagram",
-      "fuente": "Instagram",
-      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DX0E1eXdqYjdocTRYN194Q2xDcksyQldBWTAyVkZJTThWQWZPOUlFVXZwYlRQanJWanF2c2tiM2dnbVloLXZwaWpZU0hDSHJRUXc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sat, 05 Dec 2026 19:58:21 GMT",
-      "imagen": ""
-    },
     {
       "titulo": "Miches, pueblo y destino dominicano aferrado a su identidad - Diario Las Américas",
       "fuente": "Diario Las Américas",
@@ -27,6 +19,14 @@
       "dominio": "news.google.com",
       "fecha": "Sat, 05 Dec 2026 17:09:00 GMT",
       "imagen": "https://www.infobae.com/resizer/v2/V5YUPZR2YNCV7PPM2RFK7VATPY.jpg?auth=20606f056280c2ca3ed90105925c1d47b599c3744c8876260e8640235bf7ab53&smart=true&width=1200&height=630&quality=85"
+    },
+    {
+      "titulo": "La isla que hoy comparten República Dominicana y Haití no siempre fue conocida como La Española. Antes de la llegada de Cristóbal Colón, en 1492, estaba habitada por pueblos indígenas que tenían sus propias formas de organización política, económic - Instagram",
+      "fuente": "Instagram",
+      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DX0E1eXdqYjdocTRYN194Q2xDcksyQldBWTAyVkZJTThWQWZPOUlFVXZwYlRQanJWanF2c2tiM2dnbVloLXZwaWpZU0hDSHJRUXc?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 05 Dec 2026 19:58:21 GMT",
+      "imagen": ""
     },
     {
       "titulo": "Dominicana y Puerto Rico, otro capítulo de una histórica rivalidad en el Juego de Estrellas - Diario Libre",
@@ -45,14 +45,6 @@
       "imagen": "https://www.365scores.com/es/news/wp-content/uploads/2026/12/photo_4943149647509785773_y.jpg"
     },
     {
-      "titulo": "Detienen en República Dominicana al nieto de Alicia Alonso, acusado de agredir sexualmente a alumnas menores - 14ymedio",
-      "fuente": "14ymedio",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa3NVdGFFcTJ6Z1otYjZ6ZDRzYU40cW5YWC1mbkw2aEVHbHhTVlp5bzFOU3ZrQlRXZ2tSZFhTZVkwSWpfcjlZdXF3S3NXTjhMUEloUXExRHEzQ1ZUSkNpaDRydXU1dkx5N1ZLamZoSDJrTGhRdlVtVXZMMV9HWUgyWV9GRjhVaEVqclNuOUEtNldJaUlkd1I3NFZIN09OSGtJQndJeFE2cnVqeTBpQ3NlaGJrTHpBdU5hSHJyQURHQWtJVXNsYjRn?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sat, 05 Dec 2026 19:12:28 GMT",
-      "imagen": ""
-    },
-    {
       "titulo": "En República Dominicana, los jóvenes se preparan para ser los próximos guardianes de los corales - CNN en Español",
       "fuente": "CNN en Español",
       "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEVGWlhyVXl3TGphVG1ESi00NUt2SU1oUzdzR3A0bEVsTHpGLWJUcXJhc3JuNWJpZDJ2a1k0Tnl3Q2NfVmJWb3N6aG9VZlQxdzhaV1FUX3NyTng3VkE5d1EwRnp3M25pd1U5QnRjSGQ0UmVPVmxwcTI0NDVVZHR0NERtYkFBS25xY2ZERWJtWWhQZXZqWlpJLWdOQTd0Zlk?oc=5",
@@ -61,19 +53,35 @@
       "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/cte-fundemarpics-00-00-13-08-still002-1.jpg?c=16x9&q=w_800,c_fill"
     },
     {
+      "titulo": "Detienen en República Dominicana al nieto de Alicia Alonso, acusado de agredir sexualmente a alumnas menores - 14ymedio",
+      "fuente": "14ymedio",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa3NVdGFFcTJ6Z1otYjZ6ZDRzYU40cW5YWC1mbkw2aEVHbHhTVlp5bzFOU3ZrQlRXZ2tSZFhTZVkwSWpfcjlZdXF3S3NXTjhMUEloUXExRHEzQ1ZUSkNpaDRydXU1dkx5N1ZLamZoSDJrTGhRdlVtVXZMMV9HWUgyWV9GRjhVaEVqclNuOUEtNldJaUlkd1I3NFZIN09OSGtJQndJeFE2cnVqeTBpQ3NlaGJrTHpBdU5hSHJyQURHQWtJVXNsYjRn?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 05 Dec 2026 19:12:28 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana asume la presidencia del Comité Latinoamericano de Seguridad Interior - Impacto Media",
+      "fuente": "Impacto Media",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTXo4UHljaWQ2cXVQRG9wOWtXaEV4cU00V2Y0YWF4NDh4TFBMaTZqMEhaNjBFcDFSNXF1M0h6Tm43bVB1al9Ua1lQa29mMlpaVEJNc1gyY0tLRzFfYjZCc2g4Rm01ckdKZGlEaU96STM2TVEyblVJdzRYZllRM0NPNTBpeXFuZHN6RjZSclNBeHBPMjFRRzl0TWJFLWJsdGh2YmNnel82eFpCOWVwLTZva1BnNl9tcnZWUGI0ejNwUjItZUZaSFdEN2ZIclpNVW80YXhmajU0SzNuanp0SFRNRXU4RXlRS1N4R1QtSVN3?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 03 Dec 2026 22:00:00 GMT",
+      "imagen": "https://www.impactomedia.com/internacionales/republica-dominicana/republica-dominicana-asume-la-presidencia-del-comite-latinoamericano-de-seguridad-interior/social-image.jpg/"
+    },
+    {
+      "titulo": "Cómo el brutal asesinato de las hermanas Mirabal en República Dominicana dio origen al Día Internacional de la Eliminación de la Violencia contra la Mujer - BBC",
+      "fuente": "BBC",
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pVEJYVkx6RkpaVjl5QlFXcjZrZGt0Qno1V0MtTG5qaW5iUmc1SmRiX1A2WlRDYmxBWVU2YnVZRjRINjVLQUtNUm1NQTZiMkdvaFBBd05iVEFPLXZJ0gFiQVVfeXFMTkdRNDVSWUJZVjJiR1ZUUnpvMVZRZDNwaFpDdThvbXBOQjlsMWRWU3p0TFppZWtsQ3UyMmYtRE5fMWR0b3dFdUJvcWgteWhVVkp1MUdvajg2bEVJeTZsdkthekE?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0f3c/live/bb4defb0-e82f-11f1-917e-35f1674fb52c.png"
+    },
+    {
       "titulo": "Dominicana y Puerto Rico renuevan su rivalidad en el Hiram Bithorn - Momento Deportivo RD",
       "fuente": "Momento Deportivo RD",
       "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONzFaYkNMU01MQkJQbzlwaXdXTm8ybE9rRTNvNDdZcE5yaU1JT24wbXJFSUtqYkdEc3JkenlnOEdIVW9yaEx2c011S2RRcW1VOXJ2ajIzVVJOeTFQRkxiZzM2Tl9iZVlQM3NlVUNsREt4S2R6WVU4OHRiNG1PTUVadDNCZWgwaFIyRmNfWjhOY3BaZUlZYWNlVjN4Nl9tQ0E?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sat, 05 Dec 2026 18:21:40 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Trump indulta a Anuel AA - Remolacha",
-      "fuente": "Remolacha",
-      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LZUpWRGpUVkNrQlBCbEgzazVKTVc3S09iRGd6aU9uUFY1TXlySEpMSTJiNl9zeDBXbVlKYUdzUTNOZ0NjU3JKZWptUHViaTFJTV9POFBNcHRsTHBoNTNfNTVrSk9yd9IBa0FVX3lxTE5rQ1QxcjNqSU9rMWdCTkt3bGd1TldkR01BMkYwSktQdFptU09JM0dna2VZb0QtckczTkthSC03a3c0SFdCZ0FMaVRZSFYzcHZPSkF0YnNzYi1pWEZVcU5GaDNuY19oOEpwQk1F?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sat, 05 Dec 2026 15:07:28 GMT",
       "imagen": ""
     },
     {
@@ -85,12 +93,12 @@
       "imagen": ""
     },
     {
-      "titulo": "No importa que tipo de juega sea, cuando es entre RD y Puerto Rico se disfruta en grande. Juegos RD vs Puerto Rico Se dan buenos Cada vez que se celebran partidos en Puerto Rico, Miami o Nueva York, y se involucran choques entre la República Domin - Instagram",
-      "fuente": "Instagram",
-      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sb094ZDh4MG1sN0ZQYUtuSVpaRHdPRWoxcWNTMlZqS0JHQnZwclN0dllOZXhQVTUySzN3NFQxeUFpNnozci15b1ZxZHliclhtNGc?oc=5",
+      "titulo": "Dominicana enfrenta a Uruguay con los ojos puestos en la Copa Oro - ESPN Deportes",
+      "fuente": "ESPN Deportes",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEd4VjNKUFBRN0ZUVmhISC1MWkNqSFQyRVhEUW9aNUZKYVR3MW5qcGlmd044MlRFSHEwZU82VEQ5ZkVpTFlncTNFbUpFbThKNXlfbTZlQl9IMnVscy1YeTB0VmZWRW9hT0JqcV9yamd3dVJzY2tzWERnYzZ3T3pDclR5OF95RmJLbHpDQk9JOXVZdUJPV29KNC1ZZ0xnSmVzVGhTNlRXTjl6X3ZtU3dIY1RCelFJdjQ?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Sat, 05 Dec 2026 12:00:12 GMT",
-      "imagen": "https://scontent.cdninstagram.com/v/t39.30808-6/934799308_1166812049331053_7649997478104541234_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=cOElF75AD6sQ7kNvwG3ogZM&_nc_oc=AdrO2ZvZWRgbkTsCE-DozoyTzrEYFxUcyBcKDP1mBSbeTJGTtBKME_YdwR6ktASiacQ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=sO4U94vaAz8gGcUpVyes9w&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW480ZVzQ-80U6FF3hV0oR10U_U_Fsb_4z6lerFrXneew&oe=6B19EC98"
+      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "imagen": ""
     },
     {
       "titulo": "Ministerio Público responde a defensa de los urbanos: En una organización criminal cada quien juega un rol - Diario Libre",
@@ -98,14 +106,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa0oybm50OVpPZUdoODVnUE9yaHBDMVBrLUhqY0N4SUJpUTYyTEwwejVWdzVPYkw4a08yV241THVkRG91R2tBN19zR1FQMmVvN2lENk1QRUdWRDBWSTdzbjN6NjlHQWdjaWlScGh6T3FBUzhEVmJKemlzU0lBUG9WSmQ2dG9hZ3R2ME1FX1hJWVRqVkJHeEttOVZsNHhmSm84LW5WcmQ3RjFoNVNOV1Rrc3dGa254M1EyUTJONmg2Rjh3X290TUotaWpxazdsSmRh0gHWAUFVX3lxTE1reUxOV1F5QWRxWWs2Mnk0X2FSdDhqQnRvRGxXenBvXy11bjJ2eGFiRTFrcUc2WW9zMzBLSVJaX2lFOVJ5Z1V3cWdnaENlVm1jWXVkbDFTeGZSaXJYV0FuOTR1TWVfNVliX3I5VU05NUlsN3dLVWVBMDI2eV9BWmd0cndhSkNidGlaNDJVU3A0VWxGRno5MFlYWjlDU3dTbXlmTXRSblh5VWUxcGV6SEN0d0RYUVZvSktkSVBaX0ZMbHJMSjdyQk5YMm9yTl84c0RWMGNtaWc?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sat, 05 Dec 2026 18:05:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Dominicana enfrenta a Uruguay con los ojos puestos en la Copa Oro - ESPN Deportes",
-      "fuente": "ESPN Deportes",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEd4VjNKUFBRN0ZUVmhISC1MWkNqSFQyRVhEUW9aNUZKYVR3MW5qcGlmd044MlRFSHEwZU82VEQ5ZkVpTFlncTNFbUpFbThKNXlfbTZlQl9IMnVscy1YeTB0VmZWRW9hT0JqcV9yamd3dVJzY2tzWERnYzZ3T3pDclR5OF95RmJLbHpDQk9JOXVZdUJPV29KNC1ZZ0xnSmVzVGhTNlRXTjl6X3ZtU3dIY1RCelFJdjQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
       "imagen": ""
     },
     {
