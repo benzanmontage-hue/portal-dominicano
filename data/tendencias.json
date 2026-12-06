@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-06T15:03:04.664143-04:00",
-  "hora": "15:03",
+  "updated": "2026-12-06T15:13:35.388477-04:00",
+  "hora": "15:13",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "juventus - udinese",
+      "trafico": "100+",
+      "noticia": "Troppa Juventus per l’Udinese: a Torino finisce 4-0",
+      "enlace": "https://www.messaggeroveneto.it/speciali/udinese-calcio/juventus-udinese-risultato-cronaca-gol-calcio-serie-a-qrdfmlsu",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST-Xl99lWm7K39G5gERuF4i8uip_1f25LYkQq7HT2Ozvhr8P0jsdFvabpXOdQ"
+    },
     {
       "termino": "laliga",
       "trafico": "200+",
@@ -15,9 +22,9 @@
     {
       "termino": "classement ath. bilbao – real madrid",
       "trafico": "500+",
-      "noticia": "Bilbao - Real Madrid : les compositions officielles",
-      "enlace": "https://www.footmercato.net/a1453358611953697836-bilbao-real-madrid-les-compositions-officielles",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-PT_wDcEqd0vYo9wNX-9q-k73tOBR3CEiVUqdIhTuoESBxrVOwxYNY39arg0"
+      "noticia": "L entêtement de Mourinho et l imprudence de Tchouaméni empêchent le Real Madrid de percer le mystère de San Mamés",
+      "enlace": "https://twaslnews1.twaslnews.com/8985133/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7AR7YPA3TlQURuvHGglpWsSzA4Q05-C7bimSB55d10zVTxyit8zBqh_i2Dng"
     },
     {
       "termino": "tottenham - arsenal",
@@ -67,13 +74,6 @@
       "noticia": "Lourdes Gurriel Jr. se une a los Tigres del Licey",
       "enlace": "https://www.superregional.com/noticias/lourdes-gurriel-jr-se-une-a-los-tigres-del-licey",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR243sfxnWDWPcGS8WLx000w0mK1uaGA3Z_UkOf1n5XIzeEqHMdaDEaoTLd-wI"
-    },
-    {
-      "termino": "osasuna - elche c. f.",
-      "trafico": "100+",
-      "noticia": "Declaraciones de Aimar Oroz tras su espectacular gol al Elche",
-      "enlace": "https://kirolakeitb.eus/es/futbol/equipos/osasuna/2026/12/06/declaraciones-aimar-oroz-osasuna-tras-espectacular-gol-al-elche-liga-2026/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUlhc4YODXKkdmX2AVJksQmu6Vb6byjj4XN4qOkbWJCRyWfQVX0IEfPwe7FfY"
     }
   ]
 }
