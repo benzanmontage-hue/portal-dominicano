@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T18:01:11.242196-04:00",
+  "updated": "2026-12-06T18:11:38.531375-04:00",
   "fecha": "06/12/2026",
-  "hora": "18:01",
+  "hora": "18:11",
   "total_juegos": 53,
   "juegos": [
     {
@@ -43,11 +43,10 @@
       "compania": "Nacional",
       "juego": "Lotería Nacional",
       "numeros": [
-        "83",
-        "74",
-        "69"
+        "24",
+        "15"
       ],
-      "fecha": "2026-12-05T04:00:00.000Z",
+      "fecha": "2026-12-06T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d47c"
     },
     {
@@ -367,12 +366,12 @@
       "compania": "Anguila",
       "juego": "La Cuarteta 6:00 PM",
       "numeros": [
-        "58",
-        "48",
-        "92",
-        "14"
+        "78",
+        "36",
+        "06",
+        "95"
       ],
-      "fecha": "2026-12-05T04:00:00.000Z",
+      "fecha": "2026-12-06T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d629"
     },
     {
@@ -617,10 +616,10 @@
       "compania": "Leidsa",
       "juego": "Super Palé",
       "numeros": [
-        "57",
-        "83"
+        "61",
+        "24"
       ],
-      "fecha": "2026-12-05T04:00:00.000Z",
+      "fecha": "2026-12-06T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d465"
     }
   ],
@@ -629,11 +628,10 @@
       "compania": "Nacional",
       "juego": "Lotería Nacional",
       "numeros": [
-        "83",
-        "74",
-        "69"
+        "24",
+        "15"
       ],
-      "fecha": "2026-12-05"
+      "fecha": "2026-12-06"
     },
     {
       "compania": "Loteria Real",
