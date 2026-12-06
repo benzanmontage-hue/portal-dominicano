@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-06T18:22:02.088835-04:00",
-  "hora": "18:22",
+  "updated": "2026-12-06T18:32:26.571463-04:00",
+  "hora": "18:32",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "milan - parma",
+      "trafico": "100+",
+      "noticia": "Scudetto, ora c è anche il Milan! Jashari entra e rovescia il Parma, Amorim aggancia Inter e Roma",
+      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Milan/06-12-2026/milan-parma-live-risultato-e-gol-in-diretta-serie-a.shtml",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8_P9W3Za31gzP3GOrtdFga38c0SItz49QoTOlvSBxDNistqajI9Mjcvf4JvQ"
+    },
+    {
       "termino": "atletico madrid",
       "trafico": "200+",
-      "noticia": "Licensable picture: Atletico De Madrid V Real Betis Balompie - LaLiga EA Sports 2026/27",
-      "enlace": "https://www.reutersconnect.com/item/atletico-de-madrid-v-real-betis-balompie-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBZRkExVDY",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKR66IXV942aj7R60qBN7jxkgDRi_EejOOpH-5dJ18bCPQ0gxzEH_2vnTcrng"
+      "noticia": "Licensable picture: LaLiga - Atletico Madrid v Real Betis",
+      "enlace": "https://www.reutersconnect.com/item/laliga-atletico-madrid-v-real-betis/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzYxUFhEWkE",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCXL2Y3RCZdZRE2lXh_dSPfnAP-jj1RArneRGSxrf8OB2AUz8jeRsjvR5g8pM"
     },
     {
       "termino": "rockets - suns",
@@ -22,16 +29,16 @@
     {
       "termino": "lotería leidsa",
       "trafico": "1000+",
-      "noticia": "Chofer de camión recibe RD$43 millones de Leidsa luego de litis por el boleto con expareja",
-      "enlace": "https://elnacional.com.do/nacionales/chofer-camion-recibe-rd-43-millones-leidsa-luego-litis-boleto-expareja_587988.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhH_ZeOXSRSjohxT022oZPhC-VQDv4ej1z-X6yQb_QVt4fWHWk5AzK0KezKbY"
+      "noticia": "Ganó RD$43 millones en el Loto, pero no pudo recibirlos de inmediato: ¿qué pasó?",
+      "enlace": "https://hoy.com.do/vivir/loterias/gano-rd-43-millones-loto-pudo-recibirlos-inmediato-paso_1110979.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTafO0rfdr696J2oVRT2N78vPLt2GezfbJ716VNz5zZOXBhBW6icB2Lf7ocZU8"
     },
     {
       "termino": "atlético madrid - real betis",
       "trafico": "5000+",
       "noticia": "Atlético de Madrid 5 - 6 Betis: resumen, goles y resultado de LaLiga EA Sports",
       "enlace": "https://as.com/futbol/primera/atletico-de-madrid-betis-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXdsmKWLgxhBX36sddHCee0MXrQL74wDWvTjqoNb2p-vZMEgv1lhy_B8u069c"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0LNbc-NS1GBPnpPF7a_NTUtV6KKzNfqHTCwWY-Tr8lV7z_gv5Ih-LXnaPkYo"
     },
     {
       "termino": "getafe - valencia c. f.",
@@ -52,10 +59,10 @@
       "trafico": "100+",
       "noticia": "Juve, per una volta è tutto facile: Conceiçao e Woltemade super, poker all Udinese",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/06-12-2026/juve-udinese-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqba9gFufI-YcS0A7T7uGCBy3WfnJj0nXEOP1SJp0Vt1LXv23RQuQGdpK_cDQ"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEJIgKy5G_xr-0Mi9uMNUm5y7WNwuWm43uAwvTZTl8ZuKXBmA27XdkoE1kH5I"
     },
     {
-      "termino": "laliga",
+      "termino": "la liga",
       "trafico": "200+",
       "noticia": "Breaking: injury keeps Mbappe out of starting line-up against Bilbao",
       "enlace": "https://twaslnews1.twaslnews.com/8973521/",
@@ -64,16 +71,9 @@
     {
       "termino": "classement ath. bilbao – real madrid",
       "trafico": "500+",
-      "noticia": "Deux expulsions en une minute ! Coup dur pour le Real Madrid",
-      "enlace": "https://twaslnews1.twaslnews.com/8978118/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbY94teWHqNxprk51kuWi3HEMULvn2xqZse59_453tq-VM4FqLQyStUUrkqfI"
-    },
-    {
-      "termino": "tottenham - arsenal",
-      "trafico": "500+",
-      "noticia": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener",
-      "enlace": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcSCjHyUGJyzos6RR2wJmZ4AO4RbfJoqfLMs-hoMsuuzNauZgOmGNAnwmZgL0"
+      "noticia": "Real Madrid : le tacle dangereux de Tchouameni, expulsé contre Bilbao",
+      "enlace": "https://www.footmercato.net/a1426170371068719382-real-madrid-la-faute-dangereuse-de-tchouameni-expulse-contre-bilbao",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZ5eSg6fE8ygJirey_fhbaFUvb2FyzWtX8H4gk32wIAx9V3cArVk2jTGO8eEw"
     }
   ]
 }
