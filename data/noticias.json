@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T19:34:54.033689-04:00",
-  "hora": "19:34",
+  "updated": "2026-12-06T19:45:17.404308-04:00",
+  "hora": "19:45",
   "fecha": "06/12/2026",
   "total": 15,
   "noticias": [
@@ -26,6 +26,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdUFoSnE0Sm1xX1FIWHg1S3BVSFVLQnRWYU9OcmhudExDcWVDVUxpQTFGamU4WnpENW81VU9MQ3RVQ3dBZHRHVnRSWHBiZ3RpdWVGSW15eTJJOFA3cGZQcU13Zi1LYWtXSFlaYV9wZmV2OFZBUTVlSFNvRm10S0dXQTluX2ZENlBDQXNPUzFhSmlObW5iZjRpNFRrZ21ieUJpUkpnUDBzaUpOZkNRbDJRRmJ0UWx4TTh6RDgySDhpUGdzNE9JYTJwdnJpUU1qNVFxQkN0X3J0eF_SAfMBQVVfeXFMUDIyMVBPS2ZhMVhPQVNhVlNtYkNRWTRiRjBwQmN0amRWTy1uMUJFZnFnOHVhYVJBT2gxcThWZWRmVFlmVWliM3FYSWJPcW1ycW1MeGtaM2JDNkxrQ2lVcXFIRUU3ZUFkR3hSaC04dVlRZXFvMm91YzBtOGVSTDF3OWl4QVNWX1BMRjZnYXRTYUw0NDRnT3RRbHpPVENXdUR4UmJMNjJzRUx0UUtMRzlSYWdyZkFJM18zSlN6ZGw5djRraUVIOG9RNlF4aTF2RktKelk5Q2FwVHpRUGRLTG53cWtTSW56YWxDeUdsdGZBMEZFbzdr?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sun, 06 Dec 2026 22:31:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Uruguay goleó 5-0 a República Dominicana - ESPN Deportes",
+      "fuente": "ESPN Deportes",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWFBObGt5ZW04V2dHOHBjQmpuNVprMUJwc0RId1FMazNqRkhSNEdqQ1ZoRjVBZjQtcmd0bmRkbS1GRjdwNHBmUDVheVNyX2VWT3o5U0pLaUdPMUJQZzk4NEg0NE9PLW1ETXlFaTBVRHVuazN1OGtHMEY5TlRSYjh5Q21SSnJ2UEdGOXlBYWJ4M3ZzcVBWdTB2WXVZcERBN1RBRElxaXNjN2lWVDdfSTNwUWg5ZTZyZHdndF83YmtuSjh2MDBXN2J6SkRVT0RSRVZRTjYya0gwVk1JYTNIeWxWYXdoN1ZhYnM?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
       "imagen": ""
     },
     {
@@ -77,6 +85,14 @@
       "imagen": ""
     },
     {
+      "titulo": "Paulino añade primer voto dominicano en encuesta anual de PL - Prensa Latina",
+      "fuente": "Prensa Latina",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3p3c1hoaGI4d2xpNWpnUXNtZjBiLVVqLW9XZEh4SWJwQ0pDcWxNYjFKZ2V1ZjlfLVlQbmgwVnZ4UXktdUdOc1JtNlVSd0tzR2wzUXQwcm13dE5WVnJFSU5BSFRZcU5lUm9RWUhReGt2bklUOEltUE1DNWExWGRZQkE0SXRidlRkd2c3b2RHQlg5U1NhUGFYaGNqZHNfYVRYbmxv?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 06 Dec 2026 15:35:00 GMT",
+      "imagen": ""
+    },
+    {
       "titulo": "República Dominicana vence a Puerto Rico en Duelo del Caribe - AlMomento.net",
       "fuente": "AlMomento.net",
       "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmUxUWQxSGlyTzF2RTAzbmJfZnduOXUxNnhKN2U3NTZqWWpEM3d6US03VXprTFc5Y1U3RjA3OXg3UEZwc0JFcm1XcEZYR2FMTkd6SHBSMTlVOFdwcG1FUjBZeFJmSmhFc3JvVkVLN1gycnIwbGMzWDRnVGZmZjR3aGUzVzJTTXRYamVr?oc=5",
@@ -104,22 +120,6 @@
       "titulo": "Dominicana enfrenta a Uruguay con los ojos puestos en la Copa Oro - ESPN Deportes",
       "fuente": "ESPN Deportes",
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEd4VjNKUFBRN0ZUVmhISC1MWkNqSFQyRVhEUW9aNUZKYVR3MW5qcGlmd044MlRFSHEwZU82VEQ5ZkVpTFlncTNFbUpFbThKNXlfbTZlQl9IMnVscy1YeTB0VmZWRW9hT0JqcV9yamd3dVJzY2tzWERnYzZ3T3pDclR5OF95RmJLbHpDQk9JOXVZdUJPV29KNC1ZZ0xnSmVzVGhTNlRXTjl6X3ZtU3dIY1RCelFJdjQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "La secundaria concentró las mayores tasas de abandono y repitencia escolar en República Dominicana - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdWwycE9UdzlURFliY19aVlhZVkpKWFp1c091V0xsc1RZWDFQVWQ0U3NSdVlMNUlyb0JIWG81MzJPd29JWnRyU29UMGN0eWtTdzVnVl9FMWNwMWhsZEJZQmhsQjk4TkQ1bE12WjZwU1JHeFhmb3ZMSTBrWGhrOVpjdUM5NmtJOENRVDN4cGszYUtpOTVZelExcklLSzVNNl9xSUJNOG5zVEJEQlppbmdCdVRsMlVBZ0JhTm9YSVVIbW1POTh2Rm14M1VTUkozS3lYN3NReHNhSzRvRHQ5a0RzcC1mN05NckpXWUlF0gGGAkFVX3lxTE1JTV9vTnpsYW5MYVc3X2l5NmhNVkUwNVVDWkRTVTBRazlYNllzeklzV001LXhNQWVqQl9BTHlNdndyRm1BdGJwSFhPZ0M5TU1XenJ2SW5teDNoTVJldGtpdWZPVjdkUkhSQWxIRUdMVS03T1hWbVFIWk5GZF80R01Bb0xNdzlnMEdMSW4yTndQb3RhT1VnMzJsTjhBOHdrN0p4MEVOaklEZGVyTVhlNnVGLTFGSC1wbS1ZS2F2d2pFUVNBek1SemhjeUxyYTE0Q1JtaHBlWUUtLTR2WUNxd1U3cDVhQlllQjhTcUMydGlXd0R2blJzb2lRNzd0LXhYVUtGMmVfUHc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 16:49:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana termina su 2026 cayendo ante Uruguay - ESPN Deportes",
-      "fuente": "ESPN Deportes",
-      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3dJZ0VvNFVMMHcyVVp0cklqQ3VmMnRYUlNPOWdXY1lYck9YMjQ4S2hVaVNyNWxybEktVVk5VDYyRzA5V1FGNF84ZHVGcmliclo2Ym1jbXZ1amlic1U3ejNBSm9UbmhXc0xsZnZPRXhjaWxzRnl1akl2b3dXSG9pZFFpTS00SHZqRjlKWjVQUUZuNUdKLTcyUVVkUlVqSnBObDB1Y0R6NA?oc=5",
       "dominio": "news.google.com",
       "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
       "imagen": ""
