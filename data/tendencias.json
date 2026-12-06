@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-06T16:26:26.538158-04:00",
-  "hora": "16:26",
+  "updated": "2026-12-06T16:36:47.641971-04:00",
+  "hora": "16:36",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "rockets - suns",
+      "trafico": "200+",
+      "noticia": "Tari Eason illness update ahead of Suns",
+      "enlace": "https://www.talkbasket.net/232341-tari-eason-illness-update-ahead-of-suns",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-plOcchad6auXBMth10jARVZX5ZzYxkVdlWY286WLK30QVZzrLWRUL-Rotgg"
+    },
+    {
       "termino": "atlético madrid - real betis",
       "trafico": "1000+",
-      "noticia": "Atlético de Madrid - Betis, hoy en directo: última hora de LaLiga EA Sports en vivo",
-      "enlace": "https://as.com/futbol/primera/atletico-de-madrid-betis-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-oPwhhMTZXpWz5AqzJ7nW0NjY3WoYTXEATdcFevf4_xLve1JdiYg08jwsPRM"
+      "noticia": "¡EN VIVO! Atlético de Madrid y Betis juegan un gran duelo por LaLiga",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17609491/atletico-madrid-vs-betis-en-vivo-fecha-15-la-liga",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRha2Jqn-oZudxp-moOyP8mhU42_NNDwCWVdr1cKtiUWXTGBq7kMu2wS4epooI"
     },
     {
       "termino": "getafe - valencia c. f.",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Valencia se aleja del descenso con goleada ante Gefate",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17609643/valencia-javier-aguirre-goleada-getafe-sale-descenso",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2inM9aunTzlDVNwnv5PdmMzmGieenmLumJJaOgoHymHdPRIdX7TmzXBM6csQ"
@@ -32,6 +39,13 @@
       "noticia": "Licensable picture: Athletic Club v Real Madrid - LaLiga EA Sports 2026/27",
       "enlace": "https://www.reutersconnect.com/item/athletic-club-v-real-madrid-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMDNGS1hPOA",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTu91qfibaseq-yYCz_NGbuLce-mxnebq8WINgVNTekIlkJinGErqJyHbxCiPg"
+    },
+    {
+      "termino": "la liga",
+      "trafico": "200+",
+      "noticia": "Barcelona goes 9 points clear in La Liga and Inter draws 4-4 in Serie A spectacle",
+      "enlace": "https://www.foxsports.com/articles/soccer/barcelona-goes-9-points-clear-in-la-liga-and-inter-draws-44-in-serie-a-spectacle",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
     },
     {
       "termino": "classement ath. bilbao – real madrid",
@@ -60,20 +74,6 @@
       "noticia": "Salud Pública confirma primera persona positiva al cólera y la primera muerte por dengue en RD",
       "enlace": "https://listindiario.com/la-republica/20261206/salud-publica-confirma-primera-muerte-dengue-primera-persona-positiva-colera_932762.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLoW0GES0bwg4w4fjgb_RiCjIb3fZArbf4P-va2R56hMczCPUge1iGAS0EXA8"
-    },
-    {
-      "termino": "newcastle - sunderland afc",
-      "trafico": "200+",
-      "noticia": "Newcastle United 0-1 Sunderland: Black Cats win at St James  Park",
-      "enlace": "https://www.bbc.com/sport/football/live/c6pqr4nnlzwwt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC040YYcQDMHh8ds6Waz88R3Dj-nbEqt1ScIuBlDEH4DDTKReVqEAp1qF8Zbg"
-    },
-    {
-      "termino": "proyecto de ley",
-      "trafico": "200+",
-      "noticia": "Antonio Marte denuncia a diputado cuyo proyecto de ley reproduce hasta los errores del suyo",
-      "enlace": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/04/corte-apelacion-valverde-en-proyecto-de-ley-de-penalo/3740597",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjY3dBdFYT8az-0m14Fa5-28-aGgmTqG3jzKxUQTjxV2Dm-yRvrDVJaMvUA5k"
     }
   ]
 }
