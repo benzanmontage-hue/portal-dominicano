@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-06T07:42:52.007556-04:00",
-  "hora": "07:42",
+  "updated": "2026-12-06T07:53:11.367250-04:00",
+  "hora": "07:53",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nayib bukele",
+      "trafico": "100+",
+      "noticia": "La ofensiva de Bukele en Haití: las lecciones de su modelo de seguridad",
+      "enlace": "https://hoy.com.do/el-mundo/ofensiva-bukele-haiti-lecciones-modelo-seguridad_1110636.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXzZZAPwsRBsy7B_UjQr9CnT-p9_syFzYdEnwhtGnALGf_QJxl44IdiGrwDRQ"
+    },
+    {
+      "termino": "wellington cepeda",
+      "trafico": "100+",
+      "noticia": "Licey releva de sus funciones a Gilbert Gómez y designa a Wellington Cepeda como interino",
+      "enlace": "https://listindiario.com/el-deporte/beisbol/20261205/licey-releva-funciones-gilbert-gomez-designa-wellington-cepeda-interino_932778.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2gffYrsmofr1027fE6ajyer-MVM-vxJm2eDd3xnNAEjUll0TiRGikFWuOvC0"
+    },
     {
       "termino": "trail blazers - grizzlies",
       "trafico": "500+",
@@ -60,20 +74,6 @@
       "noticia": "Yankees’ New Outfielder Turns Heads With Machine Gun Move Immediately After Agreement",
       "enlace": "https://sports.yahoo.com/mlb/articles/yankees-outfielder-turns-heads-machine-165943272.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBZGFhCWuKvJehME_qGWTJ-03LFKtRCfda23BGISQ-Z_KQcAycjdxszbkKUNo"
-    },
-    {
-      "termino": "contaminación",
-      "trafico": "500+",
-      "noticia": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a representantes de la empresa",
-      "enlace": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_wsEq7cK2L4x3tVl-jgF43f0Y1vz5B4vXzeU2zb-slhinmqavLhu_fomIB_8"
-    },
-    {
-      "termino": "fc barcelona",
-      "trafico": "200+",
-      "noticia": "Preocupación e incertidumbre con Pedri",
-      "enlace": "https://as.com/futbol/preocupacion-e-incertidumbre-con-pedri-f202612-n/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ6755lqANb0a1NuBHi_2ZZqVwYine6k8GpBMdRcw7pBwgGptTx6D9jMzQKjQ"
     }
   ]
 }
