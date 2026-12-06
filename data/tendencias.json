@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-06T11:01:39.549050-04:00",
-  "hora": "11:01",
+  "updated": "2026-12-06T11:12:04.989982-04:00",
+  "hora": "11:12",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "newcastle - sunderland afc",
+      "trafico": "100+",
+      "noticia": "Newcastle vs Sunderland LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream",
+      "enlace": "https://www.skysports.com/football/live-blog/13619545/newcastle-vs-sunderland-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7vdJycvcopW3q8DlixWBbzt2yVTR8JtY76MEVjah0tgZ9dSpVE_DywTn6nEM"
+    },
     {
       "termino": "proyecto de ley",
       "trafico": "100+",
@@ -27,6 +34,13 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThyjFIhpjUskw4EMzxOlp6nxX7iQCEyFZzLFIEy9rWP7Uk6MeVXEXB8MiS_1E"
     },
     {
+      "termino": "junior lake",
+      "trafico": "100+",
+      "noticia": "LIDOM se impone a Puerto Rico en el Duelo del Caribe",
+      "enlace": "https://www.mlb.com/es/news/lidom-se-impone-a-puerto-rico-en-el-duelo-del-caribe",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtKuhh7XchAUJpsg8ja2q_DMKMpn5KR04y59NI7oJ0pUXuw8Js7KaE8rcF5mQ"
+    },
+    {
       "termino": "f1",
       "trafico": "200+",
       "noticia": "Formula 1 to race in Abu Dhabi through 2040",
@@ -43,16 +57,16 @@
     {
       "termino": "lluvia",
       "trafico": "200+",
-      "noticia": "El tiempo del domingo 6 de diciembre en España: lluvias en Valencia",
-      "enlace": "https://www.rtve.es/noticias/20261205/tiempo-espana-domingo-6-diciembre/17345944.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRPwMI3srECcC2HPr2EtPYKJrYm36BgPcaqFGtNHvQUvpzbKMXgJXgIz7ieGg"
+      "noticia": "Vaguada y viento del este provoca aguaceros este domingo",
+      "enlace": "https://listindiario.com/la-republica/20261206/vaguada-viento-provoca-aguaceros-domingo_932788.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPOBSf2WA_Hpg4QeNyMPx43bJrR99ErrNjls4s4N11k3OXr-tMmLcD8s3auf8"
     },
     {
       "termino": "nayib bukele",
       "trafico": "500+",
-      "noticia": "La ofensiva de Bukele en Haití: las lecciones de su modelo de seguridad",
-      "enlace": "https://hoy.com.do/el-mundo/ofensiva-bukele-haiti-lecciones-modelo-seguridad_1110636.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXzZZAPwsRBsy7B_UjQr9CnT-p9_syFzYdEnwhtGnALGf_QJxl44IdiGrwDRQ"
+      "noticia": "Despliegue de 2,500 soldados salvadoreños en Haití reaviva esperanzas, pero deja dudas",
+      "enlace": "https://listindiario.com/las-mundiales/20261205/despliegue-2-500-soldados-salvadorenos-haiti-reaviva-esperanzas-deja-dudas_932712.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD2sWXDY4Xs5EvaQoZOSOoT50wicPkzcYzXqfEIOnl5WTYCzoPgn_T5XiXDPA"
     },
     {
       "termino": "wellington cepeda",
@@ -60,20 +74,6 @@
       "noticia": "Licey releva de sus funciones a Gilbert Gómez y designa a Wellington Cepeda como interino",
       "enlace": "https://listindiario.com/el-deporte/beisbol/20261205/licey-releva-funciones-gilbert-gomez-designa-wellington-cepeda-interino_932778.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2gffYrsmofr1027fE6ajyer-MVM-vxJm2eDd3xnNAEjUll0TiRGikFWuOvC0"
-    },
-    {
-      "termino": "trail blazers - grizzlies",
-      "trafico": "500+",
-      "noticia": "Memphis Grizzlies vs. Portland Trail Blazers Live Score and Stats - December 5, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261205_MEM@POR/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUbHLMpUy7NOX6xDx_wZSAAYnxSlV30vS95BiV-Vt1qsocAZi3Eu_OIo5DfTw"
-    },
-    {
-      "termino": "roberto salvarezza",
-      "trafico": "500+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
