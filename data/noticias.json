@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-06T14:31:42.973320-04:00",
-  "hora": "14:31",
+  "updated": "2026-12-06T14:42:05.743263-04:00",
+  "hora": "14:42",
   "fecha": "06/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "En un estadio Hiram Bithorn a casa llena y en medio de un ambiente de júbilo y entusiasmo, la República Dominicana derrotó siete carreras por cuatro a Puerto Rico, en una nueva edición de El Duelo del Caribe. El conjunto dominicano se alzó con la victori - Instagram",
-      "fuente": "Instagram",
-      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNcVN0OHQzVVFRUXBMZVBQTWF5bVhWZDJLNmZZLVpvS1g5WXNDclhDWjdkSS1jcFp5ZzIxOE9DVHV1d1hIc3l1cDRuUXFobGlWVXc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 13:07:56 GMT",
-      "imagen": "https://scontent.cdninstagram.com/v/t51.82787-15/945584777_18648976618041593_8087219348093594415_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nwPPY3OTrJ4Q7kNvwHIGFHU&_nc_oc=AdqQdY1j7aLiUIFMGXXQG4BKeubYrGIWK6PLDQd4oaCOrLdG6ZNOuG9g_jyioS1JG1c&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=oNaEN_haAEJTrMg0eScMgw&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUy1PcQD2q5KiDPRYgVSN7dSQ1GYnScbjEZcgEjtJ4PIg&oe=6B1B6F05"
-    },
     {
       "titulo": "LIDOM se impone a Puerto Rico en el Duelo del Caribe - MLB.com",
       "fuente": "MLB.com",
@@ -19,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Sun, 06 Dec 2026 04:10:13 GMT",
       "imagen": ""
+    },
+    {
+      "titulo": "En un estadio Hiram Bithorn a casa llena y en medio de un ambiente de júbilo y entusiasmo, la República Dominicana derrotó siete carreras por cuatro a Puerto Rico, en una nueva edición de El Duelo del Caribe. El conjunto dominicano se alzó con la victori - Instagram",
+      "fuente": "Instagram",
+      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNcVN0OHQzVVFRUXBMZVBQTWF5bVhWZDJLNmZZLVpvS1g5WXNDclhDWjdkSS1jcFp5ZzIxOE9DVHV1d1hIc3l1cDRuUXFobGlWVXc?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 06 Dec 2026 13:07:56 GMT",
+      "imagen": "https://scontent.cdninstagram.com/v/t51.82787-15/945584777_18648976618041593_8087219348093594415_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nwPPY3OTrJ4Q7kNvwHIGFHU&_nc_oc=AdqQdY1j7aLiUIFMGXXQG4BKeubYrGIWK6PLDQd4oaCOrLdG6ZNOuG9g_jyioS1JG1c&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=oNaEN_haAEJTrMg0eScMgw&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUy1PcQD2q5KiDPRYgVSN7dSQ1GYnScbjEZcgEjtJ4PIg&oe=6B1B6F05"
     },
     {
       "titulo": "República Dominicana donará cinco vehículos blindados al contingente salvadoreño en Haití, afirmó Félix Ulloa - Infobae",
@@ -53,36 +53,20 @@
       "imagen": ""
     },
     {
-      "titulo": "Arrestan al nieto de Alicia Alonso en República Dominicana por presunta agresión sexual contra menores - Periódico Cubano",
-      "fuente": "Periódico Cubano",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMDBUbUhCbjIyUWpndlhidjRpNVdUSXhqQnlmY21iTDdnOVQ5RllaT2hZZDYtaE1OQzl2THRzdkNqUHo4QTZKOHJ1UWFqQ0ZjY0JJejI3bUpvcnNHZ2gtNG1kLU1MejdvUnJFR2RrMzE0VmFOTzV1LUw3cVFybm1IQU9ucHVVYnhRdjZieGFpUU1Zel9qeW1BTmVuMEFyVjlxUHhqOWRzNF93QnIxaUp1cUV4RmppVU1TQ0p5Y0FkaUFxWFRfSXU4cy1jZzVzVENr0gGEAkFVX3lxTFBIM3FtRGdUZmF4RlU1dlVJTVVhak9HaXREM3VwVWJ0UThWaHFYV1BNQUFnWmtmVHFYZkQxMTFQUmNjWFNsUERGWl94aUp2dEZ0T29aZTJYam5Eck9McTlJOHRwLWtjN3gwZXlybGJXdGNlczNUVnMta21YdE1Qa3EzdlFrRXJ0N2p4cFdqd1JnTHUzam9neERHSU50bzhEb3I2Wm14a0hiMTJqRnpHSjRWeENMcm9nR2VWbkR2MW51WTFBX29yVzRHYnQyaFJBb1JlQW5seWNZSHRFRnQ0MW8tNG5oM3lUWG54NnFQOGpNYXZmdFlvaDdIanFPMUpkemc2b2o0?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 18:13:15 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana vence 7-4 a Puerto Rico en emocionante Duelo del Caribe - Noticias Telemicro",
-      "fuente": "Noticias Telemicro",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1B3MTRkZHFQQ0QxWF9Ta1FaRzNJSUUtVjB1YVNvYU9zQUluS2RseEZYbzBJUnhVMnJBZ203Q2JKR25URm1LV0E1UlhPU3owZmNyaGppTUlkVkJaY3NDS3djM1lQUWRHZWEtRTVvVFBIOWhNcHpmdkxHT1ZxbTlZQ3FQYXR5dUFZTnp1M1BZSzZ5TXBKRzYzLS1SN0xUeFYyUkE?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 12:31:27 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana vence 7-4 a Puerto Rico en el Duelo del Caribe - DiarioDigitalRD",
-      "fuente": "DiarioDigitalRD",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0VXbVdMQ1JiM2N2dGpIemtOSmZlVFM4MHZMLTU4VW53QlZsWnlVVE1rM1E5ZzFGcGVXWmtFbzlNeVlNQm1kNVhPU05SQlVld09rVjRERHFod2Utb0lCTzNtUnVYVFhMdUdVUlpQUFZoV1ZZT3F4cTMxeC0tYVVLaXlzalJLQjYtUnVQU3hxMkJkUlRMNlVhUGVRU085aVJpdThMRERNQmJ5SkFhVU04Q29n?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 11:14:45 GMT",
-      "imagen": "https://diariodigitalrd.b-cdn.net/2026/12/Junior-Lake-zzzz-1170x630.jpeg"
-    },
-    {
       "titulo": "República Dominicana vence a Puerto Rico en Duelo del Caribe - AlMomento.net",
       "fuente": "AlMomento.net",
       "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmUxUWQxSGlyTzF2RTAzbmJfZnduOXUxNnhKN2U3NTZqWWpEM3d6US03VXprTFc5Y1U3RjA3OXg3UEZwc0JFcm1XcEZYR2FMTkd6SHBSMTlVOFdwcG1FUjBZeFJmSmhFc3JvVkVLN1gycnIwbGMzWDRnVGZmZjR3aGUzVzJTTXRYamVr?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sun, 06 Dec 2026 06:04:51 GMT",
       "imagen": "https://almomento.net/wp-content/uploads/2026/12/Gemini_Generated_Image_8v27pf8v27pf8v27-728x415-1.jpg?w=728"
+    },
+    {
+      "titulo": "Paulino añade primer voto dominicano en encuesta anual de PL - Prensa Latina",
+      "fuente": "Prensa Latina",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3p3c1hoaGI4d2xpNWpnUXNtZjBiLVVqLW9XZEh4SWJwQ0pDcWxNYjFKZ2V1ZjlfLVlQbmgwVnZ4UXktdUdOc1JtNlVSd0tzR2wzUXQwcm13dE5WVnJFSU5BSFRZcU5lUm9RWUhReGt2bklUOEltUE1DNWExWGRZQkE0SXRidlRkd2c3b2RHQlg5U1NhUGFYaGNqZHNfYVRYbmxv?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 06 Dec 2026 15:35:00 GMT",
+      "imagen": ""
     },
     {
       "titulo": "República Dominicana vence a Puerto Rico en el Duelo del Caribe - Hoy Digital",
@@ -93,19 +77,11 @@
       "imagen": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/06/6b15471e75d54.jpeg"
     },
     {
-      "titulo": "República Dominicana vence 7-4 a Puerto Rico en el Duelo del Caribe - Periódico EL JAYA",
-      "fuente": "Periódico EL JAYA",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb0ZXZ3pjeHV4MW5nSzdncl9mTE9GZi1oOFdyMGVjR2JTQVYxUnhoYnBXd2RvcG1kUWprOXVEalVvWGtObG52OVJhWVprbEpLWEowNVJ4VXRMNUg0NUgtVVp0Xy1rZGM5LTA1RWFpdlMycWpNVlozS3hjS3hZbXFnUWlSS2N2bU5RTHVZdmtlaGlRdnd5QV9xcXE4OE5FQTQ?oc=5",
+      "titulo": "Enrique “Kike” Hernández encendió la fiesta en el Bithorn, pero Puerto Rico cayó ante Dominicana en el “Duelo del Caribe” - El Nuevo Día",
+      "fuente": "El Nuevo Día",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVpCYjBWWkFXTDJyelRHSW8wUmFkX1NlMEJVTGs0VElHUUtwZThlMEF4Vl9ENUdXeW1iQ0xOaFEyRTNYSWRHWDJYSklLQXF0ZWxDVDZyMDhjeVNuRUdwWDAxUThZc2hmUUdITlZKVk52dERRdUFXVk9uRGN4UHNzRHpWa2V4bGR1UlRrUzFqOVpCbFA0Z0poZ01SellxNDFXdWg2bGJxa0lrbjNTaThoZ0JxU3JZTzM5bDljMkltT3YtRFE3N2VwOXhHaEJUZkhYdTNyZl9QZHpCYkZWTzVjUWVLcWt4Vm1abGZwcXpvS3RXMk5yOThvM0dyWQ?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 14:20:59 GMT",
-      "imagen": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-    },
-    {
-      "titulo": "Paulino añade primer voto dominicano en encuesta anual de PL - Prensa Latina",
-      "fuente": "Prensa Latina",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3p3c1hoaGI4d2xpNWpnUXNtZjBiLVVqLW9XZEh4SWJwQ0pDcWxNYjFKZ2V1ZjlfLVlQbmgwVnZ4UXktdUdOc1JtNlVSd0tzR2wzUXQwcm13dE5WVnJFSU5BSFRZcU5lUm9RWUhReGt2bklUOEltUE1DNWExWGRZQkE0SXRidlRkd2c3b2RHQlg5U1NhUGFYaGNqZHNfYVRYbmxv?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 15:35:00 GMT",
+      "fecha": "Sun, 06 Dec 2026 17:07:21 GMT",
       "imagen": ""
     },
     {
@@ -122,6 +98,30 @@
       "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEd4VjNKUFBRN0ZUVmhISC1MWkNqSFQyRVhEUW9aNUZKYVR3MW5qcGlmd044MlRFSHEwZU82VEQ5ZkVpTFlncTNFbUpFbThKNXlfbTZlQl9IMnVscy1YeTB0VmZWRW9hT0JqcV9yamd3dVJzY2tzWERnYzZ3T3pDclR5OF95RmJLbHpDQk9JOXVZdUJPV29KNC1ZZ0xnSmVzVGhTNlRXTjl6X3ZtU3dIY1RCelFJdjQ?oc=5",
       "dominio": "news.google.com",
       "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "La isla que hoy comparten República Dominicana y Haití no siempre fue conocida como La Española. Antes de la llegada de Cristóbal Colón, en 1492, estaba habitada por pueblos indígenas que tenían sus propias formas de organización política, económic - Instagram",
+      "fuente": "Instagram",
+      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DX0E1eXdqYjdocTRYN194Q2xDcksyQldBWTAyVkZJTThWQWZPOUlFVXZwYlRQanJWanF2c2tiM2dnbVloLXZwaWpZU0hDSHJRUXc?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 05 Dec 2026 19:58:21 GMT",
+      "imagen": "https://scontent.cdninstagram.com/v/t51.82787-15/943582439_18648805498041593_4768959006872121561_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=E54JzK2_SzAQ7kNvwEFolqo&_nc_oc=Adp5zqod1-kJs-nrFcuL8vgJXsrR5lsNApM6ZGP9K-DnYuKOifufGUOTzbDaMHv_6dM&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NPm9l8sDpSYvla3E0TUK2w&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUYyKKkPSuRDHcMUHTJkbTs_iy4j5PeNp6UekUoeAnXcQ&oe=6B1A79F1"
+    },
+    {
+      "titulo": "República Dominicana vence 7-4 a Puerto Rico en el Duelo del Caribe - Ensegundos.do - Howl.Link",
+      "fuente": "Howl.Link",
+      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBLaW9pYlhlQnNCX0xWS3BoWVBTbnRzUEVJMUlQeGhONVk1OXZNMXpNRXJrTTdPbm1vRkdr?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 06 Dec 2026 11:47:19 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana: Niño de un año murió tras incendiarse la habitación donde dormía - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLXJsTEhjRzJOTGJOWmhrVGVqSE4wb1RZdjRzTXhfQzNuQm9pTHZLVHUyWEpCWUE4T0ZOOUdHaVgtVjVmYVlaYXV6TUQxRmVnd0FRNF9BX0hXU3RuV1BUZ1NjUE5XUmUxN1VSQ0FUMXQ4NEpNWmo5T3RPZHdxMnVEWEVFajBVZmgzS0hFVHU1MFNLc2pPcTJfdWpFQTE1RTNUWXJ5NDUtcmNKWUVXN01MVmlhd2dTV2duTzVpMW9yR1ROcC0tX09qWmt4a2h2SFlNX0lpUEczTEt0UdIB9AFBVV95cUxQS2JYeXdqbnZrYWFielRMYmZPd1hWYkVfNGh3Rl9rbGNEMVRqRGJjRFdNdDA1Y29FTDh4QmZ5Um90cERjQXdoVXRpQ1VJQjhRdmZGWU9CZThyM0RtLTZaUVRxOGt2MkhqSkMwRmtTeG43Z2lNU0ZMbzNnY2xfMnB3eUhIWkxoSkFvNWhmYXZHZ2tuNnRHUDZvc0ZNcUV5OGgwMmphTHVHTzFXVGxvVVVaUnBhWUlfU2pHX2FKZjBkSy1tVHFXaEdSemY4NnRLYVJ3b0hkVWpXcmZmNUt5Y1FYc2R5UFpmNzdndkNKM3hhZVg1cHM4?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 06 Dec 2026 03:33:00 GMT",
       "imagen": ""
     }
   ]
