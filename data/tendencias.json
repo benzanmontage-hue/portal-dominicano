@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-06T09:17:47.874008-04:00",
-  "hora": "09:17",
+  "updated": "2026-12-06T09:28:11.073539-04:00",
+  "hora": "09:28",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "marlyne barrett",
+      "trafico": "100+",
+      "noticia": "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48",
+      "enlace": "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrb9hOFbYUQGvr0C2qOPYmUOjeRXyMmmVh9SxcQ6EXH9PSTmZVkG4fNHKHQGc"
+    },
     {
       "termino": "nayib bukele",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Liga : même sans Lamine Yamal, le FC Barcelone surclasse le Celta de Vigo",
       "enlace": "https://www.footmercato.net/a5903633570505757996-liga-meme-sans-lamine-yamal-le-fc-barcelone-surclasse-le-celta-de-vigo",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-WZyCNUEGeXHEzAZG4Zu_MeySMsJLXPg92S-AZJXuFz6uHpzwLEHn-wV61cc"
-    },
-    {
-      "termino": "ferretería",
-      "trafico": "5000+",
-      "noticia": "Multan con RD$55 millones a dueño de 2 ferreterías por vender arena y cemento en la acera",
-      "enlace": "https://elnacional.com.do/economia/multan-rd-55-millones-dueno-2-ferreterias-vender-arena-cemento-acera-cielo-abierto_588043.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTknNMp2KHAh3KKlI5M1uPNAK21w5J7m5_-f9SPKvYLRauE0P84jALmaNZDoY"
     }
   ]
 }
