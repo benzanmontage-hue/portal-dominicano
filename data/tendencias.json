@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-06T14:21:15.881185-04:00",
-  "hora": "14:21",
+  "updated": "2026-12-06T14:31:41.142433-04:00",
+  "hora": "14:31",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "la liga",
-      "trafico": "10000+",
-      "noticia": "Barcelona, sin Lamine Yamal y con otras 5 bajas vs Celta",
-      "enlace": "https://www.espn.com.do/futbol/espana/nota/_/id/17604314/barcelona-vs-celta-laliga-convocatoria-bajas",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV3u-n6h8ZpZE_3qDQcSwqTrwIOGLpdD1P1DEhkzPMGN9bj-hezpqPDAbKlDk"
-    },
     {
       "termino": "laliga",
       "trafico": "200+",
@@ -22,9 +15,9 @@
     {
       "termino": "classement ath. bilbao – real madrid",
       "trafico": "200+",
-      "noticia": "Athletic 1-1 Real Madrid (Dec 6, 2026) Game Analysis",
-      "enlace": "https://www.espn.com/soccer/report/_/gameId/401882785",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjNUInSyOaEJiJA-nmZ8MeH_yJVKzpiIvD1ASkANy2mxJIWb2FGmYDKMa3g54"
+      "noticia": "Bilbao - Real Madrid : les compositions officielles",
+      "enlace": "https://www.footmercato.net/a1453358611953697836-bilbao-real-madrid-les-compositions-officielles",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-PT_wDcEqd0vYo9wNX-9q-k73tOBR3CEiVUqdIhTuoESBxrVOwxYNY39arg0"
     },
     {
       "termino": "tottenham - arsenal",
@@ -74,6 +67,13 @@
       "noticia": "Lourdes Gurriel Jr. se une a los Tigres del Licey",
       "enlace": "https://www.superregional.com/noticias/lourdes-gurriel-jr-se-une-a-los-tigres-del-licey",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR243sfxnWDWPcGS8WLx000w0mK1uaGA3Z_UkOf1n5XIzeEqHMdaDEaoTLd-wI"
+    },
+    {
+      "termino": "osasuna - elche c. f.",
+      "trafico": "100+",
+      "noticia": "Declaraciones de Aimar Oroz tras su espectacular gol al Elche",
+      "enlace": "https://kirolakeitb.eus/es/futbol/equipos/osasuna/2026/12/06/declaraciones-aimar-oroz-osasuna-tras-espectacular-gol-al-elche-liga-2026/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUlhc4YODXKkdmX2AVJksQmu6Vb6byjj4XN4qOkbWJCRyWfQVX0IEfPwe7FfY"
     }
   ]
 }
