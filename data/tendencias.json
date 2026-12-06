@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-06T10:30:27.435287-04:00",
-  "hora": "10:30",
+  "updated": "2026-12-06T10:40:54.765539-04:00",
+  "hora": "10:40",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "athletic - real madrid",
+      "trafico": "500+",
+      "noticia": "Athletic - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy",
+      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/athletic-r-madrid/2026/12/06/01_0101_20261206_174_186-directo.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQan4vy6O3kw0vpsRG-sMlwLPYGlteyn_J_172OGjmmI1HKtsFNAMTl1fbmyzQ"
+    },
+    {
       "termino": "osasuna - elche c. f.",
       "trafico": "100+",
-      "noticia": "Osasuna introduce tres novedades en el once ante el Elche",
-      "enlace": "https://www.infobae.com/espana/agencias/2026/12/06/osasuna-introduce-tres-novedades-en-el-once-ante-el-elche/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
+      "noticia": "Federico Redondo es titular en Elche en su visita al Osasuna",
+      "enlace": "https://es-us.noticias.yahoo.com/deportes/federico-redondo-titular-elche-visita-125600368.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThyjFIhpjUskw4EMzxOlp6nxX7iQCEyFZzLFIEy9rWP7Uk6MeVXEXB8MiS_1E"
     },
     {
       "termino": "f1",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Formula 1 to race in Abu Dhabi through 2040",
       "enlace": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-abu-dhabi-through-2040.4G9wt2dpguhRnQFW63Tn47",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrmce16WlPecr54qNnfYp_91GxufXWiUJ_gr4o_nnLfJLZN1ma0vLKmdlssD4"
@@ -28,10 +35,10 @@
     },
     {
       "termino": "lluvia",
-      "trafico": "100+",
-      "noticia": "El tiempo del domingo 6 de diciembre en España: lluvias en Valencia",
-      "enlace": "https://www.rtve.es/noticias/20261205/tiempo-espana-domingo-6-diciembre/17345944.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRPwMI3srECcC2HPr2EtPYKJrYm36BgPcaqFGtNHvQUvpzbKMXgJXgIz7ieGg"
+      "trafico": "200+",
+      "noticia": "La AEMET avisa de lluvias «persistentes» en la Comunidad Valenciana: estas son las zonas afectadas",
+      "enlace": "https://okdiario.com/comunidad-valenciana/aemet-avisa-lluvias-persistentes-comunidad-valenciana-estas-son-zonas-afectadas-21297621",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOryK26IsXdXMgKNTb609ttvSepoaSutzeOqOiVRp8n8OTXK0PLX0w9RVrqr0"
     },
     {
       "termino": "nayib bukele",
@@ -67,13 +74,6 @@
       "noticia": "Ganó RD$43 millones en el Loto, pero no pudo recibirlos de inmediato: ¿qué pasó?",
       "enlace": "https://hoy.com.do/vivir/loterias/gano-rd-43-millones-loto-pudo-recibirlos-inmediato-paso_1110979.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTafO0rfdr696J2oVRT2N78vPLt2GezfbJ716VNz5zZOXBhBW6icB2Lf7ocZU8"
-    },
-    {
-      "termino": "pistons - celtics",
-      "trafico": "1000+",
-      "noticia": "Boston Celtics vs. Detroit Pistons Live Score and Stats - December 5, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261205_BOS@DET/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEu4WK4k2z2afyCWki0abbzigzw2U_3JoxFJp81X0DsYgXBR-apk6PQSJFs7k"
     }
   ]
 }
