@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T08:46:35.213331-04:00",
-  "hora": "08:46",
+  "updated": "2026-12-06T08:57:00.343992-04:00",
+  "hora": "08:57",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -48,6 +48,13 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEu4WK4k2z2afyCWki0abbzigzw2U_3JoxFJp81X0DsYgXBR-apk6PQSJFs7k"
     },
     {
+      "termino": "combustible",
+      "trafico": "500+",
+      "noticia": "Gobierno ruso califica de «bastante difícil» situación en mercado interno de combustible",
+      "enlace": "https://elnuevodiario.com.do/gobierno-ruso-califica-de-bastante-dificil-situacion-en-mercado-interno-de-combustible/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhkjYL1noogfiTbRZFyDdWzfbW4gcYqwbj9hJc3rMP61LjXbnEKe_xjSmTViw"
+    },
+    {
       "termino": "uasd",
       "trafico": "2000+",
       "noticia": "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana",
@@ -67,13 +74,6 @@
       "noticia": "Multan con RD$55 millones a dueño de 2 ferreterías por vender arena y cemento en la acera",
       "enlace": "https://elnacional.com.do/economia/multan-rd-55-millones-dueno-2-ferreterias-vender-arena-cemento-acera-cielo-abierto_588043.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTknNMp2KHAh3KKlI5M1uPNAK21w5J7m5_-f9SPKvYLRauE0P84jALmaNZDoY"
-    },
-    {
-      "termino": "posiciones de fc barcelona contra celta de vigo",
-      "trafico": "2000+",
-      "noticia": "Claves del triunfo del Barcelona vs Celta en LaLiga, J15",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17606283/barcelona-vs-celta-laliga-claves-triunfo-jornada-15",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrfw5V0_fPdhyoDgmnFbkpQHiRaNDo1RewTl1pjpNjYTgkVjXu_rX6pc4s-48"
     }
   ]
 }
