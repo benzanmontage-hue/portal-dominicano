@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-05T20:19:16.789859-04:00",
-  "hora": "20:19",
+  "updated": "2026-12-05T20:29:38.115540-04:00",
+  "hora": "20:29",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "combustible",
+      "trafico": "200+",
+      "noticia": "El problema de la caída de los precios del petróleo y la inflación dominicana",
+      "enlace": "https://elnuevodiario.com.do/el-problema-de-la-caida-de-los-precios-del-petroleo-y-la-inflacion-dominicana/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR8Xtu0Dicrdlt5ZmugNbYkJ5VBBMc60NGskCZpG1LDkPzWIENO3LsOLsOBXQ"
+    },
     {
       "termino": "uasd",
       "trafico": "2000+",
@@ -41,18 +48,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPPFYujzMt8bivcbCHs5vtYGX_X135_YMfddwNy-EiUGlW00uTMml2kfcPQak"
     },
     {
-      "termino": "precio de los combustibles",
-      "trafico": "200+",
-      "noticia": "El problema de la caída de los precios del petróleo y la inflación dominicana",
-      "enlace": "https://elnuevodiario.com.do/el-problema-de-la-caida-de-los-precios-del-petroleo-y-la-inflacion-dominicana/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR8Xtu0Dicrdlt5ZmugNbYkJ5VBBMc60NGskCZpG1LDkPzWIENO3LsOLsOBXQ"
-    },
-    {
       "termino": "barcelone – celta vigo",
       "trafico": "2000+",
-      "noticia": "Barcelona 4-1 Celta Vigo (Dec 5, 2026) Game Analysis",
-      "enlace": "https://www.espn.com/soccer/report/_/gameId/401882783",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5N0YDWRuBhqnijYyUJudGgMmWwg9_SVMuf_dNWjVQvNd6amBkKGuRtvTZF1A"
+      "noticia": "Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead",
+      "enlace": "https://www.bbc.com/sport/football/live/cwdr1z4162p2t",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb1sfOWxvEmKuOqXld14_u6D4FAlX5vbW-3z9m7jSOvtjt916aw3kdN9FbJXo"
     },
     {
       "termino": "barcelona - celta de vigo",
