@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-06T19:45:15.897070-04:00",
-  "hora": "19:45",
+  "updated": "2026-12-06T19:55:39.097659-04:00",
+  "hora": "19:55",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "thunder - lakers",
+      "trafico": "200+",
+      "noticia": "Luka Doncic, surging Lakers visit slumping Thunder",
+      "enlace": "https://www.cbssports.com/nba/news/luka-doncic-surging-lakers-visit-slumping-thunder/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUbHLMpUy7NOX6xDx_wZSAAYnxSlV30vS95BiV-Vt1qsocAZi3Eu_OIo5DfTw"
+    },
+    {
       "termino": "knicks - wizards",
       "trafico": "200+",
-      "noticia": "Wizards vs. Knicks (Dec 6, 2026) Live Score",
-      "enlace": "https://www.espn.com/nba/game/_/gameId/401937099/wizards-knicks",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSiP0nC-pCnLsQQiKi-GobacZqntTf-ZzHe7oH0b6M1zlqByhN-unZTl2RrHM"
+      "noticia": "Knicks host Wizards as both teams look to snap four-game skids",
+      "enlace": "https://www.cbssports.com/nba/news/knicks-host-wizards-as-both-teams-look-to-snap-four-game-skids/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUbHLMpUy7NOX6xDx_wZSAAYnxSlV30vS95BiV-Vt1qsocAZi3Eu_OIo5DfTw"
     },
     {
       "termino": "river plate - independiente",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "classement atlético madrid – real betis balompié",
-      "trafico": "1000+",
+      "trafico": "500+",
       "noticia": "Atlético 5-6 Betis (Dec 6, 2026) Game Analysis",
       "enlace": "https://www.espn.com/soccer/report/_/gameId/401882784",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQoN77trfDsTsObnI-N9ktMQAH1_OGO92kxoAMW3Ohj2DsUTDI4uvuE7Nuveg"
@@ -67,13 +74,6 @@
       "noticia": "Valencia se aleja del descenso con goleada ante Gefate",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17609643/valencia-javier-aguirre-goleada-getafe-sale-descenso",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2inM9aunTzlDVNwnv5PdmMzmGieenmLumJJaOgoHymHdPRIdX7TmzXBM6csQ"
-    },
-    {
-      "termino": "comunicador miguel mercedes",
-      "trafico": "100+",
-      "noticia": "Muere en accidente de tránsito Miguel Mercedes, conocido como “El papá de las redes”",
-      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/06/muere-en-accidente-miguel-mercedes-el-papa-de-las-redes/3741509",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2CZ1IMZb-D7AM7tHhbwNaJwENs0qkyVrUavvSiActLtiiJEcMq8RSjpQtbcQ"
     }
   ]
 }
