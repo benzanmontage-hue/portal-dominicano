@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-06T14:00:26.061816-04:00",
-  "hora": "14:00",
+  "updated": "2026-12-06T14:10:51.254641-04:00",
+  "hora": "14:10",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la liga",
+      "trafico": "10000+",
+      "noticia": "Barcelona, sin Lamine Yamal y con otras 5 bajas vs Celta",
+      "enlace": "https://www.espn.com.do/futbol/espana/nota/_/id/17604314/barcelona-vs-celta-laliga-convocatoria-bajas",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV3u-n6h8ZpZE_3qDQcSwqTrwIOGLpdD1P1DEhkzPMGN9bj-hezpqPDAbKlDk"
+    },
+    {
+      "termino": "laliga",
+      "trafico": "200+",
+      "noticia": "Vinicius on the bench: Real Madrid s predicted line-up against Bilbao",
+      "enlace": "https://www.goal.com/en/news/vinicius-on-the-bench-real-madrid-s-predicted-line-up-against-bilbao/bltc3dd67d359081114",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbbLpwv2Q1T9mvwgWkQIwvwnWmQtN1fihDfpKB_c5H7Er2z3OI1f8wkmS37Mw"
+    },
     {
       "termino": "classement ath. bilbao – real madrid",
       "trafico": "200+",
@@ -17,7 +31,7 @@
       "trafico": "200+",
       "noticia": "Tottenham Hotspur vs Arsenal: Premier League preview, team news, stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRZQdyKYx31LFdWcYjFSBSQ0muTAIthIK9aZo824q1epowKAlP4E9Ye-Wb-8Q"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh9dMfxorWATknYtBmarxxfRvTVX5BRnZwJ_bl9YbzzhP4hT23-elOeLU7CD0"
     },
     {
       "termino": "lotería la suerte",
@@ -60,20 +74,6 @@
       "noticia": "Lourdes Gurriel Jr. se une a los Tigres del Licey",
       "enlace": "https://www.superregional.com/noticias/lourdes-gurriel-jr-se-une-a-los-tigres-del-licey",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR243sfxnWDWPcGS8WLx000w0mK1uaGA3Z_UkOf1n5XIzeEqHMdaDEaoTLd-wI"
-    },
-    {
-      "termino": "osasuna - elche c. f.",
-      "trafico": "100+",
-      "noticia": "Aimar Oroz marca uno de los goles de la temporada... ¡se fue de cuatro!",
-      "enlace": "https://www.marca.com/futbol/osasuna/2026/12/06/aimar-oroz-marca-goles-temporada-cuatro.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrpIGDdMLFOfdbWRclzBB42PwLgEbifLUOQpBN-K_4BP0RkXDryzEQZAom-Ps"
-    },
-    {
-      "termino": "junior lake",
-      "trafico": "200+",
-      "noticia": "LIDOM se impone a Puerto Rico en el Duelo del Caribe",
-      "enlace": "https://www.mlb.com/es/news/lidom-se-impone-a-puerto-rico-en-el-duelo-del-caribe",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtKuhh7XchAUJpsg8ja2q_DMKMpn5KR04y59NI7oJ0pUXuw8Js7KaE8rcF5mQ"
     }
   ]
 }
