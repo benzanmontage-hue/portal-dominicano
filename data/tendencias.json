@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-06T17:50:34.789357-04:00",
-  "hora": "17:50",
+  "updated": "2026-12-06T18:01:12.309577-04:00",
+  "hora": "18:01",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "atletico madrid",
+      "trafico": "100+",
+      "noticia": "ATLETICO DE MADRID Vs. REAL BETIS BALOMPIE Liga EA Sport 26/27, MATCHDAY 15 (12.06.26)",
+      "enlace": "https://www.reutersconnect.com/item/atletico-de-madrid-vs-real-betis-balompie-liga-ea-sport-2627-matchday-15-120626/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDAyWU5TVVM",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ40UMAtTG1FAbWF5cDV7SzZwevDnWNX0jxAiJEeyd1dJhJd9zbdDrNAHJGFY"
+    },
     {
       "termino": "rockets - suns",
       "trafico": "500+",
@@ -13,11 +20,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdPivTno47LYLzc2sO70LaDxsfIDvHEdTY9ZILnRaUc8ePVJ6Z-ByoMdNED_0"
     },
     {
+      "termino": "lotería leidsa",
+      "trafico": "1000+",
+      "noticia": "Ganó RD$43 millones en el Loto, pero no pudo recibirlos de inmediato: ¿qué pasó?",
+      "enlace": "https://hoy.com.do/vivir/loterias/gano-rd-43-millones-loto-pudo-recibirlos-inmediato-paso_1110979.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTafO0rfdr696J2oVRT2N78vPLt2GezfbJ716VNz5zZOXBhBW6icB2Lf7ocZU8"
+    },
+    {
       "termino": "atlético madrid - real betis",
       "trafico": "2000+",
       "noticia": "Atlético de Madrid - Betis, hoy en directo: última hora de LaLiga EA Sports en vivo",
       "enlace": "https://as.com/futbol/primera/atletico-de-madrid-betis-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhRwLqDMwn6Y5EUXYiR-JO9azGd4KExRkhZZNGBeCS3nhNPiHOzMjgXqBNDJY"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjpdm-nIzBvpegLCsiPjrKnMJixMIHgvT_Cy9la3NQs8WOu6UChpJ7WOvJRlk"
     },
     {
       "termino": "getafe - valencia c. f.",
@@ -43,13 +57,6 @@
     {
       "termino": "laliga",
       "trafico": "200+",
-      "noticia": "Preview: Osasuna vs Elche - prediction, team news, lineups",
-      "enlace": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-elche-prediction-team-news-lineups_610561.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0SBNhk7J10otF1juGnj-RR0ihOpb5ZmZMVcBdOnYGxaeOpNB1OkwACZpFSj0"
-    },
-    {
-      "termino": "la liga",
-      "trafico": "200+",
       "noticia": "Licensable picture: Athletic Club v Real Madrid - LaLiga EA Sports 2026/27",
       "enlace": "https://www.reutersconnect.com/item/athletic-club-v-real-madrid-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwME1WUFVDTg",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU1Va8FjkCHkU__2Hji6eZWdZglFr7XiMiWqtB_cVqC9gxcJkKQ8eRSqGA7is"
@@ -67,13 +74,6 @@
       "noticia": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener",
       "enlace": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcSCjHyUGJyzos6RR2wJmZ4AO4RbfJoqfLMs-hoMsuuzNauZgOmGNAnwmZgL0"
-    },
-    {
-      "termino": "lotería la suerte",
-      "trafico": "200+",
-      "noticia": "De Kant a la Lotería de Navidad: ¿qué papel le damos a la suerte en la vida?",
-      "enlace": "https://www.rtve.es/rtve/20261205/kant-loteria-navidad-papel-suerte-vida/17334693.shtml",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtrRTd_0AXmeC-BBwxB8r9u4s8ZOd48bpCCbthsZvp8IdCp0A9Yqq5E82_Iv4"
     }
   ]
 }
