@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-06T19:13:58.090002-04:00",
-  "hora": "19:13",
+  "updated": "2026-12-06T19:24:30.537167-04:00",
+  "hora": "19:24",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "knicks - wizards",
+      "trafico": "200+",
+      "noticia": "Knicks host Wizards as both teams look to snap four-game skids",
+      "enlace": "https://www.cbssports.com/nba/news/knicks-host-wizards-as-both-teams-look-to-snap-four-game-skids/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUbHLMpUy7NOX6xDx_wZSAAYnxSlV30vS95BiV-Vt1qsocAZi3Eu_OIo5DfTw"
+    },
+    {
+      "termino": "river plate - independiente",
+      "trafico": "100+",
+      "noticia": "◉ River vs. Independiente, por la semifinal del Torneo Clausura: seguilo EN VIVO",
+      "enlace": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-river-plate-vs-independiente-semifinal-1-id774224.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmsu6vZvNgs_MDDJUmRvrxtFMEjOGBBsnTYXhlaJ3fYBjgZ7e1T0HOdgy6jnI"
+    },
     {
       "termino": "classement atlético madrid – real betis balompié",
       "trafico": "500+",
@@ -59,21 +73,7 @@
       "trafico": "100+",
       "noticia": "Juve, per una volta è tutto facile: Conceiçao e Woltemade super, poker all Udinese",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/06-12-2026/juve-udinese-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqba9gFufI-YcS0A7T7uGCBy3WfnJj0nXEOP1SJp0Vt1LXv23RQuQGdpK_cDQ"
-    },
-    {
-      "termino": "la liga",
-      "trafico": "200+",
-      "noticia": "Licensable picture: Athletic Club v Real Madrid - LaLiga EA Sports 2026/27",
-      "enlace": "https://www.reutersconnect.com/item/athletic-club-v-real-madrid-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwME1WUDY2RQ",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPsFZLfEiypou9RbERLhaM21y94e2h2Z8_88vD28zfpGIuPiEWSz0yt20KiIY"
-    },
-    {
-      "termino": "classement ath. bilbao – real madrid",
-      "trafico": "500+",
-      "noticia": "Deux expulsions en une minute ! Coup dur pour le Real Madrid",
-      "enlace": "https://twaslnews1.twaslnews.com/8978118/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbY94teWHqNxprk51kuWi3HEMULvn2xqZse59_453tq-VM4FqLQyStUUrkqfI"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEJIgKy5G_xr-0Mi9uMNUm5y7WNwuWm43uAwvTZTl8ZuKXBmA27XdkoE1kH5I"
     }
   ]
 }
