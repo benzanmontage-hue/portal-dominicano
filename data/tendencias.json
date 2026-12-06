@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-06T12:45:55.824883-04:00",
-  "hora": "12:45",
+  "updated": "2026-12-06T12:56:24.569568-04:00",
+  "hora": "12:56",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "tottenham - arsenal",
+      "trafico": "100+",
+      "noticia": "Team news: Rice, Havertz and Eze start the derby",
+      "enlace": "https://www.arsenal.com/news/team-news-rice-havertz-and-eze-start-the-derby-a26SR1O39zJQ",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6uGCt5xwRvkVe2H6mC5ZfweJcnNMyitLep5RIslGYliOw6bS8VG7GVb6GRuA"
+    },
+    {
       "termino": "primera",
       "trafico": "200+",
-      "noticia": "Checo finaliza su primera temporada sin puntos en F1",
-      "enlace": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17608266/f1-checo-perez-primera-temporada-sin-puntos",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT42FWM4WEy8haH0yvAtyeaeWcqSqxL4w7hoLWnZXx5O_6w7uQxNS80TqCtrew"
+      "noticia": "Checo Pérez:  La carrera ha sido un desastre",
+      "enlace": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17608654/checo-perez-abu-dhabi-la-carrera-ha-sido-un-desastre",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQo9xFqOAfm5OgcSVRJPMWaQjSpSY8vV7pT9B28ON-ZF1cAFsFfjljPLN90vg"
     },
     {
       "termino": "newcastle - sunderland afc",
@@ -29,9 +36,9 @@
     {
       "termino": "athletic - real madrid",
       "trafico": "10000+",
-      "noticia": "Athletic Club - Real Madrid hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
-      "enlace": "https://as.com/futbol/primera/athletic-club-real-madrid-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-Jq6mOWHzoSAzSkyN_EJVqTzSDk57HLtQmceDdrAPxnLsA_caSmsRvzDq5Qc"
+      "noticia": "Athletic - Real Madrid en directo: ¡gol de Huijsen! | Última hora de LALIGA EA Sports en vivo hoy",
+      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/athletic-r-madrid/2026/12/06/01_0101_20261206_174_186-directo.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQan4vy6O3kw0vpsRG-sMlwLPYGlteyn_J_172OGjmmI1HKtsFNAMTl1fbmyzQ"
     },
     {
       "termino": "lourdes gurriel jr.",
@@ -45,7 +52,7 @@
       "trafico": "100+",
       "noticia": "Aimar Oroz marca uno de los goles de la temporada... ¡se fue de cuatro!",
       "enlace": "https://www.marca.com/futbol/osasuna/2026/12/06/aimar-oroz-marca-goles-temporada-cuatro.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgU37ZKBRCE2P8jXFc77YZfN1bZFt6EWM2xq-cRja0PRq6uq4XShrWrP-2W4s"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrpIGDdMLFOfdbWRclzBB42PwLgEbifLUOQpBN-K_4BP0RkXDryzEQZAom-Ps"
     },
     {
       "termino": "junior lake",
@@ -67,13 +74,6 @@
       "noticia": "Chicago Med star Marlyne Barrett dies aged 48",
       "enlace": "https://www.bbc.com/news/articles/c6vg2j2x92dno",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWSpjmRE3H4UYVUDC_jn0gFZ--xA1HQBgKQrZ6qsxdqZYWnsM0S3d0pliLeaY"
-    },
-    {
-      "termino": "lluvia",
-      "trafico": "200+",
-      "noticia": "Mañana, lluvia fuerte en Comunidad Valenciana, Murcia y Málaga",
-      "enlace": "https://www.infobae.com/espana/agencias/2026/12/06/manana-lluvia-fuerte-en-comunidad-valenciana-murcia-y-malaga/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
     }
   ]
 }
