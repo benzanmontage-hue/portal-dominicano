@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T09:59:12.573747-04:00",
-  "hora": "09:59",
+  "updated": "2026-12-06T10:09:37.282279-04:00",
+  "hora": "10:09",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -20,8 +20,15 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrb9hOFbYUQGvr0C2qOPYmUOjeRXyMmmVh9SxcQ6EXH9PSTmZVkG4fNHKHQGc"
     },
     {
+      "termino": "lluvia",
+      "trafico": "100+",
+      "noticia": "El tiempo del domingo 6 de diciembre en España: lluvias en Valencia",
+      "enlace": "https://www.rtve.es/noticias/20261205/tiempo-espana-domingo-6-diciembre/17345944.shtml",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRPwMI3srECcC2HPr2EtPYKJrYm36BgPcaqFGtNHvQUvpzbKMXgJXgIz7ieGg"
+    },
+    {
       "termino": "nayib bukele",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "La ofensiva de Bukele en Haití: las lecciones de su modelo de seguridad",
       "enlace": "https://hoy.com.do/el-mundo/ofensiva-bukele-haiti-lecciones-modelo-seguridad_1110636.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXzZZAPwsRBsy7B_UjQr9CnT-p9_syFzYdEnwhtGnALGf_QJxl44IdiGrwDRQ"
@@ -67,13 +74,6 @@
       "noticia": "Gobierno ruso califica de «bastante difícil» situación en mercado interno de combustible",
       "enlace": "https://elnuevodiario.com.do/gobierno-ruso-califica-de-bastante-dificil-situacion-en-mercado-interno-de-combustible/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhkjYL1noogfiTbRZFyDdWzfbW4gcYqwbj9hJc3rMP61LjXbnEKe_xjSmTViw"
-    },
-    {
-      "termino": "uasd",
-      "trafico": "2000+",
-      "noticia": "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana",
-      "enlace": "https://elnuevodiario.com.do/uasd-fortalece-su-presencia-en-el-este-con-la-inauguracion-de-su-subcentro-en-punta-cana/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbg3W_btQPpv9Mwhb-ijNB53D1_lv2GNTbjyOj8IbHnBTfw2-4i3ciP-jb9fg"
     }
   ]
 }
