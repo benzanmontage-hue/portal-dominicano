@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-06T15:34:24.388407-04:00",
-  "hora": "15:34",
+  "updated": "2026-12-06T15:44:49.449790-04:00",
+  "hora": "15:44",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "atlético madrid - real betis",
+      "trafico": "500+",
+      "noticia": "Está es la historia patria entre atlético de Madrid y real Betis",
+      "enlace": "https://hsbnoticias.com/noticias/esta-es-la-historia-patria-entre-atletico-de-madrid-y-real-betis",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbbukN4Q2XvfbWkbjboKs9QkFE7T7MHEIqIm1Uu0kPeH5lQWZA1qROmyWiVCE"
+    },
+    {
+      "termino": "getafe - valencia c. f.",
+      "trafico": "100+",
+      "noticia": "Final anticipada en el Coliseum",
+      "enlace": "https://as.com/futbol/primera/final-anticipada-en-el-coliseum-f202612-n/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnGGKG99XIGszLw1T9SQLVjMe_FutAmfbZMIFwiORmkprb-APGDZs3lvsmSKE"
+    },
     {
       "termino": "juventus - udinese",
       "trafico": "100+",
@@ -29,9 +43,9 @@
     {
       "termino": "tottenham - arsenal",
       "trafico": "500+",
-      "noticia": "Enjoy live commentary of Tottenham v Arsenal here",
-      "enlace": "https://www.arsenal.com/news/enjoy-live-commentary-of-tottenham-v-arsenal-here-azmAl6W9HIAN",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUxecM-Z_b4flXwyDA5PGWxozirCw_iJ2x4pidVI9j6h2MuFJp8kIt8Ck-9j0"
+      "noticia": "Tottenham Hotspur vs Arsenal: Premier League preview, team news, stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcSCjHyUGJyzos6RR2wJmZ4AO4RbfJoqfLMs-hoMsuuzNauZgOmGNAnwmZgL0"
     },
     {
       "termino": "lotería la suerte",
@@ -60,20 +74,6 @@
       "noticia": "Antonio Marte denuncia a diputado cuyo proyecto de ley reproduce hasta los errores del suyo",
       "enlace": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/04/corte-apelacion-valverde-en-proyecto-de-ley-de-penalo/3740597",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjY3dBdFYT8az-0m14Fa5-28-aGgmTqG3jzKxUQTjxV2Dm-yRvrDVJaMvUA5k"
-    },
-    {
-      "termino": "athletic - real madrid",
-      "trafico": "10000+",
-      "noticia": "Claves del empate del Real Madrid vs Athletic en LaLiga",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17608650/athletic-club-real-madrid-empate-laliga-2026-claves-jornada-15",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2CEfiMmZVqQbCQjEIeb8Z1_6BmTzGe4vrY5-q-G-trQnY3Mxl_7FW33IHWWU"
-    },
-    {
-      "termino": "lourdes gurriel jr.",
-      "trafico": "200+",
-      "noticia": "Lourdes Gurriel Jr. se une a los Tigres del Licey",
-      "enlace": "https://www.superregional.com/noticias/lourdes-gurriel-jr-se-une-a-los-tigres-del-licey",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR243sfxnWDWPcGS8WLx000w0mK1uaGA3Z_UkOf1n5XIzeEqHMdaDEaoTLd-wI"
     }
   ]
 }
