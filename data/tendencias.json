@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-06T10:40:54.765539-04:00",
-  "hora": "10:40",
+  "updated": "2026-12-06T10:51:15.726618-04:00",
+  "hora": "10:51",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "proyecto de ley",
+      "trafico": "100+",
+      "noticia": "Antonio Marte se molesta con diputado del PRM por tomarle un proyecto de ley:  Esto da vergüenza",
+      "enlace": "https://listindiario.com/la-republica/20261204/antonio-marte-molesta-diputado-prm-proyecto-ley-frecura_932658.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxJr8uYu_pFrGUeHf7X8_1RUH--5CVtppNgP_aADVwNApoAiXe9LHAptMjItc"
+    },
+    {
       "termino": "athletic - real madrid",
-      "trafico": "500+",
-      "noticia": "Athletic - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/athletic-r-madrid/2026/12/06/01_0101_20261206_174_186-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQan4vy6O3kw0vpsRG-sMlwLPYGlteyn_J_172OGjmmI1HKtsFNAMTl1fbmyzQ"
+      "trafico": "1000+",
+      "noticia": "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un  9",
+      "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz4LUkFg4bxZUkporq-bEmxuGJlsBwCL4HloL_uXqqcYXQrUdAm5FR1Atrydo"
     },
     {
       "termino": "osasuna - elche c. f.",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "leidsa loto",
-      "trafico": "200+",
-      "noticia": "Ganó RD$43 millones en el Loto, pero no pudo recibirlos de inmediato: ¿qué pasó?",
-      "enlace": "https://hoy.com.do/vivir/loterias/gano-rd-43-millones-loto-pudo-recibirlos-inmediato-paso_1110979.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTafO0rfdr696J2oVRT2N78vPLt2GezfbJ716VNz5zZOXBhBW6icB2Lf7ocZU8"
     }
   ]
 }
