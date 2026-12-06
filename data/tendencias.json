@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-06T13:39:39.148127-04:00",
-  "hora": "13:39",
+  "updated": "2026-12-06T13:50:03.301360-04:00",
+  "hora": "13:50",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "classement ath. bilbao – real madrid",
+      "trafico": "200+",
+      "noticia": "Athletic Club 1-1 Real Madrid: Dean Huijsen grabs leveller for 10-man visitors",
+      "enlace": "https://www.bbc.com/sport/football/live/c60rk9vvqnert",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJUSgrS701Y7V0FkGievpxAe7sCvkTImSzJPFcKc0jl5FKC2J5coCz7XnlfHM"
+    },
     {
       "termino": "tottenham - arsenal",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "LIDOM se impone a Puerto Rico en el Duelo del Caribe",
       "enlace": "https://www.mlb.com/es/news/lidom-se-impone-a-puerto-rico-en-el-duelo-del-caribe",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtKuhh7XchAUJpsg8ja2q_DMKMpn5KR04y59NI7oJ0pUXuw8Js7KaE8rcF5mQ"
-    },
-    {
-      "termino": "f1",
-      "trafico": "200+",
-      "noticia": "F1 LIVE: Abu Dhabi Grand Prix 2026 reaction   result as Verstappen wins again",
-      "enlace": "https://www.bbc.com/sport/formula1/live/cvgk81wl307t",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV0yI2GCbB0BuTymFynCm6_gU2iFZJ6xJve6bq-Lv3tUpCkjrojEYrlB-k-V0"
     }
   ]
 }
