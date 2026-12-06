@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-06T09:28:11.073539-04:00",
-  "hora": "09:28",
+  "updated": "2026-12-06T09:38:31.529090-04:00",
+  "hora": "09:38",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "f1",
+      "trafico": "100+",
+      "noticia": "Formula 1 to race in Abu Dhabi through 2040",
+      "enlace": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-abu-dhabi-through-2040.4G9wt2dpguhRnQFW63Tn47",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrmce16WlPecr54qNnfYp_91GxufXWiUJ_gr4o_nnLfJLZN1ma0vLKmdlssD4"
+    },
     {
       "termino": "marlyne barrett",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana",
       "enlace": "https://elnuevodiario.com.do/uasd-fortalece-su-presencia-en-el-este-con-la-inauguracion-de-su-subcentro-en-punta-cana/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbg3W_btQPpv9Mwhb-ijNB53D1_lv2GNTbjyOj8IbHnBTfw2-4i3ciP-jb9fg"
-    },
-    {
-      "termino": "classement fc barcelone – celta vigo",
-      "trafico": "500+",
-      "noticia": "Liga : même sans Lamine Yamal, le FC Barcelone surclasse le Celta de Vigo",
-      "enlace": "https://www.footmercato.net/a5903633570505757996-liga-meme-sans-lamine-yamal-le-fc-barcelone-surclasse-le-celta-de-vigo",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-WZyCNUEGeXHEzAZG4Zu_MeySMsJLXPg92S-AZJXuFz6uHpzwLEHn-wV61cc"
     }
   ]
 }
