@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-05T22:13:10.888737-04:00",
-  "hora": "22:13",
+  "updated": "2026-12-05T22:23:29.705085-04:00",
+  "hora": "22:23",
   "fecha": "05/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "leidsa loto",
+      "termino": "roberto salvarezza",
       "trafico": "100+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
+    {
+      "termino": "leidsa loto",
+      "trafico": "200+",
       "noticia": "Resultados de Leidsa del miércoles 2 de diciembre de 2026 en República Dominicana",
       "enlace": "https://revistamercado.do/actualidad/resultados-de-leidsa-del-miercoles-2-de-diciembre-de-2026-en-republica-dominicana/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsMaQNhe_oN2lZZK3eVevE1s_EwrdFx9cmx7xMifiWBGztNgfhDguQrdjAZRs"
@@ -67,13 +74,6 @@
       "noticia": "Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead",
       "enlace": "https://www.bbc.com/sport/football/live/cwdr1z4162p2t",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb1sfOWxvEmKuOqXld14_u6D4FAlX5vbW-3z9m7jSOvtjt916aw3kdN9FbJXo"
-    },
-    {
-      "termino": "barcelona - celta de vigo",
-      "trafico": "10000+",
-      "noticia": "Claves del triunfo del Barcelona vs Celta en LaLiga, J15",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17606283/barcelona-vs-celta-laliga-claves-triunfo-jornada-15",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrfw5V0_fPdhyoDgmnFbkpQHiRaNDo1RewTl1pjpNjYTgkVjXu_rX6pc4s-48"
     }
   ]
 }
