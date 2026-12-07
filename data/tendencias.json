@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-07T12:45:43.317647-04:00",
-  "hora": "12:45",
+  "updated": "2026-12-07T12:56:13.172564-04:00",
+  "hora": "12:56",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Obispo Castro Marte pide no bajar la guardia ante la covid-19 y el cólera",
+      "enlace": "https://elnacional.com.do/nacionales/castro-marte-pide-reforzar-vigilancia-epidemiologica-covid-19-colera_588161.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTmMMtw5oLyZvFcU7V2a67vPphzTap0MPziqA4Brb8TKvD_LgYc_JBLl5sAZs"
+    },
+    {
       "termino": "seguridad nacional",
-      "trafico": "100+",
+      "trafico": "500+",
       "noticia": "Congreso de EE. UU. plantea destinar US$25 millones a la seguridad de República Dominicana",
       "enlace": "https://www.diariolibre.com/politica/general/2026/12/07/eeuu-analiza-papel-de-republica-dominicana-en-seguridad-nacional/3741730",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRB7Vuw1B6mV0U1ALifyJuSyMKUMaWWq3QesbhZUazrhyMsS1c6Lcpv9QPazjM"
@@ -67,13 +74,6 @@
       "noticia": "Una reclusa condenada por asesinar a su marido se fuga de una cárcel de Bruselas tras cambiarse la ropa con su hija de 15 años durante una visita",
       "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b168f7dfc6c83d26c8b458a.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBX6U-sO4iR0S8jqGDiIcUEiktwDB4t9o7rtutQUwD7oVvG38G3T8no96cIgI"
-    },
-    {
-      "termino": "xóchitl gálvez",
-      "trafico": "200+",
-      "noticia": "Murió Rubén Sánchez, esposo de Xóchitl Gálvez",
-      "enlace": "https://lopezdoriga.com/nacional/murio-ruben-sanchez-esposo-xochitl-galvez/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqKxend0KOWdzsESx5e3ONVW4Aqu7pRnI9tnz-2EQ1m-NETTTc2kjG_qjWg5U"
     }
   ]
 }
