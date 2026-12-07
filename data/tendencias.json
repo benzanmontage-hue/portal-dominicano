@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-07T09:16:09.900020-04:00",
-  "hora": "09:16",
+  "updated": "2026-12-07T09:26:32.173717-04:00",
+  "hora": "09:26",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "dolar hoy",
-      "trafico": "100+",
-      "noticia": "¿A cómo estará el dólar este domingo 6 de diciembre? Estas son las tasas del Banco Central",
-      "enlace": "https://hoy.com.do/economia/estara-dolar-domingo-6-diciembre-son-tasas-banco-central_1111000.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_DBILeVc3g4Xf4EjAoKomQ9smZI0TQ7NPBPannEN3MshfFTs8GQZJ4lbu-KM"
-    },
     {
       "termino": "nuggets - kings",
       "trafico": "200+",
@@ -64,9 +57,9 @@
     {
       "termino": "thunder - lakers",
       "trafico": "2000+",
-      "noticia": "Alex Caruso’s fumble was ugly, but Thunder’s lack of talent is the issue",
-      "enlace": "https://thunderousintentions.com/alex-caruso-fumble-was-ugly-but-thunder-lack-of-talent-is-the-issue-lakers",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIeQvVrqkzx4uXbk72uyREFEh5DWRLo3H5Fnftg583bs6n3omU7LgaaN-X6uo"
+      "noticia": "‘Injuries Got Them in Hell,’ ‘Shai Is Nothing Without His Super Team’ — Hoops Fans React As Lakers Drop Thunder Below .500 for First Time Since 2023",
+      "enlace": "https://twaslnews1.twaslnews.com/9015568/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi1Kv0kMemsjcjrxMGpy1eWkeDCRd8b-wOWO0uYxSEEYsKepguJezZ8Ljsico"
     },
     {
       "termino": "knicks - wizards",
@@ -74,6 +67,13 @@
       "noticia": "Wizards 115-112 Knicks (Dec 6, 2026) Final Score",
       "enlace": "https://www.espn.com/nba/game/_/gameId/401937099",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSiP0nC-pCnLsQQiKi-GobacZqntTf-ZzHe7oH0b6M1zlqByhN-unZTl2RrHM"
+    },
+    {
+      "termino": "river plate - independiente",
+      "trafico": "200+",
+      "noticia": "Con un Correa estelar, River arrolló a Independiente y se metió en la gran final del Torneo Clausura: reviví lo mejor",
+      "enlace": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-river-plate-vs-independiente-semifinal-1-id774224.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd13OQPolPiPFhmXjiEEIeHQF3CcN_Xlpba-Rw3bhMSH5BEFQuUlKUBlR9fyY"
     }
   ]
 }
