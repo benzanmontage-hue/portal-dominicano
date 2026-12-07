@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T13:38:03.327534-04:00",
-  "hora": "13:38",
+  "updated": "2026-12-07T13:48:28.778246-04:00",
+  "hora": "13:48",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lotería real",
+      "trafico": "2000+",
+      "noticia": "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
+      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-06-12-2026-pegaste_1111092.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+    },
     {
       "termino": "la suerte",
       "trafico": "500+",
@@ -50,9 +57,9 @@
     {
       "termino": "dinero",
       "trafico": "200+",
-      "noticia": "La jueza tumba el intento de un alto cargo de Vox en Mallorca de frenar su imputación por el uso de coches oficiales",
-      "enlace": "https://www.eldiario.es/illes-balears/politica/jueza-tumba-vicepresidente-vox-mallorca-frenar-imputacion-coches-oficiales_1_13718316.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQC5dUk7dTyvjv5vZrKlvPhips3mJjhlV-GAwiqe79iJoQ_9IMbz5QawuCEPhI"
+      "noticia": "Re-Twin, gemelos digitales de baterías, levanta 4,5M€",
+      "enlace": "https://ecosistemastartup.com/re-twin-gemelos-digitales-de-baterias-levanta-45me/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCSCJrCHfpwCNg169JzOardxkSXylWum68Jjfgt_8kfImMPajObzPQsnczET0"
     },
     {
       "termino": "nuggets - kings",
@@ -67,13 +74,6 @@
       "noticia": "Rosario Central le ganó un partido caliente a Boca y jugará la final del Clausura",
       "enlace": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17610916/rosario-central-vs-boca-semifinal-torneo-clausura-equipo-fecha-hora-tv-en-vivo",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVSG9AUfFKljt88J5SxQuP4i5QXWJ3qbZHwAqEt8VaaNRJbAcIld5K4uwckEo"
-    },
-    {
-      "termino": "timberwolves - clippers",
-      "trafico": "200+",
-      "noticia": "Los Angeles Clippers vs. Minnesota Timberwolves Live Score and Stats - December 6, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261206_LAC@MIN/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8oKqB7-wDt67EtgOrnX1M27Y13nA0_Hyo6GwGo_IydPwESKKCUPaM4U5JFJM"
     }
   ]
 }
