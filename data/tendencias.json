@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T13:48:28.778246-04:00",
-  "hora": "13:48",
+  "updated": "2026-12-07T13:58:53.001186-04:00",
+  "hora": "13:58",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real",
+      "trafico": "500+",
+      "noticia": "Dove Returns to Super Bowl 61 With a Message About Real Beauty",
+      "enlace": "https://www.adweek.com/brand-marketing/dove-returns-to-super-bowl-61-with-a-message-about-real-beauty/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShtWmdg3AA_4Z-J7389gNZQRi47iVnV9rKh2R50VbCrZXf1wq_Hon8dSTQDRg"
+    },
     {
       "termino": "lotería real",
       "trafico": "2000+",
@@ -43,9 +50,9 @@
     {
       "termino": "lockheed martin f-16 fighting falcon",
       "trafico": "100+",
-      "noticia": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-      "enlace": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh8eLr1ettKlZf52mtcKSSJqwwWdLnvnnFavqyy_oO0FbuXjmlZZcFJyRjLcU"
+      "noticia": "Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say",
+      "enlace": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRQ-zv_gBlgMcpYGHVRP4iPKckcNPQ3-PgpULnDsbcQuLQYFAp80bQr9Yz040"
     },
     {
       "termino": "partido de la liberación dominicana",
@@ -57,9 +64,9 @@
     {
       "termino": "dinero",
       "trafico": "200+",
-      "noticia": "Re-Twin, gemelos digitales de baterías, levanta 4,5M€",
-      "enlace": "https://ecosistemastartup.com/re-twin-gemelos-digitales-de-baterias-levanta-45me/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCSCJrCHfpwCNg169JzOardxkSXylWum68Jjfgt_8kfImMPajObzPQsnczET0"
+      "noticia": "La jueza tumba el intento de un alto cargo de Vox en Mallorca de frenar su imputación por el uso de coches oficiales",
+      "enlace": "https://www.eldiario.es/illes-balears/politica/jueza-tumba-vicepresidente-vox-mallorca-frenar-imputacion-coches-oficiales_1_13718316.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQC5dUk7dTyvjv5vZrKlvPhips3mJjhlV-GAwiqe79iJoQ_9IMbz5QawuCEPhI"
     },
     {
       "termino": "nuggets - kings",
@@ -67,13 +74,6 @@
       "noticia": "The Denver Nuggets Earn the Win",
       "enlace": "https://www.nba.com/inside-the-game/blueprint/0022601211",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMErruWIg-j9Ht59XjwXfXGqZE7EEJhSTLlisdbpHF_kp_rPB6L5NLlI9IUTg"
-    },
-    {
-      "termino": "rosario central - boca juniors",
-      "trafico": "500+",
-      "noticia": "Rosario Central le ganó un partido caliente a Boca y jugará la final del Clausura",
-      "enlace": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17610916/rosario-central-vs-boca-semifinal-torneo-clausura-equipo-fecha-hora-tv-en-vivo",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVSG9AUfFKljt88J5SxQuP4i5QXWJ3qbZHwAqEt8VaaNRJbAcIld5K4uwckEo"
     }
   ]
 }
