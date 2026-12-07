@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T18:10:00.611637-04:00",
-  "hora": "18:10",
+  "updated": "2026-12-07T18:20:25.079230-04:00",
+  "hora": "18:20",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "dólar estadounidense",
+      "trafico": "200+",
+      "noticia": "Dólar en República Dominicana: tasas de compra y venta para este 7 de diciembre de 2026",
+      "enlace": "https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-7-diciembre-2026_1111094.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFBGfON42qRFKdFHizKbIoL_gWwSY555_yKwo_ke0pc6uukd2xIBGVvEnKiCI"
+    },
     {
       "termino": "frontera",
       "trafico": "200+",
@@ -43,9 +50,9 @@
     {
       "termino": "real",
       "trafico": "500+",
-      "noticia": "10 Genuinely Useful Tips I Learned While Editing Real Simple Magazine This Year",
-      "enlace": "https://www.realsimple.com/useful-tips-i-learned-while-editing-real-simple-magazine-12352235",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxyMcq48JcphHGhpU2p0grjsyawtuU_aKRsvWQwRd1SS8q7gyQHSY-b1M3-Jo"
+      "noticia": "Madrid Daily: Konaté ruled out as Bellingham awaits appeal before Real Sociedad",
+      "enlace": "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZK_zJXEjrl0fHXZkuW1B1pGo5011PuXrrUgZ3kYNoz_6JwsUUj8T606aHZ1c"
     },
     {
       "termino": "la suerte",
@@ -67,13 +74,6 @@
       "noticia": "Promoción estudiantes de Derecho UNPHU 1971-1976: “Cincuenta años después, la vida nos vuelve a reunir”.",
       "enlace": "https://elnuevodiario.com.do/promocion-estudiantes-de-derecho-unphu-1971-1976-cincuenta-anos-despues-la-vida-nos-vuelve-a-reunir/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb0ndYp-l5VkOmb9CxrVQN56NY0N9bwdU_AN1_3ZsAkr12WKwvKU3EiWxcZt0"
-    },
-    {
-      "termino": "seguridad nacional",
-      "trafico": "500+",
-      "noticia": "Congreso de EE. UU. plantea destinar US$25 millones a la seguridad de República Dominicana",
-      "enlace": "https://www.diariolibre.com/politica/general/2026/12/07/eeuu-analiza-papel-de-republica-dominicana-en-seguridad-nacional/3741730",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRB7Vuw1B6mV0U1ALifyJuSyMKUMaWWq3QesbhZUazrhyMsS1c6Lcpv9QPazjM"
     }
   ]
 }
