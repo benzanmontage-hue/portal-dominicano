@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-07T17:49:17.591508-04:00",
-  "hora": "17:49",
+  "updated": "2026-12-07T17:59:40.770498-04:00",
+  "hora": "17:59",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "emmanuel clase",
+      "termino": "guido gómez",
       "trafico": "100+",
+      "noticia": "Embajadora de EEUU se reúne con Guido Gómez Mazara en instalaciones de Indotel",
+      "enlace": "https://listindiario.com/la-republica/20261207/embajadora-eeuu-reune-guido-gomez-mazara-instalaciones-indotel_932927.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKvRMtvoBsNYL0ZZ9yuKc16LySAW4Wpbd4CJFbNG_3m3kEDEt-HgHRZflKnDg"
+    },
+    {
+      "termino": "emmanuel clase",
+      "trafico": "200+",
       "noticia": "Emmanuel Clase y Luis Ortiz, declarados culpables en caso de apuestas",
       "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17613481/emmanuel-clase-luis-ortiz-culpables-apuestas",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTglNJ-Ch0ByhZfRR0jnKB9XNDyVkLBB1Wj4Okcm9fxbCxHTev4I8dv56JY0_o"
@@ -67,13 +74,6 @@
       "noticia": "Pentagon retiring use of term ‘friendly fire’ after F-16 downed",
       "enlace": "https://thehill.com/policy/defense/6263266-pentagon-retires-friendly-fire-term/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1aYFd1GYusZYcAVcl3-ypClZw9KTcT8ZQDZ2GhsGOKwT8-qLp9SYDSuGv6k"
-    },
-    {
-      "termino": "partido de la liberación dominicana",
-      "trafico": "100+",
-      "noticia": "Jean Alain acude a la actividad de juramentación del PLD de este domingo",
-      "enlace": "https://www.diariolibre.com/politica/general/2026/12/06/jean-alain-rodriguez-reaparece-en-actividad-del-pld-este-domingo/3741729",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmevwB_B_velH55TVcuJ8oTtjiDv5K4eyxjpWofT1WgtxAIJ2426VZvr0FKE0"
     }
   ]
 }
