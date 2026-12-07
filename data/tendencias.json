@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-06T21:08:27.421847-04:00",
-  "hora": "21:08",
+  "updated": "2026-12-06T21:18:47.866434-04:00",
+  "hora": "21:18",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "prisión",
+      "trafico": "100+",
+      "noticia": "Dictan prisión preventiva a alcalde de Jilotzingo por secuestro exprés",
+      "enlace": "https://mexiquensedigital.com/noticias/dictan-prision-preventiva-a-alcalde-de-jilotzingo-por-secuestro-expres/21_20261206203510_15948",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIf46UEACFzK2vrH9k80WfldZIpb6EkaJrEVRKepVDWK1S4ouG4uUlxz0xAsU"
+    },
     {
       "termino": "xóchitl gálvez",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "thunder - lakers",
       "trafico": "500+",
-      "noticia": "Lakers vs. Thunder (Dec 6, 2026) Live Score",
-      "enlace": "https://www.espn.com/nba/game/_/gameId/401937101/lakers-thunder",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUE8OdCLPXpy8weJCZoYV9_xt4u2WDPRXuB4BpIZc3EBdFid9n4ECULFBX51E"
+      "noticia": "Luka Doncic, surging Lakers visit slumping Thunder",
+      "enlace": "https://www.cbssports.com/nba/news/luka-doncic-surging-lakers-visit-slumping-thunder/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUbHLMpUy7NOX6xDx_wZSAAYnxSlV30vS95BiV-Vt1qsocAZi3Eu_OIo5DfTw"
     },
     {
       "termino": "knicks - wizards",
@@ -45,7 +52,7 @@
       "trafico": "100+",
       "noticia": "Scudetto, ora c è anche il Milan! Jashari entra e rovescia il Parma, Amorim aggancia Inter e Roma",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Milan/06-12-2026/milan-parma-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8_P9W3Za31gzP3GOrtdFga38c0SItz49QoTOlvSBxDNistqajI9Mjcvf4JvQ"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNH8y8rzYX6TKF_9ENNc1H8eexb_9cuK97pZRdEhSw2Z25xC0FccecZp8cHcg"
     },
     {
       "termino": "subsidio",
@@ -67,13 +74,6 @@
       "noticia": "Ganó RD$43 millones en el Loto, pero no pudo recibirlos de inmediato: ¿qué pasó?",
       "enlace": "https://hoy.com.do/vivir/loterias/gano-rd-43-millones-loto-pudo-recibirlos-inmediato-paso_1110979.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTafO0rfdr696J2oVRT2N78vPLt2GezfbJ716VNz5zZOXBhBW6icB2Lf7ocZU8"
-    },
-    {
-      "termino": "estados unidos",
-      "trafico": "200+",
-      "noticia": "Irán afirma que un avión militar estadounidense fue derribado por fuego amigo cerca del estrecho de Ormuz",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/05/mundo/video/f16-fuego-amigo-estrecho-ormuz",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVDEI-d3W-kRn10LrAc1Xg9eQjPMBKn50ahYTdnyNEr1vIIXHYWdB2HISAGjU"
     }
   ]
 }
