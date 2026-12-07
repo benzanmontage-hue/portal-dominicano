@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T18:20:25.079230-04:00",
-  "hora": "18:20",
+  "updated": "2026-12-07T18:30:48.351678-04:00",
+  "hora": "18:30",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -20,8 +20,15 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCrhIe45gSfYPDLaW71wxh7BYHasJeeKfuKRvJibETsMiU9SebtdyDzM3JdMI"
     },
     {
-      "termino": "guido gómez",
+      "termino": "tribunal de justicia",
       "trafico": "100+",
+      "noticia": "Arrancan este lunes audiencias en tribunales móviles del CCR Las Parras",
+      "enlace": "https://listindiario.com/la-republica/justicia/20261207/arrancan-lunes-audiencias-tribunales-moviles-ccr-parras_932899.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcPQQ9DQtTme-f4b-xX1vMAY4Q9JloSVY7fdM81O7lXHnAF9i97fZeekhr8Ms"
+    },
+    {
+      "termino": "guido gómez",
+      "trafico": "200+",
       "noticia": "Embajadora de EEUU se reúne con Guido Gómez Mazara en instalaciones de Indotel",
       "enlace": "https://listindiario.com/la-republica/20261207/embajadora-eeuu-reune-guido-gomez-mazara-instalaciones-indotel_932927.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKvRMtvoBsNYL0ZZ9yuKc16LySAW4Wpbd4CJFbNG_3m3kEDEt-HgHRZflKnDg"
@@ -36,9 +43,9 @@
     {
       "termino": "político",
       "trafico": "200+",
-      "noticia": "Fallece en Atlanta hija del dirigente político José Ovalle",
-      "enlace": "https://elnacional.com.do/nacionales/fallece-atlanta-hija-dirigente-politico-jose-ovalle_588176.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrjXcCaRrk73UKhzVBbmI7hgQuUzAdiKgd6zJP72_KBOC3fGGfCuGFpSk3cXk"
+      "noticia": "Oposición venezolana denuncia vandalización de iglesias tras misa en la que estuvo Machado",
+      "enlace": "https://elnuevodiario.com.do/oposicion-venezolana-denuncia-vandalizacion-de-iglesias-tras-misa-en-la-que-estuvo-machado/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzlzQd4C6U62ivaiUGTECVFiP7KLZ7IEzWvC7BddNvdPTQy6S9BjCJF8TuhZE"
     },
     {
       "termino": "darío agrazal",
@@ -67,13 +74,6 @@
       "noticia": "Obispo Castro Marte pide no bajar la guardia ante la covid-19 y el cólera",
       "enlace": "https://elnacional.com.do/nacionales/castro-marte-pide-reforzar-vigilancia-epidemiologica-covid-19-colera_588161.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTmMMtw5oLyZvFcU7V2a67vPphzTap0MPziqA4Brb8TKvD_LgYc_JBLl5sAZs"
-    },
-    {
-      "termino": "haivanjoe ng cortiñas",
-      "trafico": "200+",
-      "noticia": "Promoción estudiantes de Derecho UNPHU 1971-1976: “Cincuenta años después, la vida nos vuelve a reunir”.",
-      "enlace": "https://elnuevodiario.com.do/promocion-estudiantes-de-derecho-unphu-1971-1976-cincuenta-anos-despues-la-vida-nos-vuelve-a-reunir/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb0ndYp-l5VkOmb9CxrVQN56NY0N9bwdU_AN1_3ZsAkr12WKwvKU3EiWxcZt0"
     }
   ]
 }
