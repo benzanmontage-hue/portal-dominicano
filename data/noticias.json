@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-06T22:32:41.294092-04:00",
-  "hora": "22:32",
+  "updated": "2026-12-06T22:43:15.656442-04:00",
+  "hora": "22:43",
   "fecha": "06/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "República Dominicana vence a Puerto Rico en ‘Duelo del Caribe’ de béisbol - Primera Hora",
-      "fuente": "Primera Hora",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzFMX19mUDlWcnQyb2FZa3ZzZ0FtTDRtU3lUemtOWjZId1RaZlJtQ3dHM2N0SU91ZVpvSnlPalIxQ3JsYld6eHVxMm03X3phUEtVU1lFUU1UeUstb1FsUWVPWDhQZVllZVM0RnNmNkJWQkxJel9Sdm0wQUNwYXA2Q2piTDFHSlZBdUJvdkhYZzhHTkJzR2dyWjJLWmlYVk5FQkMzTEx0anBDWm9OUWZJXzNLVzhfMFp6WnVEWEMwbG4?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 11:34:36 GMT",
-      "imagen": ""
-    },
     {
       "titulo": "Trump indulta al cantante Anuel AA, sentenciado en República Dominicana por posesión de arma y droga - LatinUS",
       "fuente": "LatinUS",
@@ -74,7 +66,7 @@
       "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVpCYjBWWkFXTDJyelRHSW8wUmFkX1NlMEJVTGs0VElHUUtwZThlMEF4Vl9ENUdXeW1iQ0xOaFEyRTNYSWRHWDJYSklLQXF0ZWxDVDZyMDhjeVNuRUdwWDAxUThZc2hmUUdITlZKVk52dERRdUFXVk9uRGN4UHNzRHpWa2V4bGR1UlRrUzFqOVpCbFA0Z0poZ01SellxNDFXdWg2bGJxa0lrbjNTaThoZ0JxU3JZTzM5bDljMkltT3YtRFE3N2VwOXhHaEJUZkhYdTNyZl9QZHpCYkZWTzVjUWVLcWt4Vm1abGZwcXpvS3RXMk5yOThvM0dyWQ?oc=5",
       "dominio": "news.google.com",
       "fecha": "Mon, 07 Dec 2026 02:13:50 GMT",
-      "imagen": ""
+      "imagen": "https://www.elnuevodia.com/resizer/v2/BTWDS3VUGZG2XH5SVOQD2IWZ7Y.jpg?auth=4b7bab6dd05c96f8dfc4537108e5e6cb9d7304eabfb93174e94c6e666f0ef7e8&quality=75&width=1200&height=717&focal=1960%2C118"
     },
     {
       "titulo": "Jugadores menores de edad, prestamistas usureros: 7 hallazgos de nuestra investigación sobre el béisbol dominicano - ProPublica",
@@ -82,6 +74,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDJkZ2Q2YlVFYjdpRTdNV0ozTmotUkJsNUdZNE1vYTlPNHRwVUIteDVlRXpfUFB4aENHeTk5RWhFT2VCb284ZmpjdmRSQXliMUwteDRVODUzM1V6TWRHN1ZlUGxJdm43ZlVTS3dqTDQ1SE1GZjlTT3F3eWdsUTlDZE5qNjd1OTUtZ0FpNmVyTTROc1RtQmxNQQ?oc=5",
       "dominio": "news.google.com",
       "fecha": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Músicos denuncian supuesto asalto por un grupo de mujeres en República Dominicana - Primera Hora",
+      "fuente": "Primera Hora",
+      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYnl4b1c5QmlpV3B0dG5WRnQtZ1FkUTl2WmFGRVFtdEhBeURlX0JJNTRnT19uMzkweWZpZGpKTlJzWTVTZFNlVS05MGd2aTZwV2ZVM0FFQXhYN0VIUDBKLXZsTmdiakplSXF4R0VPanp3VGxIOEVRVVhwZkw3V1ZKdTR3WnpOUWpIMHEtLS1XTWQ3OHV2ajZhbGo2cWNrSE5ZU2J1blRPVjc2VS1ETmd3Q0ptX2MyWUJ3OHI0eGdXTnBTaHYyUjc3SU1ETURNQ01TbS1QMQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 06 Dec 2026 22:27:47 GMT",
       "imagen": ""
     },
     {
@@ -93,19 +93,19 @@
       "imagen": ""
     },
     {
-      "titulo": "Con 94 empleados con discapacidad en su nómina, el Senado dominicano presenta una nueva guía de inclusión laboral - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRGN2Zi1XZ0dLejdmZUFwUU4tb0ZaQl8xZDN5dnNPb2hjeXpNV042ejNDVDRNTW5ZdkEyR0xYZjdQNmM0Q0REeEdfdm04UTRzNlEyRV9qNDNUVUpScmZ5NjhmVVJLT2RIa05SbVFrcDFBeFd1eU1Gc0VIbVkyQ3hVSkRGa05ickMyYTlWNlI0TGxfU0pYc1A2akNHNzRDZHktbmZkWGRtNW9NdmVFUG5sOXFBNGIteVozbHp1ZTBqNXVfTk9GNEwzUzBsN3FYSFNxcVZKY01KMlZTZHlxcnp4d0FKa0ZWZjVsQ1JqSVpBendRay1EeGUyNkc1aWMzQdIBmAJBVV95cUxPemRxY3daX0ZObkZyeHFOSkV0X190NzF1ZGhnQTFOUGJ6b2tXNFoxTjJTX0M0LXg0S3AzNGFwcVpHUEpjZHZLVnZrU0JQTkxGUWY0WlhhemNsRmc0X3JOUVZPT2ctT2E0alY5YnE2ZFFFY21GSVkwa2R6QjZCckMtUklWR1k0cGY2SjVsQTVwd3Qzc0tQWjVaRGhkTEgxYWl1cm8tSmVxR2RrUTZFNWZNMDN4d3dlQk00YWQ1WUtnNFhGUEFuTDJ5anA2RnBkYURwZkNhU2VfZm92bTJ0bkt3WFA5ZzR4ZkdBcmIyOWEwYmE5WjFBejNBX19Iak8zMGlnTWhHM09OaEJidFdMeW5jLUszcHNteFE1?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 07 Dec 2026 00:14:00 GMT",
-      "imagen": ""
-    },
-    {
       "titulo": "La isla que hoy comparten República Dominicana y Haití no siempre fue conocida como La Española. Antes de la llegada de Cristóbal Colón, en 1492, estaba habitada por pueblos indígenas que tenían sus propias formas de organización política, económic - Instagram",
       "fuente": "Instagram",
       "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DX0E1eXdqYjdocTRYN194Q2xDcksyQldBWTAyVkZJTThWQWZPOUlFVXZwYlRQanJWanF2c2tiM2dnbVloLXZwaWpZU0hDSHJRUXc?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sat, 05 Dec 2026 19:58:21 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Con 94 empleados con discapacidad en su nómina, el Senado dominicano presenta una nueva guía de inclusión laboral - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRGN2Zi1XZ0dLejdmZUFwUU4tb0ZaQl8xZDN5dnNPb2hjeXpNV042ejNDVDRNTW5ZdkEyR0xYZjdQNmM0Q0REeEdfdm04UTRzNlEyRV9qNDNUVUpScmZ5NjhmVVJLT2RIa05SbVFrcDFBeFd1eU1Gc0VIbVkyQ3hVSkRGa05ickMyYTlWNlI0TGxfU0pYc1A2akNHNzRDZHktbmZkWGRtNW9NdmVFUG5sOXFBNGIteVozbHp1ZTBqNXVfTk9GNEwzUzBsN3FYSFNxcVZKY01KMlZTZHlxcnp4d0FKa0ZWZjVsQ1JqSVpBendRay1EeGUyNkc1aWMzQdIBmAJBVV95cUxPemRxY3daX0ZObkZyeHFOSkV0X190NzF1ZGhnQTFOUGJ6b2tXNFoxTjJTX0M0LXg0S3AzNGFwcVpHUEpjZHZLVnZrU0JQTkxGUWY0WlhhemNsRmc0X3JOUVZPT2ctT2E0alY5YnE2ZFFFY21GSVkwa2R6QjZCckMtUklWR1k0cGY2SjVsQTVwd3Qzc0tQWjVaRGhkTEgxYWl1cm8tSmVxR2RrUTZFNWZNMDN4d3dlQk00YWQ1WUtnNFhGUEFuTDJ5anA2RnBkYURwZkNhU2VfZm92bTJ0bkt3WFA5ZzR4ZkdBcmIyOWEwYmE5WjFBejNBX19Iak8zMGlnTWhHM09OaEJidFdMeW5jLUszcHNteFE1?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 07 Dec 2026 00:14:00 GMT",
       "imagen": ""
     },
     {
