@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T15:32:44.115957-04:00",
-  "hora": "15:32",
+  "updated": "2026-12-07T15:43:07.709761-04:00",
+  "hora": "15:43",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "político",
+      "trafico": "200+",
+      "noticia": "Hay que modificar la Constitución para habilitar Abinader y a Danilo Medina , propone dirigente PLD",
+      "enlace": "https://elnacional.com.do/politica/hay-modificar-constitucion-habilitar-abinader-danilo-medina-propone-dirigente-pld_588160.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuAWuXUDV12PD-oNAVkEBlNkKoYwRk-rrjs81vNcmtluqgHDmNAq2kq3KAT5c"
+    },
     {
       "termino": "darío agrazal",
       "trafico": "100+",
@@ -53,13 +60,6 @@
       "noticia": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
       "enlace": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp5W-yfJYd3O7PuSemJAoNfL5rTKEMcjGJU0mFpfpke8Fzw5Lxs4khD4PSOEM"
-    },
-    {
-      "termino": "partido de la liberación dominicana",
-      "trafico": "100+",
-      "noticia": "Hay que modificar la Constitución para habilitar Abinader y a Danilo Medina , propone dirigente PLD",
-      "enlace": "https://elnacional.com.do/politica/hay-modificar-constitucion-habilitar-abinader-danilo-medina-propone-dirigente-pld_588160.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuAWuXUDV12PD-oNAVkEBlNkKoYwRk-rrjs81vNcmtluqgHDmNAq2kq3KAT5c"
     },
     {
       "termino": "dinero",
