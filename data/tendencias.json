@@ -1,27 +1,20 @@
 {
-  "updated": "2026-12-06T22:21:06.096463-04:00",
-  "hora": "22:21",
+  "updated": "2026-12-06T22:31:29.511391-04:00",
+  "hora": "22:31",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "boca",
-      "trafico": "100+",
+      "termino": "rosario central - boca juniors",
+      "trafico": "500+",
       "noticia": "◉ Rosario Central vs. Boca, por el Torneo Clausura: seguilo EN VIVO",
       "enlace": "https://www.tycsports.com/boca-juniors/argentina-torneo-clausura-2026-rosario-central-vs-boca-juniors-semifinal-2-id774238.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsyzBXWAF6iM02Oe_7LjoK5Plu9O_2LaLqLKenLvjOT3cal4YvcJX1ogvAppI"
-    },
-    {
-      "termino": "rosario central - boca juniors",
-      "trafico": "200+",
-      "noticia": "River - Independiente y Central - Boca, las claves de las semis del Clausura con un Súper latente",
-      "enlace": "https://www.ole.com.ar/futbol-primera/river-independiente-rosario-central-boca-claves-semifinales-torneo-clausura-superclasico_0_kNhWvZA14V.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBSwxaCXbkYPvbU_XaHAd-c7XTpHWs21B-fkr275A4XUTm0qC7e-oqP7ZRIIk"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSqc5LbUHyvcjLLm0OKkE-CILU1pj4pl_srRCRki-0Ta5QmwkJRWTlxKjTtQo"
     },
     {
       "termino": "timberwolves - clippers",
-      "trafico": "100+",
+      "trafico": "1000+",
       "noticia": "Wizards vs. Knicks (Dec 6, 2026) Live Score",
       "enlace": "https://www.espn.com/nba/game?gameId=401937099",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSiP0nC-pCnLsQQiKi-GobacZqntTf-ZzHe7oH0b6M1zlqByhN-unZTl2RrHM"
@@ -74,6 +67,13 @@
       "noticia": "Atlético 5-6 Betis (Dec 6, 2026) Game Analysis",
       "enlace": "https://www.espn.com/soccer/report/_/gameId/401882784",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQoN77trfDsTsObnI-N9ktMQAH1_OGO92kxoAMW3Ohj2DsUTDI4uvuE7Nuveg"
+    },
+    {
+      "termino": "posiciones de atlético de madrid contra betis",
+      "trafico": "5000+",
+      "noticia": "¡Partidazo y locura! Betis vence al Atlético en duelo de 11 goles",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17609707/atletico-madrid-betis-once-goles-locura-jornada-15-laliga",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjOuM6O65KiPrML9ofOQ7A2p2paJg_Sw-GXBIfEf_cFPo-PwSyhY70Ip3OZac"
     }
   ]
 }
