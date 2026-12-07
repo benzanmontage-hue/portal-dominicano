@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-06T22:53:38.105930-04:00",
-  "hora": "22:53",
+  "updated": "2026-12-06T23:04:04.328186-04:00",
+  "hora": "23:04",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nuggets - kings",
+      "trafico": "100+",
+      "noticia": "Kings at Nuggets Picks: Sunday Night NBA Odds   Analysis",
+      "enlace": "https://www.predictem.com/nba/kings-at-nuggets-picks-sunday-night-nba-odds-analysis/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwPzgGeB4Vwq6kzM1l_qKKDzc0JeyKoThvELUyd8vU7PbAYb86k7TJgXnUkio"
+    },
     {
       "termino": "rosario central - boca juniors",
       "trafico": "500+",
@@ -67,13 +74,6 @@
       "noticia": "Atlético 5-6 Betis (Dec 6, 2026) Game Analysis",
       "enlace": "https://www.espn.com/soccer/report/_/gameId/401882784",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQoN77trfDsTsObnI-N9ktMQAH1_OGO92kxoAMW3Ohj2DsUTDI4uvuE7Nuveg"
-    },
-    {
-      "termino": "posiciones de atlético de madrid contra betis",
-      "trafico": "5000+",
-      "noticia": "¡Partidazo y locura! Betis vence al Atlético en duelo de 11 goles",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17609707/atletico-madrid-betis-once-goles-locura-jornada-15-laliga",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjOuM6O65KiPrML9ofOQ7A2p2paJg_Sw-GXBIfEf_cFPo-PwSyhY70Ip3OZac"
     }
   ]
 }
