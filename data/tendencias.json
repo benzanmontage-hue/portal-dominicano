@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T12:02:29.230662-04:00",
-  "hora": "12:02",
+  "updated": "2026-12-07T12:12:59.505705-04:00",
+  "hora": "12:12",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -13,11 +13,25 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRB7Vuw1B6mV0U1ALifyJuSyMKUMaWWq3QesbhZUazrhyMsS1c6Lcpv9QPazjM"
     },
     {
+      "termino": "lockheed martin f-16 fighting falcon",
+      "trafico": "100+",
+      "noticia": "The Unlikely Answer to Russia’s Jet-Powered Drones",
+      "enlace": "https://www.theatlantic.com/international/2026/12/russia-ukraine-nato-jet-powered-drones/689682/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz-llB7WXas2tOAzkBv2Nso6B6aQK9pEaoBvx4cILR5pshvSKb9r_JBtK4PN0"
+    },
+    {
       "termino": "partido de la liberación dominicana",
       "trafico": "100+",
-      "noticia": "Danilo Medina acusa al gobierno de llevar el país a trampa fiscal",
-      "enlace": "https://listindiario.com/la-republica/20261207/danilo-medina-acusa-gobierno-llevar-pais-trampa-fiscal_932886.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTu6DAkgEEwevh7wtRj0zBae_kLHw3-tzqJMmC6CVfvJGvlJif7GR5wVnbRuk4"
+      "noticia": "Jean Alain acude a la actividad de juramentación del PLD de este domingo",
+      "enlace": "https://www.diariolibre.com/politica/general/2026/12/06/jean-alain-rodriguez-reaparece-en-actividad-del-pld-este-domingo/3741729",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmevwB_B_velH55TVcuJ8oTtjiDv5K4eyxjpWofT1WgtxAIJ2426VZvr0FKE0"
+    },
+    {
+      "termino": "dinero",
+      "trafico": "100+",
+      "noticia": "“La compré yo. Yo no sé si fue que fue amores, yo la pagué con dinero”: Raphy Pina sobre Natti Natasha",
+      "enlace": "https://eldia.com.do/la-compre-yo-yo-no-se-si-fue-que-fue-amores-yo-la-pague-con-dinero-raphy-pina-sobre-natti-natasha/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0zd3hjnp4Y9EPpGPlCe9c-o_uZpKIlS6g_NRmxLJTzuiNzpZBXaCGanNDRkI"
     },
     {
       "termino": "nuggets - kings",
@@ -57,23 +71,9 @@
     {
       "termino": "xóchitl gálvez",
       "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
-    },
-    {
-      "termino": "cavaliers - magic",
-      "trafico": "100+",
-      "noticia": "“They took it to us,” Cavs coach Kenny Atkinson said. …",
-      "enlace": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/07/they-took-it-to-us-cavs-coach-kenny-atkinson-said/93125420007/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCL7UKbyNNwY9hc9D7GXxbRLHYvh60DeK3sHUMrPiQpfWOkgzjmF6QPryfblI"
-    },
-    {
-      "termino": "thunder - lakers",
-      "trafico": "2000+",
-      "noticia": "‘Injuries Got Them in Hell,’ ‘Shai Is Nothing Without His Super Team’ — Hoops Fans React As Lakers Drop Thunder Below .500 for First Time Since 2023",
-      "enlace": "https://twaslnews1.twaslnews.com/9015568/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi1Kv0kMemsjcjrxMGpy1eWkeDCRd8b-wOWO0uYxSEEYsKepguJezZ8Ljsico"
+      "noticia": "Murió Rubén Sánchez, esposo de Xóchitl Gálvez",
+      "enlace": "https://lopezdoriga.com/nacional/murio-ruben-sanchez-esposo-xochitl-galvez/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqKxend0KOWdzsESx5e3ONVW4Aqu7pRnI9tnz-2EQ1m-NETTTc2kjG_qjWg5U"
     }
   ]
 }
