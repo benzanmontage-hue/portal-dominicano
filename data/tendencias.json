@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-07T12:56:13.172564-04:00",
-  "hora": "12:56",
+  "updated": "2026-12-07T13:06:37.619161-04:00",
+  "hora": "13:06",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la suerte",
+      "trafico": "500+",
+      "noticia": "Dominicanos gastan millones para cambiar su suerte en bancas de lotería",
+      "enlace": "https://listindiario.com/la-republica/20261207/dominicanos-gastan-millones-cambiar-suerte-bancas-loteria_932814.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeejss4fcRmhd1g51i-3r-FH7lJefccFBc8qGY5dbMGCxKHnMHOtj9wuzl0KU"
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
       "noticia": "Obispo Castro Marte pide no bajar la guardia ante la covid-19 y el cólera",
       "enlace": "https://elnacional.com.do/nacionales/castro-marte-pide-reforzar-vigilancia-epidemiologica-covid-19-colera_588161.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTmMMtw5oLyZvFcU7V2a67vPphzTap0MPziqA4Brb8TKvD_LgYc_JBLl5sAZs"
+    },
+    {
+      "termino": "haivanjoe ng cortiñas",
+      "trafico": "100+",
+      "noticia": "Promoción estudiantes de Derecho UNPHU 1971-1976: “Cincuenta años después, la vida nos vuelve a reunir”.",
+      "enlace": "https://elnuevodiario.com.do/promocion-estudiantes-de-derecho-unphu-1971-1976-cincuenta-anos-despues-la-vida-nos-vuelve-a-reunir/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb0ndYp-l5VkOmb9CxrVQN56NY0N9bwdU_AN1_3ZsAkr12WKwvKU3EiWxcZt0"
     },
     {
       "termino": "seguridad nacional",
@@ -60,20 +74,6 @@
       "noticia": "Los Angeles Clippers vs. Minnesota Timberwolves Live Score and Stats - December 6, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261206_LAC@MIN/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8oKqB7-wDt67EtgOrnX1M27Y13nA0_Hyo6GwGo_IydPwESKKCUPaM4U5JFJM"
-    },
-    {
-      "termino": "director de la agencia central de inteligencia",
-      "trafico": "1000+",
-      "noticia": "CIA’s Ratcliffe Warns Cuba It Could See Maduro-Style Operation",
-      "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/cia-s-ratcliffe-warns-cuba-it-could-see-maduro-style-operation",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0zlo1uPLgDyxGBGcbu5GUtGf2LORwbHso2gt4cnhyRBfrhzjPYc-0TRWoUFw"
-    },
-    {
-      "termino": "prisión",
-      "trafico": "200+",
-      "noticia": "Una reclusa condenada por asesinar a su marido se fuga de una cárcel de Bruselas tras cambiarse la ropa con su hija de 15 años durante una visita",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b168f7dfc6c83d26c8b458a.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBX6U-sO4iR0S8jqGDiIcUEiktwDB4t9o7rtutQUwD7oVvG38G3T8no96cIgI"
     }
   ]
 }
