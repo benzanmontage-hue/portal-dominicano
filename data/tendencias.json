@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T16:55:52.730864-04:00",
-  "hora": "16:55",
+  "updated": "2026-12-07T17:06:16.225265-04:00",
+  "hora": "17:06",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "emmanuel clase",
+      "trafico": "100+",
+      "noticia": "Emmanuel Clase declarado culpable de cuatro delitos; Luis Ortiz, uno",
+      "enlace": "https://www.mlb.com/es/news/emmanuel-clase-luis-ortiz-trial-verdict",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQirKohxS9NWJpIsIlmCBFCOuoHxh1dhOchiK_Dyv1wozzxbbADZDmapqTqEY4"
+    },
     {
       "termino": "político",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "real",
       "trafico": "500+",
-      "noticia": "Machine Investment snags Dallas apartments Blackstone lost in foreclosure sale",
-      "enlace": "https://therealdeal.com/texas/2026/12/07/machine-investment-snags-dallas-apartments-blackstone-lost-in-foreclosure-sale/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShcuPpko1UV92dV0jkQf_hvs4ozmG0VWv2JD5WdBqlP7BNTV58Ehv56IgcpDI"
+      "noticia": "10 Genuinely Useful Tips I Learned While Editing Real Simple Magazine This Year",
+      "enlace": "https://www.realsimple.com/useful-tips-i-learned-while-editing-real-simple-magazine-12352235",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxyMcq48JcphHGhpU2p0grjsyawtuU_aKRsvWQwRd1SS8q7gyQHSY-b1M3-Jo"
     },
     {
       "termino": "la suerte",
@@ -57,23 +64,16 @@
     {
       "termino": "lockheed martin f-16 fighting falcon",
       "trafico": "100+",
-      "noticia": "Gary Bass is no longer the head football coach at UVa-Wise",
-      "enlace": "https://heraldcourier.com/sports/college/football/article_32d6b8f0-38a4-4b75-b638-e3d4062f0095.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLMvMTDd2JeMDshld_A5PgHYNt2m3mQKuQiXWmz3Nv-OCop5IUHCmJxfivBCE"
+      "noticia": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz",
+      "enlace": "https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQXvhx8TSru-JlPvN48LNlSI2Z6W6atXF-ZjEW28OsDxzU8Po5fRkEGkHBB44"
     },
     {
       "termino": "partido de la liberación dominicana",
       "trafico": "100+",
-      "noticia": "Hay que modificar la Constitución para habilitar Abinader y a Danilo Medina , propone dirigente PLD",
-      "enlace": "https://elnacional.com.do/politica/hay-modificar-constitucion-habilitar-abinader-danilo-medina-propone-dirigente-pld_588160.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuAWuXUDV12PD-oNAVkEBlNkKoYwRk-rrjs81vNcmtluqgHDmNAq2kq3KAT5c"
-    },
-    {
-      "termino": "dinero",
-      "trafico": "500+",
-      "noticia": "La Casa Blanca está utilizando dinero del acuerdo con TikTok para financiar proyectos de construcción de Trump en Washington",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/07/eeuu/casa-blanca-dinero-acuerdo-tiktok-arco-trump-trax",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHeSQeRFHt_48QL2iV9HX4UvttAa95bMVZpnQubqrfOdPrdDBpj-mEjvc7bDg"
+      "noticia": "Danilo Medina acusa al gobierno de llevar el país a trampa fiscal",
+      "enlace": "https://listindiario.com/la-republica/20261207/danilo-medina-acusa-gobierno-llevar-pais-trampa-fiscal_932886.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTu6DAkgEEwevh7wtRj0zBae_kLHw3-tzqJMmC6CVfvJGvlJif7GR5wVnbRuk4"
     }
   ]
 }
