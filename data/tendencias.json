@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T17:59:40.770498-04:00",
-  "hora": "17:59",
+  "updated": "2026-12-07T18:10:00.611637-04:00",
+  "hora": "18:10",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "frontera",
+      "trafico": "200+",
+      "noticia": "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
+      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/07/haiti-inicia-operaciones-para-asegurar-la-frontera-con-rd/3742296",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCrhIe45gSfYPDLaW71wxh7BYHasJeeKfuKRvJibETsMiU9SebtdyDzM3JdMI"
+    },
     {
       "termino": "guido gómez",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Congreso de EE. UU. plantea destinar US$25 millones a la seguridad de República Dominicana",
       "enlace": "https://www.diariolibre.com/politica/general/2026/12/07/eeuu-analiza-papel-de-republica-dominicana-en-seguridad-nacional/3741730",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRB7Vuw1B6mV0U1ALifyJuSyMKUMaWWq3QesbhZUazrhyMsS1c6Lcpv9QPazjM"
-    },
-    {
-      "termino": "lockheed martin f-16 fighting falcon",
-      "trafico": "100+",
-      "noticia": "Pentagon retiring use of term ‘friendly fire’ after F-16 downed",
-      "enlace": "https://thehill.com/policy/defense/6263266-pentagon-retires-friendly-fire-term/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1aYFd1GYusZYcAVcl3-ypClZw9KTcT8ZQDZ2GhsGOKwT8-qLp9SYDSuGv6k"
     }
   ]
 }
