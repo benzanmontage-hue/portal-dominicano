@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T11:20:53.766489-04:00",
-  "hora": "11:20",
+  "updated": "2026-12-07T11:31:16.578667-04:00",
+  "hora": "11:31",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "partido de la liberación dominicana",
+      "trafico": "100+",
+      "noticia": "Jean Alain acude a la actividad de juramentación del PLD de este domingo",
+      "enlace": "https://www.diariolibre.com/politica/general/2026/12/06/jean-alain-rodriguez-reaparece-en-actividad-del-pld-este-domingo/3741729",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmevwB_B_velH55TVcuJ8oTtjiDv5K4eyxjpWofT1WgtxAIJ2426VZvr0FKE0"
+    },
     {
       "termino": "nuggets - kings",
       "trafico": "500+",
@@ -63,17 +70,10 @@
     },
     {
       "termino": "knicks - wizards",
-      "trafico": "500+",
-      "noticia": "Wizards 115-112 Knicks (Dec 6, 2026) Final Score",
-      "enlace": "https://www.espn.com/nba/game/_/gameId/401937099",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSiP0nC-pCnLsQQiKi-GobacZqntTf-ZzHe7oH0b6M1zlqByhN-unZTl2RrHM"
-    },
-    {
-      "termino": "river plate - independiente",
-      "trafico": "200+",
-      "noticia": "Con un Correa estelar, River arrolló a Independiente y se metió en la gran final del Torneo Clausura: reviví lo mejor",
-      "enlace": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-river-plate-vs-independiente-semifinal-1-id774224.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd13OQPolPiPFhmXjiEEIeHQF3CcN_Xlpba-Rw3bhMSH5BEFQuUlKUBlR9fyY"
+      "trafico": "1000+",
+      "noticia": "Lakers 117-113 Thunder (Dec 6, 2026) Final Score",
+      "enlace": "https://www.espn.com/nba/game/_/gameId/401937101/lakers-thunder",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUE8OdCLPXpy8weJCZoYV9_xt4u2WDPRXuB4BpIZc3EBdFid9n4ECULFBX51E"
     }
   ]
 }
