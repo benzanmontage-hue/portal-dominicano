@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-07T11:52:03.655516-04:00",
-  "hora": "11:52",
+  "updated": "2026-12-07T12:02:29.230662-04:00",
+  "hora": "12:02",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "seguridad nacional",
+      "trafico": "100+",
+      "noticia": "Congreso de EE. UU. plantea destinar US$25 millones a la seguridad de República Dominicana",
+      "enlace": "https://www.diariolibre.com/politica/general/2026/12/07/eeuu-analiza-papel-de-republica-dominicana-en-seguridad-nacional/3741730",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRB7Vuw1B6mV0U1ALifyJuSyMKUMaWWq3QesbhZUazrhyMsS1c6Lcpv9QPazjM"
+    },
+    {
       "termino": "partido de la liberación dominicana",
       "trafico": "100+",
-      "noticia": "Jean Alain acude a la actividad de juramentación del PLD de este domingo",
-      "enlace": "https://www.diariolibre.com/politica/general/2026/12/06/jean-alain-rodriguez-reaparece-en-actividad-del-pld-este-domingo/3741729",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmevwB_B_velH55TVcuJ8oTtjiDv5K4eyxjpWofT1WgtxAIJ2426VZvr0FKE0"
+      "noticia": "Danilo Medina acusa al gobierno de llevar el país a trampa fiscal",
+      "enlace": "https://listindiario.com/la-republica/20261207/danilo-medina-acusa-gobierno-llevar-pais-trampa-fiscal_932886.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTu6DAkgEEwevh7wtRj0zBae_kLHw3-tzqJMmC6CVfvJGvlJif7GR5wVnbRuk4"
     },
     {
       "termino": "nuggets - kings",
@@ -50,9 +57,9 @@
     {
       "termino": "xóchitl gálvez",
       "trafico": "200+",
-      "noticia": "Murió Rubén Sánchez, esposo de Xóchitl Gálvez",
-      "enlace": "https://lopezdoriga.com/nacional/murio-ruben-sanchez-esposo-xochitl-galvez/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqKxend0KOWdzsESx5e3ONVW4Aqu7pRnI9tnz-2EQ1m-NETTTc2kjG_qjWg5U"
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "cavaliers - magic",
@@ -67,13 +74,6 @@
       "noticia": "‘Injuries Got Them in Hell,’ ‘Shai Is Nothing Without His Super Team’ — Hoops Fans React As Lakers Drop Thunder Below .500 for First Time Since 2023",
       "enlace": "https://twaslnews1.twaslnews.com/9015568/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi1Kv0kMemsjcjrxMGpy1eWkeDCRd8b-wOWO0uYxSEEYsKepguJezZ8Ljsico"
-    },
-    {
-      "termino": "knicks - wizards",
-      "trafico": "1000+",
-      "noticia": "Lakers 117-113 Thunder (Dec 6, 2026) Final Score",
-      "enlace": "https://www.espn.com/nba/game/_/gameId/401937101/lakers-thunder",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUE8OdCLPXpy8weJCZoYV9_xt4u2WDPRXuB4BpIZc3EBdFid9n4ECULFBX51E"
     }
   ]
 }
