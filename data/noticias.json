@@ -1,87 +1,15 @@
 {
-  "updated": "2026-12-07T00:48:05.340767-04:00",
-  "hora": "00:48",
+  "updated": "2026-12-07T00:58:26.506492-04:00",
+  "hora": "00:58",
   "fecha": "07/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "Vicepresidente de El Salvador anuncia que RD les donará 5 vehículos blindados para trabajos en Haití - Listín Diario",
-      "fuente": "Listín Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTjVSWWFFV19ERnNFbmdUTEFDN09fYzJBUnRQOFRnM1pmV2JNWWQtcWZKdWExcmFSdEhCTUN2VjIwMmxmaVBxbWltQS1NaGZXYW9MendnS3hBaW1SQm9jaGlnNEVRSHU5NmFGTi1DSkh4eUJ2ckJJNUx5a21nbTNDRW9JLWo5cDllZndWNWhMUHZvTF81R0N5YXdUX0R3VXppd0IxcXY0SlZIX1hJaGRHQXdMYW9NSWs4My0xTmQ4clBwakdkdWpENGF0dktkM19iSjk00gHYAUFVX3lxTFBTSUh0UEhjaTB1OE1kMkkzWmExZW80QlFLOGVLV2NEazVwUFppeFp3UlZENzB6Q3JYQWVhdDlDcGVvRk9HTkpUTEZZejRRc2N2dUtNdDh1Z1BsNVZoMEJrRkhyU2RzTngzZzJHaWh1c0w0X0VLd0xCY25VSFhXNjNtaHZEVzhzR1FsRUVXTF9FUHJ1a3JBWHVvUWJaNFY5SFl3LU1OalBCUFpDZWVhUG9iYXQ2ZnhHMDVIWjFCSjdPM21DODByQUgxLXR1aWxGSUs0dDEwczd3WQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 23:01:28 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana: un país sin fronteras para su gente - Acento",
-      "fuente": "Acento",
-      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlpjVHhITHhoclhIN1psSUl5dzlaaVFpeV80Zm9vajBFR0NMSlNINzBjeU9zeTJnaTJScDhsRjlQTmFLMVRlLVEyOGhwbW53dmtoTk50elJnMXpsY1o4T2gwZGU5TVE2cUdDbGhqalhONXFqcEZRMGE3cWhla2NGVEFUYVhBRU0zUExZWXhQdWVvSTd6bFFVOThmUjVYWGE40gGgAUFVX3lxTE5mWmNUeEhMeGhyWEg3WmxJSXl3OVppUWl5XzRmb29qMEVHQ0xKU0g3MGN5T3N5MmdpMlJwOGxGOVBOYUsxVGUtUTI4aHBtbnd2a2hOTnR6UmcxemxjWjhPaDBkZTlNUTZxR0NsaGpqWE41cWpwRlEwYTdxaGVrY0ZUQVRhWEFFTTNQTFlZeFB1ZW9JN3psUVU5OGZSNVhYYTg?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 07 Dec 2026 03:03:32 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "La inflación interanual en República Dominicana se situó en 4,91 % en noviembre - El Nacional — La voz de todos",
-      "fuente": "El Nacional — La voz de todos",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXJtcG01eEo4RmNwYWJqZjdCRVRaTk9oclhxWThXNk5mNzlTWGJrejlINUhDaWpNN1lkSVA0bjlxb3h3T0liaXphaENZRjlFb2RvT0NGSGFxWVBVWWxLQ1g1c285c0I4TkJmRTg4WTF2MGpxdVJuT0lLbTFxYTFCd1hqcjNrNHU0TzRnNkItLVV2Xy1KRVNhMG8zbWxSeUZKZGhCUkU3OUh3UzUxMmfSAbMBQVVfeXFMTjljcGZEZXZ5eHVOSmpSdGNDTUU1ZkV3TUFoLTJrTWNvTUFTUnp4NUhxdXQ5dUlUN1FPZDNyZmU4c2VOeER4NUxCdktNUlZqOWEzTFhKZnJFNlBBeTBYNWM5dk9nR1ZEc1hhcFpFaHVHa0ZxWnF5RDNmTXVrQ1VQWjg1VHdJOFhHTjRQNFhDZkVDRHI0b0steVNQOXZxQ0lreTNTNmN0TGJmbEMxUl9qVFZmVTQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 17:19:51 GMT",
-      "imagen": ""
-    },
     {
       "titulo": "Trump indulta al cantante Anuel AA, sentenciado en República Dominicana por posesión de arma y droga - LatinUS",
       "fuente": "LatinUS",
       "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU1hyMnVVOWJKdExRYTJWSkg4Vi1Jc2UxVndWOTVNVUlzSXM0dDVDZE1VTXdmR3BFMXU2SDlna2ZhTURrM0U2Qjk1T0dDTGdZbU9TTkNlTnVUTDJycjZabTJ1cHphay1JTTE0MkJmUFJLWHA5MDNFN2l0ZW5YUzZVRXExaEJ1ckFDcHYxcHh4QTFqNkpFYS1sdFB4ZG0tbjZvbkZfWHBteGVUdWhHLUQzenEzRDhoSlNxTmJDTGFUbzRtYVkyLWc2R25WRk9mZmtqSkpmWl9iZFBabUE4am5OVFhrbFBVZ1RjUUZvRQ?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sun, 06 Dec 2026 23:51:19 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana vence a Puerto Rico en el Duelo del Caribe - Hoy Digital",
-      "fuente": "Hoy Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQckkta1JLSndZNDhlM0x2UUhoSzYtdERaa2lBN1d5bElUMHBOdC0tbDZURGhfYWRtZzg3VndHWEtLOGlDMFBEMkoySmR0Z2FBcWktdjJieG9vVTlMQndPTHc0ZjExbDF3VFBDalAyVzk4RTFWSkU3NlYzSnhDRk42Q2tLcTdjSm9icW5HMW5Ua2YyMWZ2WDV30gGcAUFVX3lxTE5VOVRaN0xpVTl0MHM2QzVFWURVNHRiY3lYZUtMXy1jaFlTSVJ6YzFWTzVwZ3p5RWZva3JnYWplbDdyem12QUM3YU5naVJmbXB5RmpkbEZyMWo0bGxrVXpVSHhNWGFPYi1hSEtST3A4bUwxRzVsLXN5UFI3d0VvVHpsaUYtcGdPa2lmei12eFQxbXp2SjR2WEs2THNRWg?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 11:34:19 GMT",
-      "imagen": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/06/6b15471e75d54.jpeg"
-    },
-    {
-      "titulo": "The Banker reconoce a Banreservas como Banco del Año de la República Dominicana - El Nuevo Diario",
-      "fuente": "El Nuevo Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODMzYS1BVEdBckJTajBTaUVPVENtWWRpelNoN3J2WDZkX1RhZ3EtWWF5TXhnTGNUWUxIQnVoZkNVYUJWQWpfZy1DV3VxcjVCLWpoQlZQRzVfaFp4U2tOcWFhMngtaHVOMnQ0WXRsTG82TEVuSXJJdWk5ajRjbWVlM1dVWk15Q3dJaU83Qnc0WmdWdU5nSFNHZnIxcXFlUUxhZU8tdFRFem1qUHFGSHc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 17:56:02 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "La fortuna de Buffett y sus ramificaciones filantrópicas en República Dominicana - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZk5VRzViczIyNVdVUjhZczl2alBOdnFncUJDVlhEb0RDREkzWmhxVmlVYzk1YUVzeWJ2QldVT0ZQSEl4bGhmTW5iS1o5SGp2TndybTFEX0dZVlJEZHdWM3dxM0hndTkwV0tBNTNSNE0zU1dEdTQ0alpxeDEzWUNGZFdHakJBQS1HWjlyMDk4enR5UjFMMFZlYmVlVk95S1AtWVNJS1VSS1VJemFNQWRUMlNmQnhDVHVWOGZmc1N6enZGcUxNQ0HSAcsBQVVfeXFMTW56eHVXVmFpWElkU1MtSVdvMEl0SUJQanVsckZWcTNZdU5ueTVJbm4tS2Y3VVhCWFBpbEotRTROTWlIMGRBcnNoV1ZGZkpwQXhOXzVFSUZwaFBvYWVvUGNiekNMMWNFNTZGeWJGNmdIT3dnX0RzamQyTHk5aGR6VlBWWDJXWENsQnpTN21VQkY2Qmc0UTMxZHV2a012Y0JpaWkwMklnUWJrRFhHZGdTbDJOaDdvSnhyQUx2R3M1bUVUTm5TSjAwdHJQdVU?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 03 Dec 2026 16:56:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Presidente Luis Abinader destaca la grandeza y el corazón solidario de Romeo Santos en gala de su fundación - Presidencia de la República Dominicana",
-      "fuente": "Presidencia de la República Dominicana",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkdJOFZ0TlViaXBhUGJtMmJwUTF3eXdTOHI5RUtLMmlYaF80ei1yZmhaWjVhbmNkenJ0UWpyaHoyb1psVEZwOU9Kd0pTd2hRa2FPbTdnLUNGNFF0WjUwMnBfMUNXNlBVb0RfVjk3Ykd4X2tVUWdQdVM2UlBIeW0xbjdaSUJwN0F3aWY0UWVJRm9zSHN4cGJnN2dCLW1rNGFSSzFYX05teENqS1p0VzRJMnVPSkNZRUxaMGlfQVZnaw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Fri, 04 Dec 2026 02:22:53 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana donará 5 vehículos blindados para operación militar en Haití - El Dia.com.do",
-      "fuente": "El Dia.com.do",
-      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTG8ySEZTR3FIekNwdGdQTmF4UTkzNTNlWmtLWG82Q205b2gxVzZYOEZWeWRjS21xaVRwT0JqR0xVT2l6cDVZektGWDJXVzhqOW1rNmoxSXJjRkwtVnRPVjBzbGd3MTA4Ul80dWdpMkZmbFZXSkFPMWhSMUZfdlo5NEQ3NnJYek5TUmdQUHBsZkowb2lRT0NDbF9qT0VnZDlBRXFVYmxOVQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 13:30:07 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Clima en Santo Domingo, República Dominicana: ¿Cómo estará el pronóstico del tiempo mañana, lunes 07 de diciembre de 2026? - Acento",
-      "fuente": "Acento",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaWZnU0FPbTBtM2xta0dTaTRnMzdSTE1zQ0xUZWw0d0s2TmFmY2FzbkZpenFSV0hFZEJDLURxRkgyeEY4b05zekJ5NzRVZWJVQXJCeFplT0FhUjBnNE1VM1lSRzRJTUpjTEJmQjRMUlNRd0VXMG9qN1BoSEVQZVNIY1BrSFlHRTByNVJ3dkdQd1VWOWQ5czdUcW1RenhhYmZNRVlMUVdqc1NLTXhsN0JEWktTWkIwRFlJR19RNUI2MW92b2dhWHpEUHBRSEdJWU1MWGlGaVNEdkJOR3lyNHV1UDU1al9ySXZjOWpqUjVBRkE0TVHSAfMBQVVfeXFMTWlmZ1NBT20wbTNsbWtHU2k0ZzM3UkxNc0NMVGVsNHdLNk5hZmNhc25GaXpxUldIRWRCQy1EcUZIMnhGOG9Oc3pCeTc0VWViVUFyQnhaZU9BYVIwZzRNVTNZUkc0SU1KY0xCZkI0TFJTUXdFVzBvajdQaEhFUGVTSGNQa0hZR0UwcjVSd3ZHUHdVVjlkOXM3VHFtUXp4YWJmTUVZTFFXanNTS014bDdCRFpLU1pCMERZSUdfUTVCNjFvdm9nYVh6RFBwUUhHSVlNTFhpRmlTRHZCTkd5cjR1dVA1NWpfckl2YzlqalI1QUZBNE1R?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 17:00:06 GMT",
       "imagen": ""
     },
     {
@@ -122,6 +50,78 @@
       "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNN0k5XzBoY1hwZDFkOTJFYXBhU1ZFTWxXVk1fRDNOYmFfOGNMVHMzaXdWWkREZzFqR0poM2x2aWc0ZlJ3d1pWTEEyanpJV3FTdmRmeDJMZklhRk9rczJ5dER3ZWxmb3RVb0Fqc2FwOFJ4aHk0TmZDQU1ReW0yU01kbzJrcWRQdmtuLXJMUTNRZGhyYmlfSTNkMTVmaWhucXgzOXZzeGw0Tm9oRkR6UGV1TW9RY3Vsc19qSFBmWl9rQzRhbVVTa3JrMm1ROWdVUU9yR2RKSExfU0NQbkJSdTZJazhGSXlCR3FmXzdyeFU2NEZZUy1zVEYzMkF6SjlEYVRpQ3pkOGxjLXpuazg?oc=5",
       "dominio": "news.google.com",
       "fecha": "Mon, 07 Dec 2026 00:42:02 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Dónde ver República Dominicana vs Puerto Rico: TV y horario del Duelo del Caribe - 365Scores",
+      "fuente": "365Scores",
+      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40NlNPcHg1ZU1jOHNoUThCWGNyY0RPOXFRVERKSlFfQlRQcHBfbk50TFVCcWhnNFZpcUROY3hlMTNDMHV0OXhseGpMZGZ5aVFMTXRaRUJwVTZtLXBlWUNhUERuZXNMWDFRbzZDc21QNXRBcWEzM2pyMFZ3R3l0UQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 05 Dec 2026 22:30:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana: un país sin fronteras para su gente - Acento",
+      "fuente": "Acento",
+      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlpjVHhITHhoclhIN1psSUl5dzlaaVFpeV80Zm9vajBFR0NMSlNINzBjeU9zeTJnaTJScDhsRjlQTmFLMVRlLVEyOGhwbW53dmtoTk50elJnMXpsY1o4T2gwZGU5TVE2cUdDbGhqalhONXFqcEZRMGE3cWhla2NGVEFUYVhBRU0zUExZWXhQdWVvSTd6bFFVOThmUjVYWGE40gGgAUFVX3lxTE5mWmNUeEhMeGhyWEg3WmxJSXl3OVppUWl5XzRmb29qMEVHQ0xKU0g3MGN5T3N5MmdpMlJwOGxGOVBOYUsxVGUtUTI4aHBtbnd2a2hOTnR6UmcxemxjWjhPaDBkZTlNUTZxR0NsaGpqWE41cWpwRlEwYTdxaGVrY0ZUQVRhWEFFTTNQTFlZeFB1ZW9JN3psUVU5OGZSNVhYYTg?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 07 Dec 2026 03:03:32 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Jugadores menores de edad, prestamistas usureros: 7 hallazgos de nuestra investigación sobre el béisbol dominicano - ProPublica",
+      "fuente": "ProPublica",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDJkZ2Q2YlVFYjdpRTdNV0ozTmotUkJsNUdZNE1vYTlPNHRwVUIteDVlRXpfUFB4aENHeTk5RWhFT2VCb284ZmpjdmRSQXliMUwteDRVODUzM1V6TWRHN1ZlUGxJdm43ZlVTS3dqTDQ1SE1GZjlTT3F3eWdsUTlDZE5qNjd1OTUtZ0FpNmVyTTROc1RtQmxNQQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Enrique “Kike” Hernández encendió la fiesta en el Bithorn, pero Puerto Rico cayó ante Dominicana en el “Duelo del Caribe” - El Nuevo Día",
+      "fuente": "El Nuevo Día",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVpCYjBWWkFXTDJyelRHSW8wUmFkX1NlMEJVTGs0VElHUUtwZThlMEF4Vl9ENUdXeW1iQ0xOaFEyRTNYSWRHWDJYSklLQXF0ZWxDVDZyMDhjeVNuRUdwWDAxUThZc2hmUUdITlZKVk52dERRdUFXVk9uRGN4UHNzRHpWa2V4bGR1UlRrUzFqOVpCbFA0Z0poZ01SellxNDFXdWg2bGJxa0lrbjNTaThoZ0JxU3JZTzM5bDljMkltT3YtRFE3N2VwOXhHaEJUZkhYdTNyZl9QZHpCYkZWTzVjUWVLcWt4Vm1abGZwcXpvS3RXMk5yOThvM0dyWQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 07 Dec 2026 02:13:50 GMT",
+      "imagen": "https://www.elnuevodia.com/resizer/v2/BTWDS3VUGZG2XH5SVOQD2IWZ7Y.jpg?auth=4b7bab6dd05c96f8dfc4537108e5e6cb9d7304eabfb93174e94c6e666f0ef7e8&quality=75&width=1200&height=717&focal=1960%2C118"
+    },
+    {
+      "titulo": "LIDOM se impone a Puerto Rico en el Duelo del Caribe - MLB.com",
+      "fuente": "MLB.com",
+      "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY1NpeUJEWVRQRHJNbnZ2NkE0RmZMVHFIM0JoSUotelVyTHFsZ3l4RU9HYjZTTUdXUzk1aFM5dGNiNTZSWU5BNGhyRXN4UWQ2dVhoNnU3NDVEOGw1OHF4V1VWSVloaVlLQU5lV2ltc1NHOXVEb3VEWk9EYTc2dmQ1VGpiM1J6TkXSAZMBQVVfeXFMTmpDdV9VTG1HQUdjcWlVYlVmMzVkVVFYM2VGY2lrM1IxblhhQWRzQXh5R2J1c1A4QXlWaEllQUZ6bkJBZ05hRDJHUjVkMzNHWGZNcUpscmlPYm9WWVFKQnhPRkFTaldweV9UOTl3T2lZUzVCMHo0ZzgzdFVESVRHeXduUXVBb0xad21UbHRVaXI0d1lJ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 06 Dec 2026 05:59:32 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "La isla que hoy comparten República Dominicana y Haití no siempre fue conocida como La Española. Antes de la llegada de Cristóbal Colón, en 1492, estaba habitada por pueblos indígenas que tenían sus propias formas de organización política, económic - Instagram",
+      "fuente": "Instagram",
+      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DX0E1eXdqYjdocTRYN194Q2xDcksyQldBWTAyVkZJTThWQWZPOUlFVXZwYlRQanJWanF2c2tiM2dnbVloLXZwaWpZU0hDSHJRUXc?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 05 Dec 2026 19:58:21 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Con 94 empleados con discapacidad en su nómina, el Senado dominicano presenta una nueva guía de inclusión laboral - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRGN2Zi1XZ0dLejdmZUFwUU4tb0ZaQl8xZDN5dnNPb2hjeXpNV042ejNDVDRNTW5ZdkEyR0xYZjdQNmM0Q0REeEdfdm04UTRzNlEyRV9qNDNUVUpScmZ5NjhmVVJLT2RIa05SbVFrcDFBeFd1eU1Gc0VIbVkyQ3hVSkRGa05ickMyYTlWNlI0TGxfU0pYc1A2akNHNzRDZHktbmZkWGRtNW9NdmVFUG5sOXFBNGIteVozbHp1ZTBqNXVfTk9GNEwzUzBsN3FYSFNxcVZKY01KMlZTZHlxcnp4d0FKa0ZWZjVsQ1JqSVpBendRay1EeGUyNkc1aWMzQdIBmAJBVV95cUxPemRxY3daX0ZObkZyeHFOSkV0X190NzF1ZGhnQTFOUGJ6b2tXNFoxTjJTX0M0LXg0S3AzNGFwcVpHUEpjZHZLVnZrU0JQTkxGUWY0WlhhemNsRmc0X3JOUVZPT2ctT2E0alY5YnE2ZFFFY21GSVkwa2R6QjZCckMtUklWR1k0cGY2SjVsQTVwd3Qzc0tQWjVaRGhkTEgxYWl1cm8tSmVxR2RrUTZFNWZNMDN4d3dlQk00YWQ1WUtnNFhGUEFuTDJ5anA2RnBkYURwZkNhU2VfZm92bTJ0bkt3WFA5ZzR4ZkdBcmIyOWEwYmE5WjFBejNBX19Iak8zMGlnTWhHM09OaEJidFdMeW5jLUszcHNteFE1?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 07 Dec 2026 00:14:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Dominicana enfrenta a Uruguay con los ojos puestos en la Copa Oro - ESPN Deportes",
+      "fuente": "ESPN Deportes",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEd4VjNKUFBRN0ZUVmhISC1MWkNqSFQyRVhEUW9aNUZKYVR3MW5qcGlmd044MlRFSHEwZU82VEQ5ZkVpTFlncTNFbUpFbThKNXlfbTZlQl9IMnVscy1YeTB0VmZWRW9hT0JqcV9yamd3dVJzY2tzWERnYzZ3T3pDclR5OF95RmJLbHpDQk9JOXVZdUJPV29KNC1ZZ0xnSmVzVGhTNlRXTjl6X3ZtU3dIY1RCelFJdjQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana donará cinco vehículos blindados al contingente salvadoreño en Haití, afirmó Félix Ulloa - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVFBBT1lFR2U3UFpUWm9XbkVSRlJjWVBuTzcyOTdXRGxGaUxSY05ScWQxbkhqb1I2NFpEa2tUN05fWEpPOFQ0SUxKYWZyLThYNFV4cVNJOVp5c19BRFJ0TXdLNWlLTWpNVl9jNzlUdlphMmVZZWNPNnJZSVR3U2JYUkozQm5JaTVTMUJFcjhjbHRtd1BhbHVhY3Vtc1ItVkxyUkNQMUJieDJnYnFyU1JzaHJFVjNtakotVjZ4MlVhUFpmTXRORG1pMnpsdnlwdVdiS0ZrejFZcVcwSDNESjV1YVVXSHFWbWNJZXVZcdIBhwJBVV95cUxOWXJ4US1TNklQaTQzQlhkSDR1b3JfUVRYZGt6NkhFX1RQcFhBbHpWYUprOEVSbkZQb1VUb1d3RUk4Vm1idDFERC1QdkxTcFdrMV85Y1VORGV1UEY3elJUX3hTRHpLZ21IY29VdFY1MlJmcXQ0SkxpTkJRZXhKaTNla2JSamxNNHpicUxFVlNpRzN3V2pKSmYydUZNeGs0dEhoMFJJVDZhQ1dIajVITlhNdnNVMUZjV1JmZFZDWGZDNWlMMHR2MTlpSzlQdGF4NHNyY0k3M20xTTR6UXQwM3ViNzEySWFzZ1dIMEJTVVRsMFMxVjkzWExybUJQRlBxX0Z1WWJlNDBXVQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 06 Dec 2026 03:28:03 GMT",
       "imagen": ""
     }
   ]
