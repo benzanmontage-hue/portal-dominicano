@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-06T21:18:47.866434-04:00",
-  "hora": "21:18",
+  "updated": "2026-12-06T21:29:10.607286-04:00",
+  "hora": "21:29",
   "fecha": "06/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rosario central - boca juniors",
+      "trafico": "200+",
+      "noticia": "River - Independiente y Central - Boca, las claves de las semis del Clausura con un Súper latente",
+      "enlace": "https://www.ole.com.ar/futbol-primera/river-independiente-rosario-central-boca-claves-semifinales-torneo-clausura-superclasico_0_kNhWvZA14V.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBSwxaCXbkYPvbU_XaHAd-c7XTpHWs21B-fkr275A4XUTm0qC7e-oqP7ZRIIk"
+    },
+    {
+      "termino": "timberwolves - clippers",
+      "trafico": "100+",
+      "noticia": "Timberwolves host slumping Clippers in Sunday rematch",
+      "enlace": "https://www.cbssports.com/nba/news/timberwolves-host-slumping-clippers-in-sunday-rematch/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUbHLMpUy7NOX6xDx_wZSAAYnxSlV30vS95BiV-Vt1qsocAZi3Eu_OIo5DfTw"
+    },
     {
       "termino": "prisión",
       "trafico": "100+",
@@ -28,7 +42,7 @@
     },
     {
       "termino": "knicks - wizards",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Knicks host Wizards as both teams look to snap four-game skids",
       "enlace": "https://www.cbssports.com/nba/news/knicks-host-wizards-as-both-teams-look-to-snap-four-game-skids/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUbHLMpUy7NOX6xDx_wZSAAYnxSlV30vS95BiV-Vt1qsocAZi3Eu_OIo5DfTw"
@@ -52,7 +66,7 @@
       "trafico": "100+",
       "noticia": "Scudetto, ora c è anche il Milan! Jashari entra e rovescia il Parma, Amorim aggancia Inter e Roma",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Milan/06-12-2026/milan-parma-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNH8y8rzYX6TKF_9ENNc1H8eexb_9cuK97pZRdEhSw2Z25xC0FccecZp8cHcg"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8_P9W3Za31gzP3GOrtdFga38c0SItz49QoTOlvSBxDNistqajI9Mjcvf4JvQ"
     },
     {
       "termino": "subsidio",
@@ -60,20 +74,6 @@
       "noticia": "El problema de la caída de los precios del petróleo y la inflación dominicana",
       "enlace": "https://elnuevodiario.com.do/el-problema-de-la-caida-de-los-precios-del-petroleo-y-la-inflacion-dominicana/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR8Xtu0Dicrdlt5ZmugNbYkJ5VBBMc60NGskCZpG1LDkPzWIENO3LsOLsOBXQ"
-    },
-    {
-      "termino": "rockets - suns",
-      "trafico": "1000+",
-      "noticia": "Rockets 121-110 Suns (Dec 6, 2026) Final Score",
-      "enlace": "https://www.espn.com/nba/game/_/gameId/401937096",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq3cze2Ryzjunx9yPSO4SZ3_G0lRQiJr1GHy906HDN7YZTM27CBOcox-oTFq8"
-    },
-    {
-      "termino": "lotería leidsa",
-      "trafico": "500+",
-      "noticia": "Ganó RD$43 millones en el Loto, pero no pudo recibirlos de inmediato: ¿qué pasó?",
-      "enlace": "https://hoy.com.do/vivir/loterias/gano-rd-43-millones-loto-pudo-recibirlos-inmediato-paso_1110979.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTafO0rfdr696J2oVRT2N78vPLt2GezfbJ716VNz5zZOXBhBW6icB2Lf7ocZU8"
     }
   ]
 }
