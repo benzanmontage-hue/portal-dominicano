@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T14:10:00.229745-04:00",
-  "hora": "14:10",
+  "updated": "2026-12-08T14:20:33.227725-04:00",
+  "hora": "14:20",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "miguel cabrera",
+      "trafico": "100+",
+      "noticia": "Andrew Miller: “Yo fui cambiado por Miguel Cabrera”",
+      "enlace": "https://elnuevodiario.com.do/andrew-miller-yo-fui-cambiado-por-miguel-cabrera/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFiQ8n1CAGHdp8J8TLXnlDEtmXC1dAH2EAGl6ZKWQWc6Ez0-Wjet-PsISypyY"
+    },
     {
       "termino": "jennifer barreto",
       "trafico": "100+",
@@ -22,9 +29,9 @@
     {
       "termino": "real de hoy",
       "trafico": "1000+",
-      "noticia": "Arteta:  Mourinho es uno de los mejores de la historia, lo que está haciendo es excepcional",
-      "enlace": "https://www.marca.com/futbol/champions-league/2026/12/08/arteta-mourinho-mejores-historia-haciendo-excepcional.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMQv0ID-JFhzx-4hcwGqzp6Vw2IFgSB6Q-BiLvOzNgbBEDzVGi0CEeHPG2SiE"
+      "noticia": "Rueda de prensa de Mourinho y Cucurella, en directo | Última hora del Arsenal - Real Madrid",
+      "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/08/6b1827a7020dbf8b21f8e984-directo.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi-bhogjz3iE3VCtjSgTUlTM7LfH8jF9np58oC-iRQket-JPS7zF0iAs8J0bY"
     },
     {
       "termino": "terremoto",
@@ -43,9 +50,9 @@
     {
       "termino": "tormenta",
       "trafico": "200+",
-      "noticia": "Fuerte temporal en varias partes del país: granizo como nieve, árboles caídos y alertas por tormentas",
-      "enlace": "https://www.clarin.com/sociedad/fuerte-temporal-varias-partes-pais-granizo-nieve-arboles-caidos-alerta-naranja-vigente_0_YdWFwYNtT5.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbTiEQAtsZdeugAnfwVhaDnI83g5JBrC2dLVA3_E9FdjKrF_phRTU11Rgb1-I"
+      "noticia": "Tormentas con granizo cruzaron Mendoza de norte a sur, con piedras en más de diez departamentos",
+      "enlace": "https://www.infobae.com/sociedad/2026/12/08/tormentas-con-granizo-cruzaron-mendoza-de-norte-a-sur-con-piedras-en-mas-de-diez-departamentos/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQky_TJteK9E3RH2v5_OoQqeh9qnuVFlhQ9xDPEQR7ue51OJ_WEw32FuKktOtQ"
     },
     {
       "termino": "al gharafa - al-nassr",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "nayib bukele",
-      "trafico": "1000+",
-      "noticia": "Soldados de Bukele en Haití lograron avances sin precedentes, pero los expertos advierten sobre lo que puede ocurrir después",
-      "enlace": "https://www.infobae.com/el-salvador/2026/12/08/soldados-de-bukele-en-haiti-lograron-avances-sin-precedentes-pero-los-expertos-advierten-sobre-lo-que-puede-ocurrir-despues/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHFonSIW2i1QgXmlWQ2zikKCFdoL73wSUv9o_cNWTBjMXCHwko9OPL21_ic7U"
     }
   ]
 }
