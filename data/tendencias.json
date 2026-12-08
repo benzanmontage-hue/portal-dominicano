@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T15:44:21.070136-04:00",
-  "hora": "15:44",
+  "updated": "2026-12-08T15:54:47.665152-04:00",
+  "hora": "15:54",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "aston villa - psg",
+      "trafico": "200+",
+      "noticia": "Ibrahim Mbaye: Aston Villa forward hoping to haunt former club Paris St-Germain in Champions League",
+      "enlace": "https://www.bbc.com/sport/football/articles/c68x0711jdylo",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9qz814QRv_xHSLxGajFZ1Km69_lv9P7fGdUq8h051JWZlc8sQYkErhSMq61M"
+    },
     {
       "termino": "barcelona - manchester city",
       "trafico": "1000+",
@@ -14,10 +21,10 @@
     },
     {
       "termino": "barcelone – manchester city",
-      "trafico": "500+",
-      "noticia": "PREVIEW | FC Barcelona v Manchester City",
-      "enlace": "https://www.fcbarcelona.com/en/news/4620062/preview-fc-barcelona-v-manchester-city",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQylz51rSi0_zK6lfeOrFVN7jPgyORYFicqCnvWaoy3s9Zce6qMlQQcToneZiI"
+      "trafico": "1000+",
+      "noticia": "Barcelona squad named for Manchester City",
+      "enlace": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140186/barcelona-manchester-city-champions-league-team-news-squad-list",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2ZTAHC2WQHG-H3kLOD1HkcJi05s3sM7XaCbTLW13GhSPbSEryiQyxYWFoG2w"
     },
     {
       "termino": "miguel cabrera",
@@ -43,9 +50,9 @@
     {
       "termino": "real de hoy",
       "trafico": "1000+",
-      "noticia": "Rueda de prensa de Mourinho y Cucurella, en directo | Última hora del Arsenal - Real Madrid",
-      "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/08/6b1827a7020dbf8b21f8e984-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi-bhogjz3iE3VCtjSgTUlTM7LfH8jF9np58oC-iRQket-JPS7zF0iAs8J0bY"
+      "noticia": "Arteta:  Mourinho es uno de los mejores de la historia, lo que está haciendo es excepcional",
+      "enlace": "https://www.marca.com/futbol/champions-league/2026/12/08/arteta-mourinho-mejores-historia-haciendo-excepcional.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMQv0ID-JFhzx-4hcwGqzp6Vw2IFgSB6Q-BiLvOzNgbBEDzVGi0CEeHPG2SiE"
     },
     {
       "termino": "al gharafa – al-nassr fc",
@@ -67,13 +74,6 @@
       "noticia": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
       "enlace": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3qfxudFb9MPoYHruNRyGVSYepEaDYcfeu1OctcnPnxcEtsq6X8SiuoFxqAkg"
-    },
-    {
-      "termino": "tormenta",
-      "trafico": "200+",
-      "noticia": "Fuerte temporal en varias partes del país: granizo como nieve, árboles caídos y alertas por tormentas",
-      "enlace": "https://www.clarin.com/sociedad/fuerte-temporal-varias-partes-pais-granizo-nieve-arboles-caidos-alerta-naranja-vigente_0_YdWFwYNtT5.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbTiEQAtsZdeugAnfwVhaDnI83g5JBrC2dLVA3_E9FdjKrF_phRTU11Rgb1-I"
     }
   ]
 }
