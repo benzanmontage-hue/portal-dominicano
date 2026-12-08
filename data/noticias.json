@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-07T19:54:01.866540-04:00",
-  "hora": "19:54",
+  "updated": "2026-12-07T20:04:23.882305-04:00",
+  "hora": "20:04",
   "fecha": "07/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "Aumento del COVID-19 y sarampión en EE.UU. genera preocupación en República Dominicana - Identidad Latina Multimedia",
-      "fuente": "Identidad Latina Multimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkVQSk05TW9YTm9PTlpuUjdZcWh0VEgtU3N5dGJOeEtKVTVIU0RPQVFFS3RmeEdORmJET1RSdUpMamVlNVB1WXJWclZFNmxXRE9ybVJRS0t0SEFsRllKSGdVMnRyQmFVQzMyaEFvWmRxRUYwcmJERjRPaTBRa0NwUVdPdVNqSW5mcUYyR2Y4WXd0LUR4NU8tY0E5X1p5VXVzR2x0NzBRV3AteUc4YTJ6R2lqY1lGOWZvQlBUOVhRdw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 07 Dec 2026 14:33:03 GMT",
-      "imagen": ""
-    },
     {
       "titulo": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña - MLB.com",
       "fuente": "MLB.com",
@@ -45,6 +37,14 @@
       "imagen": ""
     },
     {
+      "titulo": "Dominicana muere en incendio en el Bronx; esposo pierde su hogar y busca ayuda - DiarioDigitalRD",
+      "fuente": "DiarioDigitalRD",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeUxYakl3MFB1ZklULUdyR0c1Y1M4cmplTWYwN3ZLcko4bzBZOG9BRkZzcDlxYXd6OXJrU3hsWm43aG9qMTdkcU9rVV9LVXRVZ19RdmpTUGp4Wk1nd1JTeFFzdXpodFFveV9rNG1oX0NRTlF2eEZoU2NydE5ad2pmT3NQMmtTV1RqcS03b0xFeUtjU3hBRGNiamZvOFl4cUpOV0d1bG05ZGsyRS1IU2gyMTVKNmMzeEt1LU90LXo5Yw?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 07 Dec 2026 17:41:43 GMT",
+      "imagen": "https://diariodigitalrd.b-cdn.net/2026/12/Miguel-Baez-y-su-esposa-Andrea-Alvarez-384x216.png"
+    },
+    {
       "titulo": "República Dominicana vence a Puerto Rico en ‘Duelo del Caribe’ de béisbol - Primera Hora",
       "fuente": "Primera Hora",
       "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzFMX19mUDlWcnQyb2FZa3ZzZ0FtTDRtU3lUemtOWjZId1RaZlJtQ3dHM2N0SU91ZVpvSnlPalIxQ3JsYld6eHVxMm03X3phUEtVU1lFUU1UeUstb1FsUWVPWDhQZVllZVM0RnNmNkJWQkxJel9Sdm0wQUNwYXA2Q2piTDFHSlZBdUJvdkhYZzhHTkJzR2dyWjJLWmlYVk5FQkMzTEx0anBDWm9OUWZJXzNLVzhfMFp6WnVEWEMwbG4?oc=5",
@@ -61,12 +61,20 @@
       "imagen": ""
     },
     {
-      "titulo": "Precio del dólar en República Dominicana hoy, lunes 7 de diciembre: cuánto cuesta el USD a DOP, compra y venta - El Comercio Perú",
-      "fuente": "El Comercio Perú",
-      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWUtVYk4zdmhVODV0WjZIeDV3bzBKZl9sRWJPZmFKcE5jQU1qZGRZdEkxRXpQa3J6ZEVhOXZfa2pHNmR0S28yU3lIS3JzaVlXSXZGVDQza3pVdmxPWnBHU3Q2WExPQUF4ZDd1TVhEZzdUQnBrYXJJd29zcnFFaEtnenoycS1VZ1Z6eklSbDJoakZ3SzgtZFdwdHFZQ3RXVl9pS3UtcDFVMkV3YVhadXJvV1hzYlowcjB3bGp1aGZJN2FVVnFNNWtOTEk4T1ctejAtaDN1eElFN0owS2N0TDhNSHBpNDY0UmZ4dVJxZzRmRVdrQU9sNFE?oc=5",
+      "titulo": "Confirman un caso de cólera en República Dominicana: qué implica para Puerto Rico - El Vocero de Puerto Rico",
+      "fuente": "El Vocero de Puerto Rico",
+      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPeDhTRFBjdjVfSUdFWkxHeXVoSW5LS2JFMnBfQ1R3YUVYTEtpMFVNZXg2U3NEeXQyM29VRThVSVJhdlBEYkpjc21aUFlCM0pyUWZlMXJRYjJnblZsM2NRNU5LLWlYT085bU0wZTdHR2FFTW05QmNzN0hUdFdaT2pSSGZJYThSenIyZk1RUW42NGN5Q2o4NzNIWDlTZkg4N3Z5dGxiZTQ5NTVJU3p0QU02VEtJTVltNUVlLThINzBkQXJFcmRxcGFHTEhVbkFlR0RqTmNhTGhOYXBGQ3ZsaTVUcFU0X2tfd2hINHdvTlZGQ05XS21oVXIxTnVaVVBlVzJFTWdUTGpB0gGOAkFVX3lxTE02WDJkRjdXUHh5S1pjUEJTN3ZuSGZKUURiWVRmenMyQ29RS2RsYTRYZVN1TGhYbVlJS3QxMEFDandKSzBwRlF5dmFXbjJzcHpEVHpjZHVvTHJycHZEOE1PWGRjVXdtVVVqckpiN3RMdHNnLWcyMXVNbnAyLVh6VzMwRTh5LWJkV0NtMG5acFI3TFhlMGYwYmtBbzc4NWVEd3ZIcXRvOFdNZHZ6cTlBaGZWTnJRZTRGaTlFSld5NE9OUXJGdFphWTZSU1J2cUVWRlRsTkNiQXhVblRXeWplLXRhYW11Q1pJMEswYnIxdWFiVGJjSEhVSjBzRmVxemVCdGNmdWRhSEFmRGF5RE5JUQ?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Mon, 07 Dec 2026 22:30:00 GMT",
-      "imagen": "https://elcomercio.pe/resizer/v2/ZCABRCMBU5DORAKQDH6RLFFVCY.jpg?auth=7c28749cb3a8669c11cf4b0531be69f7d9f1cf87b3b10bb19eaac69d7c0790b3&width=980&height=528&quality=75&smart=true"
+      "fecha": "Mon, 07 Dec 2026 20:15:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "¿Cómo solicitar el pasaporte electrónico dominicano en Miami? - Remolacha",
+      "fuente": "Remolacha",
+      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XbVZJMXFmMEpCcVNxc0dpUzVablBEaFBBaE15YS15TEVJNXdKTjhCWlhPSm9YLTNHUE5QazlwQUZRWGIxT1B4aUhuWG1mY0RncnI1aVpsTHF0ZnNLTU5UYWpycUhFajYxdGV3NlBjTGFyd29ib3JUdnYxZkfSAYIBQVVfeXFMTkhXa0EtZjRiY2tnLUZyUmxWSkZTeW1LU1B6ckVTR2ktMERLQ2hySTZYSWlIYXBpZDFYSjE2WXZsYlgyYU5EdVFBYlctYjZXTXBBSEMyNkVJdUpVakNWUkZLTjltM0J2T0Q2U0hyeTVjTVdOMkhzQmVzN3BMWE1RMkhGZw?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 07 Dec 2026 21:49:41 GMT",
+      "imagen": ""
     },
     {
       "titulo": "El Salvador recibirá vehículos blindados de República Dominicana para operaciones en Haití - elsalvador.com",
@@ -77,12 +85,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Confirman un caso de cólera en República Dominicana: qué implica para Puerto Rico - El Vocero de Puerto Rico",
-      "fuente": "El Vocero de Puerto Rico",
-      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPeDhTRFBjdjVfSUdFWkxHeXVoSW5LS2JFMnBfQ1R3YUVYTEtpMFVNZXg2U3NEeXQyM29VRThVSVJhdlBEYkpjc21aUFlCM0pyUWZlMXJRYjJnblZsM2NRNU5LLWlYT085bU0wZTdHR2FFTW05QmNzN0hUdFdaT2pSSGZJYThSenIyZk1RUW42NGN5Q2o4NzNIWDlTZkg4N3Z5dGxiZTQ5NTVJU3p0QU02VEtJTVltNUVlLThINzBkQXJFcmRxcGFHTEhVbkFlR0RqTmNhTGhOYXBGQ3ZsaTVUcFU0X2tfd2hINHdvTlZGQ05XS21oVXIxTnVaVVBlVzJFTWdUTGpB0gGOAkFVX3lxTE02WDJkRjdXUHh5S1pjUEJTN3ZuSGZKUURiWVRmenMyQ29RS2RsYTRYZVN1TGhYbVlJS3QxMEFDandKSzBwRlF5dmFXbjJzcHpEVHpjZHVvTHJycHZEOE1PWGRjVXdtVVVqckpiN3RMdHNnLWcyMXVNbnAyLVh6VzMwRTh5LWJkV0NtMG5acFI3TFhlMGYwYmtBbzc4NWVEd3ZIcXRvOFdNZHZ6cTlBaGZWTnJRZTRGaTlFSld5NE9OUXJGdFphWTZSU1J2cUVWRlRsTkNiQXhVblRXeWplLXRhYW11Q1pJMEswYnIxdWFiVGJjSEhVSjBzRmVxemVCdGNmdWRhSEFmRGF5RE5JUQ?oc=5",
+      "titulo": "Precio del dólar en República Dominicana hoy, lunes 7 de diciembre: cuánto cuesta el USD a DOP, compra y venta - El Comercio Perú",
+      "fuente": "El Comercio Perú",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWUtVYk4zdmhVODV0WjZIeDV3bzBKZl9sRWJPZmFKcE5jQU1qZGRZdEkxRXpQa3J6ZEVhOXZfa2pHNmR0S28yU3lIS3JzaVlXSXZGVDQza3pVdmxPWnBHU3Q2WExPQUF4ZDd1TVhEZzdUQnBrYXJJd29zcnFFaEtnenoycS1VZ1Z6eklSbDJoakZ3SzgtZFdwdHFZQ3RXVl9pS3UtcDFVMkV3YVhadXJvV1hzYlowcjB3bGp1aGZJN2FVVnFNNWtOTEk4T1ctejAtaDN1eElFN0owS2N0TDhNSHBpNDY0UmZ4dVJxZzRmRVdrQU9sNFE?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Mon, 07 Dec 2026 20:15:00 GMT",
-      "imagen": ""
+      "fecha": "Mon, 07 Dec 2026 22:30:00 GMT",
+      "imagen": "https://elcomercio.pe/resizer/v2/ZCABRCMBU5DORAKQDH6RLFFVCY.jpg?auth=7c28749cb3a8669c11cf4b0531be69f7d9f1cf87b3b10bb19eaac69d7c0790b3&width=980&height=528&quality=75&smart=true"
     },
     {
       "titulo": "Casi tres semanas varado en República Dominicana, el barco cubano Nova Orion ya es una amenaza - DIARIO DE CUBA",
@@ -91,6 +99,14 @@
       "dominio": "news.google.com",
       "fecha": "Mon, 07 Dec 2026 18:33:40 GMT",
       "imagen": ""
+    },
+    {
+      "titulo": "Congreso de EE. UU. plantea destinar US$25 millones a la seguridad de República Dominicana - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcm9UTmZjY1NxNnJnRDZ1ZEJwb01aVlhzVm5jQnk4UVprWl90YWw3b09wZHVpTEY3ZGFfUzVGNTVITV8wY1RfRkdXdkV0NW1EU1JsMzBZT2RsQzh2NkxZOVdJem1tR1VPbWpXYkdPYnk2NkVtWWVWUmgzQjJoRi1iWXluQ2tOemF3dXR5ZGs1b0NkUkcteng0SjV1Z2NsNjFobVo4alU0bTVud1JNb01mMzkzcndONVBGSTlfd0FpMlhFTmtNS3Mw0gHMAUFVX3lxTE95WmZyOUwtVTlSZTFSbHNQSmwtY3dSUnEwNDVNNjRDcnRSb3ZxV2dtYllRcDVpSFVaODBmYXVCQ2dDQWdVbXBsSWptdlBrSlljdXVpQnc0V2M2dFhuVHhMamtkZW9FQjZtcVJoeXFsYUZxTUpQS0ZPSmFIX2UyamVzMF9hNWNNNFA4RnltQ3FrVHUzbVU3eHdkMVRIZ3JCQXFmLW5kcDhTd3JhbXJBTGxDR2V1Z2dwUDVTbDhJWlJNWUd3azlUVjI5Rzd1YQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 07 Dec 2026 04:01:00 GMT",
+      "imagen": "https://resources.diariolibre.com/images/2026/12/06/eeuu-analiza-papel-de-republica-dominicana-en-seguridad-nacional-5cb2eb5f-focus-min0.42-0.57-1200-675.jpg"
     },
     {
       "titulo": "Trump indulta al cantante Anuel AA, sentenciado en República Dominicana por posesión de arma y droga - LatinUS",
@@ -106,22 +122,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEtVa0taRXFXN0RuRXJsRy1KNzB6dDIyWlNub2N3OXFTSWx5aDItSmxacm9DWmhKTVFKMW5YTWIxSC1oa0dUWUxnYlpjdzh0SFFwcmViODRGNzJBOW56cG9lSkxPRnhOelBwZWlyZUJRMkJoNnhrTXVuODZRSzBiUkFNZThicHJpQ2RjVkpBeWpGdEVoSkRNYkJ1S2tMTXhOVFBOeWZFS29rVlRzSzFhWjFwTdIBzgFBVV95cUxNM3FlbkZGMDNuN2RCZmdvZURTcUJUM0t6RzRqbnpQaGh5NU5tV2FZcWlqTkhybDMzZlhkNk9UUjd6aGEteW53aS1ocmtFUXNyNGdUb0phcnRHZ1JCWG5RSHRsQTN4WkpqWnlLWHZpREJFMXN3LTFRZDlISTZod1FTS3hVY1Nxenk1c1FCdHBlMThjc0JnY3I4dUdQSkVoUl9MUi1GWkNjN0ZNc2pfeUJiQmNsT1VaVXNaR2hCMVB2SlZMbkJjdTVJMXdMSGFXQQ?oc=5",
       "dominio": "news.google.com",
       "fecha": "Mon, 07 Dec 2026 22:43:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Dominicana enfrenta a Uruguay con los ojos puestos en la Copa Oro - ESPN Deportes",
-      "fuente": "ESPN Deportes",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEd4VjNKUFBRN0ZUVmhISC1MWkNqSFQyRVhEUW9aNUZKYVR3MW5qcGlmd044MlRFSHEwZU82VEQ5ZkVpTFlncTNFbUpFbThKNXlfbTZlQl9IMnVscy1YeTB0VmZWRW9hT0JqcV9yamd3dVJzY2tzWERnYzZ3T3pDclR5OF95RmJLbHpDQk9JOXVZdUJPV29KNC1ZZ0xnSmVzVGhTNlRXTjl6X3ZtU3dIY1RCelFJdjQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Tigres del Licey señalan a Wellington Cepeda como su dirigente interino - MLB.com",
-      "fuente": "MLB.com",
-      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMGlXbWV1amZ3TFBrWHJHWTRPWjBscnRlVWN2dktqWExYMktqM2JyQzhhRFZJUDNkcnRjSHNsOHlJNnVZRDNhcng5RWZDc1NFVmRKVkwyU1U0OGJCU1JwWkFxenY5b2xVaXZhVWdYNHpKUDltVkVlaXpxeXV0UW5ubDY1S01jSjIxTDMyWWhmTTF5MzJHRHRmY0RkajJlS1FR0gGsAUFVX3lxTE9fMjZKblBNTVNhMGdQUG1taWhpRTNwVDFHajZDeTBOcWFhLUNlLXB2YnUzUTNFdFp2S0U5RkszMUd1U09NZm1tNlBtcEJDX2JhNjh6all3b2J0T1AxWno5VUNLeE84WGp3UFpTWktXOHdvUWdaTEtPcjlwU1VMRjdvNGI0SG1EYjNrUVdjYklWZGQ2TFBpWGtWRUdBZ3VDaWxTNXFCNG8wdG5oWUM?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 06 Dec 2026 19:56:54 GMT",
       "imagen": ""
     }
   ]
