@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T23:33:58.968068-04:00",
-  "hora": "23:33",
+  "updated": "2026-12-07T23:44:22.521963-04:00",
+  "hora": "23:44",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "jalen green",
+      "trafico": "100+",
+      "noticia": "Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray",
+      "enlace": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_U3XDYpNGxJhlUnV5wKTPR3V-FIPF676heixX1lY9_Qgj5MQ64EMhjaLPqRA"
+    },
     {
       "termino": "yaxel lendeborg",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "lidom",
       "trafico": "1000+",
-      "noticia": "Gilbert Gómez o cuando ni el standing es blindaje resistente al filo de la podadora",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/07/gilbert-gomez-o-cuando-ni-el-standing-blinda-el-filo-de-la-podadora/3741858",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaBDLq9YFtB25P8OtdyCrklJ5seW_19b5WL9-lHq3ndmGgZCUlyLoI3cRmhus"
+      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
+      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
     },
     {
       "termino": "aterrizaje de emergencia",
@@ -67,13 +74,6 @@
       "noticia": "Juegos LIDOM hoy 7 de diciembre: horarios y posiciones",
       "enlace": "https://www.elcaribe.com.do/deportes/juegos-lidom-hoy-7-de-diciembre-horarios-y-posiciones/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9ZshUhWBDEsM0w-ypxIX56vCQjBY_Q6EHflzYrg74wvo6QfvtNK-CYaHJq2E"
-    },
-    {
-      "termino": "huevo",
-      "trafico": "500+",
-      "noticia": "Santa Reyes apuesta por diferenciar el huevo en un mercado que consume 366 unidades por persona",
-      "enlace": "https://lanotaeconomica.com.co/movidas-empresarial/santa-reyes-apuesta-por-diferenciar-el-huevo-en-un-mercado-que-consume-366-unidades-por-persona/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSSWdQGyUw5aPw0Rb06E6hlaA1flwcazUHNB4oajnFPgfzZjiXEcs1PbryZYg"
     }
   ]
 }
