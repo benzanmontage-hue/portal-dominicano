@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-07T21:37:41.520755-04:00",
-  "hora": "21:37",
+  "updated": "2026-12-07T21:48:04.407971-04:00",
+  "hora": "21:48",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "vaguada",
+      "trafico": "200+",
+      "noticia": "Si vives en una de estas 11 provincias, prepárate para los aguaceros de esta tarde",
+      "enlace": "https://elnacional.com.do/nacionales/chubascos-11-provincias-horas-tarde-producido-vaguada_588133.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6GDCjRblN1ViV3RxOIdNBKPS2FB-3sI-dExsZq91TeJ6h5BuGt1A-fCB3GOQ"
+    },
+    {
+      "termino": "lotería nacional",
+      "trafico": "5000+",
+      "noticia": "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
+      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-06-12-2026-pegaste_1111092.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+    },
     {
       "termino": "lidom resultados",
       "trafico": "500+",
@@ -14,7 +28,7 @@
     },
     {
       "termino": "pelicans - warriors",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Stephen Curry targets return as Warriors visit Pelicans",
       "enlace": "https://www.cbssports.com/nba/news/stephen-curry-targets-return-as-warriors-visit-pelicans/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPAlEKzxUQdKPkogEUMzKGtGd68X571Vwk36tq4VrCD1yWJwkVt-yvsV5fTwM"
@@ -25,6 +39,13 @@
       "noticia": "Trece juegos para definir el destino de los seis equipos en la pelota dominicana",
       "enlace": "https://elnacional.com.do/deportes/trece-juegos-definir-destino-seis-equipos-pelota-dominicana_588212.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMAj8ha5vLCQ5_zJkRlzb7u02DJoNte4KV2BU2V9ZlyHWQD0Sh_CP_11sjLuY"
+    },
+    {
+      "termino": "huevo",
+      "trafico": "200+",
+      "noticia": "Está en casi todas las cocinas y podría proteger su cerebro del alzhéimer",
+      "enlace": "https://diarioelnorte.com.ar/esta-en-casi-todas-las-cocinas-y-podria-proteger-su-cerebro-del-alzheimer/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnTWILCbM9kqVAJGBgPm7TRHxqEHnn41IiJya3-HwV864gFtWcLr04ja7Vufg"
     },
     {
       "termino": "pacers - heat",
@@ -42,7 +63,7 @@
     },
     {
       "termino": "delia casanova",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Muere de Delia Casanova, actriz de “La rosa de Guadalupe” y “Como dice el dicho”",
       "enlace": "https://listindiario.com/entretenimiento/tv/20261207/muere-delia-casanova-actriz-rosa-guadalupe-dice-dicho_932904.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThFc4R5PogP2jQqOdI_7ZLogWevJ6ze8SWU3oZRH0fJEsUG6YGv_BDA5hPSD8"
@@ -53,27 +74,6 @@
       "noticia": "Dólar en República Dominicana: tasas de compra y venta para este 7 de diciembre de 2026",
       "enlace": "https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-7-diciembre-2026_1111094.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFBGfON42qRFKdFHizKbIoL_gWwSY555_yKwo_ke0pc6uukd2xIBGVvEnKiCI"
-    },
-    {
-      "termino": "tribunal de justicia",
-      "trafico": "1000+",
-      "noticia": "Audiencias sin salir de prisión: así funciona el tribunal móvil en Las Parras",
-      "enlace": "https://elnacional.com.do/nacionales/judicial/audiencias-salir-prision-asi-funcionara-tribunal-movil-parras_588183.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgTj55Y_dT-kGgWAN-huYALXGRCSKAOEUK_ma2sRLEM5dgyncMgPVnrRcqRQw"
-    },
-    {
-      "termino": "frontera",
-      "trafico": "1000+",
-      "noticia": "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
-      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/07/haiti-inicia-operaciones-para-asegurar-la-frontera-con-rd/3742296",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCrhIe45gSfYPDLaW71wxh7BYHasJeeKfuKRvJibETsMiU9SebtdyDzM3JdMI"
-    },
-    {
-      "termino": "séville – málaga",
-      "trafico": "100+",
-      "noticia": "Sevilla 6 - 1 Málaga: resumen, goles y resultado de LaLiga EA Sports",
-      "enlace": "https://as.com/futbol/primera/sevilla-malaga-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDFKvbg4Re1ZI1kaBF_AToofAoIAwCjLB1e1Wr9eYPgXRXtEG5WwIYpHdNGDY"
     }
   ]
 }
