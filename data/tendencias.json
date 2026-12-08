@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-08T07:19:52.342661-04:00",
-  "hora": "07:19",
+  "updated": "2026-12-08T07:30:27.547472-04:00",
+  "hora": "07:30",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "resultados lidom",
+      "trafico": "2000+",
+      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
+      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
+    },
     {
       "termino": "jalen green",
       "trafico": "200+",
       "noticia": "Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray",
       "enlace": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_U3XDYpNGxJhlUnV5wKTPR3V-FIPF676heixX1lY9_Qgj5MQ64EMhjaLPqRA"
+    },
+    {
+      "termino": "bulls - nets",
+      "trafico": "100+",
+      "noticia": "Brooklyn Nets vs. Chicago Bulls Live Score and Stats - December 7, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261207_BKN@CHI/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAyBc8Z2bIFx8YjN-JgujgFShiMhd3lrkAVEXVWga5tz_w6g-0mRqUUdCwN7Y"
     },
     {
       "termino": "yaxel lendeborg",
@@ -32,13 +46,6 @@
       "noticia": "NBA roundup: Pacers upset Heat while Barnes posts NBA season high 54",
       "enlace": "https://www.flashscore.com/news/basketball-nba-nba-roundup-barnes-54-sparks-raptors-haliburton-leads-pacers-to-upset-over-heat/2od9o8F8/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmTJFp6_NfLzXBDkFLhXpqgKRpJ079GWAiEUSPhCfOoOzQx6eZjYqzVy4JG88"
-    },
-    {
-      "termino": "stephen curry",
-      "trafico": "1000+",
-      "noticia": "Curry,  national treasure,  returns from 9-game absence, nets 47 in Warriors  win",
-      "enlace": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwbTWXIkobR37poI-9YDGMUau0D3CT14uiULgZYGRAO97lcPXQlfRIm89WYXg"
     },
     {
       "termino": "aterrizaje de emergencia",
@@ -64,16 +71,9 @@
     {
       "termino": "lotería nacional",
       "trafico": "5000+",
-      "noticia": "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
-      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-06-12-2026-pegaste_1111092.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
-    },
-    {
-      "termino": "lidom resultados",
-      "trafico": "2000+",
-      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
-      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     }
   ]
 }
