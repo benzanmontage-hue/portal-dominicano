@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-08T15:23:27.106132-04:00",
-  "hora": "15:23",
+  "updated": "2026-12-08T15:33:53.178255-04:00",
+  "hora": "15:33",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "champions league",
-      "trafico": "100+",
+      "termino": "barcelona - manchester city",
+      "trafico": "500+",
+      "noticia": "Barcelona - Manchester City, en directo: última hora de la Champions League, hoy en vivo",
+      "enlace": "https://as.com/futbol/champions/barcelona-city-en-directo-previa-y-ultima-hora-de-la-champions-league-hoy-en-vivo-f202612-d/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1BoEsgTs6jkc4THknkRqNb1cENeWBknbxUpqk60wV0qGusCGq5ADGZHkBQg8"
+    },
+    {
+      "termino": "barcelone – manchester city",
+      "trafico": "200+",
       "noticia": "(2) Barcelona v Manchester City: Champions League – live",
       "enlace": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz9zMc0TCKOalNX01Bhnj7qjkryD6VNd7SO4d8HJ7uzTcDjxUAQJhbUhdriDA"
@@ -67,13 +74,6 @@
       "noticia": "Fuerte temporal en varias partes del país: granizo como nieve, árboles caídos y alertas por tormentas",
       "enlace": "https://www.clarin.com/sociedad/fuerte-temporal-varias-partes-pais-granizo-nieve-arboles-caidos-alerta-naranja-vigente_0_YdWFwYNtT5.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbTiEQAtsZdeugAnfwVhaDnI83g5JBrC2dLVA3_E9FdjKrF_phRTU11Rgb1-I"
-    },
-    {
-      "termino": "al gharafa - al-nassr",
-      "trafico": "1000+",
-      "noticia": "Preview: Al Gharafa SC (QAT) v Al Nassr Club (KSA)",
-      "enlace": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-gharafa-sc-qat-v-al-nassr-club-ksa",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnWULS9sHXeGM2Qgb9CSiJ810jpBdaMoOHr8w1mniquOgWs-Xm0CawVzWGAzY"
     }
   ]
 }
