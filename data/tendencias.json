@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-08T17:20:13.703642-04:00",
-  "hora": "17:20",
+  "updated": "2026-12-08T17:30:41.452569-04:00",
+  "hora": "17:30",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "aston villa – paris-sg",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Zabarnyi devant Marquinhos dans le onze du PSG à Aston Villa",
       "enlace": "https://www.tufutbolero.com/fr/actualites/zabarnyi-devant-marquinhos-dans-le-onze-du-psg-a-aston-villa-47ab8d",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4FU8s88Z16ht5np8LqqcRrGSNLA7571icKDMLXW9pKQmF0fP3lHS3-gRHcM8"
@@ -28,7 +28,7 @@
     },
     {
       "termino": "aston villa - psg",
-      "trafico": "1000+",
+      "trafico": "500+",
       "noticia": "Ibrahim Mbaye: Aston Villa forward hoping to haunt former club Paris St-Germain in Champions League",
       "enlace": "https://www.bbc.com/sport/football/articles/c68x0711jdylo",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9qz814QRv_xHSLxGajFZ1Km69_lv9P7fGdUq8h051JWZlc8sQYkErhSMq61M"
@@ -46,6 +46,13 @@
       "noticia": "Barcelona v Manchester City: Champions League – live",
       "enlace": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ23in_SBwacwPI7Xbcm-HQ-wxzgpR7N6-oucDAWnTOLImvS0IscJ260CBdz0"
+    },
+    {
+      "termino": "champions league",
+      "trafico": "500+",
+      "noticia": "Manchester United vs RB Leipzig: UEFA Champions League stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/cm36g8z0reg1t",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXCNNl7YUQAddf0EBPVREPiyjxS1reaEdKapwgDgTz1LJSDkh78CyL5PApUWM"
     },
     {
       "termino": "miguel cabrera",
@@ -67,13 +74,6 @@
       "noticia": "Comprobar Sorteo Extraordinario del Día de la Constitución de Lotería Nacional hoy, en directo: resultados,...",
       "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-dia-constitucion-20261206103340-di.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT70wWJ9jd_aBS3wuAvp2pT8hDqf6dD6sTBn56GLLo5Qej-qh6rPDsgeuCecTM"
-    },
-    {
-      "termino": "real de hoy",
-      "trafico": "1000+",
-      "noticia": "Arteta:  Mourinho es uno de los mejores de la historia, lo que está haciendo es excepcional",
-      "enlace": "https://www.marca.com/futbol/champions-league/2026/12/08/arteta-mourinho-mejores-historia-haciendo-excepcional.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMQv0ID-JFhzx-4hcwGqzp6Vw2IFgSB6Q-BiLvOzNgbBEDzVGi0CEeHPG2SiE"
     }
   ]
 }
