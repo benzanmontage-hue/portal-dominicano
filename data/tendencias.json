@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T23:13:13.384511-04:00",
-  "hora": "23:13",
+  "updated": "2026-12-07T23:23:37.444611-04:00",
+  "hora": "23:23",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "yaxel lendeborg",
+      "trafico": "100+",
+      "noticia": "Yaxel Lendeborg shares update after buying mom a house",
+      "enlace": "https://lindyssports.com/nba/yaxel-lendeborg-warriors-mom-sisters-never-work-again",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKD_RnQrYTTZjcVUMGfUh9bdPt3dfDdV0LgNquPGgQWNjPDolClU2JiFWn4A8"
+    },
     {
       "termino": "lidom",
       "trafico": "1000+",
@@ -34,7 +41,7 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
     },
     {
-      "termino": "lidom resultados",
+      "termino": "lidom hoy",
       "trafico": "1000+",
       "noticia": "El jardinero Lourdes Gurriel Jr. se integra como refuerzo de los Tigres del Licey",
       "enlace": "https://www.mlb.com/es/news/el-jardinero-lourdes-gurriel-jr-se-integra-como-refuerzo-de-los-tigres-del-licey",
@@ -67,13 +74,6 @@
       "noticia": "Santa Reyes apuesta por diferenciar el huevo en un mercado que consume 366 unidades por persona",
       "enlace": "https://lanotaeconomica.com.co/movidas-empresarial/santa-reyes-apuesta-por-diferenciar-el-huevo-en-un-mercado-que-consume-366-unidades-por-persona/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSSWdQGyUw5aPw0Rb06E6hlaA1flwcazUHNB4oajnFPgfzZjiXEcs1PbryZYg"
-    },
-    {
-      "termino": "beisbol invernal",
-      "trafico": "500+",
-      "noticia": "LIDOM rechaza reclamo del Escogido para anular cambio de Vladi Jr. al Licey",
-      "enlace": "https://listindiario.com/el-deporte/20261205/lidom-rechaza-reclamo-escogido-anular-cambio-vladi-jr-licey_932753.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrn9Eq2PF7R1eAOoeH4HndS4OH3tH7MqIoo9XQcGnkUiAjD6coOuqpT2sxzNM"
     }
   ]
 }
