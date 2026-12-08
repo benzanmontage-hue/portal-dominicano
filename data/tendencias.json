@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T12:03:59.381132-04:00",
-  "hora": "12:03",
+  "updated": "2026-12-08T12:14:35.108528-04:00",
+  "hora": "12:14",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "barco",
+      "trafico": "100+",
+      "noticia": "China entrega el primer buque especial de carga propulsado parcialmente por el viento: tipo ro-ro",
+      "enlace": "https://oaxacahoy.com/2026/12/china-entrega-el-primer-buque-especial-de-carga-propulsado-parcialmente-por-el-viento-tipo-ro-ro/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQP8zy04jkIRsT4SzEotScXlz7sEkcyvGTyvczn2nEvM5q56KzvlQH_9qxoq0g"
+    },
     {
       "termino": "empleado público",
       "trafico": "200+",
@@ -15,9 +22,9 @@
     {
       "termino": "nayib bukele",
       "trafico": "500+",
-      "noticia": "Los espacios que han perdido las bandas haitianas desde la llegada de las tropas de Bukele",
-      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/07/recuperacion-de-instalaciones-en-haiti-por-militares-salvadorenos/3742359",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxyh8DA9XcNoe_shrvrGns9mHYpcjpu3k_GykM_XE5jcnUG3YBFBzZ8tfx0oY"
+      "noticia": "Soldados de Bukele en Haití lograron avances sin precedentes, pero los expertos advierten sobre lo que puede ocurrir después",
+      "enlace": "https://www.infobae.com/el-salvador/2026/12/08/soldados-de-bukele-en-haiti-lograron-avances-sin-precedentes-pero-los-expertos-advierten-sobre-lo-que-puede-ocurrir-despues/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHFonSIW2i1QgXmlWQ2zikKCFdoL73wSUv9o_cNWTBjMXCHwko9OPL21_ic7U"
     },
     {
       "termino": "red eléctrica",
@@ -50,9 +57,9 @@
     {
       "termino": "yaxel lendeborg",
       "trafico": "200+",
-      "noticia": "Yaxel Lendeborg told the @mercnews he didn t want to …",
-      "enlace": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/yaxel-lendeborg-told-the-mercnews-he-didnt-want-to/93142645007/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCL7UKbyNNwY9hc9D7GXxbRLHYvh60DeK3sHUMrPiQpfWOkgzjmF6QPryfblI"
+      "noticia": "Yaxel Lendeborg Posts 8 Points and 9 Rebounds in Warriors  Win at Pelicans",
+      "enlace": "https://knup.com/sports/nba/player-news/performance/yaxel-lendeborg-performance-12-7-2026-722859/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
     },
     {
       "termino": "bulls - nets",
@@ -67,13 +74,6 @@
       "noticia": "3 things from Charlotte s 117-111 loss to Toronto",
       "enlace": "https://www.aol.com/articles/3-things-charlottes-117-111-130211000.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUwbb7cjPggXEX9_XjOtdbVTANKlUBTMp2r_12OqwPO8_hPAmfrjDuSNJrSPM"
-    },
-    {
-      "termino": "lidom",
-      "trafico": "2000+",
-      "noticia": "Lidom: doce partidos, dos batallas y cuatro boletos en juego en la fase final de la serie regular",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/08/lidom-12-partidos-2-batallas-y-4-boletos-para-ir-al-round-robin-/3742945",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXurDBG_yKTrYrKQcITPias8QG1VmhEW43v5Bp2GSUj7pTwvkDanApiFm-9mg"
     }
   ]
 }
