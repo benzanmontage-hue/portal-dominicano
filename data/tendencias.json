@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-08T12:14:35.108528-04:00",
-  "hora": "12:14",
+  "updated": "2026-12-08T12:25:11.854260-04:00",
+  "hora": "12:25",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tormenta",
+      "trafico": "200+",
+      "noticia": "El temporal derribó un árbol de gran porte en Barrio Sur y provocó complicaciones en el tránsito",
+      "enlace": "https://www.lagaceta.com.ar/nota/1166115/sociedad/temporal-derribo-arbol-gran-porte-barrio-sur-provoco-complicaciones-transito.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStf3v7kfM_w5M2mw1OUKaW1QCnmoQh1lGe_ru78wYXWdRkgC539d2UwK9yvFo"
+    },
+    {
+      "termino": "al gharafa - al-nassr",
+      "trafico": "200+",
+      "noticia": "Preview: Al Gharafa SC (QAT) v Al Nassr Club (KSA)",
+      "enlace": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-gharafa-sc-qat-v-al-nassr-club-ksa",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnWULS9sHXeGM2Qgb9CSiJ810jpBdaMoOHr8w1mniquOgWs-Xm0CawVzWGAzY"
+    },
     {
       "termino": "barco",
       "trafico": "100+",
@@ -60,20 +74,6 @@
       "noticia": "Yaxel Lendeborg Posts 8 Points and 9 Rebounds in Warriors  Win at Pelicans",
       "enlace": "https://knup.com/sports/nba/player-news/performance/yaxel-lendeborg-performance-12-7-2026-722859/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
-    },
-    {
-      "termino": "bulls - nets",
-      "trafico": "100+",
-      "noticia": "Brooklyn Nets vs. Chicago Bulls Live Score and Stats - December 7, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261207_BKN@CHI/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAyBc8Z2bIFx8YjN-JgujgFShiMhd3lrkAVEXVWga5tz_w6g-0mRqUUdCwN7Y"
-    },
-    {
-      "termino": "raptors - hornets",
-      "trafico": "100+",
-      "noticia": "3 things from Charlotte s 117-111 loss to Toronto",
-      "enlace": "https://www.aol.com/articles/3-things-charlottes-117-111-130211000.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUwbb7cjPggXEX9_XjOtdbVTANKlUBTMp2r_12OqwPO8_hPAmfrjDuSNJrSPM"
     }
   ]
 }
