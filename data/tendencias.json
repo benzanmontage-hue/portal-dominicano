@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T12:56:39.167103-04:00",
-  "hora": "12:56",
+  "updated": "2026-12-08T13:07:07.563397-04:00",
+  "hora": "13:07",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "terremoto",
+      "trafico": "1000+",
+      "noticia": "Terremoto de magnitud 5 sacudió la isla turística indonesia de Lombok",
+      "enlace": "https://ntelemicro.com/terremoto-de-magnitud-5-sacudio-la-isla-turistica-indonesia-de-lombok/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbl5vn-b6msaWR4QodT8RGF3FImMrEY1p4y86875syRJiF6_vAR_3cgkrL4bg"
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
@@ -29,9 +36,9 @@
     {
       "termino": "barco",
       "trafico": "100+",
-      "noticia": "Preocupa a residentes en Costambar, Puerto Plata, situación de barco cubano encallado",
-      "enlace": "https://listindiario.com/la-republica/provincias/20261207/preocupa-residentes-costambar-puerto-plata-situacion-barco-cubano-encallado_932828.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_jyv7m-UT3tuTEmGH_UkCFb14gXiqaC7_lxcKaX5UqYW65m_FCuvItE2MCt0"
+      "noticia": "Se hundió un “Barco Pirata” en Brasil",
+      "enlace": "https://www.eldiarioweb.com/2026/12/se-hundio-un-barco-pirata-en-brasil/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFvRqZJ4WP9qWJ03b8m53L40teADSsxZnvF2FhNh006W0PT5WyL-RB8NWxVy4"
     },
     {
       "termino": "empleado público",
@@ -64,16 +71,9 @@
     {
       "termino": "warriors",
       "trafico": "100+",
-      "noticia": "Shams  Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
-      "enlace": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvFkUoV7gzN9XUdjrR8urrs3pK5LVXxkTykzi9H32VWGnDJ3QVlkUG5Rc_r9w"
-    },
-    {
-      "termino": "jalen green",
-      "trafico": "200+",
-      "noticia": "Jalen Green Scores 19 in Pelicans  Loss vs Warriors on Monday",
-      "enlace": "https://knup.com/sports/nba/player-news/performance/jalen-green-performance-12-7-2026-722848/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
+      "noticia": "Lakers, Warriors linked key trade targets could be on the move",
+      "enlace": "https://basketnews.com/news-260912-lakers-warriors-linked-key-trade-targets-could-be-on-the-move.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg3B9ZK7O1PQ-_jQZT7cw05O1dTXRsY5mO9JRqus8Qdl8rh9jT2L3h616Dm1k"
     }
   ]
 }
