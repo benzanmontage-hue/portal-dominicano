@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T14:41:31.371699-04:00",
-  "hora": "14:41",
+  "updated": "2026-12-08T14:51:58.875889-04:00",
+  "hora": "14:51",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "champions league",
+      "trafico": "100+",
+      "noticia": "Champions League live updates: Barcelona host Manchester City in huge clash",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJP-KshPF4FsI6oAxGjKDogwjDJjEAK8Kq4KymeTiBNeAMHKoSP4Hp9bDki4I"
+    },
     {
       "termino": "miguel cabrera",
       "trafico": "100+",
@@ -29,9 +36,16 @@
     {
       "termino": "real de hoy",
       "trafico": "1000+",
-      "noticia": "El Oviedo cae ante el Andorra y Raúl sigue sin ganar tras 4 partidos",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17605670/oviedo-vs-andorra-raul-gonzalez-cuatro-sin-ganar",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLk7PRBN9Mwa2cegkI8P2rjfDrLKdKPtg6_Tw0zkd59knRnMe8g5prLEFhZyk"
+      "noticia": "Rueda de prensa de Mourinho y Cucurella, en directo | Última hora del Arsenal - Real Madrid",
+      "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/08/6b1827a7020dbf8b21f8e984-directo.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi-bhogjz3iE3VCtjSgTUlTM7LfH8jF9np58oC-iRQket-JPS7zF0iAs8J0bY"
+    },
+    {
+      "termino": "al gharafa – al-nassr fc",
+      "trafico": "200+",
+      "noticia": "Celtics vs. Hawks (Dec 8, 2026) Live Score",
+      "enlace": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh1kKCCKnqKOV6PwDjTolJ6k58C20xll-l-DCGeEIaZ3xXSTP-A3FJ-9GKwgw"
     },
     {
       "termino": "terremoto",
@@ -43,16 +57,16 @@
     {
       "termino": "la primera",
       "trafico": "1000+",
-      "noticia": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
-      "enlace": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3qfxudFb9MPoYHruNRyGVSYepEaDYcfeu1OctcnPnxcEtsq6X8SiuoFxqAkg"
+      "noticia": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+      "enlace": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZxc2USpkEhSZPigvSWOqJHRytqd8jSvuo1JTq3wGTFZgKngHJUUrDZrtoNLU"
     },
     {
       "termino": "tormenta",
       "trafico": "200+",
       "noticia": "Fuerte temporal en varias partes del país: granizo como nieve, árboles caídos y alertas por tormentas",
       "enlace": "https://www.clarin.com/sociedad/fuerte-temporal-varias-partes-pais-granizo-nieve-arboles-caidos-alerta-naranja-vigente_0_YdWFwYNtT5.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbTiEQAtsZdeugAnfwVhaDnI83g5JBrC2dLVA3_E9FdjKrF_phRTU11Rgb1-I"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHhtU3FAVNBv-5tV7mfCZxw34DzbvYWUTQSUfXjdDDUKurTwzcnCFa9Vvex8I"
     },
     {
       "termino": "al gharafa - al-nassr",
@@ -60,20 +74,6 @@
       "noticia": "Preview: Al Gharafa SC (QAT) v Al Nassr Club (KSA)",
       "enlace": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-gharafa-sc-qat-v-al-nassr-club-ksa",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnWULS9sHXeGM2Qgb9CSiJ810jpBdaMoOHr8w1mniquOgWs-Xm0CawVzWGAzY"
-    },
-    {
-      "termino": "barco",
-      "trafico": "100+",
-      "noticia": "Oceanergy: barcos con cometas que producen hidrógeno verde",
-      "enlace": "https://ecosistemastartup.com/oceanergy-barcos-con-cometas-que-producen-hidrogeno-verde/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgpgDeYkB3TWswZuY5SROuVA-NntQHWqHxhWZ8en16l4wxnh7i27Y-f-X_RlA"
-    },
-    {
-      "termino": "empleado público",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
