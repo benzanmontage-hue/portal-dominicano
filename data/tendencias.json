@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-08T12:46:12.387645-04:00",
-  "hora": "12:46",
+  "updated": "2026-12-08T12:56:39.167103-04:00",
+  "hora": "12:56",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+      "enlace": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3qfxudFb9MPoYHruNRyGVSYepEaDYcfeu1OctcnPnxcEtsq6X8SiuoFxqAkg"
+    },
+    {
       "termino": "tormenta",
       "trafico": "200+",
-      "noticia": "Fuerte temporal en varias partes del país: granizo como nieve, árboles caídos y alertas por tormentas",
-      "enlace": "https://www.clarin.com/sociedad/fuerte-temporal-varias-partes-pais-granizo-nieve-arboles-caidos-alerta-naranja-vigente_0_YdWFwYNtT5.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHhtU3FAVNBv-5tV7mfCZxw34DzbvYWUTQSUfXjdDDUKurTwzcnCFa9Vvex8I"
+      "noticia": "Barrio Sur: la caída de un árbol provocó complicaciones en el tránsito",
+      "enlace": "https://gnnoticias.com.ar/sociedad/barrio-sur-la-caida-de-un-arbol-provoco-complicaciones-en-el-transito",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVw57mvXlSDVYhCPy9MOh6StF_rzFkPvCqOByxRpVBVUACKrXEHKEpNlSUDvs"
     },
     {
       "termino": "al gharafa - al-nassr",
@@ -49,7 +56,7 @@
     },
     {
       "termino": "delcy rodríguez",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Delcy Rodríguez y María Corina Machado, en campaña electoral adelantada y sin cronograma",
       "enlace": "https://elnuevodiario.com.do/delcy-rodriguez-y-maria-corina-machado-en-campana-electoral-adelantada-y-sin-cronograma-2/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ39g7RlQbGZP_pXQLxglg1GwwxHVARUr_vmgOuA611MWyuF0u5ctQM3CIJOI"
@@ -66,13 +73,6 @@
       "trafico": "200+",
       "noticia": "Jalen Green Scores 19 in Pelicans  Loss vs Warriors on Monday",
       "enlace": "https://knup.com/sports/nba/player-news/performance/jalen-green-performance-12-7-2026-722848/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
-    },
-    {
-      "termino": "yaxel lendeborg",
-      "trafico": "200+",
-      "noticia": "Yaxel Lendeborg Posts 8 Points and 9 Rebounds in Warriors  Win at Pelicans",
-      "enlace": "https://knup.com/sports/nba/player-news/performance/yaxel-lendeborg-performance-12-7-2026-722859/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
     }
   ]
