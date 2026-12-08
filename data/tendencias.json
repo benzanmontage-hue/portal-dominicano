@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-08T19:47:01.277725-04:00",
-  "hora": "19:47",
+  "updated": "2026-12-08T19:57:25.278443-04:00",
+  "hora": "19:57",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "liga de béisbol profesional de la república dominicana",
+      "trafico": "200+",
+      "noticia": "Lidom: doce partidos, dos batallas y cuatro boletos en juego en la fase final de la serie regular",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/08/lidom-12-partidos-2-batallas-y-4-boletos-para-ir-al-round-robin-/3742945",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXurDBG_yKTrYrKQcITPias8QG1VmhEW43v5Bp2GSUj7pTwvkDanApiFm-9mg"
+    },
     {
       "termino": "licey hoy",
       "trafico": "1000+",
       "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
       "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
+    },
+    {
+      "termino": "sito miñanco",
+      "trafico": "100+",
+      "noticia": "Serie D, i tredici gol da copertina della 15esima giornata",
+      "enlace": "https://www.ilnordest.it/italia-ed-esteri/serie-d-i-tredici-gol-da-copertina-della-15esima-giornata-lh78sggq",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgeO8p2WiA_4LywJSAn4QrDE3tVBYuR3PfYi2zwIExPnjGwxKM50ai4j6kOI"
     },
     {
       "termino": "trevor bauer",
@@ -60,20 +74,6 @@
       "noticia": "Licensable picture: SOCCER - UEFA Champions League - SSC Napoli vs. Club Brugge",
       "enlace": "https://www.reutersconnect.com/item/soccer-uefa-champions-league-ssc-napoli-vs-club-brugge/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwTzdBQ0Y",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdOw_2JSzyQGPTH8Yni1GGhYwH2J3YNuaP9G8zL10MT8rbtzdLU0Flxd6bABg"
-    },
-    {
-      "termino": "aston villa - psg",
-      "trafico": "1000+",
-      "noticia": "Aston Villa 1-1 PSG: Willian Pacho scores late to earn holders draw",
-      "enlace": "https://www.bbc.com/sport/football/live/c6rmgld78ykrt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIydOXHnrIuVqSwhdYNQOKrnXb6v5whliTYlHUUXwfnzw0xROlP8zd8sGZ4pw"
-    },
-    {
-      "termino": "barcelona - manchester city",
-      "trafico": "10000+",
-      "noticia": "Claves del triunfo de Barcelona vs Manchester City en la Champions",
-      "enlace": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17617947/barcelona-vs-manchester-city-champions-claves-triunfo",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwcDw-zq8TFMB2JTUE24UY3FKeGLC814l9Qf7_5h134Kjt-G2vCrSXjvP1uNg"
     }
   ]
 }
