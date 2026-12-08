@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T20:35:32.336852-04:00",
-  "hora": "20:35",
+  "updated": "2026-12-07T20:45:51.016568-04:00",
+  "hora": "20:45",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pelicans - warriors",
+      "trafico": "200+",
+      "noticia": "Stephen Curry targets return as Warriors visit Pelicans",
+      "enlace": "https://www.cbssports.com/nba/news/stephen-curry-targets-return-as-warriors-visit-pelicans/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPAlEKzxUQdKPkogEUMzKGtGd68X571Vwk36tq4VrCD1yWJwkVt-yvsV5fTwM"
+    },
     {
       "termino": "pelota invernal",
       "trafico": "2000+",
@@ -67,13 +74,6 @@
       "noticia": "Embajadora de EEUU se reúne con Guido Gómez Mazara en instalaciones de Indotel",
       "enlace": "https://listindiario.com/la-republica/20261207/embajadora-eeuu-reune-guido-gomez-mazara-instalaciones-indotel_932927.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKvRMtvoBsNYL0ZZ9yuKc16LySAW4Wpbd4CJFbNG_3m3kEDEt-HgHRZflKnDg"
-    },
-    {
-      "termino": "emmanuel clase",
-      "trafico": "2000+",
-      "noticia": "Emmanuel Clase declarado culpable de cuatro delitos; Luis Ortiz, uno",
-      "enlace": "https://www.mlb.com/es/news/emmanuel-clase-luis-ortiz-trial-verdict",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQirKohxS9NWJpIsIlmCBFCOuoHxh1dhOchiK_Dyv1wozzxbbADZDmapqTqEY4"
     }
   ]
 }
