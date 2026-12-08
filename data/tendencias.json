@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T08:12:09.855757-04:00",
-  "hora": "08:12",
+  "updated": "2026-12-08T08:22:33.039583-04:00",
+  "hora": "08:22",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nayib bukele",
+      "trafico": "100+",
+      "noticia": "Tropas salvadoreñas recuperan zona de pandillas en Haití y Bukele difunde un video del operativo",
+      "enlace": "https://www.univision.com/noticias/america-latina/bukele-difunde-video-del-operativo-en-haiti-tropas-salvadorenas-recuperan-zona-de-pandillas",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWs_ChPQFGWhsXPxytCiB9gMPK4Y2_0qXwlVb66j78TOh1uAeyxD3Xi3cV2a8"
+    },
     {
       "termino": "jalen green",
       "trafico": "200+",
@@ -20,13 +27,6 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzPI0VrcwRNX-UOIIjOt4ZipOMWwYaQ34Dms9xUxVLTqPOdCHQjpZc-_v7UgE"
     },
     {
-      "termino": "bulls - nets",
-      "trafico": "100+",
-      "noticia": "Brooklyn Nets vs. Chicago Bulls Live Score and Stats - December 7, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261207_BKN@CHI/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAyBc8Z2bIFx8YjN-JgujgFShiMhd3lrkAVEXVWga5tz_w6g-0mRqUUdCwN7Y"
-    },
-    {
       "termino": "tabla de posiciones",
       "trafico": "500+",
       "noticia": "Barnes iguala el récord de los Raptors con 54 puntos en victoria sobre Hornets",
@@ -36,9 +36,16 @@
     {
       "termino": "raptors - hornets",
       "trafico": "100+",
-      "noticia": "Scottie Barnes goes off for 31 points in the first half",
-      "enlace": "https://www.nba.com/watch/video/scottie-barnes-goes-off-for-31-points-in-the-first-half?plsrc=nba collection=top-trending-videos",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCiMHwfHVBlJrKVaJzER5EzPhHnsFjt96Wt0x-I8LaFd18lKUyq_0aHY6698"
+      "noticia": "NBA: Toronto edge Charlotte 117-111",
+      "enlace": "https://egyptian-gazette.com/sports/nba-toronto-edge-charlotte-117-111/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScJUdPXzTbcX-Re2zoc-jAD1eTJSuCg248avvQZRsj-TpNR88dAntDYFJH3Mo"
+    },
+    {
+      "termino": "lidom",
+      "trafico": "2000+",
+      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
+      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
     },
     {
       "termino": "aterrizaje de emergencia",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "lidom resultados",
-      "trafico": "2000+",
-      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
-      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
     }
   ]
 }
