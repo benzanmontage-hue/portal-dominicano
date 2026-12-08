@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T20:04:22.081430-04:00",
-  "hora": "20:04",
+  "updated": "2026-12-07T20:14:46.134699-04:00",
+  "hora": "20:14",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pacers - heat",
+      "trafico": "200+",
+      "noticia": "Heat, Pacers put winning streaks on the line in Indianapolis",
+      "enlace": "https://www.cbssports.com/nba/news/heat-pacers-put-winning-streaks-on-the-line-in-indianapolis/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPAlEKzxUQdKPkogEUMzKGtGd68X571Vwk36tq4VrCD1yWJwkVt-yvsV5fTwM"
+    },
     {
       "termino": "uasd",
       "trafico": "1000+",
@@ -15,9 +22,9 @@
     {
       "termino": "posiciones de sevilla fc contra málaga cf",
       "trafico": "100+",
-      "noticia": "Sevilla 6-1 Málaga (Dec 7, 2026) Team Stats",
-      "enlace": "https://www.espn.com/soccer/team-stats/_/gameId/401882778",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNCVQQLgmMLvxG7a4-JAbI02cEAL8ZTECBcH_j9z4GmeJKLFeISuxzJu4HszQ"
+      "noticia": "Sevilla vs Málaga: Spanish La Liga stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/cxvg212md2g8t",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     },
     {
       "termino": "delia casanova",
@@ -35,14 +42,14 @@
     },
     {
       "termino": "frontera",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
       "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/07/haiti-inicia-operaciones-para-asegurar-la-frontera-con-rd/3742296",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCrhIe45gSfYPDLaW71wxh7BYHasJeeKfuKRvJibETsMiU9SebtdyDzM3JdMI"
     },
     {
       "termino": "tribunal de justicia",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Audiencias sin salir de prisión: así funciona el tribunal móvil en Las Parras",
       "enlace": "https://elnacional.com.do/nacionales/judicial/audiencias-salir-prision-asi-funcionara-tribunal-movil-parras_588183.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgTj55Y_dT-kGgWAN-huYALXGRCSKAOEUK_ma2sRLEM5dgyncMgPVnrRcqRQw"
@@ -67,13 +74,6 @@
       "noticia": "Gadi Eisenkot is set to become Israel s next prime minister. Here s what to know",
       "enlace": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkNf1SfAR-DgPnk3Nk79Sgvt4nIi3K0qkQ_VQ9ubnC81g896GNVBUBxJenOis"
-    },
-    {
-      "termino": "político",
-      "trafico": "500+",
-      "noticia": "Jean Alain acude a la actividad de juramentación del PLD de este domingo",
-      "enlace": "https://www.diariolibre.com/politica/general/2026/12/06/jean-alain-rodriguez-reaparece-en-actividad-del-pld-este-domingo/3741729",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmevwB_B_velH55TVcuJ8oTtjiDv5K4eyxjpWofT1WgtxAIJ2426VZvr0FKE0"
     }
   ]
 }
