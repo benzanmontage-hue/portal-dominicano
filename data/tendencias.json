@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-07T22:00:11.995831-04:00",
-  "hora": "22:00",
+  "updated": "2026-12-07T22:10:42.949731-04:00",
+  "hora": "22:10",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lidom",
+      "trafico": "500+",
+      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
+      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
+    },
+    {
+      "termino": "aterrizaje de emergencia",
+      "trafico": "500+",
+      "noticia": "Piloto canadiense que lanzó panfletos sobre Cuba estaría en los Everglades de Florida tras un aterrizaje de emergencia",
+      "enlace": "https://cnnespanol.cnn.com/2026/12/07/latinoamerica/identifican-piloto-canadiense-sobrevuelo-cuba-trax",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQbu0WDRjiM_k89s0Hn6c3rnk4cqcSjoWKvP1FGyFF2PQO50BOTpu1K35A4yU"
+    },
     {
       "termino": "vaguada",
       "trafico": "200+",
@@ -43,13 +57,13 @@
     {
       "termino": "huevo",
       "trafico": "200+",
-      "noticia": "Gallinas en Casa: el programa de Brugada que genera preocupación por la salud y el bienestar animal",
-      "enlace": "https://politica.expansion.mx/cdmx/2026/12/05/gallinas-en-casa-cdmx-riesgos-salud-maltrato-animal",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWkPlBUmBwAM1p7Pe7Bz93sBpoiljhnjssjDSgBu7yFt_BnwlkYz1c4e6_uPs"
+      "noticia": "Santa Reyes apuesta por diferenciar el huevo en un mercado que consume 366 unidades por persona",
+      "enlace": "https://lanotaeconomica.com.co/movidas-empresarial/santa-reyes-apuesta-por-diferenciar-el-huevo-en-un-mercado-que-consume-366-unidades-por-persona/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSSWdQGyUw5aPw0Rb06E6hlaA1flwcazUHNB4oajnFPgfzZjiXEcs1PbryZYg"
     },
     {
       "termino": "pacers - heat",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Heat, Pacers put winning streaks on the line in Indianapolis",
       "enlace": "https://www.cbssports.com/nba/news/heat-pacers-put-winning-streaks-on-the-line-in-indianapolis/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPAlEKzxUQdKPkogEUMzKGtGd68X571Vwk36tq4VrCD1yWJwkVt-yvsV5fTwM"
@@ -57,23 +71,9 @@
     {
       "termino": "uasd",
       "trafico": "1000+",
-      "noticia": "UASD inaugura un subcentro en Punta Cana para ampliar el acceso a la educación superior",
-      "enlace": "https://hoy.com.do/vivir/uasd-inaugura-subcentro-punta-cana-ampliar-acceso-educacion-superior_1111022.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo_c89-D-S4fLmeo8Vmi4BcIW4RfvauZ-ieUVFuNxHmY6W9-ZYpBBkEqbFqT4"
-    },
-    {
-      "termino": "delia casanova",
-      "trafico": "200+",
-      "noticia": "Muere de Delia Casanova, actriz de “La rosa de Guadalupe” y “Como dice el dicho”",
-      "enlace": "https://listindiario.com/entretenimiento/tv/20261207/muere-delia-casanova-actriz-rosa-guadalupe-dice-dicho_932904.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThFc4R5PogP2jQqOdI_7ZLogWevJ6ze8SWU3oZRH0fJEsUG6YGv_BDA5hPSD8"
-    },
-    {
-      "termino": "dólar estadounidense",
-      "trafico": "500+",
-      "noticia": "Dólar en República Dominicana: tasas de compra y venta para este 7 de diciembre de 2026",
-      "enlace": "https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-7-diciembre-2026_1111094.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFBGfON42qRFKdFHizKbIoL_gWwSY555_yKwo_ke0pc6uukd2xIBGVvEnKiCI"
+      "noticia": "UASD aclara que Edesur no interrumpió el suministro eléctrico durante graduación en San Juan",
+      "enlace": "https://z101digital.com/uasd-aclara-que-edesur-no-interrumpio-el-suministro-electrico-durante-graduacion-en-san-juan/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeIYJoF06pZdOgXpky1PltZC9nfhzuReZVHMql3refVJuCoP_cscLIqPnIDOI"
     }
   ]
 }
