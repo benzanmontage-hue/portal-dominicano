@@ -1,20 +1,13 @@
 {
-  "updated": "2026-12-07T22:21:11.478970-04:00",
-  "hora": "22:21",
+  "updated": "2026-12-07T22:31:36.104872-04:00",
+  "hora": "22:31",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "lidom",
-      "trafico": "500+",
-      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
-      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
-    },
-    {
       "termino": "aterrizaje de emergencia",
-      "trafico": "500+",
+      "trafico": "100+",
       "noticia": "Desaparece tras estrellarse en Florida el piloto que lanzó panfletos sobre La Habana",
       "enlace": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/06/desaparece-piloto-canadiense-que-sobrevolo-la-habana-lanzando-octavill/3741874",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfgJft_4yxVRT9VUcuZQghDwJYiJA5LdRiDnrOzj39DUmitt80huOO0ttRsgY"
@@ -22,9 +15,9 @@
     {
       "termino": "vaguada",
       "trafico": "200+",
-      "noticia": "Si vives en una de estas 11 provincias, prepárate para los aguaceros de esta tarde",
-      "enlace": "https://elnacional.com.do/nacionales/chubascos-11-provincias-horas-tarde-producido-vaguada_588133.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6GDCjRblN1ViV3RxOIdNBKPS2FB-3sI-dExsZq91TeJ6h5BuGt1A-fCB3GOQ"
+      "noticia": "Vaguada provocará lluvias en varias provincias este lunes",
+      "enlace": "https://www.diariolibre.com/planeta/clima/2026/12/07/preven-lluvias-en-el-clima-en-rd-por-incidencia-de-vaguada/3742084",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHBjOQcV7pUBePlx16Bi-fp0iAxv24aWAvjoXUxkyuQYxIwH_QWEOyO5cOw4s"
     },
     {
       "termino": "lotería nacional",
@@ -49,7 +42,7 @@
     },
     {
       "termino": "pelota invernal",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "Trece juegos para definir el destino de los seis equipos en la pelota dominicana",
       "enlace": "https://elnacional.com.do/deportes/trece-juegos-definir-destino-seis-equipos-pelota-dominicana_588212.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMAj8ha5vLCQ5_zJkRlzb7u02DJoNte4KV2BU2V9ZlyHWQD0Sh_CP_11sjLuY"
@@ -64,9 +57,9 @@
     {
       "termino": "beisbol invernal",
       "trafico": "500+",
-      "noticia": "LIDOM valida el cambio de Vladimir Guerrero Jr. al Licey",
-      "enlace": "https://almomento.net/lidom-valida-el-cambio-de-vladimir-guerrero-jr-al-licey/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlesBYzf6A3XV20XWshEdQPgQJ0TPFin0dgrtZr2mJn2FT0fw3TCrOQLvVCSo"
+      "noticia": "LIDOM rechaza reclamo del Escogido para anular cambio de Vladi Jr. al Licey",
+      "enlace": "https://listindiario.com/el-deporte/20261205/lidom-rechaza-reclamo-escogido-anular-cambio-vladi-jr-licey_932753.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrn9Eq2PF7R1eAOoeH4HndS4OH3tH7MqIoo9XQcGnkUiAjD6coOuqpT2sxzNM"
     },
     {
       "termino": "pacers - heat",
@@ -74,6 +67,13 @@
       "noticia": "Heat, Pacers put winning streaks on the line in Indianapolis",
       "enlace": "https://www.cbssports.com/nba/news/heat-pacers-put-winning-streaks-on-the-line-in-indianapolis/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPAlEKzxUQdKPkogEUMzKGtGd68X571Vwk36tq4VrCD1yWJwkVt-yvsV5fTwM"
+    },
+    {
+      "termino": "uasd",
+      "trafico": "1000+",
+      "noticia": "UASD aclara que Edesur no interrumpió el suministro eléctrico durante graduación en San Juan",
+      "enlace": "https://z101digital.com/uasd-aclara-que-edesur-no-interrumpio-el-suministro-electrico-durante-graduacion-en-san-juan/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeIYJoF06pZdOgXpky1PltZC9nfhzuReZVHMql3refVJuCoP_cscLIqPnIDOI"
     }
   ]
 }
