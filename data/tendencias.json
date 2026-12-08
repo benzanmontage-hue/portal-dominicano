@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-07T20:45:51.016568-04:00",
-  "hora": "20:45",
+  "updated": "2026-12-07T20:56:13.583545-04:00",
+  "hora": "20:56",
   "fecha": "07/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lidom hoy",
+      "trafico": "200+",
+      "noticia": "El jardinero Lourdes Gurriel Jr. se integra como refuerzo de los Tigres del Licey",
+      "enlace": "https://www.mlb.com/es/news/el-jardinero-lourdes-gurriel-jr-se-integra-como-refuerzo-de-los-tigres-del-licey",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSYPsjtD9MWZuuPGAWvz0R1zjlD3od4KNijAJYt_Sl9I8R21gw5G5DoSdrLlE"
+    },
     {
       "termino": "pelicans - warriors",
       "trafico": "200+",
@@ -34,13 +41,6 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo_c89-D-S4fLmeo8Vmi4BcIW4RfvauZ-ieUVFuNxHmY6W9-ZYpBBkEqbFqT4"
     },
     {
-      "termino": "posiciones de sevilla fc contra málaga cf",
-      "trafico": "100+",
-      "noticia": "Sevilla 6 - 1 Málaga: resumen, goles y resultado de LaLiga EA Sports",
-      "enlace": "https://as.com/futbol/primera/sevilla-malaga-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDFKvbg4Re1ZI1kaBF_AToofAoIAwCjLB1e1Wr9eYPgXRXtEG5WwIYpHdNGDY"
-    },
-    {
       "termino": "delia casanova",
       "trafico": "100+",
       "noticia": "Muere de Delia Casanova, actriz de “La rosa de Guadalupe” y “Como dice el dicho”",
@@ -55,13 +55,6 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFBGfON42qRFKdFHizKbIoL_gWwSY555_yKwo_ke0pc6uukd2xIBGVvEnKiCI"
     },
     {
-      "termino": "frontera",
-      "trafico": "1000+",
-      "noticia": "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
-      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/07/haiti-inicia-operaciones-para-asegurar-la-frontera-con-rd/3742296",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCrhIe45gSfYPDLaW71wxh7BYHasJeeKfuKRvJibETsMiU9SebtdyDzM3JdMI"
-    },
-    {
       "termino": "tribunal de justicia",
       "trafico": "500+",
       "noticia": "Audiencias sin salir de prisión: así funciona el tribunal móvil en Las Parras",
@@ -69,11 +62,18 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgTj55Y_dT-kGgWAN-huYALXGRCSKAOEUK_ma2sRLEM5dgyncMgPVnrRcqRQw"
     },
     {
-      "termino": "guido gómez",
-      "trafico": "500+",
-      "noticia": "Embajadora de EEUU se reúne con Guido Gómez Mazara en instalaciones de Indotel",
-      "enlace": "https://listindiario.com/la-republica/20261207/embajadora-eeuu-reune-guido-gomez-mazara-instalaciones-indotel_932927.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKvRMtvoBsNYL0ZZ9yuKc16LySAW4Wpbd4CJFbNG_3m3kEDEt-HgHRZflKnDg"
+      "termino": "frontera",
+      "trafico": "1000+",
+      "noticia": "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
+      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/07/haiti-inicia-operaciones-para-asegurar-la-frontera-con-rd/3742296",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCrhIe45gSfYPDLaW71wxh7BYHasJeeKfuKRvJibETsMiU9SebtdyDzM3JdMI"
+    },
+    {
+      "termino": "séville – málaga",
+      "trafico": "100+",
+      "noticia": "Sevilla 6 - 1 Málaga: resumen, goles y resultado de LaLiga EA Sports",
+      "enlace": "https://as.com/futbol/primera/sevilla-malaga-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDFKvbg4Re1ZI1kaBF_AToofAoIAwCjLB1e1Wr9eYPgXRXtEG5WwIYpHdNGDY"
     }
   ]
 }
