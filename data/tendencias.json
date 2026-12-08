@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-08T07:30:27.547472-04:00",
-  "hora": "07:30",
+  "updated": "2026-12-08T07:40:57.805358-04:00",
+  "hora": "07:40",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "resultados lidom",
-      "trafico": "2000+",
-      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
-      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
-    },
     {
       "termino": "jalen green",
       "trafico": "200+",
@@ -20,18 +13,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_U3XDYpNGxJhlUnV5wKTPR3V-FIPF676heixX1lY9_Qgj5MQ64EMhjaLPqRA"
     },
     {
-      "termino": "bulls - nets",
-      "trafico": "100+",
-      "noticia": "Brooklyn Nets vs. Chicago Bulls Live Score and Stats - December 7, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261207_BKN@CHI/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAyBc8Z2bIFx8YjN-JgujgFShiMhd3lrkAVEXVWga5tz_w6g-0mRqUUdCwN7Y"
-    },
-    {
       "termino": "yaxel lendeborg",
       "trafico": "200+",
       "noticia": "Yaxel Lendeborg is biggest winner from Stephen Curry s confirmed Warriors return",
       "enlace": "https://bluemanhoop.com/yaxel-lendeborg-biggest-winner-stephen-curry-confirmed-warriors-return",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5_dtfWjdCVYYumkQyKcUHFtnwih8Wbx8NOW47igHjdx4xEhTNYE1o0BZ_Y-w"
+    },
+    {
+      "termino": "bulls - nets",
+      "trafico": "100+",
+      "noticia": "Brooklyn Nets vs. Chicago Bulls Live Score and Stats - December 7, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261207_BKN@CHI/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAyBc8Z2bIFx8YjN-JgujgFShiMhd3lrkAVEXVWga5tz_w6g-0mRqUUdCwN7Y"
     },
     {
       "termino": "tabla de posiciones",
@@ -74,6 +67,13 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
+    },
+    {
+      "termino": "lidom resultados",
+      "trafico": "2000+",
+      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
+      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
     }
   ]
 }
