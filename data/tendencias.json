@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-09T10:20:21.980257-04:00",
-  "hora": "10:20",
+  "updated": "2026-12-09T10:30:52.906364-04:00",
+  "hora": "10:30",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "anibal bravo",
+      "trafico": "100+",
+      "noticia": "Aníbal Bravo está hospitalizado, pero asegura su condición es estable",
+      "enlace": "https://listindiario.com/entretenimiento/farandula/20261208/anibal-bravo-esta-hospitalizado-asegura-condicion-estable_933096.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhOJjlPevOEZhcPVLHv9qci7UcQd3VrgIs-THOgcjNDcLtux75mqzNnF5fHck"
+    },
     {
       "termino": "météo",
       "trafico": "200+",
@@ -50,9 +57,9 @@
     {
       "termino": "lotería nacional",
       "trafico": "5000+",
-      "noticia": "El Sorteo Mayor de la Lotería Nacional del 8 de diciembre: resultados y números ganadores",
-      "enlace": "https://elpais.com/mexico/2026-12-09/el-sorteo-mayor-de-la-loteria-nacional-del-8-de-diciembre-resultados-y-numeros-ganadores.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cZeo46L5P9ohURsmKllINGBLCoqSqCFy1Eb4DInpx8dY7pwEgKsMZ22mpco"
+      "noticia": "Resultados de la Lotería Nacional, Sorteo Mayor 4039: premio mayor y números ganadores de este martes 8 de diciembre",
+      "enlace": "https://www.infobae.com/mexico/2026/12/09/resultados-de-la-loteria-nacional-sorteo-mayor-4039-premio-mayor-y-numeros-ganadores-de-este-martes-8-de-diciembre/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRZh68a_QHFfE_dpQuPQRztVfmwqmdTQaNoE2f9JHX7WthGr4QVMHkm_ZJob8"
     },
     {
       "termino": "toros del este",
@@ -67,13 +74,6 @@
       "noticia": "Fuerza del Pueblo rechaza fusión del Minerd y del Mescyt y pide aplazar debate",
       "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/08/fuerza-del-pueblo-rechaza-fusion-de-ministerios-de-educacion/3743653",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi4X4ont0055_mPPsyZUlZNeKIwksrrRlnIG1IUjKpFkq1xmdLaqxMojLUcow"
-    },
-    {
-      "termino": "hawks - celtics",
-      "trafico": "1000+",
-      "noticia": "Jayson Tatum respects the Cup",
-      "enlace": "https://sports.yahoo.com/nba/articles/jayson-tatum-respects-cup-110000183.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaGL9yEJE1qu2-JUyHakm3C8KqPES89WFpEd-ImYwLENUdS3iTvYg9DAue7xk"
     }
   ]
 }
