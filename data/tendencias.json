@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-09T18:45:40.907626-04:00",
-  "hora": "18:45",
+  "updated": "2026-12-09T18:56:06.991506-04:00",
+  "hora": "18:56",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "irán",
+      "trafico": "100+",
+      "noticia": "Cómo Irán busca preservar su posición en Irak mientras Bagdad afianza su control.",
+      "enlace": "https://www.al-monitor.com/es/originals/2026/12/como-iran-busca-preservar-su-posicion-en-irak-mientras-bagdad-afianza-su-control",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeG95qNuEdaUunqNc8BBMSiGzT2j2Pcd56S6SX2I9xRq8e6jzIPsi4kt7InT0"
+    },
     {
       "termino": "classement arsenal – real madrid",
       "trafico": "500+",
@@ -17,21 +24,21 @@
       "trafico": "5000+",
       "noticia": "Arsenal 2-4 Real Madrid: resumen, goles y resultado",
       "enlace": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-DTkwe2A-LGLNezTPDM9KsBHVMtv5pdYPqNggXUPAWIv-ug5Of9wReJKdPNg"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLu6-eWRSOvJbKMoYSeW69DcrIjfpA4W6CcwYzLrPszt4TEQUC6I9u2KVVjh0"
     },
     {
       "termino": "dortmund - inter",
       "trafico": "200+",
       "noticia": "Licensable picture: Borussia Dortmund v Inter Milan - UEFA Champions League",
-      "enlace": "https://www.reutersconnect.com/item/borussia-dortmund-v-inter-milan-uefa-champions-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlVS0VT",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8APGPwk49JpOM9Dfl-QKnK3yyFF4Ew2ldU4YwEmL2viT_FW82o4x9fQyvTls"
+      "enlace": "https://www.reutersconnect.com/item/borussia-dortmund-v-inter-milan-uefa-champions-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlVS0dP",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTHShZCGEMsVodfOyTw19EiHk58jY8hewhiHtklFBfCzR2Q3YRcqZbvTFhi6M"
     },
     {
       "termino": "liverpool - porto",
       "trafico": "200+",
-      "noticia": "Why Virgil van Dijk is not in the Liverpool squad vs. Porto",
-      "enlace": "https://www.thisisanfield.com/2026/12/van-dijk-absence-liverpool-squad-porto-champions-league/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaJMuj7dWlF8xu7pKYCC9mrdgv_DfHeBxsvkQnj2zYyZu1TU0w2BSU5pt8Q5s"
+      "noticia": "Licensable picture: UEFA Champions League - Arsenal v Real Madrid",
+      "enlace": "https://www.reutersconnect.com/item/uefa-champions-league-arsenal-v-real-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzkxUEE0SjE",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8rCwnd7xDCEW0A4NXkuzlJokCD7zB0n7cLigTH_qEkElY0xea1zcfN9gl-hg"
     },
     {
       "termino": "uefa champions league",
@@ -43,9 +50,9 @@
     {
       "termino": "psv eindhoven – atlético madrid",
       "trafico": "500+",
-      "noticia": "PSV op Rapport: hoogste cijfer Obispo, onvoldoendes voor sterkhouders",
-      "enlace": "https://www.vi.nl/nieuws/psv-op-rapport-hoogste-cijfer-obispo-onvoldoendes-voor-sterkhouders",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTu0lRcV_nI7Fh5hoSmTZY0LaDTE1Q-zSW2SeKmwwtQrUUJbIbs6wBKRAzWPF0"
+      "noticia": "Verbazing over schwalbe en gemiste penalty Van Bommel:  Bizarre beslissing, onzin",
+      "enlace": "https://www.voetbalprimeur.nl/nieuws/2168384/janssen-en-zenden-over-eerste-helft-psv-en-penaltymomenten.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQIQjJrWa9OScokS3KVoeg4Xo6oxgkgRDw3XsA8IO3OSWorAGc5fhrkkgxgzQ"
     },
     {
       "termino": "psv - atlético madrid",
@@ -67,13 +74,6 @@
       "noticia": "Arsenal 2-4 Real Madrid: Kylian Mbappe scores two in Champions League thriller",
       "enlace": "https://www.bbc.com/sport/football/live/cw808jljdgp2t",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2Y1VtQ_ZcHUNl89u2thI6p3MK0Mz9CKvfRWRFRfcJ89kTCg_CHhBFiu9h1nU"
-    },
-    {
-      "termino": "salario",
-      "trafico": "500+",
-      "noticia": "Sheinbaum anuncia alza salarial para 2027 y reducción de la semana laboral de 48 a 46 horas",
-      "enlace": "https://elnacional.com.do/mundo/sheinbaum-anuncia-alza-salarial-2027-reduccion-semana-laboral-48-46-horas_588310.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZpEa_eWE7a1YmHeaDCI3w6PRaSvuRPrgLR5NmoarzvqKjnCA9GkrQ0jjs1fw"
     }
   ]
 }
