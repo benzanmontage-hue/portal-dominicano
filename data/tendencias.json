@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T15:58:12.259095-04:00",
-  "hora": "15:58",
+  "updated": "2026-12-09T16:08:44.737816-04:00",
+  "hora": "16:08",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -13,11 +13,18 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWK1LaLTaRB3w3mGPt-X5s712dP5hFOddgE6D9Ozc1y-Rsgg5qFJX63q2k_Cs"
     },
     {
+      "termino": "anthony davis",
+      "trafico": "100+",
+      "noticia": "Shams  Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
+      "enlace": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvFkUoV7gzN9XUdjrR8urrs3pK5LVXxkTykzi9H32VWGnDJ3QVlkUG5Rc_r9w"
+    },
+    {
       "termino": "arsenal - real madrid",
       "trafico": "2000+",
-      "noticia": "Go Inside Training before Real Madrid clash",
-      "enlace": "https://www.arsenal.com/news/go-inside-training-before-real-madrid-clash-aXdqF8j3Ous8",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRb-P8_zIYgyO-1mTVE9qAzOXl734mDIgBnqX0GQSA6yzrv3MPrnIEpH6BHcbc"
+      "noticia": "Every word from Arteta s pre-Real Madrid presser",
+      "enlace": "https://www.arsenal.com/news/every-word-from-artetas-pre-real-madrid-presser-aTswt2f9vhKT",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1rV_8ZLdQRhjxoxEMaIkYMxKa9abx1k8gYh_M92Sg4Q7uh15zVR1GOgADKOQ"
     },
     {
       "termino": "salario",
@@ -36,9 +43,9 @@
     {
       "termino": "real betis - como",
       "trafico": "2000+",
-      "noticia": "Betis - Como, en directo: Champions League, en vivo hoy",
+      "noticia": "Betis 0-0 Como: resumen y resultado",
       "enlace": "https://as.com/futbol/champions/betis-como-en-directo-champions-league-en-vivo-hoy-f202612-d/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDDsE58qnZThCfJQd5HfdchBpGC0HFJYCFRVzii4g-ULZ24sMCvFyzAEE5-PQ"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqMBfUWqhB3XbvwWNFjORuzg9n_bL8VR61F43tqNUwHqBlAjJl9rmN-S0FoWc"
     },
     {
       "termino": "kim basinger",
@@ -67,13 +74,6 @@
       "noticia": "Yeni Berenice justifica por qué no entrevistaron a Eliezer Salvador",
       "enlace": "https://listindiario.com/la-republica/20261209/yeni-berenice-justifica-entrevistaron-eliezer-salvador_933150.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXFxw80Qcf65VTwIvwRyLMp3V622_6HRSsA_ECyQov35csvHiYgPDv8pUVnx4"
-    },
-    {
-      "termino": "météo",
-      "trafico": "200+",
-      "noticia": "MÉTÉO. Douceur encore ce jeudi en Normandie, avec des pluies, puis des averses",
-      "enlace": "https://france3-regions.franceinfo.fr/normandie/meteo-douceur-encore-ce-jeudi-en-normandie-avec-des-pluies-puis-des-averses-3463688.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBIpruXfkGcGj5xQfI6ss8jXnCh3qD7-o_S2OQrLeSJIBLrNIYo_m1ZfCbuuM"
     }
   ]
 }
