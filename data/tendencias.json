@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T07:33:45.171854-04:00",
-  "hora": "07:33",
+  "updated": "2026-12-09T07:44:09.635486-04:00",
+  "hora": "07:44",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -8,16 +8,23 @@
     {
       "termino": "météo",
       "trafico": "200+",
-      "noticia": "Une pluie verglaçante sème la pagaille sur les routes",
-      "enlace": "https://www.lequotidien.lu/luxembourg/une-pluie-verglacante-seme-la-pagaille-sur-les-routes/1684877",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnZUQwR3YAQXbEajMd1gtE3oKLhGDkfCLmkCCG0XLQe5xNbTvtnS5GUuUIv74"
+      "noticia": "Météo du week-end : fraîcheur samedi, retour de la douceur et des pluies dimanche",
+      "enlace": "https://www.meteoconsult.fr/actualites-meteo/2026-09-28/92722-meteo-du-week-end-fraicheur-samedi-retour-de-la-douceur-et-des-pluies-dimanche",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtdR0OEDb-Qmoq1U10DHj8D6Pv0vJPgZH7JKIgGwHSj4-AqELgUjcLEd0Gtoc"
+    },
+    {
+      "termino": "cáncer",
+      "trafico": "100+",
+      "noticia": "CRIS Contra el Cáncer financia un estudio que analiza si algunas bacterias intestinales favorecen el cáncer colorrectal",
+      "enlace": "https://www.infosalus.com/salud-investigacion/noticia-cris-contra-cancer-financia-estudio-analiza-si-algunas-bacterias-intestinales-favorecen-cancer-colorrectal-20261209104403.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkIK2NiX9XRM4fPuh0HgDIEVVHxccT0SXBRHAbz0tF3cekD5KcN-zPNYn1ttA"
     },
     {
       "termino": "haití",
-      "trafico": "1000+",
-      "noticia": "Pandilleros en Carrefour crean una nueva crisis",
-      "enlace": "https://listindiario.com/las-mundiales/20261209/pandilleros-carrefour-crean-nueva-crisis_933131.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKEfPosy9Xp471nR3dVdT7oOq3DzwIUcG5BY2BqMax1qs1bocI5OIgGdtgeJc"
+      "trafico": "200+",
+      "noticia": "Haití debe mejorar su seguridad antes de las elecciones",
+      "enlace": "https://listindiario.com/las-mundiales/20261209/haiti-debe-mejorar-seguridad-elecciones_933136.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5aHebCTI2zb2FnjuLtyh6jCT2AasUs-lxIXBX4NwG1QN5krH4W7ftCWY-kdY"
     },
     {
       "termino": "x",
@@ -42,7 +49,7 @@
     },
     {
       "termino": "toros del este",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "LIVE: Toros del Este @ Águilas Cibaeñas | 08/12/2026",
       "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-aguilas-251639",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCpBdBMvp6s83ax5E7BhJm7EAZSjxlUkHFdMnSzA3r9CnnNjeYydFhhxpt92c"
@@ -67,13 +74,6 @@
       "noticia": "Boston Celtics vs Atlanta Hawks Dec 8, 2026 Game Summary",
       "enlace": "https://www.nba.com/game/bos-vs-atl-0022601229",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaReBAjUx6j9KQUrdkoUkrq6DmfueNsN99kM0W2ILrmX8JzpYjc_d8LnqSNPg"
-    },
-    {
-      "termino": "liga de béisbol profesional de la república dominicana",
-      "trafico": "100+",
-      "noticia": "Jair Camargo y Luis Peña conquistan el MVP de la Semana de Lidom",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana/3743694",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUtvwi0061fcBcz7iSkUKw1M_2xwSw728vljE34sUCnCRZC2PVbnh-ySxo2G4"
     }
   ]
 }
