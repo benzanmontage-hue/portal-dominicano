@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-09T13:09:21.560871-04:00",
-  "hora": "13:09",
+  "updated": "2026-12-09T13:19:54.708336-04:00",
+  "hora": "13:19",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real betis - como",
+      "trafico": "200+",
+      "noticia": "Cesc Fàbregas elogia a Pellegrini:  Es espectacular todo lo que ha conseguido",
+      "enlace": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17617554/cesc-fabregas-elogios-pellegrini-betis-vs-como-champions",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-297cSQkVYDC77sQFdNOiM8R8C1cNONmrZlmxXHCC1E7ZOdurth8RMfflAGU"
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "festival presidente",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Milly Quezada: el reto de condensar cinco décadas de éxitos",
       "enlace": "https://www.diariolibre.com/revista/musica/2026/12/09/milly-quezada-abrira-festival-presidente-2026/3743693",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJhTKB6deMkvCyyeQqeO_xxxZmTh3-IhyZV_KzsJczq1Bkt_9Cb6CF0nBfZUA"
@@ -67,13 +74,6 @@
       "noticia": "Godzilla X Kong: Supernova s trailer is here — and a cosmic kaiju is coming!",
       "enlace": "https://www.empireonline.com/movies/news/godzilla-x-kong-supernova-trailer-kong-goes-ape-as-spacegodzilla-emerges-in-monsterverse-sequel/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTcFsoaz_FP7CzR_5Zs0z6zd0r4m33nKaZx_VFN98VRoshF-Sjltna04hYgMM"
-    },
-    {
-      "termino": "vuelo",
-      "trafico": "500+",
-      "noticia": "Vueling lanza el servicio Flex para adelantar o retrasar el vuelo el mismo día sin coste desde Barcelona",
-      "enlace": "https://forbes.es/ultima-hora/1084401/vueling-lanza-el-servicio-flex-para-adelantar-o-retrasar-el-vuelo-el-mismo-dia-sin-coste-desde-barcelona/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkgpmOx_aWQfazQ8I6YfltM0De94MWmbZf3sX2AT-bb3Tc8nKYF_iwSlIwtY8"
     }
   ]
 }
