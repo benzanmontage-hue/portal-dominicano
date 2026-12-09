@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T21:32:56.198604-04:00",
-  "hora": "21:32",
+  "updated": "2026-12-08T21:43:24.592867-04:00",
+  "hora": "21:43",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "toros del este",
+      "trafico": "200+",
+      "noticia": "Hernández y Florial ponen arriba al Licey",
+      "enlace": "https://www.mlb.com/es/video/hernandez-y-florial-ponen-arriba-al-licey",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDT6o4btl2risxYlqS9vD5APpPr4Hjm5zskwUmwcedcu0VnX_QictjcElycic"
+    },
     {
       "termino": "ministerio de educación",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Flick aclara:  Olmo puede jugar de Pedri",
       "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260698/flick-aclara-olmo-jugar-pedri.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfLIVW2U9GRUSzJZi-cCux0qTwxoXY-_PXwbEyyXXrdwJD4oLVujbqaEks_DI"
-    },
-    {
-      "termino": "aston villa – paris-sg",
-      "trafico": "500+",
-      "noticia": "Aston Villa 1-1 PSG, Ligue des champions : Le PSG assuré des barrages",
-      "enlace": "https://www.lequipe.fr/Football/match-direct/ligue-des-champions/2026-2027/aston-villa-psg-live/702110",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT9xpOWdiNx2FyEr27LRA-j3S0WfxSvaGIc2xaJsKRgO94AhqkVYdAKHOmbF8"
     }
   ]
 }
