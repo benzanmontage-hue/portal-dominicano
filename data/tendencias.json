@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-08T21:22:30.886851-04:00",
-  "hora": "21:22",
+  "updated": "2026-12-08T21:32:56.198604-04:00",
+  "hora": "21:32",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "ministerio de educación",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Fuerza del Pueblo rechaza fusión del Minerd y del Mescyt y pide aplazar debate",
       "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/08/fuerza-del-pueblo-rechaza-fusion-de-ministerios-de-educacion/3743653",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi4X4ont0055_mPPsyZUlZNeKIwksrrRlnIG1IUjKpFkq1xmdLaqxMojLUcow"
@@ -55,13 +55,6 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmAkUGRKb8xarV-vAEW6ZMhlTJ8KMdRXFwZ2vLph9-jVwB3-xhBsR49EJn-_M"
     },
     {
-      "termino": "posiciones de fc barcelona contra manchester city",
-      "trafico": "5000+",
-      "noticia": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
-      "enlace": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2AcqfSMnPF69w-44lDyPPKgFUGuTuqTeRSqgDzW9sCNICX1cGozZs67t8Axw"
-    },
-    {
       "termino": "barcelona vs. manchester city",
       "trafico": "100+",
       "noticia": "Hansi Flick:  I trust the team",
@@ -69,11 +62,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5htxm7vAMzuJFNtPMK5F05VtGgMVsKbdrDPAi561wCJuQQk89Kcjq_Z1AVvA"
     },
     {
-      "termino": "ligue des champions",
+      "termino": "barca vs",
       "trafico": "200+",
-      "noticia": "Fiasco total pour le Bayern de Kompany contre Prague, le Barça s’offre le choc face à Man City: soirée à rebondissements en C1",
-      "enlace": "https://www.7sur7.be/football/fiasco-total-pour-le-bayern-de-kompany-contre-prague-le-barca-soffre-le-choc-face-a-man-city-soiree-a-rebondissements-en-c1~a91e27c4/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRC87qKusSp_vpnWwTgadxhraapRHTqMTXP3IY_yKrW6z38LJaiYF3FUkqoQnQ"
+      "noticia": "Flick aclara:  Olmo puede jugar de Pedri",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260698/flick-aclara-olmo-jugar-pedri.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfLIVW2U9GRUSzJZi-cCux0qTwxoXY-_PXwbEyyXXrdwJD4oLVujbqaEks_DI"
+    },
+    {
+      "termino": "aston villa – paris-sg",
+      "trafico": "500+",
+      "noticia": "Aston Villa 1-1 PSG, Ligue des champions : Le PSG assuré des barrages",
+      "enlace": "https://www.lequipe.fr/Football/match-direct/ligue-des-champions/2026-2027/aston-villa-psg-live/702110",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT9xpOWdiNx2FyEr27LRA-j3S0WfxSvaGIc2xaJsKRgO94AhqkVYdAKHOmbF8"
     }
   ]
 }
