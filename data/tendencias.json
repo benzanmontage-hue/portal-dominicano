@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-09T12:48:27.820536-04:00",
-  "hora": "12:48",
+  "updated": "2026-12-09T12:58:53.744071-04:00",
+  "hora": "12:58",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Navicán estrena festival navideño en Punta Cana con artesanía, gastronomía y actividades familiares",
+      "enlace": "https://www.diariolibre.com/revista/sociales/2026/12/07/navican-estrena-festival-navideno-en-punta-cana/3742691",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUS3jGWP4ViIJ6fzOgWJoEjZgvX5R0ShPymFPFwBOHsJDU35Lew-IrJQ3fzCM"
+    },
     {
       "termino": "kim basinger",
       "trafico": "200+",
@@ -43,9 +50,9 @@
     {
       "termino": "cáncer",
       "trafico": "200+",
-      "noticia": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-      "enlace": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe-76ptqC5TgsWbq1KukHbDuEnlJ9c-f_rRMmxUWHd8r4OftpkzySSIKaj6zA"
+      "noticia": "RIBOLARIS: estrategia sin quimioterapia en cáncer de mama",
+      "enlace": "https://www.clinicbarcelona.org/noticias/el-ensayo-ribolaris-propone-una-estrategia-libre-de-quimioterapia-que-podria-beneficiar-a-mas-de-la-mitad-de-las-pacientes-con-cancer-de-mama-hormonal-precoz-de-alto-riesgo",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT32RcTqZ_JN9Tocj4XTbKJTKR8OSTNykeJrGwR2iBfeTF-5kVAWcTnAYesF0c"
     },
     {
       "termino": "haití",
@@ -64,16 +71,9 @@
     {
       "termino": "vuelo",
       "trafico": "500+",
-      "noticia": "Un pasajero obliga a un avión que acababa de despegar a regresar de urgencia al aeropuerto de Gran Canaria",
-      "enlace": "https://www.canarias7.es/canarias/gran-canaria/pasajero-obliga-avion-acababa-despegar-regresar-urgencia-20261208184955-nt.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSonEAsjFp1pEJ8nzDx5qBadVRGRWzahxDRKt0AP1qBtJSuF4TC4M9TE_oK_Iw"
-    },
-    {
-      "termino": "grizzlies - spurs",
-      "trafico": "1000+",
-      "noticia": "Licensable picture: Grizzlies  Zach Edey (14) high fives Grizzlies  Cedric Coward (23) as he waits to be introduced in the starting lineup before",
-      "enlace": "https://www.reutersconnect.com/item/grizzlies-zach-edey-14-high-fives-grizzlies-cedric-coward-23-as-he-waits-to-be-introduced-in-the-starting-lineup-before/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NDkyMjI",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-Xa5Ai83qg5jnxqiTvz7D-6Z9sHl4RqIePN1PiMY8wj48xmY04hUU1KE9uLA"
+      "noticia": "Vueling lanza el servicio Flex para adelantar o retrasar el vuelo el mismo día sin coste desde Barcelona",
+      "enlace": "https://forbes.es/ultima-hora/1084401/vueling-lanza-el-servicio-flex-para-adelantar-o-retrasar-el-vuelo-el-mismo-dia-sin-coste-desde-barcelona/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkgpmOx_aWQfazQ8I6YfltM0De94MWmbZf3sX2AT-bb3Tc8nKYF_iwSlIwtY8"
     }
   ]
 }
