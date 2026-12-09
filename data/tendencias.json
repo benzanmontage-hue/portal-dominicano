@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-09T15:14:43.983651-04:00",
-  "hora": "15:14",
+  "updated": "2026-12-09T15:25:11.821222-04:00",
+  "hora": "15:25",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "arsenal - real madrid",
+      "trafico": "1000+",
+      "noticia": "Go Inside Training before Real Madrid clash",
+      "enlace": "https://www.arsenal.com/news/go-inside-training-before-real-madrid-clash-aXdqF8j3Ous8",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-bF4FWwU2wfhCL_lLIhZ7a0MvK07m6JppqEZ1DOZ-f4BOz-ZUk863EojGKPM"
+    },
+    {
       "termino": "salario",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Sheinbaum anuncia alza salarial para 2027 y reducción de la semana laboral de 48 a 46 horas",
       "enlace": "https://elnacional.com.do/mundo/sheinbaum-anuncia-alza-salarial-2027-reduccion-semana-laboral-48-46-horas_588310.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZpEa_eWE7a1YmHeaDCI3w6PRaSvuRPrgLR5NmoarzvqKjnCA9GkrQ0jjs1fw"
@@ -22,9 +29,9 @@
     {
       "termino": "real betis - como",
       "trafico": "1000+",
-      "noticia": "Betis - Como en directo | Última hora de Champions League en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/champions-league/betis-como/2026/12/09/01_0103_20261209_185_1065-directo.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlDbNIQqDbAOH0Sqx61VDvY7DwlQji21Gy3xEPVGoIrD-Wfuh2z87YJzZCh1M"
+      "noticia": "Betis - Como, en directo: Champions League, en vivo hoy",
+      "enlace": "https://as.com/futbol/champions/betis-como-en-directo-champions-league-en-vivo-hoy-f202612-d/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReIHglCP-WPNvYg_bOKTQP3QFyibyTXWE44O6Wkh0lGfyRsRnc4GehSmdHCX4"
     },
     {
       "termino": "kim basinger",
@@ -67,13 +74,6 @@
       "noticia": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
       "enlace": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe-76ptqC5TgsWbq1KukHbDuEnlJ9c-f_rRMmxUWHd8r4OftpkzySSIKaj6zA"
-    },
-    {
-      "termino": "haití",
-      "trafico": "500+",
-      "noticia": "Pandilleros en Carrefour crean una nueva crisis",
-      "enlace": "https://listindiario.com/las-mundiales/20261209/pandilleros-carrefour-crean-nueva-crisis_933131.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKEfPosy9Xp471nR3dVdT7oOq3DzwIUcG5BY2BqMax1qs1bocI5OIgGdtgeJc"
     }
   ]
 }
