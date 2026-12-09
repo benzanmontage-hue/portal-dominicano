@@ -1,10 +1,31 @@
 {
-  "updated": "2026-12-09T16:08:44.737816-04:00",
-  "hora": "16:08",
+  "updated": "2026-12-09T16:19:17.659194-04:00",
+  "hora": "16:19",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real madrid",
+      "trafico": "2000+",
+      "noticia": "Arsenal - Real Madrid hoy, en directo: partido de Champions League | Última hora en el Emirates, en vivo",
+      "enlace": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfF728jMocZGulF6aYhbdyfIWqVGkmiS7xqLZbzvbo06XYlPBttwkkJy92MWk"
+    },
+    {
+      "termino": "psv eindhoven – atlético madrid",
+      "trafico": "200+",
+      "noticia": "Champions League | PSV begonnen aan kraker tegen Atlético in Eindhoven",
+      "enlace": "https://www.nu.nl/voetbal/6419346/champions-league-psv-begonnen-aan-kraker-tegen-atletico-in-eindhoven.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSctgnIZqufGCSWD2HeUIZ-hEQuQqKBRo1PYNOIpPE8LFmqeVwCgSkZgv4-H6c"
+    },
+    {
+      "termino": "champions",
+      "trafico": "100+",
+      "noticia": "Slovan Bratislava 0-3 Shakhtar Donetsk: Visitors boost play-off bid with comfortable win",
+      "enlace": "https://www.bbc.com/sport/football/live/cqvg28x8v4w2t",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToduovkrl_Oo1IX0TExIRvJtDS_5km9s-xo7R2nM882A9_EaJil9U3tH2BFKY"
+    },
     {
       "termino": "psv - atlético madrid",
       "trafico": "200+",
@@ -21,7 +42,7 @@
     },
     {
       "termino": "arsenal - real madrid",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "Every word from Arteta s pre-Real Madrid presser",
       "enlace": "https://www.arsenal.com/news/every-word-from-artetas-pre-real-madrid-presser-aTswt2f9vhKT",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1rV_8ZLdQRhjxoxEMaIkYMxKa9abx1k8gYh_M92Sg4Q7uh15zVR1GOgADKOQ"
@@ -29,16 +50,16 @@
     {
       "termino": "salario",
       "trafico": "500+",
-      "noticia": "Sheinbaum anuncia alza salarial para 2027 y reducción de la semana laboral de 48 a 46 horas",
-      "enlace": "https://elnacional.com.do/mundo/sheinbaum-anuncia-alza-salarial-2027-reduccion-semana-laboral-48-46-horas_588310.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZpEa_eWE7a1YmHeaDCI3w6PRaSvuRPrgLR5NmoarzvqKjnCA9GkrQ0jjs1fw"
+      "noticia": "Este 9 de diciembre arranca la discusión sobre el salario mínimo: así están las cuentas entre los sectores y el cronograma pactado",
+      "enlace": "https://www.semana.com/politica/articulo/este-9-de-diciembre-arranca-la-discusion-sobre-el-salario-minimo-asi-estan-las-cuentas-entre-los-sectores-y-el-cronograma-pactado/202645/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJIk9g9jfocEbUUVeQCZYKEDqmL7rIVIuFadz4FlXirsCvHGZmUCekjAqOEIs"
     },
     {
       "termino": "lotería real",
       "trafico": "5000+",
-      "noticia": "El Sorteo Mayor de la Lotería Nacional del 8 de diciembre: resultados y números ganadores",
-      "enlace": "https://elpais.com/mexico/2026-12-09/el-sorteo-mayor-de-la-loteria-nacional-del-8-de-diciembre-resultados-y-numeros-ganadores.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cZeo46L5P9ohURsmKllINGBLCoqSqCFy1Eb4DInpx8dY7pwEgKsMZ22mpco"
+      "noticia": "¡LOTERÍA AL HILO!",
+      "enlace": "https://www.notiver.com/primera/loteria-al-hilo-3/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgrcweSRW-3Q5l9tQs8bv_0xvuMiAOItYP9fPed0jhfy9oimLwl9zSXO7eIow"
     },
     {
       "termino": "real betis - como",
@@ -53,27 +74,6 @@
       "noticia": "The 1986 role Kim Basinger hated every second of",
       "enlace": "https://faroutmagazine.co.uk/how-kim-basingers-difficult-experience-filming-9%C2%BD-weeks-changes-the-way-we-watch-it/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ47UA1yGfsgndmfDIVsMLAYLtjjQRzlykJFjOr-pP3dfkHt2WyGv9BZenQmKk"
-    },
-    {
-      "termino": "festival presidente",
-      "trafico": "500+",
-      "noticia": "Milly Quezada: el reto de condensar cinco décadas de éxitos",
-      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/09/milly-quezada-abrira-festival-presidente-2026/3743693",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJhTKB6deMkvCyyeQqeO_xxxZmTh3-IhyZV_KzsJczq1Bkt_9Cb6CF0nBfZUA"
-    },
-    {
-      "termino": "narcotráfico",
-      "trafico": "100+",
-      "noticia": "Extesorero de las Águilas Cibaeñas firma acuerdo de culpabilidad por narcotráfico y acepta decomiso",
-      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/08/fabio-augusto-jorge-puras-se-declara-culpable-de-narcotrafico/3743681",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOnSpVns7Gg7N0bWAaAZb4waoNx7CpNOi8Au-nWzR6zfZsoS-KGWfHs_rLgAs"
-    },
-    {
-      "termino": "yeni berenice reynoso",
-      "trafico": "500+",
-      "noticia": "Yeni Berenice justifica por qué no entrevistaron a Eliezer Salvador",
-      "enlace": "https://listindiario.com/la-republica/20261209/yeni-berenice-justifica-entrevistaron-eliezer-salvador_933150.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXFxw80Qcf65VTwIvwRyLMp3V622_6HRSsA_ECyQov35csvHiYgPDv8pUVnx4"
     }
   ]
 }
