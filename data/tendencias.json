@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-09T11:14:11.217916-04:00",
-  "hora": "11:14",
+  "updated": "2026-12-09T11:24:41.366892-04:00",
+  "hora": "11:24",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "narcotráfico",
+      "trafico": "100+",
+      "noticia": "Extesorero de las Águilas Cibaeñas firma acuerdo de culpabilidad por narcotráfico y acepta decomiso",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/08/fabio-augusto-jorge-puras-se-declara-culpable-de-narcotrafico/3743681",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOnSpVns7Gg7N0bWAaAZb4waoNx7CpNOi8Au-nWzR6zfZsoS-KGWfHs_rLgAs"
+    },
+    {
+      "termino": "festival presidente",
+      "trafico": "100+",
+      "noticia": "Milly Quezada: el reto de condensar cinco décadas de éxitos",
+      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/09/milly-quezada-abrira-festival-presidente-2026/3743693",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJhTKB6deMkvCyyeQqeO_xxxZmTh3-IhyZV_KzsJczq1Bkt_9Cb6CF0nBfZUA"
+    },
     {
       "termino": "anibal bravo",
       "trafico": "100+",
@@ -22,9 +36,9 @@
     {
       "termino": "météo",
       "trafico": "200+",
-      "noticia": "Météo week-end : un temps contrasté entre samedi et dimanche",
-      "enlace": "https://www.meteoconsult.fr/actualites-meteo/2026-09-28/92722-meteo-week-end-un-temps-contraste-entre-samedi-et-dimanche",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtdR0OEDb-Qmoq1U10DHj8D6Pv0vJPgZH7JKIgGwHSj4-AqELgUjcLEd0Gtoc"
+      "noticia": "Neige à Noël : seulement 3 fois depuis 1991 à Grenoble, Metz ou Nancy, et pour votre ville, c est quand ?",
+      "enlace": "https://selectra.info/energie/actualites/marche/noel-blanc-ville-par-ville-donnees-meteo-france",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRCkWn8jCCFyX1blNTVugOqScQ5yil4Vfa_BNNn46XrDwrkZUhHSKSGVRSkVY"
     },
     {
       "termino": "cáncer",
@@ -36,9 +50,9 @@
     {
       "termino": "haití",
       "trafico": "500+",
-      "noticia": "Pandilleros en Carrefour crean una nueva crisis",
-      "enlace": "https://listindiario.com/las-mundiales/20261209/pandilleros-carrefour-crean-nueva-crisis_933131.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKEfPosy9Xp471nR3dVdT7oOq3DzwIUcG5BY2BqMax1qs1bocI5OIgGdtgeJc"
+      "noticia": "Apresan a teniente de la Policía con presunto contrabando de cigarrillos procedente de Haití",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/08/contrabando-de-cigarrillos-desde-haiti-detienen-a-oficial-de-policia/3743183",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOeWzwN8H3KxC_EbL1SHy7OxF3teNuvqcl2NyURub5vRHMWHxMz1DfQUVFY0"
     },
     {
       "termino": "x",
@@ -60,20 +74,6 @@
       "noticia": "Licensable picture: Grizzlies  Zach Edey (14) high fives Grizzlies  Cedric Coward (23) as he waits to be introduced in the starting lineup before",
       "enlace": "https://www.reutersconnect.com/item/grizzlies-zach-edey-14-high-fives-grizzlies-cedric-coward-23-as-he-waits-to-be-introduced-in-the-starting-lineup-before/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NDkyMjI",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-Xa5Ai83qg5jnxqiTvz7D-6Z9sHl4RqIePN1PiMY8wj48xmY04hUU1KE9uLA"
-    },
-    {
-      "termino": "lotería nacional",
-      "trafico": "5000+",
-      "noticia": "Resultados Lotería Nacional Sorteo Mayor 4039: Números ganadores del martes 8 de diciembre 2026",
-      "enlace": "https://www.marca.com/mx/actualidad/loteria/2026/12/08/resultados-loteria-nacional-sorteo-mayor-4039-numeros-ganadores-martes-8-diciembre-2026.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7f7bess9OE_CqgDLospI5KqHeYrSZF0ejt7TqRmvuuqqKsD2-J7rZPM0gbgw"
-    },
-    {
-      "termino": "toros del este",
-      "trafico": "200+",
-      "noticia": "LIVE: Toros del Este @ Águilas Cibaeñas | 08/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-aguilas-251639",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCpBdBMvp6s83ax5E7BhJm7EAZSjxlUkHFdMnSzA3r9CnnNjeYydFhhxpt92c"
     }
   ]
 }
