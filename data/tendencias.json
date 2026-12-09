@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T22:35:23.497604-04:00",
-  "hora": "22:35",
+  "updated": "2026-12-08T22:45:45.185515-04:00",
+  "hora": "22:45",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "grizzlies - spurs",
+      "trafico": "200+",
+      "noticia": "Why Grizzlies believe NBA Cup pressure is on Victor Wembanyama, Spurs",
+      "enlace": "https://www.commercialappeal.com/story/sports/nba/grizzlies/2026/12/07/memphis-grizzlies-spurs-nba-cup-wembanyama-cam-spencer/93081403007/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdSk-dp8OhX3e5-nTnZiOYT5cyNVaM2zE1my95lUQAMUdzXR3HhKXGarwqKl8"
+    },
     {
       "termino": "lotería nacional",
       "trafico": "5000+",
@@ -67,13 +74,6 @@
       "noticia": "Ligue des champions : Barcelone affronte Manchester City",
       "enlace": "https://rdcsport.cd/news/ligue-champions-barcelone-manchester-city",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmAkUGRKb8xarV-vAEW6ZMhlTJ8KMdRXFwZ2vLph9-jVwB3-xhBsR49EJn-_M"
-    },
-    {
-      "termino": "posiciones de fc barcelona contra manchester city",
-      "trafico": "10000+",
-      "noticia": "Es la misma historia de siempre",
-      "enlace": "https://www.marca.com/futbol/barcelona/2026/12/08/historia-siempre.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWvFOlmnRxGSBl3P6rMBuxMKIT-Pjl2RZNYRABJi8crMsb_RADpeNqONIoyG8"
     }
   ]
 }
