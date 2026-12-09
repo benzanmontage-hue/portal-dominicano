@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-09T15:25:11.821222-04:00",
-  "hora": "15:25",
+  "updated": "2026-12-09T15:35:37.794481-04:00",
+  "hora": "15:35",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "psv - atlético madrid",
+      "trafico": "200+",
+      "noticia": "PSV vs Atletico Madrid: Champions League Team News",
+      "enlace": "https://www.dawan.africa/news/psv-vs-atletico-madrid-champions-league-team-news",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWK1LaLTaRB3w3mGPt-X5s712dP5hFOddgE6D9Ozc1y-Rsgg5qFJX63q2k_Cs"
+    },
+    {
       "termino": "arsenal - real madrid",
       "trafico": "1000+",
       "noticia": "Go Inside Training before Real Madrid clash",
       "enlace": "https://www.arsenal.com/news/go-inside-training-before-real-madrid-clash-aXdqF8j3Ous8",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-bF4FWwU2wfhCL_lLIhZ7a0MvK07m6JppqEZ1DOZ-f4BOz-ZUk863EojGKPM"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRb-P8_zIYgyO-1mTVE9qAzOXl734mDIgBnqX0GQSA6yzrv3MPrnIEpH6BHcbc"
     },
     {
       "termino": "salario",
@@ -28,10 +35,10 @@
     },
     {
       "termino": "real betis - como",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Betis - Como, en directo: Champions League, en vivo hoy",
       "enlace": "https://as.com/futbol/champions/betis-como-en-directo-champions-league-en-vivo-hoy-f202612-d/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReIHglCP-WPNvYg_bOKTQP3QFyibyTXWE44O6Wkh0lGfyRsRnc4GehSmdHCX4"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYYzB3D6QJfTowMl6WE6x_d-jWX562pCmBGm0AheJ4_qrL8qSw-60YVopA1_Q"
     },
     {
       "termino": "kim basinger",
@@ -67,13 +74,6 @@
       "noticia": "MÉTÉO. Douceur encore ce jeudi en Normandie, avec des pluies, puis des averses",
       "enlace": "https://france3-regions.franceinfo.fr/normandie/meteo-douceur-encore-ce-jeudi-en-normandie-avec-des-pluies-puis-des-averses-3463688.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBIpruXfkGcGj5xQfI6ss8jXnCh3qD7-o_S2OQrLeSJIBLrNIYo_m1ZfCbuuM"
-    },
-    {
-      "termino": "cáncer",
-      "trafico": "200+",
-      "noticia": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-      "enlace": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe-76ptqC5TgsWbq1KukHbDuEnlJ9c-f_rRMmxUWHd8r4OftpkzySSIKaj6zA"
     }
   ]
 }
