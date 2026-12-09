@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T21:11:50.851355-04:00",
-  "hora": "21:11",
+  "updated": "2026-12-08T21:22:30.886851-04:00",
+  "hora": "21:22",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -15,7 +15,7 @@
     {
       "termino": "hawks - celtics",
       "trafico": "500+",
-      "noticia": "Boston Celtics vs Atlanta Hawks Dec 8, 2026 Game Summary",
+      "noticia": "LIVE | Celtics 62, Hawks 45",
       "enlace": "https://www.nba.com/game/bos-vs-atl-0022601229",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTLS2-DnYcKyG0COUVbo_BJ_cENioO9sQd_dKoQZ7tFi5fJPLbdaqIH835TgM"
     },
@@ -50,9 +50,16 @@
     {
       "termino": "classement fc barcelone – manchester city",
       "trafico": "500+",
-      "noticia": "FC Barcelone : Raphinha se mesure à Erling Haaland",
-      "enlace": "https://www.footmercato.net/a1708481865774299400-fc-barcelone-raphinha-se-mesure-a-erling-haaland",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVXbwzEuMeKLaC15LCI1RG7dAwQktOoHHkVEcFfUDcTk4IF0FzRf0vUTsAIJs"
+      "noticia": "Ligue des champions : Barcelone affronte Manchester City",
+      "enlace": "https://rdcsport.cd/news/ligue-champions-barcelone-manchester-city",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmAkUGRKb8xarV-vAEW6ZMhlTJ8KMdRXFwZ2vLph9-jVwB3-xhBsR49EJn-_M"
+    },
+    {
+      "termino": "posiciones de fc barcelona contra manchester city",
+      "trafico": "5000+",
+      "noticia": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
+      "enlace": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2AcqfSMnPF69w-44lDyPPKgFUGuTuqTeRSqgDzW9sCNICX1cGozZs67t8Axw"
     },
     {
       "termino": "barcelona vs. manchester city",
@@ -62,18 +69,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5htxm7vAMzuJFNtPMK5F05VtGgMVsKbdrDPAi561wCJuQQk89Kcjq_Z1AVvA"
     },
     {
-      "termino": "barca vs",
+      "termino": "ligue des champions",
       "trafico": "200+",
-      "noticia": "Flick aclara:  Olmo puede jugar de Pedri",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260698/flick-aclara-olmo-jugar-pedri.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfLIVW2U9GRUSzJZi-cCux0qTwxoXY-_PXwbEyyXXrdwJD4oLVujbqaEks_DI"
-    },
-    {
-      "termino": "aston villa – paris-sg",
-      "trafico": "500+",
-      "noticia": "Aston Villa 1-1 PSG, Ligue des champions : Le PSG assuré des barrages",
-      "enlace": "https://www.lequipe.fr/Football/match-direct/ligue-des-champions/2026-2027/aston-villa-psg-live/702110",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT9xpOWdiNx2FyEr27LRA-j3S0WfxSvaGIc2xaJsKRgO94AhqkVYdAKHOmbF8"
+      "noticia": "Fiasco total pour le Bayern de Kompany contre Prague, le Barça s’offre le choc face à Man City: soirée à rebondissements en C1",
+      "enlace": "https://www.7sur7.be/football/fiasco-total-pour-le-bayern-de-kompany-contre-prague-le-barca-soffre-le-choc-face-a-man-city-soiree-a-rebondissements-en-c1~a91e27c4/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRC87qKusSp_vpnWwTgadxhraapRHTqMTXP3IY_yKrW6z38LJaiYF3FUkqoQnQ"
     }
   ]
 }
