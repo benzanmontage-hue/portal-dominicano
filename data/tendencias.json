@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-09T07:01:59.899296-04:00",
-  "hora": "07:01",
+  "updated": "2026-12-09T07:12:41.359265-04:00",
+  "hora": "07:12",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "météo",
-      "trafico": "200+",
-      "noticia": "Météo de demain : pluie et douceur au programme, neige au-dessus de 1300 m",
-      "enlace": "https://www.meteoconsult.fr/actualites-meteo/2026-12-09/95025-meteo-de-demain-pluie-et-douceur-au-programme-neige-au-dessus-de-1300-m",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvIKfDUheIxuvwgfwAx7fRhXjdb9DV_bPe66dqWG0_vYkSM13GmuBqSLgFLSk"
-    },
     {
       "termino": "haití",
       "trafico": "1000+",
@@ -71,9 +64,16 @@
     {
       "termino": "liga de béisbol profesional de la república dominicana",
       "trafico": "100+",
-      "noticia": "Lidom: ¿Quiénes son los dirigentes con más coronas en la pelota dominicana?",
-      "enlace": "https://hoy.com.do/deportes/lidom-quienes-son-dirigentes-coronas-pelota-dominicana_1111270.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGLqXAjEIsRqZH3_15763jgEoMhr6cK4171mDv9p90gcP1Q5W2gN5axLj5h7U"
+      "noticia": "Jair Camargo y Luis Peña conquistan el MVP de la Semana de Lidom",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana/3743694",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUtvwi0061fcBcz7iSkUKw1M_2xwSw728vljE34sUCnCRZC2PVbnh-ySxo2G4"
+    },
+    {
+      "termino": "sito miñanco",
+      "trafico": "200+",
+      "noticia": "Portogallo, sequestrato veliero con più di 5 tonnellate di cocaina",
+      "enlace": "https://it.euronews.com/2026/12/07/il-boss-galiziano-sito-minanco-di-nuovo-arrestato-legato-a-oltre-5-tonnellate-di-cocaina",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYW1mAddYwf76wNMdjh3dbvUxav0BBys2hNSJdTEC_9xP3c34f-q5AipvotAk"
     }
   ]
 }
