@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-09T07:12:41.359265-04:00",
-  "hora": "07:12",
+  "updated": "2026-12-09T07:23:17.489403-04:00",
+  "hora": "07:23",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "météo",
+      "trafico": "200+",
+      "noticia": "Météo week-end : un temps contrasté entre samedi et dimanche",
+      "enlace": "https://www.meteoconsult.fr/actualites-meteo/2026-09-28/92722-meteo-week-end-un-temps-contraste-entre-samedi-et-dimanche",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtdR0OEDb-Qmoq1U10DHj8D6Pv0vJPgZH7JKIgGwHSj4-AqELgUjcLEd0Gtoc"
+    },
+    {
       "termino": "haití",
-      "trafico": "1000+",
-      "noticia": "Pandilleros en Carrefour crean una nueva crisis",
-      "enlace": "https://listindiario.com/las-mundiales/20261209/pandilleros-carrefour-crean-nueva-crisis_933131.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKEfPosy9Xp471nR3dVdT7oOq3DzwIUcG5BY2BqMax1qs1bocI5OIgGdtgeJc"
+      "trafico": "200+",
+      "noticia": "Haití debe mejorar su seguridad antes de las elecciones",
+      "enlace": "https://listindiario.com/las-mundiales/20261209/haiti-debe-mejorar-seguridad-elecciones_933136.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5aHebCTI2zb2FnjuLtyh6jCT2AasUs-lxIXBX4NwG1QN5krH4W7ftCWY-kdY"
     },
     {
       "termino": "x",
@@ -35,10 +42,10 @@
     },
     {
       "termino": "toros del este",
-      "trafico": "200+",
-      "noticia": "Hernández y Florial ponen arriba al Licey",
-      "enlace": "https://www.mlb.com/es/video/hernandez-y-florial-ponen-arriba-al-licey",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDT6o4btl2risxYlqS9vD5APpPr4Hjm5zskwUmwcedcu0VnX_QictjcElycic"
+      "trafico": "100+",
+      "noticia": "LIVE: Toros del Este @ Águilas Cibaeñas | 08/12/2026",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-aguilas-251639",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCpBdBMvp6s83ax5E7BhJm7EAZSjxlUkHFdMnSzA3r9CnnNjeYydFhhxpt92c"
     },
     {
       "termino": "lotería nacional",
@@ -67,13 +74,6 @@
       "noticia": "Jair Camargo y Luis Peña conquistan el MVP de la Semana de Lidom",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana/3743694",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUtvwi0061fcBcz7iSkUKw1M_2xwSw728vljE34sUCnCRZC2PVbnh-ySxo2G4"
-    },
-    {
-      "termino": "sito miñanco",
-      "trafico": "200+",
-      "noticia": "Portogallo, sequestrato veliero con più di 5 tonnellate di cocaina",
-      "enlace": "https://it.euronews.com/2026/12/07/il-boss-galiziano-sito-minanco-di-nuovo-arrestato-legato-a-oltre-5-tonnellate-di-cocaina",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYW1mAddYwf76wNMdjh3dbvUxav0BBys2hNSJdTEC_9xP3c34f-q5AipvotAk"
     }
   ]
 }
