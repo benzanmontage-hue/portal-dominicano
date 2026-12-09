@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T21:53:46.537108-04:00",
-  "hora": "21:53",
+  "updated": "2026-12-08T22:04:09.433832-04:00",
+  "hora": "22:04",
   "fecha": "08/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lotería nacional",
+      "trafico": "5000+",
+      "noticia": "Resultados de la Lotería Nacional en vivo hoy, martes 8 de diciembre 2026: qué números cayeron en Sorteo Mayor 4039 y otros sorteos electrónicos",
+      "enlace": "https://www.ambito.com/mexico/informacion-general/resultados-la-loteria-nacional-vivo-hoy-martes-8-diciembre-2026-que-numeros-cayeron-sorteo-mayor-4039-y-otros-sorteos-electronicos-n6353676",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGaZP6OYVVWpEFX3wvDwixyoBLFCSkPJ7mJtB4TOhVvHBjTBn0ub1wHOe4hI0"
+    },
     {
       "termino": "toros del este",
       "trafico": "200+",
@@ -62,18 +69,11 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmAkUGRKb8xarV-vAEW6ZMhlTJ8KMdRXFwZ2vLph9-jVwB3-xhBsR49EJn-_M"
     },
     {
-      "termino": "barcelona vs. manchester city",
-      "trafico": "100+",
-      "noticia": "Hansi Flick:  I trust the team",
-      "enlace": "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5htxm7vAMzuJFNtPMK5F05VtGgMVsKbdrDPAi561wCJuQQk89Kcjq_Z1AVvA"
-    },
-    {
-      "termino": "aston villa – paris-sg",
-      "trafico": "500+",
-      "noticia": "Aston Villa 1-1 PSG, Ligue des champions : Le PSG assuré des barrages",
-      "enlace": "https://www.lequipe.fr/Football/match-direct/ligue-des-champions/2026-2027/aston-villa-psg-live/702110",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT9xpOWdiNx2FyEr27LRA-j3S0WfxSvaGIc2xaJsKRgO94AhqkVYdAKHOmbF8"
+      "termino": "posiciones de fc barcelona contra manchester city",
+      "trafico": "2000+",
+      "noticia": "Clasificación de fase liga de la Champions League 2026/2027: jornada 6",
+      "enlace": "https://as.com/futbol/champions/clasificacion-de-fase-liga-de-la-champions-league-20262027-jornada-6-f202612-n/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP6TRwqWC6KIn4LOQcWc7PUbCYw60x3T20ps9ZoxAfEdyTi6PRUzVtD1FEMRg"
     }
   ]
 }
