@@ -1,30 +1,58 @@
 {
-  "updated": "2026-12-09T00:50:07.100212-04:00",
-  "hora": "00:50",
+  "updated": "2026-12-09T07:01:59.899296-04:00",
+  "hora": "07:01",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "météo",
+      "trafico": "200+",
+      "noticia": "Météo de demain : pluie et douceur au programme, neige au-dessus de 1300 m",
+      "enlace": "https://www.meteoconsult.fr/actualites-meteo/2026-12-09/95025-meteo-de-demain-pluie-et-douceur-au-programme-neige-au-dessus-de-1300-m",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvIKfDUheIxuvwgfwAx7fRhXjdb9DV_bPe66dqWG0_vYkSM13GmuBqSLgFLSk"
+    },
+    {
+      "termino": "haití",
+      "trafico": "1000+",
+      "noticia": "Pandilleros en Carrefour crean una nueva crisis",
+      "enlace": "https://listindiario.com/las-mundiales/20261209/pandilleros-carrefour-crean-nueva-crisis_933131.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKEfPosy9Xp471nR3dVdT7oOq3DzwIUcG5BY2BqMax1qs1bocI5OIgGdtgeJc"
+    },
+    {
+      "termino": "x",
+      "trafico": "100+",
+      "noticia": "‘Godzilla x Kong: Supernova’ Trailer: Godzilla Fights SpaceGodzilla as King Kong Turns Evil From Infection",
+      "enlace": "https://variety.com/2026/film/news/godzilla-x-kong-supernova-trailer-spacegodzilla-king-kong-1236852243/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw_iK2PocCUYr9Hus12xNr3SNK66qyNMThLJxG_YKstm3Fseph-eDwWE6g6rM"
+    },
+    {
+      "termino": "vuelo",
+      "trafico": "200+",
+      "noticia": "Desaparición del vuelo MH370: Malasia reanuda la búsqueda doce años después",
+      "enlace": "https://hoy.com.do/el-mundo/desaparicion-vuelo-mh370-malasia-reanuda-busqueda-doce-anos-despues_1111136.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhk7CtnfJqCblsTuC7s5F73aYUrNZhrnpKkrQ1H8FEgca0qgE6TsFq1ESOrcs"
+    },
+    {
       "termino": "grizzlies - spurs",
-      "trafico": "500+",
-      "noticia": "Spurs vs. Grizzlies (Dec 8, 2026) Live Score",
-      "enlace": "https://www.espn.com/nba/game?gameId=401937080",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLF8NWKVSGktPBd3Kyl6DLZc5TRIUIWT4olhVyUzF97Erq8kgxZc69_0VYuzY"
+      "trafico": "1000+",
+      "noticia": "Licensable picture: Grizzlies  Zach Edey (14) goes for a layup as Spurs  Victor Wembanyama (1) guards him during the NBA Cup semifinal game at",
+      "enlace": "https://www.reutersconnect.com/item/grizzlies-zach-edey-14-goes-for-a-layup-as-spurs-victor-wembanyama-1-guards-him-during-the-nba-cup-semifinal-game-at/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NDkyMjA",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa4gdb2fLECnOsi3O2fmVC7WxP1NIkHDJ18DxX5OznmkZ-_26dhZpJiyeeJvg"
+    },
+    {
+      "termino": "toros del este",
+      "trafico": "200+",
+      "noticia": "Hernández y Florial ponen arriba al Licey",
+      "enlace": "https://www.mlb.com/es/video/hernandez-y-florial-ponen-arriba-al-licey",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDT6o4btl2risxYlqS9vD5APpPr4Hjm5zskwUmwcedcu0VnX_QictjcElycic"
     },
     {
       "termino": "lotería nacional",
       "trafico": "5000+",
-      "noticia": "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
-      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-06-12-2026-pegaste_1111092.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
-    },
-    {
-      "termino": "toros del este",
-      "trafico": "100+",
-      "noticia": "LIVE: Toros del Este @ Águilas Cibaeñas | 08/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-aguilas-251639",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCpBdBMvp6s83ax5E7BhJm7EAZSjxlUkHFdMnSzA3r9CnnNjeYydFhhxpt92c"
+      "noticia": "Resultados de la Lotería Nacional, Sorteo Mayor 4039: premio mayor y números ganadores de este martes 8 de diciembre",
+      "enlace": "https://www.infobae.com/mexico/2026/12/09/resultados-de-la-loteria-nacional-sorteo-mayor-4039-premio-mayor-y-numeros-ganadores-de-este-martes-8-de-diciembre/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRZh68a_QHFfE_dpQuPQRztVfmwqmdTQaNoE2f9JHX7WthGr4QVMHkm_ZJob8"
     },
     {
       "termino": "ministerio de educación",
@@ -36,9 +64,9 @@
     {
       "termino": "hawks - celtics",
       "trafico": "1000+",
-      "noticia": "Celtics 111-97 Hawks (Dec 8, 2026) Final Score",
-      "enlace": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh1kKCCKnqKOV6PwDjTolJ6k58C20xll-l-DCGeEIaZ3xXSTP-A3FJ-9GKwgw"
+      "noticia": "Boston Celtics vs Atlanta Hawks Dec 8, 2026 Game Summary",
+      "enlace": "https://www.nba.com/game/bos-vs-atl-0022601229",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaReBAjUx6j9KQUrdkoUkrq6DmfueNsN99kM0W2ILrmX8JzpYjc_d8LnqSNPg"
     },
     {
       "termino": "liga de béisbol profesional de la república dominicana",
@@ -46,34 +74,6 @@
       "noticia": "Lidom: ¿Quiénes son los dirigentes con más coronas en la pelota dominicana?",
       "enlace": "https://hoy.com.do/deportes/lidom-quienes-son-dirigentes-coronas-pelota-dominicana_1111270.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGLqXAjEIsRqZH3_15763jgEoMhr6cK4171mDv9p90gcP1Q5W2gN5axLj5h7U"
-    },
-    {
-      "termino": "licey hoy",
-      "trafico": "100+",
-      "noticia": "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
-      "enlace": "https://www.mlb.com/es/news/luis-pipe-urueta-vuelve-como-manager-de-tigres-del-licey",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHnL_aazIAe71XaCh6FGps2F5Huy0EVcUtDI0InetuZHXNgo0JVzmwewu4_vE"
-    },
-    {
-      "termino": "sito miñanco",
-      "trafico": "200+",
-      "noticia": "Portogallo, sequestrato veliero con più di 5 tonnellate di cocaina",
-      "enlace": "https://it.euronews.com/2026/12/07/il-boss-galiziano-sito-minanco-di-nuovo-arrestato-legato-a-oltre-5-tonnellate-di-cocaina",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYW1mAddYwf76wNMdjh3dbvUxav0BBys2hNSJdTEC_9xP3c34f-q5AipvotAk"
-    },
-    {
-      "termino": "trevor bauer",
-      "trafico": "1000+",
-      "noticia": "Ataque y pitcheo de Estrellas brillaron para imponerse a Leones en R.D.",
-      "enlace": "https://www.mlb.com/es/news/ataque-y-pitcheo-de-estrellas-brillaron-para-imponerse-a-leones",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD7X5YMLDfFUcBniP11i69NzitmzHo8eXOOKc-nVVC-G3cYNhsQVLVj0CnFa4"
-    },
-    {
-      "termino": "classement fc barcelone – manchester city",
-      "trafico": "500+",
-      "noticia": "Hansi Flick, record en Ligue des champions : 37 victoires en 50 matchs",
-      "enlace": "https://www.tufutbolero.com/fr/actualites/hansi-flick-record-en-ligue-des-champions-37-victoires-en-50-62d47b",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5A_Oh-_b50I-gX5JCZRW73QxY2W_Zo2cOnqABBoob7fOuYha3esNOuiAmGHo"
     }
   ]
 }
