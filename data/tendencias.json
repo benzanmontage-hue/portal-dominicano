@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-09T23:18:13.398066-04:00",
-  "hora": "23:18",
+  "updated": "2026-12-09T23:28:37.607130-04:00",
+  "hora": "23:28",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "atrincherado",
+      "trafico": "100+",
+      "noticia": "Una mujer y una niña estarían como rehenes de los atrincherados en la avenida Ecológica",
+      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/09/atrincherados-en-santo-domingo-este-durante-operativo-policial/3745026",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn084J2LbcH3XcZWa-w3lZDhfAXTGDfz_AATGHYCdWe3OACjSzQgHgrcvgr78"
+    },
     {
       "termino": "resultados loteria",
       "trafico": "500+",
@@ -67,13 +74,6 @@
       "noticia": "Arsenal 2-4 Real Madrid: resumen, goles y resultado",
       "enlace": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-DTkwe2A-LGLNezTPDM9KsBHVMtv5pdYPqNggXUPAWIv-ug5Of9wReJKdPNg"
-    },
-    {
-      "termino": "dortmund - inter",
-      "trafico": "200+",
-      "noticia": "Licensable picture: Borussia Dortmund - Inter Mailand",
-      "enlace": "https://www.reutersconnect.com/item/borussia-dortmund-inter-mailand/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUREUE1FREREUDMwMDU5MDMx",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7cJh78bnq10FfpjjxKkXCS4MrIE2FSzmIo-YV3t24vNBudmHYFXImzCbSoCM"
     }
   ]
 }
