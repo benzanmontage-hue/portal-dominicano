@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T10:12:31.862417-04:00",
-  "hora": "10:12",
+  "updated": "2026-12-10T10:22:58.264431-04:00",
+  "hora": "10:22",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "juicio",
+      "trafico": "100+",
+      "noticia": "El Ministerio Público asumirá el dolo eventual en el juicio por el caso Jet Set",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/10/ministerio-publico-asumira-el-dolo-eventual-en-juicio-por-caso-jet-set/3745155",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReZaLw6_a5hzkr2WFNcteSYZ7J4Alm1ocj4v-tmPrQvIdeyWTSlP8Wvbfpiqc"
+    },
     {
       "termino": "lidom posiciones",
       "trafico": "200+",
@@ -15,9 +22,9 @@
     {
       "termino": "ley orgánica de educación",
       "trafico": "200+",
-      "noticia": "Fuerza del Pueblo rechaza la fusión de Minerd y el Mescyt",
-      "enlace": "https://almomento.net/fuerza-del-pueblo-rechaza-la-fusion-de-minerd-y-el-mescyt/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCt6vEQugU_2H8EwivNb86rzLwBU-6PKWiEUPWDJzptDDClw8OxK4tVmz7qTU"
+      "noticia": "Nueva Ley de Educación contempla cambios radicales en el sistema educativo dominicano",
+      "enlace": "https://elnacional.com.do/nacionales/nueva-ley-educacion-contempla-cambios-radicales-sistema-educativo-dominicano_588376.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT53phDmPHAwqHco-8_l7elKML0wl8puW50aQlmNhf1Wsj5Qdn5fc1uRMBUrdE"
     },
     {
       "termino": "avenida ecologica",
@@ -29,9 +36,9 @@
     {
       "termino": "alerta meteorológica",
       "trafico": "100+",
-      "noticia": "Súper Niño en Argentina, EN VIVO: el diluvio y los fuertes vientos en el AMBA provocaron destrozos y caída de árboles",
-      "enlace": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-diluvio-fuertes-vientos-amba-provocaron-destrozos-caida-arboles_0_TWadFFFpzi.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYyPh-AIRxqmLwRJYkQNPQC4ywiVtgzlR-rgkEmITs9bBUSibHP760HT7qwnI"
+      "noticia": "Hay alerta amarilla por tormentas y vientos fuertes para este jueves 10 de diciembre: las provincias afectadas",
+      "enlace": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-vientos-para-este-jueves-10-de-diciembre-las-nid10122026/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK9DtvHYMUs5ZCxLX3L9OW3Irsu-3d7rr8TBWcMtjg46BIEiWgPzekXJgDdOw"
     },
     {
       "termino": "atrincherado",
@@ -67,13 +74,6 @@
       "noticia": "La Policía dice que continúa la búsqueda de Franchesca Peralta, desaparecida desde hace siete días",
       "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/09/policia-nacional-continua-la-busqueda-de-franchesca-peralta/3745042",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEZBziifBfELopIrPm9_AsAjb3c1dntu-cQudxZbZLHXQTwecrFx-EOMMEpJ0"
-    },
-    {
-      "termino": "rafael correa",
-      "trafico": "200+",
-      "noticia": "ONU se expide a favor del expresidente de Ecuador Rafael Correa y pide la restitución de sus derechos políticos",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/09/latinoamerica/onu-falla-a-favor-expresidente-rafael-correa-ecuador-efe",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScROFF78H6RVOwgvQkIY3p492lUD3eWO-Xildz2urqrLTUouX3-8OILL1JxAE"
     }
   ]
 }
