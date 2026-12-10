@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-10T18:46:11.790891-04:00",
-  "hora": "18:46",
+  "updated": "2026-12-10T18:56:32.020463-04:00",
+  "hora": "18:56",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "república dominicana",
+      "trafico": "200+",
+      "noticia": "Miguel Mejía responde a embajadora de EE. UU. y defiende la entrada de Viettel al país",
+      "enlace": "https://www.diariolibre.com/politica/general/2026/12/10/miguel-mejia-responde-a-injerencia-diplomatica-en-republica-dominicana/3745900",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxRsVMGlzwULr3yAui9us0OhfNZAlEZWWRWIMkwn_ToDDARMlH4U3rgncTg3E"
+    },
+    {
+      "termino": "powerball",
+      "trafico": "100+",
+      "noticia": "Winning ticket for $128M Powerball jackpot sold in Oregon",
+      "enlace": "https://www.kptv.com/2026/12/10/winning-ticket-128m-powerball-jackpot-sold-oregon/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8a0d5YD3ZRsyR6ubLHpV8DXmPlnn5yIZz_rLdf66yisA6XVozRweeEKq2pao"
+    },
     {
       "termino": "samuel basallo",
       "trafico": "200+",
@@ -55,25 +69,11 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH8VlH_5ZXHN9Aiar3qHoxxFx1Fn1BBehdPGNwY_05Mmc9zHY6JWwfn3e3FA0"
     },
     {
-      "termino": "loteria real",
-      "trafico": "500+",
+      "termino": "lotería real",
+      "trafico": "2000+",
       "noticia": "Resultados de las principales loterías de este martes 08 de diciembre de 2026",
       "enlace": "https://eldia.com.do/resultados-de-las-principales-loterias-de-este-martes-08-de-diciembre-de-2026/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR86u5dURAhF7LhLVpitrf1OAhV2HqQZphLfGH-KE0fARTdUH6su8nfVSal-ZQ"
-    },
-    {
-      "termino": "lotería real",
-      "trafico": "2000+",
-      "noticia": "Resultados de la lotería de hoy miércoles 09/12/26",
-      "enlace": "https://hoy.com.do/vivir/loterias/resultados-loteria-hoy-miercoles-09-12-26_1111459.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHGKdyoEZVWukpFyJemFIF1HZqvQtZQYUOh0o9yeKMsztPvZny873KNKxHlt0"
-    },
-    {
-      "termino": "la real",
-      "trafico": "500+",
-      "noticia": "Real Sociedad - Torreense en directo | Última hora de Europa League en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/europa-league/real-sociedad-torreense/2026/12/10/01_0104_20261210_188_6190-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTioy4e3mYQgKGQB8oa7_VqrkZHNIuqwkm9M8m4sd0h2TEJynR1mGDqZCv4vr4"
     }
   ]
 }
