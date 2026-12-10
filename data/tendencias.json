@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-10T13:53:42.192983-04:00",
-  "hora": "13:53",
+  "updated": "2026-12-10T14:04:06.622163-04:00",
+  "hora": "14:04",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "festival presidente 2026",
+      "trafico": "100+",
+      "noticia": "Festival Presidente en cuenta regresiva",
+      "enlace": "https://hoy.com.do/vivir/alegria/festival-presidente-cuenta-regresiva_1111402.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUKEtepQE4rUF2hN1ybUfB2PLAXXmXp_ThsX-C_QZe9rb2Ts1n3otGj-fkBfU"
+    },
+    {
       "termino": "lotería real",
       "trafico": "2000+",
-      "noticia": "Resultados de la lotería de hoy miércoles 09/12/26",
-      "enlace": "https://hoy.com.do/vivir/loterias/resultados-loteria-hoy-miercoles-09-12-26_1111459.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHGKdyoEZVWukpFyJemFIF1HZqvQtZQYUOh0o9yeKMsztPvZny873KNKxHlt0"
+      "noticia": "Resultados de las loterías del 9 de diciembre de 2026 en República Dominicana",
+      "enlace": "https://revistamercado.do/actualidad/resultados-de-las-loterias-del-9-de-diciembre-de-2026-en-republica-dominicana/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsMaQNhe_oN2lZZK3eVevE1s_EwrdFx9cmx7xMifiWBGztNgfhDguQrdjAZRs"
     },
     {
       "termino": "la real",
@@ -20,18 +27,18 @@
       "imagen": ""
     },
     {
-      "termino": "resultados de loteria",
-      "trafico": "200+",
-      "noticia": "Resultados de las loterías del 9 de diciembre de 2026 en República Dominicana",
-      "enlace": "https://revistamercado.do/actualidad/resultados-de-las-loterias-del-9-de-diciembre-de-2026-en-republica-dominicana/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsMaQNhe_oN2lZZK3eVevE1s_EwrdFx9cmx7xMifiWBGztNgfhDguQrdjAZRs"
+      "termino": "gasolina",
+      "trafico": "100+",
+      "noticia": "Los precios de la gasolina aumentaron ligeramente, mientras que los del diésel disminuyeron en casi 1.000 VND/litro.",
+      "enlace": "https://www.vietnam.vn/es/gia-xang-tang-nhe-dau-diezen-giam-gan-1-000-dong-lit",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcJW4nuZYL7Dvy1huwk_pi7rHY7P2iUcKyuTqKYGC4N311xpDvHRxwTcfAaz0"
     },
     {
       "termino": "epic games",
       "trafico": "100+",
-      "noticia": "Epic Games Senior Staff Are Attempting To Run Damage Control On Fortnite AI Controversy By Beefing With Random People On X",
-      "enlace": "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpVu046dQ8xA9G_n75wJF0-5JkJgJsdHEbtoNgQhnPg7RplxvCHvvx8aFTAYk"
+      "noticia": "Epic Games Store code leak points to GOTY-winning RPG as first 2026 holiday mystery free game",
+      "enlace": "https://www.notebookcheck.net/Epic-Games-Store-code-leak-points-to-GOTY-winning-RPG-as-first-2026-holiday-mystery-free-game.1473846.0.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpcSdeAU8mZyFbvH_SswDCCbN8yK0HjMlrKr2jThjAc2kCVsRZrao_Ivu49Ew"
     },
     {
       "termino": "juicio",
@@ -67,13 +74,6 @@
       "noticia": "Tras el temporal de lluvias intensas y fuertes vientos en el AMBA: cómo seguirá el tiempo el fin de semana",
       "enlace": "https://es-us.noticias.yahoo.com/temporal-lluvias-intensas-fuertes-vientos-131813734.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnFAkNN2H_veBDkmbKpcz2XsQ57qSKjb-FZrpv5iCMpW2pbQE_xa51bbb2iP0"
-    },
-    {
-      "termino": "atrincherado",
-      "trafico": "200+",
-      "noticia": "Robot cuadrúpedo Spot, así es el perro que participó en tragedias de Los Mina y la Ecológica",
-      "enlace": "https://listindiario.com/la-republica/20261210/perros-robots_933297.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1k1TMEZm9dRzR0fi4hZ6mQ2fHztgz26xa5xJ_tCqJaWsoT7v6YQVMJaMnsE0"
     }
   ]
 }
