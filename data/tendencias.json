@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T12:40:07.274130-04:00",
-  "hora": "12:40",
+  "updated": "2026-12-10T12:50:43.859027-04:00",
+  "hora": "12:50",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "epic games",
+      "trafico": "100+",
+      "noticia": "Epic Games Senior Staff Are Attempting To Run Damage Control On Fortnite AI Controversy By Beefing With Random People On X",
+      "enlace": "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpVu046dQ8xA9G_n75wJF0-5JkJgJsdHEbtoNgQhnPg7RplxvCHvvx8aFTAYk"
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
@@ -64,16 +71,9 @@
     {
       "termino": "cartas credenciales",
       "trafico": "100+",
-      "noticia": "Ocho nuevos embajadores presentan sus cartas credenciales ante el presidente Luis Abinader",
-      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/09/nuevos-embajadores-rd-presentan-cartas-credenciales/3744491",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbp9SqMAqC0bvvN8OCozNFiup0kVAGIjSjkbzmG-AKO7szGSh5oVS9ppjbpJg"
-    },
-    {
-      "termino": "paloma cuevas",
-      "trafico": "2000+",
-      "noticia": "¡Es oficial! Luis Miguel lanzará nueva canción tras casi una década alejado de los estudios",
-      "enlace": "https://listindiario.com/entretenimiento/musica/20261203/oficial-luis-miguel-lanzara-nueva-cancion-decada-alejado-estudios_932482.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY-zwBBfWQJ5CeGSYZgjY3yBGBnGlVYYugM7dGKdrcinBr5ID-tdlPXmJAAUI"
+      "noticia": "Presidente Luis Abinader recibe cartas credenciales de ocho nuevos embajadores y fortalece las relaciones diplomáticas",
+      "enlace": "https://presidencia.gob.do/noticias/presidente-luis-abinader-recibe-cartas-credenciales-de-ocho-nuevos-embajadores-y-fortalece",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgEMgagfQ4_C_ZAVGCTrcFbQKvvLz6ET6PgSC6PogSTnoEQCv_TyosC7_6R1c"
     }
   ]
 }
