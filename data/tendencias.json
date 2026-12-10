@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-09T21:23:36.359026-04:00",
-  "hora": "21:23",
+  "updated": "2026-12-09T21:34:00.919759-04:00",
+  "hora": "21:34",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "resultados loteria",
+      "trafico": "2000+",
+      "noticia": "Resultados de las principales loterías de este martes 08 de diciembre de 2026",
+      "enlace": "https://eldia.com.do/resultados-de-las-principales-loterias-de-este-martes-08-de-diciembre-de-2026/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR86u5dURAhF7LhLVpitrf1OAhV2HqQZphLfGH-KE0fARTdUH6su8nfVSal-ZQ"
+    },
+    {
+      "termino": "cartas credenciales",
+      "trafico": "100+",
+      "noticia": "Ocho nuevos embajadores presentan sus cartas credenciales ante el presidente Luis Abinader",
+      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/09/nuevos-embajadores-rd-presentan-cartas-credenciales/3744491",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbp9SqMAqC0bvvN8OCozNFiup0kVAGIjSjkbzmG-AKO7szGSh5oVS9ppjbpJg"
+    },
     {
       "termino": "paloma cuevas",
       "trafico": "200+",
@@ -50,9 +64,9 @@
     {
       "termino": "dortmund - inter",
       "trafico": "200+",
-      "noticia": "Licensable picture: Fussball Champions League/ Borussia Dortmund - Inter Mailand 2-1",
-      "enlace": "https://www.reutersconnect.com/item/fussball-champions-league-borussia-dortmund-inter-mailand-2-1/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUlNR09TUDAwMDRMNzFKMQ",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7R07yk-Mfd5hsVHttOBU7Uq0vNaxrSlOWpYlnimRZJQ77tULQ8Pl39OTMl2I"
+      "noticia": "Licensable picture: Borussia Dortmund - Inter Mailand",
+      "enlace": "https://www.reutersconnect.com/item/borussia-dortmund-inter-mailand/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUREUE1FREREUDMwMDU5MDMx",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7cJh78bnq10FfpjjxKkXCS4MrIE2FSzmIo-YV3t24vNBudmHYFXImzCbSoCM"
     },
     {
       "termino": "liverpool - porto",
@@ -60,20 +74,6 @@
       "noticia": "Liverpool 1-2 Porto: Visitors score two late goals to stun Reds",
       "enlace": "https://www.bbc.com/sport/football/live/crd91gngjeqnt",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVnP4Ly1rB4eTVarTLhZh-PqF8dkQ9F1qnY6yM0riO_ii1ZuB-QJLd1F0cYyU"
-    },
-    {
-      "termino": "uefa champions league",
-      "trafico": "200+",
-      "noticia": "Licensable picture: UEFA Champions League - Arsenal v Real Madrid",
-      "enlace": "https://www.reutersconnect.com/item/uefa-champions-league-arsenal-v-real-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzkxTUkxRUE",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEV1QpELvHHB-I32PwYGA-IAiOvkro-SYL6mg9_jfWV7gThtr2WAS2h1alKa8"
-    },
-    {
-      "termino": "psv eindhoven – atlético madrid",
-      "trafico": "500+",
-      "noticia": "Atlético komt goed weg na gele kaart Van Bommel:  Ware zoon van zijn vader",
-      "enlace": "https://www.vi.nl/nieuws/atletico-komt-goed-weg-na-gele-kaart-van-bommel-ware-zoon-van-zijn-vader",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuux1ALIijtOTI3Z6UQ2aqjlR2gpx_JucdMv8iax7OVSTOCbHWDJ2nZrHG5OM"
     }
   ]
 }
