@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-10T13:32:52.849923-04:00",
-  "hora": "13:32",
+  "updated": "2026-12-10T13:43:17.834932-04:00",
+  "hora": "13:43",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "la real",
+      "trafico": "200+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
+    {
       "termino": "epic games",
       "trafico": "100+",
-      "noticia": "Epic Games Senior Staff Are Attempting To Run Damage Control On Fortnite AI Controversy By Beefing With Random People On X",
-      "enlace": "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpVu046dQ8xA9G_n75wJF0-5JkJgJsdHEbtoNgQhnPg7RplxvCHvvx8aFTAYk"
+      "noticia": "Epic Games Store code leak points to GOTY-winning RPG as first 2026 holiday mystery free game",
+      "enlace": "https://www.notebookcheck.net/Epic-Games-Store-code-leak-points-to-GOTY-winning-RPG-as-first-2026-holiday-mystery-free-game.1473846.0.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpcSdeAU8mZyFbvH_SswDCCbN8yK0HjMlrKr2jThjAc2kCVsRZrao_Ivu49Ew"
     },
     {
       "termino": "juicio",
@@ -43,9 +50,9 @@
     {
       "termino": "alerta meteorológica",
       "trafico": "100+",
-      "noticia": "Súper Niño en Argentina, EN VIVO: las imágenes más impactantes del diluvio y los vientos que azotaron el AMBA",
-      "enlace": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-diluvio-fuertes-vientos-amba-provocaron-destrozos-caida-arboles_0_TWadFFFpzi.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSFW7blC-QcBdsj-n0MfTm8nDnc7Axax1DxQrIBiQ9l99nQ14La-jCAhxv8hM"
+      "noticia": "Lo que dejó el temporal: 57 árboles caídos en la Ciudad y calles inundadas en el Conurbano",
+      "enlace": "https://www.clarin.com/ciudades/dejo-temporal-57-arboles-caidos-ciudad-calles-inundadas-conurbano_0_DTA5HBA3Ks.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbP07IhaDhisfyYs97O_4y5rAQd6LbEEgpUgQeM1izMz0ZN3xO1P4L91aWbZE"
     },
     {
       "termino": "atrincherado",
@@ -67,13 +74,6 @@
       "noticia": "Presidente Luis Abinader recibe cartas credenciales de ocho nuevos embajadores y fortalece las relaciones diplomáticas",
       "enlace": "https://presidencia.gob.do/noticias/presidente-luis-abinader-recibe-cartas-credenciales-de-ocho-nuevos-embajadores-y-fortalece",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgEMgagfQ4_C_ZAVGCTrcFbQKvvLz6ET6PgSC6PogSTnoEQCv_TyosC7_6R1c"
-    },
-    {
-      "termino": "paloma cuevas",
-      "trafico": "2000+",
-      "noticia": "Horacio Palencia cuestiona ‘Mi gran amor’ de Luis Miguel y señala fallas en la letra: “Le faltó más originalidad”",
-      "enlace": "https://www.infobae.com/mexico/2026/12/05/horacio-palencia-cuestiona-mi-gran-amor-de-luis-miguel-y-senala-fallas-en-la-letra-le-falto-mas-originalidad/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIbDs2CHhlEeL1pXDIE5CVS2JzT9NSeuZmi3WlUfizjNOKnr3k6WmRiJUXMX0"
     }
   ]
 }
