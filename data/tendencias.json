@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T07:03:36.699559-04:00",
-  "hora": "07:03",
+  "updated": "2026-12-10T07:15:35.185081-04:00",
+  "hora": "07:15",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lidom posiciones",
+      "trafico": "100+",
+      "noticia": "Lidom: Estrellas reducen a seis su número mágico; Licey acecha el primero y Toros aún viven",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/09/lidom-estrellas-bajan-a-6-su-numero-magico-y-licey-acecha-la-cima/3744020",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBRzJqhYARKAbMsI3VLlcuOv1xZ72rh5zfExwXe7Gh_g9fbRM9qs9EiiNLrFI"
+    },
     {
       "termino": "lotería nacional dominicana",
       "trafico": "1000+",
@@ -64,16 +71,9 @@
     {
       "termino": "rafael correa",
       "trafico": "200+",
-      "noticia": "ONU se expide a favor del expresidente de Ecuador Rafael Correa y pide la restitución de sus derechos políticos",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/09/latinoamerica/onu-falla-a-favor-expresidente-rafael-correa-ecuador-efe",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScROFF78H6RVOwgvQkIY3p492lUD3eWO-Xildz2urqrLTUouX3-8OILL1JxAE"
-    },
-    {
-      "termino": "irán",
-      "trafico": "200+",
-      "noticia": "El gasóleo encadena su décima semana de bajada de precio, pero sigue por encima de la gasolina",
-      "enlace": "https://elpais.com/economia/2026-12-10/el-gasoleo-encadena-su-decima-semana-de-bajada-de-precio-pero-sigue-por-encima-de-la-gasolina.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKc3dDC0sLQ4dqALe87P8-6CZL6AUo1tDOk2AM6L1394Mor6QbiU78BnVwnpo"
+      "noticia": "Correa dice que resoluciones de la ONU son de  obligatorio cumplimiento",
+      "enlace": "https://listindiario.com/las-mundiales/20261209/correa-dice-resoluciones-onu-son-obligatorio-cumplimiento_933171.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqjz09ti7XiuJ9BRjxicYEkAxtKn6C0iXZg_e1Qa6s8t88l5IjH7iyCDB07bM"
     }
   ]
 }
