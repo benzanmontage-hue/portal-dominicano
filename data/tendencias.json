@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T12:29:41.100255-04:00",
-  "hora": "12:29",
+  "updated": "2026-12-10T12:40:07.274130-04:00",
+  "hora": "12:40",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "A 24 años de la primera estrella de Las Leonas, el fuego sagrado que vive en Pachu Ferrari",
+      "enlace": "https://espndeportes.espn.com/hockey-sobre-cesped/nota/_/id/17617470/hockey-las-leonas-pachu-ferrari-hacoaj-perth-2002-campeonas-del-mundo-argentina",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZnaOsX866PZ8NI7aC8XI_axgCZ4x8ea5tQWYusDG2Qbe8UfJhjB9xRJHVNj8"
+    },
     {
       "termino": "juicio",
       "trafico": "100+",
@@ -57,9 +64,9 @@
     {
       "termino": "cartas credenciales",
       "trafico": "100+",
-      "noticia": "Presidente Luis Abinader recibe cartas credenciales de ocho nuevos embajadores y fortalece las relaciones diplomáticas",
-      "enlace": "https://presidencia.gob.do/noticias/presidente-luis-abinader-recibe-cartas-credenciales-de-ocho-nuevos-embajadores-y-fortalece",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgEMgagfQ4_C_ZAVGCTrcFbQKvvLz6ET6PgSC6PogSTnoEQCv_TyosC7_6R1c"
+      "noticia": "Ocho nuevos embajadores presentan sus cartas credenciales ante el presidente Luis Abinader",
+      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/09/nuevos-embajadores-rd-presentan-cartas-credenciales/3744491",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbp9SqMAqC0bvvN8OCozNFiup0kVAGIjSjkbzmG-AKO7szGSh5oVS9ppjbpJg"
     },
     {
       "termino": "paloma cuevas",
@@ -67,13 +74,6 @@
       "noticia": "¡Es oficial! Luis Miguel lanzará nueva canción tras casi una década alejado de los estudios",
       "enlace": "https://listindiario.com/entretenimiento/musica/20261203/oficial-luis-miguel-lanzara-nueva-cancion-decada-alejado-estudios_932482.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY-zwBBfWQJ5CeGSYZgjY3yBGBnGlVYYugM7dGKdrcinBr5ID-tdlPXmJAAUI"
-    },
-    {
-      "termino": "francheska peralta",
-      "trafico": "200+",
-      "noticia": "La Policía dice que continúa la búsqueda de Franchesca Peralta, desaparecida desde hace siete días",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/09/policia-nacional-continua-la-busqueda-de-franchesca-peralta/3745042",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEZBziifBfELopIrPm9_AsAjb3c1dntu-cQudxZbZLHXQTwecrFx-EOMMEpJ0"
     }
   ]
 }
