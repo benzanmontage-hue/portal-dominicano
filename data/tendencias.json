@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-09T23:39:00.574417-04:00",
-  "hora": "23:39",
+  "updated": "2026-12-09T23:49:23.908388-04:00",
+  "hora": "23:49",
   "fecha": "09/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "avenida ecologica",
+      "trafico": "100+",
+      "noticia": "Una mujer y una niña estarían como rehenes de los atrincherados en la avenida Ecológica",
+      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/09/atrincherados-en-santo-domingo-este-durante-operativo-policial/3745026",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn084J2LbcH3XcZWa-w3lZDhfAXTGDfz_AATGHYCdWe3OACjSzQgHgrcvgr78"
+    },
     {
       "termino": "atrincherado",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Arsenal 2-4 Real Madrid, Ligue des champions : Pas de réussite pour Arsenal !",
       "enlace": "https://www.lequipe.fr/Football/match-direct/ligue-des-champions/2026-2027/arsenal-real-madrid-live/702117",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFpV5TbNEK4mor6xJ3oLug7GX69vUEyUsRozoUbi9sCIOcBuouq-pk1XGaHYY"
-    },
-    {
-      "termino": "posiciones de arsenal contra real madrid",
-      "trafico": "10000+",
-      "noticia": "Mbappé guía al Real Madrid que sella su pase a octavos; el Oporto sorprende al Liverpool",
-      "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/09/mbappe-guia-al-real-madrid-que-sella-su-pase-a-octavos/3744983",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9mq-OKABIlSaw0vXbw40FOGLq6xonCNSn6DZMmk4Xq3z61HEWoUNUvFjmJtQ"
     }
   ]
 }
