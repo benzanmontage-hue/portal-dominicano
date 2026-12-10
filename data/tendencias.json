@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T17:02:23.833283-04:00",
-  "hora": "17:02",
+  "updated": "2026-12-10T17:12:44.526186-04:00",
+  "hora": "17:12",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "samuel basallo",
+      "trafico": "100+",
+      "noticia": "Escogido adquiere al receptor Samuel Basallo",
+      "enlace": "https://www.escogido.com/escogido-adquiere-al-receptor-samuel-basallo/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSasE-kVTwVTp1o-zUSg17xzZpwcwKaurzGVq1RYK5U3FwT0I3wMlfoC5WUvW4"
+    },
     {
       "termino": "milan - sunderland afc",
       "trafico": "200+",
@@ -29,9 +36,9 @@
     {
       "termino": "marsella - celta de vigo",
       "trafico": "200+",
-      "noticia": "Paixão salva un punto al Marsella ante el Celta: 1-1",
-      "enlace": "https://www.tufutbolero.com/novedades/paixao-salva-un-punto-al-marsella-ante-el-celta-1-1-71c25b",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi71dKGqWdlfeiLvpdRzdvz2dQzQlh3hXC1uOlhMoLaGg9pQlX7q8ENZiUQbk"
+      "noticia": "Previa Marsella vs Celta de Vigo | UEFA Europa League - Jornada 6",
+      "enlace": "https://fomoera.com/previa-marsella-vs-celta-de-vigo-uefa-europa-league-jornada-6/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqOd-TokohOCkv-VekI1n6aOjPcuWzeWsJ_5w9IfQcCbkP8NKPZWgLhJiaHeM"
     },
     {
       "termino": "festival presidente 2026",
@@ -56,7 +63,7 @@
     },
     {
       "termino": "la real",
-      "trafico": "500+",
+      "trafico": "200+",
       "noticia": "",
       "enlace": "",
       "imagen": ""
@@ -67,13 +74,6 @@
       "noticia": "La inflación se mantuvo elevada en noviembre, a pesar de que los precios de la gasolina disminuyeron",
       "enlace": "https://www.telemundo47.com/noticias/eeuu/inflacion-reporte-noviembre-diciembre-2026/2670497/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNHCL1IwY74UTBhBSME78TE38OI4p0qTnAeSE6PvL5sytp0qyQW-pYUbIqeEg"
-    },
-    {
-      "termino": "resultados de loteria",
-      "trafico": "200+",
-      "noticia": "Resultados de las principales loterías de este jueves 10 de diciembre de 2026",
-      "enlace": "https://eldia.com.do/resultados-de-las-principales-loterias-de-este-jueves-10-de-diciembre-de-2026/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSshibdpGIwdA2_JMBLxj9fazGcl19vhvVPcs2z8pyK8DNXDk6GhmYE4acc8YU"
     }
   ]
 }
