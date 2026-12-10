@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-10T09:20:26.571855-04:00",
-  "hora": "09:20",
+  "updated": "2026-12-10T09:30:54.412196-04:00",
+  "hora": "09:30",
   "fecha": "10/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "World Law Foundation fortalece democracia regional con oficina en UNICARIBE en República Dominicana - Diario Las Américas",
-      "fuente": "Diario Las Américas",
-      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV0VHSW1NaUZNWFdNOXBkdGpUczNBQTJjOU9YSzBSalVxX1FGNkdTTmdsRWdEUW42WlJxNnRXeTdvNVhhaXVSaWZoUUlSUUFEcU9ORWlpOEtZS1oxNWhXcHhGWmdrSXJfWnNZbmJvc3I0aHlucFkxVGZfUG1aVjVhMWRXaXhFdEZod3VFTWRySjZZR1VOVEJfWW9yMUJpbzBmTEJjd1dnb3FNcEUzVUFCTHRLYkgwY0czMXVDUFFyaldiRnJ5cVIwQTRMWE9mTFRrRG0yWC1Pam5oeC1rV2VIYdIB5gFBVV95cUxQTEhWVWxOU0hTVHpNVHdGZENGek5YdEQxS2g2WE5qTmpGUnV3N1BIaTJJbXB0Q2JRaXN2VEtNS1dWWGVlNTdvTHZuaDJ1NENGUkh5dEU0WHROV2NJcWRhRGt5S0hCMEVZYzRkUzNIbDdBX3ZVa2pwSlJKVEZBa1E2ekFQLVFESDQ2aWx1SzBGWlR5Sm1DaGUwZWRfUVAySll5WnBQOTFDVnFvYktyc3N3d1UzRlRjamFTSWMyQ0hYeHM1TllOd3JoWXgzQTRhWnJYMjBkZ09OeU1OWUItQXZBclNqdk5Jdw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 09 Dec 2026 21:22:00 GMT",
-      "imagen": "https://media.diariolasamericas.com/p/23136080c6d6a166266f4d22f794880c/adjuntos/216/imagenes/100/290/0100290787/1200x675/smart/world-law-foundation-unicaribe.jpg"
-    },
     {
       "titulo": "Detenidos por su color de piel en los operativos migratorios de República Dominicana: “No paraba de decirles que era de aquí, que era policía” - EL PAÍS",
       "fuente": "EL PAÍS",
@@ -19,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Tue, 01 Dec 2026 08:00:00 GMT",
       "imagen": "https://imagenes.elpais.com/resizer/v2/Q4HH3UMCENDVLIRPCT7X5O74GE.jpg?auth=d4e8cef98ce98574567b340462c82e52b39242287f45f558d72aacf5dd416a20&width=1200"
+    },
+    {
+      "titulo": "World Law Foundation fortalece democracia regional con oficina en UNICARIBE en República Dominicana - Diario Las Américas",
+      "fuente": "Diario Las Américas",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV0VHSW1NaUZNWFdNOXBkdGpUczNBQTJjOU9YSzBSalVxX1FGNkdTTmdsRWdEUW42WlJxNnRXeTdvNVhhaXVSaWZoUUlSUUFEcU9ORWlpOEtZS1oxNWhXcHhGWmdrSXJfWnNZbmJvc3I0aHlucFkxVGZfUG1aVjVhMWRXaXhFdEZod3VFTWRySjZZR1VOVEJfWW9yMUJpbzBmTEJjd1dnb3FNcEUzVUFCTHRLYkgwY0czMXVDUFFyaldiRnJ5cVIwQTRMWE9mTFRrRG0yWC1Pam5oeC1rV2VIYdIB5gFBVV95cUxQTEhWVWxOU0hTVHpNVHdGZENGek5YdEQxS2g2WE5qTmpGUnV3N1BIaTJJbXB0Q2JRaXN2VEtNS1dWWGVlNTdvTHZuaDJ1NENGUkh5dEU0WHROV2NJcWRhRGt5S0hCMEVZYzRkUzNIbDdBX3ZVa2pwSlJKVEZBa1E2ekFQLVFESDQ2aWx1SzBGWlR5Sm1DaGUwZWRfUVAySll5WnBQOTFDVnFvYktyc3N3d1UzRlRjamFTSWMyQ0hYeHM1TllOd3JoWXgzQTRhWnJYMjBkZ09OeU1OWUItQXZBclNqdk5Jdw?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 09 Dec 2026 21:22:00 GMT",
+      "imagen": "https://media.diariolasamericas.com/p/23136080c6d6a166266f4d22f794880c/adjuntos/216/imagenes/100/290/0100290787/1200x675/smart/world-law-foundation-unicaribe.jpg"
     },
     {
       "titulo": "República Dominicana: la FIP y la FEPALC participaron del Congreso Internacional de «Libertad de Exp... - International Federation of Journalists - IFJ",
@@ -85,19 +85,19 @@
       "imagen": ""
     },
     {
-      "titulo": "República Dominicana suspende hasta febrero envío de algunas variedades de mango a la UE - El Productor (Ecuador)",
-      "fuente": "El Productor (Ecuador)",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWNXUFBibUFwVGkwVTJCLU1XSTA5aFRjdzBtTm5HMWdMdlBGQmZIa3Nxc1RkbFZhdzFLamp2Snp5RWFOUEJWaFVpYWZMakJUSl9kdGpxTGtRRGRhUHRNSjVJN2tuWWpYT3ZzYmxCYnZNcDBOZjQ4RDc1QkRLMHp1MTYyTVE0X1ZZNnZkTUtxQTlVZldScG1lTHU1a0FzYVlEZ0hkeUM4VDhyTTMwb3NSM0ZZMUdSdEFBWWk4NHFQZi04NlU?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 09 Dec 2026 14:45:00 GMT",
-      "imagen": ""
-    },
-    {
       "titulo": "David Collado lleva la promoción turística dominicana a los trenes de Nueva York - Diario Libre",
       "fuente": "Diario Libre",
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT1FRWHVLdGNBc2JoQWhuY0VfT2NJSG9aRFpRVm5Ka2tsOW5VOTA3d1Z0MmhrWkFpeHN1WWx6LURXRXYwbHpWV3FPZzR6VzFRRGNQeDFwUGtEeVppTTVpdUk2aHB3VFM0OXI5T3I1cUdBUUtza3lGU2EzbkkyemY1eEtyUWtkU0VwUXR4d24wS0owcHdWaFNteUJEMzdBazZpZXNrUkRQODhLWTljdzUxXy1WaHYwNGtxaEIteU5KY01XdEthcUHSAcsBQVVfeXFMT3ZNVVhEV2Q1LXN2U0E0M3FwR0tRVjUtSDhDX0ptT1pCMTFvMEd2UTY1cF9ETmF0dlVwR0NIeEZ3NU5renBiVHFMWk80RDB3VkFUUVQyLUtKYk9jeUJoZXdCQmJtQjZNWUF1MVN4My00X1dmdEZJLTRmQmRSWnVNa2JEemZKYXFqajdpTVFWRVBUQUowUDNGcFVMM3VaN0dOVk5wN1VHb0xhOWFlQUR6QzNuN1dLUGlkeVRqTV95UlREWUktbzllUktzMDg?oc=5",
       "dominio": "news.google.com",
       "fecha": "Thu, 10 Dec 2026 01:22:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana suspende hasta febrero envío de algunas variedades de mango a la UE - El Productor (Ecuador)",
+      "fuente": "El Productor (Ecuador)",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWNXUFBibUFwVGkwVTJCLU1XSTA5aFRjdzBtTm5HMWdMdlBGQmZIa3Nxc1RkbFZhdzFLamp2Snp5RWFOUEJWaFVpYWZMakJUSl9kdGpxTGtRRGRhUHRNSjVJN2tuWWpYT3ZzYmxCYnZNcDBOZjQ4RDc1QkRLMHp1MTYyTVE0X1ZZNnZkTUtxQTlVZldScG1lTHU1a0FzYVlEZ0hkeUM4VDhyTTMwb3NSM0ZZMUdSdEFBWWk4NHFQZi04NlU?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 09 Dec 2026 14:45:00 GMT",
       "imagen": ""
     },
     {
