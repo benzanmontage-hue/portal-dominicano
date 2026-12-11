@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T20:21:06.674316-04:00",
-  "hora": "20:21",
+  "updated": "2026-12-10T20:31:33.296078-04:00",
+  "hora": "20:31",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "hornets - knicks",
+      "trafico": "100+",
+      "noticia": "Knicks look to snap five-game skid against Hornets",
+      "enlace": "https://www.cbssports.com/nba/news/knicks-look-to-snap-five-game-skid-against-hornets/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2lDBZmiGZ3KBqUT7ZgLtCK4_7rywrA31xX1VXJUajenYb_l8uvXUn9cYmSRQ"
+    },
     {
       "termino": "76ers - pistons",
       "trafico": "200+",
@@ -20,15 +27,8 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjm_E33RAWH-F4_J10tBseWSjx_555vwUAOSJf2XrTBrMSlrlga9TQ6OMQ-bQ"
     },
     {
-      "termino": "posiciones de real sociedad contra torreense",
-      "trafico": "1000+",
-      "noticia": "Real Sociedad vs Torreense: UEFA Europa League stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/c69vw03pk08dt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-    },
-    {
       "termino": "república dominicana",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Miguel Mejía responde a embajadora de EE. UU. y defiende la entrada de Viettel al país",
       "enlace": "https://www.diariolibre.com/politica/general/2026/12/10/miguel-mejia-responde-a-injerencia-diplomatica-en-republica-dominicana/3745900",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxRsVMGlzwULr3yAui9us0OhfNZAlEZWWRWIMkwn_ToDDARMlH4U3rgncTg3E"
@@ -48,11 +48,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCBIqdV_gWSE9qgSgC2egeD9B9v_BNPiFxzsS3jmqWGM6JDLLCMuJOEKm-SiU"
     },
     {
+      "termino": "real sociedad - sport clube união torreense",
+      "trafico": "1000+",
+      "noticia": "Real Sociedad vs Torreense: UEFA Europa League stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/c69vw03pk08dt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+    },
+    {
       "termino": "milan - sunderland afc",
       "trafico": "200+",
-      "noticia": "Watch: Goncalo Ramos screamer gives AC Milan an early lead vs. Sunderland",
-      "enlace": "https://sempremilan.com/watch-goncalo-ramos-screamer-milan-sunderland",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk6nIXn_8h9UAeeLgbKayjQTRq5b84bCL_5FrSHfYfupUZOabi3ej3pGNbXNo"
+      "noticia": "Official: Starting XIs for Milan vs. Sunderland – six changes from Parma win",
+      "enlace": "https://sempremilan.com/official-starting-xis-milan-sunderland-2026-27",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_xfet2EymXyY5FBt35hiaIJKO0sj90fViVZElLxlmAJST74opb2Fsg2Zfdng"
     },
     {
       "termino": "europa league",
@@ -65,15 +72,8 @@
       "termino": "h. beer sheva - juventus",
       "trafico": "200+",
       "noticia": "Licensable picture: Trabzonspor v Jablonec - UEFA Conference League",
-      "enlace": "https://www.reutersconnect.com/item/trabzonspor-v-jablonec-uefa-conference-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWQUdO",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIEXnLwPm0yfXxunNdYSCruEv8FHwH_IjMNeXQojqg-a54H9A9r9SCAeecd8Y"
-    },
-    {
-      "termino": "marsella - celta de vigo",
-      "trafico": "200+",
-      "noticia": "El Celta se marcha de Marsella aún con vida en la Europa League",
-      "enlace": "https://elpais.com/deportes/futbol/2026-12-10/el-celta-se-marcha-de-marsella-aun-con-vida-en-la-europa-league.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMEidbpxijATRA9qoxFebNDQidu5IdFDDMEWVHNe4B_KVAvMMIK9jgUbv7SpM"
+      "enlace": "https://www.reutersconnect.com/item/trabzonspor-v-jablonec-uefa-conference-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWQUdL",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjv_0dvZvGz8viypPMZKJ-ajkMo-rGNlSno_fIQDKSIslKZLjvO4DD6I3xrlE"
     }
   ]
 }
