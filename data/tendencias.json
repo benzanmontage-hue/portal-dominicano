@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T21:13:11.190715-04:00",
-  "hora": "21:13",
+  "updated": "2026-12-10T21:23:43.916026-04:00",
+  "hora": "21:23",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "heat - cavaliers",
+      "trafico": "100+",
+      "noticia": "Heat seek defensive bounce-back against slumping Cavaliers",
+      "enlace": "https://www.cbssports.com/nba/news/heat-seek-defensive-bounce-back-against-slumping-cavaliers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2lDBZmiGZ3KBqUT7ZgLtCK4_7rywrA31xX1VXJUajenYb_l8uvXUn9cYmSRQ"
+    },
     {
       "termino": "hornets - knicks",
       "trafico": "200+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "76ers - pistons",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated",
       "enlace": "https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSym3_2lKa7fWzndq7-wAuOA_KVTLx0Hyp9_73pnKMKn4wDi_S5aTb_9GJNR5o"
@@ -27,18 +34,11 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjm_E33RAWH-F4_J10tBseWSjx_555vwUAOSJf2XrTBrMSlrlga9TQ6OMQ-bQ"
     },
     {
-      "termino": "miguel mejía",
-      "trafico": "200+",
+      "termino": "república dominicana",
+      "trafico": "1000+",
       "noticia": "Miguel Mejía responde a embajadora de EE. UU. y defiende la entrada de Viettel al país",
       "enlace": "https://www.diariolibre.com/politica/general/2026/12/10/miguel-mejia-responde-a-injerencia-diplomatica-en-republica-dominicana/3745900",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxRsVMGlzwULr3yAui9us0OhfNZAlEZWWRWIMkwn_ToDDARMlH4U3rgncTg3E"
-    },
-    {
-      "termino": "república dominicana",
-      "trafico": "1000+",
-      "noticia": "Collado sobre promoción turística de RD en Nueva York: “Ningún país había hecho esto”",
-      "enlace": "https://www.diariolibre.com/economia/turismo/2026/12/10/collado-al-promover-rd-en-ny-ningun-pais-habia-hecho-esto/3745739",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSourtSQwBP2nRYXqowvNsTl_vNdpZ9SISFkPa39Y9TFUVfxFzPQy75-4HQVQ"
     },
     {
       "termino": "powerball",
