@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T12:52:05.535402-04:00",
-  "hora": "12:52",
+  "updated": "2026-12-11T13:02:31.173580-04:00",
+  "hora": "13:02",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Mercado Libre se suma como patrocinador del Mundial femenino de Brasil 2027",
+      "enlace": "https://lasfutbolistas.com/mercado-libre-se-suma-como-patrocinador-del-mundial-femenino-de-brasil-2027/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT74NksrhtzQRon3MKoPFu4WCw7WSdMq1iqh102TL9LLNiK98AcrnAaIpq4XgM"
+    },
     {
       "termino": "águilas cibaeñas",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "estados unidos",
       "trafico": "1000+",
-      "noticia": "Trump vuelve a cancelar el programa de reunificación familiar para Haití y otros seis países",
-      "enlace": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/11/trump-vuelve-a-cancelar-reunificacion-familiar-para-siete-paises/3746311",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsJHcSpk7zzkWjgJa36uTLE1y5nZQoqDfN8g9CIRMgVC9fgF6oCqTukBi1G-0"
+      "noticia": "Página web de desempleo de Nueva Jersey está caída tras ciberataques de IA",
+      "enlace": "https://www.telemundo47.com/noticias/local/pagina-web-desempleo-nueva-jersey-caida-ciberataques-ia/2670592/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCC_bJMFJkxPDBXzRcttuhJyG1A0kwiGoWy3AMcxFTwvA2u5AD1hYgRIhi01M"
     },
     {
       "termino": "valle salvaje",
@@ -50,16 +57,16 @@
     {
       "termino": "clippers - rockets",
       "trafico": "100+",
-      "noticia": "Kevin Durant scores season-high 33 points vs. LAC",
-      "enlace": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/kevin-durant-scores-season-high-33-points-vs-lac",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY4YLQ8WIxpqF612PStdgyNf57sqPOA-LcVbIKoJiHJFnGtFP1iEDlxwB22lk"
+      "noticia": "Licensable picture: NBA: Houston Rockets at Los Angeles Clippers",
+      "enlace": "https://www.reutersconnect.com/item/nba-houston-rockets-at-los-angeles-clippers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjM3NTg",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXcInWG_QLhUXpanVHlzSL4hbJiMQ9nh4X5Zhlt6WV101FsoLM0smvj7r4N7o"
     },
     {
       "termino": "nba",
       "trafico": "1000+",
-      "noticia": "Dylan Harper’s X-rays negative after leaving NBA Cup game with ankle injury: Source",
-      "enlace": "https://www.nytimes.com/athletic/7849247/2026/12/08/spurs-dylan-harper-ankle-grizzlies-nba-cup-semifinals/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ69WHZnw7wuibS7oD2RKcHwWQ4fy0gGgzInZXvrl_TNe2nckhOUKEbYJSrtls"
+      "noticia": "Predicting the NBA Cup final: Expert picks for Spurs vs. Celtics",
+      "enlace": "https://www.cbssports.com/nba/news/nbc-cup-final-predictions-expert-picks-spurs-celtics/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQafLz3KFobtH5Ann61XHg1OnJR-cOtwZuMkc6oXwlXyghmhGbbVTHeY_-sWI"
     },
     {
       "termino": "nba hoy",
@@ -67,13 +74,6 @@
       "noticia": "NBA en diciembre de 2026: NBA Cup, Navidad y partidos clave",
       "enlace": "https://www.bwin.es/es/sports/news/apuestas-nba-diciembre-2026/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTL0CaqHREGJ2atEhkoSX9jH8anOoMgCgu1LwWaW866UI9ha6_Pvd8z-7RsNl0"
-    },
-    {
-      "termino": "suns - thunder",
-      "trafico": "100+",
-      "noticia": "Oklahoma City Thunder vs. Phoenix Suns Live Score and Stats - December 10, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261210_OKC@PHO/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1ekmmES2uWR_2uO85YPQv5wx8EAsRzN6gpcs3k79oCinMgfNnxHnCLYYJYZU"
     }
   ]
 }
