@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T08:08:58.808932-04:00",
-  "hora": "08:08",
+  "updated": "2026-12-11T08:19:18.910027-04:00",
+  "hora": "08:19",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "estados unidos",
+      "trafico": "100+",
+      "noticia": "La Cámara de Representantes de Estados Unidos bloquea reforma para el deporte universitario",
+      "enlace": "https://elnacional.com.do/deportes/camara-representantes-estados-unidos-bloquea-reforma-deporte-universitario_588518.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSh6sFNkrmZOcGYFjmp-Wg31AxNCL6dEDHrouRTNpTpmcIiHfi_lLQaDAEuz2U"
+    },
     {
       "termino": "manni l perez",
       "trafico": "100+",
@@ -43,9 +50,9 @@
     {
       "termino": "game awards 2026",
       "trafico": "200+",
-      "noticia": "Watch The Game Awards 2026 Live On Disney+",
-      "enlace": "https://www.disneyplus.com/explore/articles/game-awards-2026",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0fw0slifMkSWRA_dKYRXWfQI4QqfrFdmcKkI5bMa-JE3t4zMYf_6RUaF0AXc"
+      "noticia": "The Game Awards 2026 highlights: 27 games coming to PlayStation",
+      "enlace": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSePYZjmN4HWiY9SvvFp6U87AtwFMZlPsDAjx5jHeOACUbPZn0GRWi03XqOe3U"
     },
     {
       "termino": "lakers - jazz",
@@ -67,13 +74,6 @@
       "noticia": "NBA: Denver Nuggets at Golden State Warriors",
       "enlace": "https://www.reutersconnect.com/item/nba-denver-nuggets-at-golden-state-warriors/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjM0ODY%3D?utm_medium=rcom-article-media utm_campaign=rcom-rcp-lead",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5uc6_76TYGFgJcGX1kGNK2xjI2Qt-_pAyN8aiig01q3OtxHDG1QcFsBJYydc"
-    },
-    {
-      "termino": "mavericks - trail blazers",
-      "trafico": "200+",
-      "noticia": "Mavericks 129-95 Trail Blazers (Dec 10, 2026) Final Score",
-      "enlace": "https://www.espn.com/nba/game/_/gameId/401938765/trail-blazers-mavericks",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBtOYlmZilXaKmuBmjFNwsO1KSOViyogD_jN2cJXXpks2mMHkcmaGU1w5JbEI"
     }
   ]
 }
