@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T13:23:34.997841-04:00",
-  "hora": "13:23",
+  "updated": "2026-12-11T13:33:57.865141-04:00",
+  "hora": "13:33",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real",
+      "trafico": "500+",
+      "noticia": "Bigwave Robotics Successfully Validates Bipedal Humanoid on a Real Automotive Parts Production Line",
+      "enlace": "https://www.desmoinesregister.com/press-release/story/163356/bigwave-robotics-successfully-validates-bipedal-humanoid-on-a-real-automotive-parts-production-line/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_MTcAunZy_HM5hEMNpMat52cPcn1Qu_rPAsruG6L4z8rE-GbT3xiJ7HMNF7Y"
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
@@ -43,9 +50,9 @@
     {
       "termino": "manni l perez",
       "trafico": "200+",
-      "noticia": "GTA VI  Lucia Actress Manni L. Perez Wins Best Performance at The Game Awards 2026",
-      "enlace": "https://www.complex.com/pop-culture/a/jose-martinez/manni-perez-gta-vi-lucia-best-performance-win",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf4MqV9xHp8VGuhUffyoSI73FZzu_xzfxPZMJVQmANaXN7pWB0nzlAZUpVFis"
+      "noticia": "Manni L. Perez Wins Best Performance at The Game Awards 2026 for Lucia Caminos",
+      "enlace": "https://insider-gaming.com/best-performance-winner-game-awards-revealed/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGoh-3slvb_6_sh4rDqLexheWkWe8g0O3KvNjQ0F1CKaMEAXVILein5sdwC6U"
     },
     {
       "termino": "estafa",
@@ -67,13 +74,6 @@
       "noticia": "Predicting the NBA Cup final: Expert picks for Spurs vs. Celtics",
       "enlace": "https://www.cbssports.com/nba/news/nbc-cup-final-predictions-expert-picks-spurs-celtics/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQafLz3KFobtH5Ann61XHg1OnJR-cOtwZuMkc6oXwlXyghmhGbbVTHeY_-sWI"
-    },
-    {
-      "termino": "nba hoy",
-      "trafico": "200+",
-      "noticia": "NBA en diciembre de 2026: NBA Cup, Navidad y partidos clave",
-      "enlace": "https://www.bwin.es/es/sports/news/apuestas-nba-diciembre-2026/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTL0CaqHREGJ2atEhkoSX9jH8anOoMgCgu1LwWaW866UI9ha6_Pvd8z-7RsNl0"
     }
   ]
 }
