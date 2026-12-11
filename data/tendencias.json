@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T23:18:26.398003-04:00",
-  "hora": "23:18",
+  "updated": "2026-12-10T23:28:55.362222-04:00",
+  "hora": "23:28",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "karl-anthony towns",
+      "trafico": "100+",
+      "noticia": "Josh Hart says Knicks have to put aside their many distractions to succeed - The Athletic",
+      "enlace": "https://www.nytimes.com/athletic/7848134/2026/12/08/new-york-knicks-trump-josh-hart-dolan-white-house/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpv7rnLx2DwU4hYyI9irrmX3DicULVH12L53tZoeQ8jpjGYc7ZCB3DCC4xmlg"
+    },
     {
       "termino": "lakers - jazz",
       "trafico": "200+",
@@ -21,17 +28,17 @@
     },
     {
       "termino": "warriors - nuggets",
-      "trafico": "200+",
-      "noticia": "Preview: Curry is back, but the Warriors still have work to do",
-      "enlace": "https://dubnationhq.com/p/preview-curry-is-back-but-the-warriors",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvA7utn5Bo2IPwa-Cx57QaZhnU1GpkzVpxPkQa7gim6V4xYpq7_nPRJVejcQI"
+      "trafico": "500+",
+      "noticia": "Warriors Host Nuggets as Curry Returns to Chase Center",
+      "enlace": "https://www.limapagi.id/en/warriors-host-nuggets-curry-return",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyZSiWPwqBhMiIo_HxY-Viz39Y7GQBQRlCEaFfi9EFwkHQOj3nbvrSAybHDKQ"
     },
     {
       "termino": "mavericks - trail blazers",
       "trafico": "200+",
-      "noticia": "Trail Blazers vs. Mavericks (Dec 10, 2026) Live Score",
-      "enlace": "https://www.espn.com/nba/game/_/gameId/401938765/trail-blazers-mavericks",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBtOYlmZilXaKmuBmjFNwsO1KSOViyogD_jN2cJXXpks2mMHkcmaGU1w5JbEI"
+      "noticia": "Blazers Resume Action vs. Dallas Mavericks Tonight",
+      "enlace": "https://www.blazersedge.com/gameday-coverage/119537/portland-trail-blazers-dallas-mavericks-nba-preview-tv-start-time-injuries-deni-avdija-cooper-flagg-lillard-ja-morant",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGe2gyU8RkiAAajWeEhPk-QJZzE_K9XNEI1Fc1a2SuHcLeUtdJa4bhcImopvU"
     },
     {
       "termino": "joven desaparecida franchesca peralta",
@@ -43,9 +50,9 @@
     {
       "termino": "don mclean",
       "trafico": "100+",
-      "noticia": "Don McLean, ‘American Pie’ Singer, Dies at 81",
-      "enlace": "https://people.com/don-mclean-dead-age-81-american-pie-singer-8732184",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAJUshHMrEaGAhp4Q7SPqk2oknrLqgtUHiStnb1mRUOcFq8tGU9ds29t59-u8"
+      "noticia": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
+      "enlace": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-tu15lhXiY_RwIqW_RN1O0732NlnO99yUD6AU1rAu1o1h2R0SgqGtT4CsK0U"
     },
     {
       "termino": "twitch",
@@ -67,13 +74,6 @@
       "noticia": "Karl-Anthony Towns, Knicks rally past Hornets to snap 5-game skid",
       "enlace": "https://www.cbssports.com/nba/news/karl-anthony-towns-knicks-rally-past-hornets-to-snap-5-game-skid/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7hBlMU3vg7FtZ34C2DmrSYw6OLbMbwXWPbAy-gYFAWDCanxDQnfC65u_EDA"
-    },
-    {
-      "termino": "76ers - pistons",
-      "trafico": "1000+",
-      "noticia": "Detroit Pistons 110 - Philadelphia 76ers 93: Final score, results, recap, box score, stats",
-      "enlace": "https://sports.yahoo.com/nba/detroit-pistons-philadelphia-76ers-2026121020/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD3sr0StVRMbwEGKvyNVkw2URLXRrkJQIMFm5OtzyYZ8HXb_zsgkxDBNfivDw"
     }
   ]
 }
