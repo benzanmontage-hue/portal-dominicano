@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T09:32:10.728285-04:00",
-  "hora": "09:32",
+  "updated": "2026-12-11T09:42:34.489786-04:00",
+  "hora": "09:42",
   "fecha": "11/12/2026",
   "total": 15,
   "noticias": [
@@ -29,6 +29,14 @@
       "imagen": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/telemundocms/MPX/image/NBCU_Telemundo/302/243/50161300387-1080pnbcstations.jpg"
     },
     {
+      "titulo": "Centroamérica y República Dominicana refuerzan su conectividad aérea con Europa y Norteamérica - Caribbean News Digital",
+      "fuente": "Caribbean News Digital",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3RXcVUzcV8yakNGeDRRbERBcm9LQ28xaTVtTG1GdFNNejh3UC1USGp2dHNmSU03OXZtOV8yVUpyWVdMS1o0U0dHb0tLSGtlNldwZnVlNWI5Z1R0dnVDMUFyeEF6THBodnNHVXdNbXg4TDRUaThsQnZld3JWVFRhWUZLNkI3N1dfMEh6SEktSXZJdWwzS0Q0dDA1blh0OW5CTXlhU3hWOHlVN3J0MW9pY3o1cEFWN1BMRTZkdzBOTGh1dlZBU2c?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Fri, 11 Dec 2026 13:33:04 GMT",
+      "imagen": ""
+    },
+    {
       "titulo": "República Dominicana: la FIP y la FEPALC participaron del Congreso Internacional de «Libertad de Exp... - International Federation of Journalists - IFJ",
       "fuente": "International Federation of Journalists - IFJ",
       "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQZllsbFliMUxCX3RJcjlFYzdBUWtWWHBzNkIxQnlkTTFWdktsOWstZ01rZ3FHQjVqT191cXFiX083SW96aGhia0pHYzVNS1ByZUtweFZqbXJ3al9hM0lJaE9kRzVOdlNTZkVtd1dHUW0zV3hvX2ZhMnd1YTVUVUN3TjF1Q0hXUXpNcU5SS2VpZlJYVDB5cE9WamowWllONDNpU3JzSWpCazNoNVdRQVptOW8xaHc2dmlqQnVwRXQ4em9MbWc2bjBUUXBIVU1tRWxXLTdUWVNwNUlyTkZjeGJfeVFWaHhoYVpfYTlCUHl3RWw2V1l1ZFAxUlFJbHh6cmx2YXV4c1RvaGxhZEtjakVOeTlDTll5dVVYQ05weTBwVUVBdFFnTzIxbmhmSjc?oc=5",
@@ -43,14 +51,6 @@
       "dominio": "news.google.com",
       "fecha": "Wed, 09 Dec 2026 21:57:32 GMT",
       "imagen": "https://cdn0.celebritax.com/sites/default/files/styles/watermark_100/public/1796836382-viajo-vacaciones-republica-dominicana-termino-detenido-al-regresar-eeuu-caso-este.jpg"
-    },
-    {
-      "titulo": "República Dominicana supera los 11 millones de visitantes hasta noviembre - Caribbean News Digital",
-      "fuente": "Caribbean News Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGJHdW5ZOE00Z0s1X3lZSmRWNUszc0RJN3VnSnVkT0JiYzR2eS0zMkQ0LTFLRVpxMlllZHJBTExOVk5iOFZPR3NTSHpKTmFvQktqYWZ3M2thN1owNGlPcV9Cb3pwUHRmWktKVFRUblQ3c2tVQzcxbWhQVlh4VXFiaVR6SWxTekRYY3N1SmtJeGNaajJaTjhCbVRJdDFvNC03X0xyQkh6X3BzSmNmS082NWgxM3pBV3NZaXNWbHB3?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Fri, 11 Dec 2026 13:26:24 GMT",
-      "imagen": ""
     },
     {
       "titulo": "República Dominicana vence a Puerto Rico en ‘Duelo del Caribe’ de béisbol - Primera Hora",
@@ -93,11 +93,19 @@
       "imagen": ""
     },
     {
-      "titulo": "El presidente Luis Abinader recibe las credenciales de ocho nuevos embajadores ante la República Dominicana - Infobae",
+      "titulo": "República Dominicana: aplazan hasta febrero de 2027 el juicio de la tragedia en discoteca Jet Set - Infobae",
       "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSk5XdEFjWXVnenpFUTB2dG9kay1xXzVkdUNwVzdlSnJ3Z1NvaXRrU2JUVjJ3UlJmMXRMeDJydlFHLTVxQ3NNaEJ0TE5OdW5ZZUprOWFEbFFpb2NBaEZoYU84b280Y1VZU0QzT25ZS29NdmVLZlhwbE9pb2VRdVE3VHBnc3VDQkVGSjF3OWNQYkpFRlEzb3MyMVk5aVBTS2cwRml3SmJSN3BYV3IxX3dWQ1NuY3hTQThJVFBJQlVhLTlIaXZsOXlGTkdTRzN1bTNKY1hOVU1xbkY3LXRkb2dBMmo5bXByNWFkNDE4eURta2FLUi1ZQnVz0gGSAkFVX3lxTFBlekJHTnNPcGZ5QUtUNTFicWFoN3hVSEhOanVoQ3Z0cDBQWmhQR0NTdUZFYmRYLVBpTkxwMGRuOTREbEtCNEZuV2ZhUkhyZ0xMU2dnRk9BT0xpczhfc2IyaUk5Q1YwMjltcFMyOE9uVng2R2lSNTBTU05NVlY0REJCRmJPZ3pyS0wtZEtocUI5Sng0TlVucGNKZmlFbi1PdURmR0dOMWF6OFFPWWNUY3BrNzE3UDdqMG16VVkyM3lDanZ0czEzeFpvMGRJM0NhTlk1ZzNzZGV0dUJLSXdHSFdrSmgxbENQWkh4ajhoSUZoUXZKOUVfMDBvaExHc3V4SldLZ0pmRzNfd21zWTNpMEhrM2c?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdGtUanlTV2hJUEcxcDBwcU90S1F4ZGU5QUo4YmdDUDQwcGQ2cjlPUndMbl8tbGpKdy1zM1N1UWpJYXJyNEpIT2c4cm80T3N6S2I5V3ZwcGhQYzFCVVdZYnI0WXdWcUx4UUtQQnhIemR5MnFLY2t1TjVqUmVzVnNNZG9TZ29KQ1ZhQjliSHJEczltRDE2SkVoMUZUOHVwLVl5VVZ5OHJBRHhjNG9VUXhPcFZ2QzB3eEZsT0hZczY0MHYyNURtTlNPT2lXbzJEWDluTloxNGlKeXk1XzgyU3AxaXJRd1l1V3lF0gGDAkFVX3lxTFBKTDV2VkwxOXZHLUZUM1p2eHFhc1pPbGk5dndzUlNwVkp5WmkyLW1zbF9Sbk14WmdQTG42cllFREcyZDZuX1hVWlRvWkdZUXgwSVA2WklSc3hGMUxiMFg4N2pkdW1fQ3JydHpURUtGdU5leC1HbS1DR2hkUHNzQ0xWQmRGNXF2M0w4MEZmRDhiNDhMS1F2eS14TDdpZ1lRQXlkSG9Gbms3YTJjM0dKY0JuMTBQT3BObGFrN3lIemozMjFlUXlQVHdGQ3FhcEJydDE4MU5ZSlJmal9kZXJwU19PalI3LTZMY21uMklSaHhHYjZkMVhxOVI2bFhLbWQ1ZFAxMWc?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Thu, 10 Dec 2026 21:17:00 GMT",
+      "fecha": "Thu, 10 Dec 2026 21:53:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana supera los 11 millones de visitantes hasta noviembre - Caribbean News Digital",
+      "fuente": "Caribbean News Digital",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGJHdW5ZOE00Z0s1X3lZSmRWNUszc0RJN3VnSnVkT0JiYzR2eS0zMkQ0LTFLRVpxMlllZHJBTExOVk5iOFZPR3NTSHpKTmFvQktqYWZ3M2thN1owNGlPcV9Cb3pwUHRmWktKVFRUblQ3c2tVQzcxbWhQVlh4VXFiaVR6SWxTekRYY3N1SmtJeGNaajJaTjhCbVRJdDFvNC03X0xyQkh6X3BzSmNmS082NWgxM3pBV3NZaXNWbHB3?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Fri, 11 Dec 2026 13:26:24 GMT",
       "imagen": ""
     },
     {
@@ -106,14 +114,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObkRya2tMSTBBVm9DNVRMZ3NEb3labTViNzltMWlpaHpWMWFBcF9yeElGelVKV1BIQVNodVd5MkdVcDBtRWVKcDIyeEJBZ2E5eURxNFQ1cFh0S2dTUVhiQ1pUbmpNcl9DYkV1a1BaUHZQWHRsUWxBV08wb3F5RlpJYUFfbTRuOFNKNjhVT1d4U3NhODlSVWtpR2RtUWFJaVFQNXk2R0w4SV96OHNqTjBkRER4cFpvOGlxREc4bllMMGJXeklrT19MRTg3djVYcGJUTHROU1hVYU5HQU92QkE?oc=5",
       "dominio": "news.google.com",
       "fecha": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana: aplazan hasta febrero de 2027 el juicio de la tragedia en discoteca Jet Set - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdGtUanlTV2hJUEcxcDBwcU90S1F4ZGU5QUo4YmdDUDQwcGQ2cjlPUndMbl8tbGpKdy1zM1N1UWpJYXJyNEpIT2c4cm80T3N6S2I5V3ZwcGhQYzFCVVdZYnI0WXdWcUx4UUtQQnhIemR5MnFLY2t1TjVqUmVzVnNNZG9TZ29KQ1ZhQjliSHJEczltRDE2SkVoMUZUOHVwLVl5VVZ5OHJBRHhjNG9VUXhPcFZ2QzB3eEZsT0hZczY0MHYyNURtTlNPT2lXbzJEWDluTloxNGlKeXk1XzgyU3AxaXJRd1l1V3lF0gGDAkFVX3lxTFBKTDV2VkwxOXZHLUZUM1p2eHFhc1pPbGk5dndzUlNwVkp5WmkyLW1zbF9Sbk14WmdQTG42cllFREcyZDZuX1hVWlRvWkdZUXgwSVA2WklSc3hGMUxiMFg4N2pkdW1fQ3JydHpURUtGdU5leC1HbS1DR2hkUHNzQ0xWQmRGNXF2M0w4MEZmRDhiNDhMS1F2eS14TDdpZ1lRQXlkSG9Gbms3YTJjM0dKY0JuMTBQT3BObGFrN3lIemozMjFlUXlQVHdGQ3FhcEJydDE4MU5ZSlJmal9kZXJwU19PalI3LTZMY21uMklSaHhHYjZkMVhxOVI2bFhLbWQ1ZFAxMWc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 10 Dec 2026 21:53:00 GMT",
       "imagen": ""
     },
     {
