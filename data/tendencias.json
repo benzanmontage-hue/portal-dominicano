@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T15:40:27.580369-04:00",
-  "hora": "15:40",
+  "updated": "2026-12-11T15:50:53.351503-04:00",
+  "hora": "15:50",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "embargo",
+      "trafico": "100+",
+      "noticia": "Embargan cuentas de la ADP por reclamo de RD$800 millones",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/11/embargan-cuentas-de-la-adp-por-reclamo-de-rd800-millones/3746820",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNBHwhf47jyKNG02ejLmK4uBeaMkV6oW3vXDXj02wIHNOrnEH9Coj4MIHkPbU"
+    },
     {
       "termino": "incendio",
       "trafico": "100+",
@@ -14,10 +21,10 @@
     },
     {
       "termino": "injustice 3",
-      "trafico": "200+",
-      "noticia": "Game Awards 2026: GTA 6 wins big and Lady Gaga s Witcher 4 role revealed",
-      "enlace": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDaGPDloOJSsALkWrvVGMnsFr4hB904gEfK6VLbcWNo84iLUxEVe7y85pQvvc"
+      "trafico": "100+",
+      "noticia": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
+      "enlace": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSISnBtcbNmJU1ur_KkCTMTlgiHpxBN7sTm7AiOPqkosLGs7afLd1PNjZxSsTc"
     },
     {
       "termino": "real",
@@ -36,9 +43,9 @@
     {
       "termino": "lotería la primera",
       "trafico": "1000+",
-      "noticia": "Resultados de la lotería, viernes 11 de diciembre 2026",
-      "enlace": "https://eldia.com.do/resultados-de-la-loteria-viernes-11-de-diciembre-2026/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsKh7DGhNrqjfoOlKc2fafSyIrW8u4ze6EOsx2I_KmrgK7jJTHjQg1MrbQSvo"
+      "noticia": "Resultados de la Lotería Nacional en vivo hoy, viernes 11 de diciembre 2026: qué números cayeron en Melate y otros electrónicos",
+      "enlace": "https://www.ambito.com/mexico/informacion-general/resultados-la-loteria-nacional-vivo-hoy-viernes-11-diciembre-2026-que-numeros-cayeron-melate-y-otros-electronicos-n6354856",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGaZP6OYVVWpEFX3wvDwixyoBLFCSkPJ7mJtB4TOhVvHBjTBn0ub1wHOe4hI0"
     },
     {
       "termino": "punch",
@@ -50,9 +57,9 @@
     {
       "termino": "águilas cibaeñas",
       "trafico": "500+",
-      "noticia": "Águilas remontan dos veces con rallies de siete y seis carreras y vencen 13-9 a los Toros",
-      "enlace": "https://elnacional.com.do/deportes/aguilas-remontan-dos-veces-rallies-siete-seis-carreras-vencen-13-9-toros_588421.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoxR2gWJPepcFrNiIj1_Tz_ZUrsHcHDHUEREHI739EdvxeMwxNwQWYVKaMq7o"
+      "noticia": "El jardinero Lourdes Gurriel Jr. se integra como refuerzo de los Tigres del Licey",
+      "enlace": "https://www.mlb.com/es/news/el-jardinero-lourdes-gurriel-jr-se-integra-como-refuerzo-de-los-tigres-del-licey",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSYPsjtD9MWZuuPGAWvz0R1zjlD3od4KNijAJYt_Sl9I8R21gw5G5DoSdrLlE"
     },
     {
       "termino": "subsidio",
@@ -67,13 +74,6 @@
       "noticia": "Netflix se impone ante Fox y obtiene los derechos televisivos de la Copa del Mundo en EE.UU. para 2030 y 2034",
       "enlace": "https://cnnespanol.cnn.com/2026/12/11/deportes/netflix-derechos-televisivos-copa-del-mundo-2030-2034-trax",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTItfgX9SNOZ6VbozLPzqQ9j-OhrQpmme1tM8KYMRPd-QS0VZRd977B4Fn6rL0"
-    },
-    {
-      "termino": "valle salvaje",
-      "trafico": "100+",
-      "noticia": "Valle Salvaje, avance del capítulo 539 el lunes 7 de diciembre",
-      "enlace": "https://www.elindependiente.com/series-y-television/2026/12/04/valle-salvaje-avance-del-capitulo-539-que-la-1-si-emite-el-lunes-7-de-diciembre/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSusoPFDXv8gLRUdUVSnx-dOXQt-VRI1alHyAiPbr2fAr_xwvybBnqtb2AD0Xk"
     }
   ]
 }
