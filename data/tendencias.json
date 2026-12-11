@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T14:48:20.958125-04:00",
-  "hora": "14:48",
+  "updated": "2026-12-11T14:58:45.633959-04:00",
+  "hora": "14:58",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "incendio",
+      "trafico": "100+",
+      "noticia": "Bomberos controlan en un 90 % incendio en tienda de repuestos de vehículos|",
+      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/11/lbc-auto-parts-incendio-controlado-por-bomberos-en-tienda/3746837",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0jeiOo4crYj4rLQTC9sSJdWStGU708cL4vsy319OjaX_Ce_QE9iP6acLadv0"
+    },
     {
       "termino": "real",
       "trafico": "500+",
@@ -43,9 +50,9 @@
     {
       "termino": "estados unidos",
       "trafico": "1000+",
-      "noticia": "Collado sobre promoción turística de RD en Nueva York: “Ningún país había hecho esto”",
-      "enlace": "https://www.diariolibre.com/economia/turismo/2026/12/10/collado-al-promover-rd-en-ny-ningun-pais-habia-hecho-esto/3745739",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSourtSQwBP2nRYXqowvNsTl_vNdpZ9SISFkPa39Y9TFUVfxFzPQy75-4HQVQ"
+      "noticia": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+      "enlace": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL15zCTpjqPoINYogNlpawCJEOSrCz0a7TjQ-chJ5eIhr0FPlHIq7ZQtGk3ec"
     },
     {
       "termino": "valle salvaje",
@@ -64,16 +71,9 @@
     {
       "termino": "estafa",
       "trafico": "100+",
-      "noticia": "Estafa virtual en San Isidro: Defensa del Consumidor logró cancelar una deuda millonaria de un jubilado",
-      "enlace": "https://www.zonanortehoy.com/san-isidro/san-isidro-defensa-del-consumidor-logro-que-se-anule-un-prestamo-fraudulento-por-mas-de-17-millones-a-un-jubilado-victima-de-una-estafa-virtual/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8Zj594MMyDHfwGcq15A-CgyV3Yw5vPHLg5kkxczYy2zZidYV1Q4f3_wd-NcI"
-    },
-    {
-      "termino": "clippers - rockets",
-      "trafico": "100+",
-      "noticia": "Licensable picture: NBA: Houston Rockets at Los Angeles Clippers",
-      "enlace": "https://www.reutersconnect.com/item/nba-houston-rockets-at-los-angeles-clippers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjM3NTg",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXcInWG_QLhUXpanVHlzSL4hbJiMQ9nh4X5Zhlt6WV101FsoLM0smvj7r4N7o"
+      "noticia": "Afectados por estafa inmobiliaria denuncian falta de respuesta judicial",
+      "enlace": "https://listindiario.com/la-republica/justicia/20261210/afectados-operacion-nido-denuncian-falta-respuesta-judicial-caso-estafa_933320.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReygHdARlwyk0GXPzAEFLO-G7torLreq9YV97hd3bAeuwqItJrnxMojJKkHBU"
     }
   ]
 }
