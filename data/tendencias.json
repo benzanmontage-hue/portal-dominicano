@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T17:34:57.573948-04:00",
-  "hora": "17:34",
+  "updated": "2026-12-11T17:45:23.301574-04:00",
+  "hora": "17:45",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "elche – séville",
+      "trafico": "100+",
+      "noticia": "Elche – Séville en direct aujourd’hui : sur quelle chaîne et en streaming ?",
+      "enlace": "https://twaslnews1.twaslnews.com/9298500/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToaTzaH09024pJTwdP_OyOhF0NOT6XR8OzBENQexfZzxNebCKqnD8FR5mGr7w"
+    },
     {
       "termino": "elche c. f. - sevilla",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
       "enlace": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXsbFWvpg9qFpIm00rWZ6-vw7cowvwTM2pyreusNtAY0bhLINna0JGJLj-mYU"
-    },
-    {
-      "termino": "águilas cibaeñas",
-      "trafico": "500+",
-      "noticia": "Liberato remolca cuatro y encabeza remontada de las Águilas para vencer Toros",
-      "enlace": "https://listindiario.com/el-deporte/beisbol/20261210/liberato-remolca-cuatro-encabeza-remontada-aguilas-vencer-toros_933271.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4FFlVk0elHaCOzDyiASS3QRPkjKrRKFlLqyAyW7IC-63alvrKiGcnLytzX6c"
     }
   ]
 }
