@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T19:49:18.682234-04:00",
+  "updated": "2026-12-10T19:59:59.004670-04:00",
   "fecha": "10/12/2026",
-  "hora": "19:49",
+  "hora": "19:59",
   "total_juegos": 53,
   "juegos": [
     {
@@ -55,23 +55,23 @@
       "juego": "Chance Real",
       "numeros": [
         "34",
+        "08",
         "77",
-        "19",
-        "43",
-        "40"
+        "71",
+        "91"
       ],
-      "fecha": "2026-12-09T04:00:00.000Z",
+      "fecha": "2026-12-10T04:00:00.000Z",
       "game_id": "69fd98465e76585b602695be"
     },
     {
       "compania": "Loteria Real",
       "juego": "Lotería Real Noche",
       "numeros": [
-        "89",
-        "98",
-        "17"
+        "96",
+        "79",
+        "78"
       ],
-      "fecha": "2026-12-09T04:00:00.000Z",
+      "fecha": "2026-12-10T04:00:00.000Z",
       "game_id": "6a97691c445bdb3562dc7f17"
     },
     {
@@ -90,12 +90,12 @@
       "compania": "Loteria Real",
       "juego": "Loto Pool Noche",
       "numeros": [
-        "94",
-        "36",
-        "71",
-        "11"
+        "48",
+        "09",
+        "76",
+        "29"
       ],
-      "fecha": "2026-12-09T04:00:00.000Z",
+      "fecha": "2026-12-10T04:00:00.000Z",
       "game_id": "69fd98465e76585b602695cc"
     },
     {
@@ -150,9 +150,9 @@
       "compania": "Loteria Real",
       "juego": "Repartidera Real",
       "numeros": [
-        "29"
+        "56"
       ],
-      "fecha": "2026-12-09T04:00:00.000Z",
+      "fecha": "2026-12-10T04:00:00.000Z",
       "game_id": "69fd98465e76585b602695c5"
     },
     {
@@ -310,11 +310,10 @@
       "compania": "Anguila",
       "juego": "Anguila 8:00 PM",
       "numeros": [
-        "52",
-        "59",
-        "38"
+        "28",
+        "85"
       ],
-      "fecha": "2026-12-09T04:00:00.000Z",
+      "fecha": "2026-12-10T04:00:00.000Z",
       "game_id": "6a511ab407d516b9c510788d"
     },
     {
@@ -639,11 +638,11 @@
       "compania": "Loteria Real",
       "juego": "Lotería Real Noche",
       "numeros": [
-        "89",
-        "98",
-        "17"
+        "96",
+        "79",
+        "78"
       ],
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-10"
     },
     {
       "compania": "La Primera",
