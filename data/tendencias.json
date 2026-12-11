@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T18:47:51.918818-04:00",
-  "hora": "18:47",
+  "updated": "2026-12-11T18:58:13.560324-04:00",
+  "hora": "18:58",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "cuba",
+      "trafico": "100+",
+      "noticia": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+      "enlace": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtklAlVh6GqC_9yHjQEuBNj2CllYKh2boXu5NcMUbg_Mk4rcZMoP-uXTtAig"
+    },
     {
       "termino": "elche – séville",
       "trafico": "100+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "embargo",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Embargan cuentas de la ADP por reclamo de RD$800 millones",
       "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/11/embargan-cuentas-de-la-adp-por-reclamo-de-rd800-millones/3746820",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNBHwhf47jyKNG02ejLmK4uBeaMkV6oW3vXDXj02wIHNOrnEH9Coj4MIHkPbU"
@@ -35,7 +42,7 @@
     },
     {
       "termino": "leonor de borbón",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Entramos en la Navidad de los reyes Felipe y Letizia: con grandes abetos, adornos en rojo y dorado y una decoración muy tradicional",
       "enlace": "https://www.elmueble.com/casas/famosos/arboles-navidad-reyes-felipe-letizia-grandes-abetos-adornos-rojo-dorado-decoracion-fiel-tradiciones_67873",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdm587B3D_hIfRmx62ELMVRIbt5M5uTzYmo6uc_cjSvI75qQOT23YlXc1VV5g"
@@ -67,13 +74,6 @@
       "noticia": "Resultados de la lotería, viernes 11 de diciembre 2026",
       "enlace": "https://eldia.com.do/resultados-de-la-loteria-viernes-11-de-diciembre-2026/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsKh7DGhNrqjfoOlKc2fafSyIrW8u4ze6EOsx2I_KmrgK7jJTHjQg1MrbQSvo"
-    },
-    {
-      "termino": "punch",
-      "trafico": "100+",
-      "noticia": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
-      "enlace": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiiI8Ww6QigCcyQMuC_bAg-bX8nPC03vEiYM9aGW8OawiC3XSxPIX4pDLuCgU"
     }
   ]
 }
