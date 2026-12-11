@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T17:12:58+00:00",
+ "actualizado": "2026-12-11T23:20:15+00:00",
  "total": 40,
  "emisoras": [
   {
@@ -12,7 +12,16 @@
     "news",
     "talk"
    ],
-   "clics": 3
+   "clics": 4
+  },
+  {
+   "nombre": "Disco 106.1",
+   "url": "https://radiordomi.com/8118/stream",
+   "codec": "AAC+",
+   "bitrate": 128,
+   "favicon": "",
+   "tags": [],
+   "clics": 7
   },
   {
    "nombre": "Dominicana FM 98.9 y 99.9 FM",
@@ -25,7 +34,7 @@
     "government",
     "latino"
    ],
-   "clics": 0
+   "clics": 4
   },
   {
    "nombre": "Amor Fm",
@@ -86,7 +95,7 @@
    "bitrate": 128,
    "favicon": "",
    "tags": [],
-   "clics": 5
+   "clics": 7
   },
   {
    "nombre": "Bachata FM",
@@ -97,7 +106,7 @@
    "tags": [
     "bachata"
    ],
-   "clics": 2
+   "clics": 5
   },
   {
    "nombre": "El Bachatazo Radio Show",
@@ -123,7 +132,7 @@
     "entretenimiento",
     "merengue"
    ],
-   "clics": 4
+   "clics": 5
   },
   {
    "nombre": "Estelar-106",
@@ -147,7 +156,7 @@
    "tags": [
     "salsa"
    ],
-   "clics": 17
+   "clics": 23
   },
   {
    "nombre": "Top Merengue Radio",
@@ -158,7 +167,7 @@
    "tags": [
     "merengue"
    ],
-   "clics": 14
+   "clics": 20
   },
   {
    "nombre": "Reggaeton 92.3 FM",
@@ -169,16 +178,7 @@
    "tags": [
     "soft reggaeton"
    ],
-   "clics": 13
-  },
-  {
-   "nombre": "Salsa 92.7 FM",
-   "url": "https://stream.zeno.fm/h7lnwv51bh5uv",
-   "codec": "AAC",
-   "bitrate": 96,
-   "favicon": "",
-   "tags": [],
-   "clics": 12
+   "clics": 16
   },
   {
    "nombre": "Ritmo 96.5 FM",
@@ -191,27 +191,16 @@
     "pop music",
     "top 40"
    ],
-   "clics": 11
+   "clics": 15
   },
   {
-   "nombre": "Tropical 100 Salsa",
-   "url": "https://stream-107.zeno.fm/cjgfujr8yhbvv?zs=VsqKiPTASc-XIz7P9HnYjQ",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://cdn-profiles.tunein.com/s102276/images/logod.png?t=637903326480000000",
-   "tags": [
-    "salsa"
-   ],
-   "clics": 10
-  },
-  {
-   "nombre": "Los 40 República Dominicana",
-   "url": "https://stream.zeno.fm/sse58hcighnvv?dist=los40-web-live_streaming_play",
-   "codec": "MP3",
-   "bitrate": 128,
+   "nombre": "Salsa 92.7 FM",
+   "url": "https://stream.zeno.fm/h7lnwv51bh5uv",
+   "codec": "AAC",
+   "bitrate": 96,
    "favicon": "",
    "tags": [],
-   "clics": 8
+   "clics": 12
   },
   {
    "nombre": "FieraMix",
@@ -224,7 +213,7 @@
     "merengue",
     "musica latina"
    ],
-   "clics": 7
+   "clics": 12
   },
   {
    "nombre": "Alofoke FM 99.3 (antes Sonido Suave)",
@@ -237,7 +226,30 @@
     "talk",
     "urban"
    ],
-   "clics": 7
+   "clics": 11
+  },
+  {
+   "nombre": "710 AM Radio Nacional Cristiana (RD)",
+   "url": "https://node-09.zeno.fm/03yn1w98swzuv",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "https://i.imgur.com/0nMbJ4M.png",
+   "tags": [
+    "cristiana"
+   ],
+   "clics": 11
+  },
+  {
+   "nombre": "Top Balada Radio",
+   "url": "https://radio.dominiserver.com/proxy/topbaladaradio?mp=/stream",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "",
+   "tags": [
+    "baladas",
+    "boleros"
+   ],
+   "clics": 11
   },
   {
    "nombre": "Top Urbano",
@@ -250,32 +262,38 @@
     "latino urbano",
     "pop urbano"
    ],
-   "clics": 7
+   "clics": 9
   },
   {
-   "nombre": "Top Balada Radio",
-   "url": "https://radio.dominiserver.com/proxy/topbaladaradio?mp=/stream",
+   "nombre": "Los 40 República Dominicana",
+   "url": "https://stream.zeno.fm/sse58hcighnvv?dist=los40-web-live_streaming_play",
    "codec": "MP3",
    "bitrate": 128,
    "favicon": "",
-   "tags": [
-    "baladas",
-    "boleros"
-   ],
-   "clics": 7
+   "tags": [],
+   "clics": 9
   },
   {
-   "nombre": "Bendicion 95.1 FM",
-   "url": "https://stream.zenolive.com/2qt5drrgbuwtv",
-   "codec": "AAC",
+   "nombre": "Tropical 100 Salsa",
+   "url": "https://stream-107.zeno.fm/cjgfujr8yhbvv?zs=VsqKiPTASc-XIz7P9HnYjQ",
+   "codec": "MP3",
    "bitrate": 128,
-   "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
+   "favicon": "https://cdn-profiles.tunein.com/s102276/images/logod.png?t=637903326480000000",
    "tags": [
-    "central-america",
-    "do",
-    "dominican-republic"
+    "salsa"
    ],
-   "clics": 5
+   "clics": 8
+  },
+  {
+   "nombre": "570 AM Radio Crystal",
+   "url": "https://stream.zeno.fm/fu9hfhw8na0uv",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "https://i.imgur.com/XMkAxbX.png",
+   "tags": [
+    "religious"
+   ],
+   "clics": 6
   },
   {
    "nombre": "Tropical 100 Mix",
@@ -300,28 +318,6 @@
    "clics": 5
   },
   {
-   "nombre": "710 AM Radio Nacional Cristiana (RD)",
-   "url": "https://node-09.zeno.fm/03yn1w98swzuv",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://i.imgur.com/0nMbJ4M.png",
-   "tags": [
-    "cristiana"
-   ],
-   "clics": 5
-  },
-  {
-   "nombre": "570 AM Radio Crystal",
-   "url": "https://stream.zeno.fm/fu9hfhw8na0uv",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://i.imgur.com/XMkAxbX.png",
-   "tags": [
-    "religious"
-   ],
-   "clics": 5
-  },
-  {
    "nombre": "Radio Eternidad",
    "url": "https://cast5.my-control-panel.com/proxy/radioete/stream?type=.mp3?ver=286200",
    "codec": "MP3",
@@ -329,6 +325,30 @@
    "favicon": "https://radioeternidad.com/favicon.ico",
    "tags": [],
    "clics": 5
+  },
+  {
+   "nombre": "La presión live radio",
+   "url": "https://radio.mystreamrd.com/lapresionlive",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "",
+   "tags": [
+    "merengues salsas bachata y urbano"
+   ],
+   "clics": 5
+  },
+  {
+   "nombre": "Bendicion 95.1 FM",
+   "url": "https://stream.zenolive.com/2qt5drrgbuwtv",
+   "codec": "AAC",
+   "bitrate": 128,
+   "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
+   "tags": [
+    "central-america",
+    "do",
+    "dominican-republic"
+   ],
+   "clics": 4
   },
   {
    "nombre": "Emisora Cristiana",
@@ -357,14 +377,25 @@
    "clics": 4
   },
   {
-   "nombre": "La presión live radio",
-   "url": "https://radio.mystreamrd.com/lapresionlive",
+   "nombre": "Miss 104 FM",
+   "url": "https://radio.dominiserver.com/proxy/miss104fm?mp=/stream",
    "codec": "MP3",
    "bitrate": 128,
-   "favicon": "",
+   "favicon": "https://latina104.net/wp-content/uploads/2021/06/miss-104-fm-756x680.jpg",
    "tags": [
-    "merengues salsas bachata y urbano"
+    "baladas en español",
+    "musica romantica",
+    "pop latino"
    ],
+   "clics": 4
+  },
+  {
+   "nombre": "La X 102.1 FM",
+   "url": "https://audio.livecastnet.com:2535/stream",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "https://lax102.fm/wp-content/uploads/2024/08/cropped-logonegroArtboard-77-1-3-e1723742096164-32x32.png",
+   "tags": [],
    "clics": 4
   },
   {
@@ -410,60 +441,23 @@
    "clics": 3
   },
   {
+   "nombre": "RD 700am Radio Gosen",
+   "url": "https://s5.radio.co/sfc2826e6e/listen",
+   "codec": "MP3",
+   "bitrate": 192,
+   "favicon": "https://i.imgur.com/MH4k2RE.png",
+   "tags": [
+    "cristiana"
+   ],
+   "clics": 3
+  },
+  {
    "nombre": "Ritmo 96",
    "url": "https://stream.zenolive.com/y0br5ck4ququv",
    "codec": "MP3",
    "bitrate": 128,
    "favicon": "http://ritmo96.com/wp-content/uploads/2024/04/ritmo96.png",
    "tags": [],
-   "clics": 3
-  },
-  {
-   "nombre": "WXM ONE RADIO",
-   "url": "https://jm8n.net/8024/stream",
-   "codec": "AAC+",
-   "bitrate": 128,
-   "favicon": "https://drive.google.com/file/d/1s5brpzszZh7v7ZmVyIqFbsmbrLFUu9o8/view?usp=sharing",
-   "tags": [],
-   "clics": 3
-  },
-  {
-   "nombre": "Radio Amistad 1090 AM",
-   "url": "https://www.radioking.com/play/radio-amistad1",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
-   "tags": [
-    "central-america",
-    "do",
-    "dominican-republic"
-   ],
-   "clics": 3
-  },
-  {
-   "nombre": "Latina 104",
-   "url": "https://radio.dominiserver.com/proxy/latina104?mp=/stream",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "",
-   "tags": [
-    "merengue",
-    "merengue bachata",
-    "radio dominicana"
-   ],
-   "clics": 3
-  },
-  {
-   "nombre": "Miss 104 FM",
-   "url": "https://radio.dominiserver.com/proxy/miss104fm?mp=/stream",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://latina104.net/wp-content/uploads/2021/06/miss-104-fm-756x680.jpg",
-   "tags": [
-    "baladas en español",
-    "musica romantica",
-    "pop latino"
-   ],
    "clics": 3
   }
  ]
