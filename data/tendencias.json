@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T22:47:14.847011-04:00",
-  "hora": "22:47",
+  "updated": "2026-12-10T22:57:37.878672-04:00",
+  "hora": "22:57",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "warriors - nuggets",
+      "trafico": "200+",
+      "noticia": "Preview: Curry is back, but the Warriors still have work to do",
+      "enlace": "https://dubnationhq.com/p/preview-curry-is-back-but-the-warriors",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvA7utn5Bo2IPwa-Cx57QaZhnU1GpkzVpxPkQa7gim6V4xYpq7_nPRJVejcQI"
+    },
     {
       "termino": "mavericks - trail blazers",
       "trafico": "100+",
@@ -50,9 +57,9 @@
     {
       "termino": "76ers - pistons",
       "trafico": "1000+",
-      "noticia": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated",
-      "enlace": "https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDzL035DpPBpES__1YgHJmf69D3MVwtVs5EFBDwKRCaxrOdHlNOTyl2dUmS8A"
+      "noticia": "Detroit Pistons 110 - Philadelphia 76ers 93: Final score, results, recap, box score, stats",
+      "enlace": "https://sports.yahoo.com/nba/detroit-pistons-philadelphia-76ers-2026121020/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD3sr0StVRMbwEGKvyNVkw2URLXRrkJQIMFm5OtzyYZ8HXb_zsgkxDBNfivDw"
     },
     {
       "termino": "pandilla",
@@ -67,13 +74,6 @@
       "noticia": "Miguel Mejía responde a embajadora de EE. UU. y defiende la entrada de Viettel al país",
       "enlace": "https://www.diariolibre.com/politica/general/2026/12/10/miguel-mejia-responde-a-injerencia-diplomatica-en-republica-dominicana/3745900",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxRsVMGlzwULr3yAui9us0OhfNZAlEZWWRWIMkwn_ToDDARMlH4U3rgncTg3E"
-    },
-    {
-      "termino": "powerball",
-      "trafico": "200+",
-      "noticia": "Winning ticket for $128M Powerball jackpot sold in Oregon",
-      "enlace": "https://www.kptv.com/2026/12/10/winning-ticket-128m-powerball-jackpot-sold-oregon/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8a0d5YD3ZRsyR6ubLHpV8DXmPlnn5yIZz_rLdf66yisA6XVozRweeEKq2pao"
     }
   ]
 }
