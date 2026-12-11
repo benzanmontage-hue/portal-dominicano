@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-10T22:57:37.878672-04:00",
-  "hora": "22:57",
+  "updated": "2026-12-10T23:08:02.495175-04:00",
+  "hora": "23:08",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lakers - jazz",
+      "trafico": "200+",
+      "noticia": "Luka Doncic out as Lakers host improving Jazz",
+      "enlace": "https://www.cbssports.com/nba/news/luka-doncic-out-as-lakers-host-improving-jazz/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7hBlMU3vg7FtZ34C2DmrSYw6OLbMbwXWPbAy-gYFAWDCanxDQnfC65u_EDA"
+    },
+    {
+      "termino": "juan soto",
+      "trafico": "200+",
+      "noticia": "Juan Soto sigue preparándose, pero no establece fecha para jugar con el Licey",
+      "enlace": "https://elnuevodiario.com.do/juan-soto-sigue-preparandose-pero-no-establece-fecha-para-jugar-con-el-licey/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzRNR0sNEEV4L10cLQvVo14US6iHKhxW-I6F_UE9ps6LacVkBKMQMNxJERUqQ"
+    },
     {
       "termino": "warriors - nuggets",
       "trafico": "200+",
@@ -36,9 +50,9 @@
     {
       "termino": "twitch",
       "trafico": "100+",
-      "noticia": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
-      "enlace": "https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTLFnlYBz2bYIS0yGSaQtiNiAW2gaE2Q9l7IlWpw64WsnDA6265D4tEgaZblI"
+      "noticia": "How do you get The Game Awards 2026 Twitch Drops? Watch 30 minutes before 11:30 p.m. ET",
+      "enlace": "https://www.nacionale.com/en/articles/how-to-get-game-awards-2026-twitch-drops-path-of-exile-2-portal-deadline",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBiY0cLGf_CdLSln7TPLwd2cG9C90wCLqHbGfXS7T37q0H3DZ5v-SSWIg7Dvs"
     },
     {
       "termino": "heat - cavaliers",
@@ -60,20 +74,6 @@
       "noticia": "Detroit Pistons 110 - Philadelphia 76ers 93: Final score, results, recap, box score, stats",
       "enlace": "https://sports.yahoo.com/nba/detroit-pistons-philadelphia-76ers-2026121020/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD3sr0StVRMbwEGKvyNVkw2URLXRrkJQIMFm5OtzyYZ8HXb_zsgkxDBNfivDw"
-    },
-    {
-      "termino": "pandilla",
-      "trafico": "500+",
-      "noticia": "Rubio destaca avances contra las pandillas en Haití y advierte que no basta con recuperar territorio",
-      "enlace": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/10/rubio-destaca-avances-contra-las-pandillas-en-haiti/3745858",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjm_E33RAWH-F4_J10tBseWSjx_555vwUAOSJf2XrTBrMSlrlga9TQ6OMQ-bQ"
-    },
-    {
-      "termino": "miguel mejía",
-      "trafico": "1000+",
-      "noticia": "Miguel Mejía responde a embajadora de EE. UU. y defiende la entrada de Viettel al país",
-      "enlace": "https://www.diariolibre.com/politica/general/2026/12/10/miguel-mejia-responde-a-injerencia-diplomatica-en-republica-dominicana/3745900",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxRsVMGlzwULr3yAui9us0OhfNZAlEZWWRWIMkwn_ToDDARMlH4U3rgncTg3E"
     }
   ]
 }
