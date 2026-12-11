@@ -1,23 +1,44 @@
 {
-  "updated": "2026-12-11T00:53:33.199838-04:00",
-  "hora": "00:53",
+  "updated": "2026-12-11T07:04:39.872343-04:00",
+  "hora": "07:04",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "goty 2026",
+      "termino": "clippers - rockets",
       "trafico": "100+",
-      "noticia": "PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open",
-      "enlace": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO9PnRCoYsXabVzIBrrGTYOWrovQXssMHWYCJi8v0AzFuaCi-rz3HWkgrrWso"
+      "noticia": "Rockets test six-game winning streak on the road against Clippers",
+      "enlace": "https://www.cbssports.com/nba/news/rockets-test-six-game-winning-streak-on-the-road-against-clippers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQy1Ae82cczRkMnkQnISFaMZrG7R7dYQWjE_N7GvmIyYdMFvmWwRNuaRdEeDTI"
+    },
+    {
+      "termino": "nba",
+      "trafico": "1000+",
+      "noticia": "Victor Wembanyama ‘intends’ to play in NBA Cup final, despite left knee bruise - The Athletic",
+      "enlace": "https://www.nytimes.com/athletic/7853310/2026/12/10/victory-wembanyama-nba-cup-final-play-injury/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Wqh91HYXca0GEOWjf0aRbXhDq62GYTKnvlHURIvQWeDywG7PxZ2xhq5ayVc"
+    },
+    {
+      "termino": "nba hoy",
+      "trafico": "200+",
+      "noticia": "Knicks remontan ante Hornets con 33 puntos de Karl Towns",
+      "enlace": "https://elnacional.com.do/deportes/knicks-remontan-hornets-33-puntos-karl-towns_588525.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUHexaS0T66kZxn1Hghu3af4gV_Or1VXLYa0jkM1_5wGtEoZ2dJgN03uCSeLw"
+    },
+    {
+      "termino": "goty 2026",
+      "trafico": "200+",
+      "noticia": "Watch The Game Awards 2026 Live On Disney+",
+      "enlace": "https://www.disneyplus.com/explore/articles/game-awards-2026",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0fw0slifMkSWRA_dKYRXWfQI4QqfrFdmcKkI5bMa-JE3t4zMYf_6RUaF0AXc"
     },
     {
       "termino": "lakers - jazz",
-      "trafico": "200+",
-      "noticia": "Utah Jazz Injury Updates",
-      "enlace": "https://www.nba.com/jazz/news/utah-jazz-injury-updates-2",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnXm-Kqq5bdMaUP2FQVyrzJ9TJKfqZ0DIOG3l5uS7FpG6yU0ND923-qmwgReI"
+      "trafico": "500+",
+      "noticia": "NBA roundup: Curry helps Golden State Warriors trump Jokic’s Denver Nuggets",
+      "enlace": "https://sportstar.thehindu.com/basketball/nba-roundup-full-list-of-fixtures-results-curry-jokic-warriors-nuggets/article71803348.ece",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUAYokB7py94eMdIlJK4wPhOZXqG0PG7wP3v5JPFJLsMhoREmxAgQhZJZhztc"
     },
     {
       "termino": "juan soto",
@@ -28,24 +49,17 @@
     },
     {
       "termino": "warriors - nuggets",
-      "trafico": "1000+",
-      "noticia": "Preview: Curry is back, but the Warriors still have work to do",
-      "enlace": "https://dubnationhq.com/p/preview-curry-is-back-but-the-warriors",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvA7utn5Bo2IPwa-Cx57QaZhnU1GpkzVpxPkQa7gim6V4xYpq7_nPRJVejcQI"
+      "trafico": "2000+",
+      "noticia": "NBA: Denver Nuggets at Golden State Warriors",
+      "enlace": "https://www.reutersconnect.com/item/nba-denver-nuggets-at-golden-state-warriors/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjM0ODY%3D?utm_medium=rcom-article-media utm_campaign=rcom-rcp-lead",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5uc6_76TYGFgJcGX1kGNK2xjI2Qt-_pAyN8aiig01q3OtxHDG1QcFsBJYydc"
     },
     {
       "termino": "mavericks - trail blazers",
       "trafico": "200+",
-      "noticia": "Trail Blazers vs. Mavericks (Dec 10, 2026) Live Score",
+      "noticia": "Mavericks 129-95 Trail Blazers (Dec 10, 2026) Final Score",
       "enlace": "https://www.espn.com/nba/game/_/gameId/401938765/trail-blazers-mavericks",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBtOYlmZilXaKmuBmjFNwsO1KSOViyogD_jN2cJXXpks2mMHkcmaGU1w5JbEI"
-    },
-    {
-      "termino": "joven desaparecida franchesca peralta",
-      "trafico": "200+",
-      "noticia": "Desaparición de Francheska Peralta, ¿qué dicen las autoridades?",
-      "enlace": "https://listindiario.com/la-republica/20261210/desaparicion-francheska-peralta-continua-investigacion_933314.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5WfxrzbqeDib9HxlaVbqYkjrjXLstqlGrYcYC_SZ-bxpeXeM9eYxacu30HBw"
     },
     {
       "termino": "don mclean",
@@ -57,23 +71,9 @@
     {
       "termino": "twitch",
       "trafico": "100+",
-      "noticia": "Black Desert Calpheon Ball Watch Party runs Dec. 12-16 with Twitch Drops",
-      "enlace": "https://www.a90skid.com/black-desert-calpheon-ball-watch-party-runs-dec-12-16-with-twitch-drops/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEi9QJaRyUn-wEf6aHZBnlUEm1ixcVmz2BCudIXcx3qBz8g6e10I-wzO2Unx0"
-    },
-    {
-      "termino": "heat - cavaliers",
-      "trafico": "200+",
-      "noticia": "Free-falling Cavs hit rock bottom, suffer worst loss of season, 139-89, in Evan Mobley’s return",
-      "enlace": "https://www.cleveland.com/cavs/2026/12/free-falling-cavs-hit-rock-bottom-suffer-worst-loss-of-season-139-89-in-evan-mobleys-return.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOhh70R48XCtbeIeHqEMYKK5E5KVW9afP8wkdq6axG9cwUyYguygmVb3XLAZ0"
-    },
-    {
-      "termino": "hornets - knicks",
-      "trafico": "500+",
-      "noticia": "New York Knicks vs. Charlotte Hornets Live Score and Stats - December 10, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261210_NY@CHA/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJWreo0g5bln_cd8tIzNhSDpqSTz5qBnX5KQIrYrzJ9QPNcINxoAHNfEN66MQ"
+      "noticia": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
+      "enlace": "https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTLFnlYBz2bYIS0yGSaQtiNiAW2gaE2Q9l7IlWpw64WsnDA6265D4tEgaZblI"
     }
   ]
 }
