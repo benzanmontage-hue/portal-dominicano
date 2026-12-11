@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T20:00:03.213490-04:00",
-  "hora": "20:00",
+  "updated": "2026-12-10T20:10:41.758094-04:00",
+  "hora": "20:10",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pandilla",
+      "trafico": "100+",
+      "noticia": "Rubio destaca avances contra las pandillas en Haití y advierte que no basta con recuperar territorio",
+      "enlace": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/10/rubio-destaca-avances-contra-las-pandillas-en-haiti/3745858",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjm_E33RAWH-F4_J10tBseWSjx_555vwUAOSJf2XrTBrMSlrlga9TQ6OMQ-bQ"
+    },
     {
       "termino": "miguel mejía",
       "trafico": "100+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "posiciones de real sociedad contra torreense",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Real Sociedad vs Torreense: UEFA Europa League stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/c69vw03pk08dt",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
@@ -22,16 +29,16 @@
     {
       "termino": "república dominicana",
       "trafico": "500+",
-      "noticia": "Abinader sobre los derechos humanos: “No queremos cambiar cifras, queremos transformar vidas”",
-      "enlace": "https://listindiario.com/la-republica/gobierno/20261210/abinader-sobre-derechos-humanos-queremos-cambiar-cifras-queremos-transformar-vidas_933337.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAH0n7fsm2dQ29Q39koNcJXWLTt8nEhjMFfGM4zqHgOYRl-V0JY6YsWcuk0-Q"
+      "noticia": "Fernandito Villalona lleva el sabor dominicano al tren de Nueva York",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/09/fernandito-villalona-lleva-el-sabor-dominicano-al-tren-de-ny/3745050",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFhFgYFVEh9UsTaRFdD04E6za-LPVVUETysqIrjbkYf9g1_zOd3RGeI1stC0Y"
     },
     {
       "termino": "powerball",
       "trafico": "200+",
-      "noticia": "What is the Powerball jackpot now? $20 million for Saturday, December 12, after Oregon s $128 million win",
-      "enlace": "https://www.nacionale.com/en/articles/what-is-powerball-jackpot-now-20-million-saturday-december-12-after-oregon-win",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnxSI2XhEfDAIkcd3PNWGk9W0_WAYoAGqTocB7IS2XEywPMtV7-mvJn745qik"
+      "noticia": "Winning ticket for $128M Powerball jackpot sold in Oregon",
+      "enlace": "https://www.kptv.com/2026/12/10/winning-ticket-128m-powerball-jackpot-sold-oregon/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8a0d5YD3ZRsyR6ubLHpV8DXmPlnn5yIZz_rLdf66yisA6XVozRweeEKq2pao"
     },
     {
       "termino": "samuel basallo",
@@ -50,9 +57,9 @@
     {
       "termino": "europa league",
       "trafico": "200+",
-      "noticia": "Licensable picture: Jagiellonia Bialystok v Crystal Palace - UEFA Europa League 2026/27",
-      "enlace": "https://www.reutersconnect.com/item/jagiellonia-bialystok-v-crystal-palace-uefa-europa-league-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMERKQlFMSQ",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMHBVTdo1mfBhD2FCFjFDFtWxDqEVPAB4aVD1MNsET9Z2pSDxLLpmpFJbls8o"
+      "noticia": "Besiktas take wrong turn, arrive late and lose 4-0 at Leverkusen without Vlahovic",
+      "enlace": "https://twaslnews1.twaslnews.com/9306009/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7u67BXneKuBdo4Al8GagJk6niEqpQsTVj_jJ1oPMaIfmzWe2drgXUaj56Pn4"
     },
     {
       "termino": "h. beer sheva - juventus",
@@ -67,13 +74,6 @@
       "noticia": "El Celta se marcha de Marsella aún con vida en la Europa League",
       "enlace": "https://elpais.com/deportes/futbol/2026-12-10/el-celta-se-marcha-de-marsella-aun-con-vida-en-la-europa-league.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMEidbpxijATRA9qoxFebNDQidu5IdFDDMEWVHNe4B_KVAvMMIK9jgUbv7SpM"
-    },
-    {
-      "termino": "festival presidente 2026",
-      "trafico": "1000+",
-      "noticia": "Gobierno reduce jornada laboral de instituciones del Estado por Festival Presidente",
-      "enlace": "https://listindiario.com/la-republica/gobierno/20261210/gobierno-reduce-jornada-laboral-instituciones-festival-presidente_933343.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfBvl0qDbBz89ZWfHoKuVth3_kL9LHayoFDwEndeQgJ0RSFzUlTxgDyHIYiXQ"
     }
   ]
 }

@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-10T20:00:11.542522-04:00",
-  "hora": "20:00",
+  "updated": "2026-12-10T20:10:43.854722-04:00",
+  "hora": "20:10",
   "fecha": "10/12/2026",
-  "fuente_updated": "Thu, 10 Dec 2026 00:02:32 +0000",
-  "dop_por_usd": 61.53,
+  "fuente_updated": "Fri, 11 Dec 2026 00:02:31 +0000",
+  "dop_por_usd": 62.02,
   "conversiones": [
     {
       "moneda": "Dólar (USD)",
       "codigo": "USD",
       "bandera": "🇺🇸",
       "a": "DOP",
-      "valor": 61.53,
-      "texto": "1 USD = 61.53 DOP"
+      "valor": 62.02,
+      "texto": "1 USD = 62.02 DOP"
     },
     {
       "moneda": "Euro (EUR)",
       "codigo": "EUR",
       "bandera": "🇪🇺",
       "a": "DOP",
-      "valor": 66.95,
-      "texto": "1 EUR = 66.95 DOP"
+      "valor": 67.03,
+      "texto": "1 EUR = 67.03 DOP"
     },
     {
       "moneda": "Dólar (USD)",
       "codigo": "USD",
       "bandera": "🇺🇸",
       "a": "EUR",
-      "valor": 0.919,
-      "texto": "1 USD = 0.919 EUR"
+      "valor": 0.925,
+      "texto": "1 USD = 0.925 EUR"
     },
     {
       "moneda": "Peso mexicano (MXN)",
@@ -42,16 +42,16 @@
       "codigo": "CAD",
       "bandera": "🇨🇦",
       "a": "DOP",
-      "valor": 43.09,
-      "texto": "1 CAD = 43.09 DOP"
+      "valor": 43.17,
+      "texto": "1 CAD = 43.17 DOP"
     },
     {
       "moneda": "Libra (GBP)",
       "codigo": "GBP",
       "bandera": "🇬🇧",
       "a": "DOP",
-      "valor": 80.25,
-      "texto": "1 GBP = 80.25 DOP"
+      "valor": 80.46,
+      "texto": "1 GBP = 80.46 DOP"
     },
     {
       "moneda": "Peso colombiano (COP)",
