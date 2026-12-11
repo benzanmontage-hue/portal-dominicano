@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-10T22:05:19.917962-04:00",
-  "hora": "22:05",
+  "updated": "2026-12-10T22:15:45.220279-04:00",
+  "hora": "22:15",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "mavericks - trail blazers",
+      "trafico": "100+",
+      "noticia": "Trail Blazers vs. Mavericks (Dec 10, 2026) Live Score",
+      "enlace": "https://www.espn.com/nba/game/_/gameId/401938765/trail-blazers-mavericks",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBtOYlmZilXaKmuBmjFNwsO1KSOViyogD_jN2cJXXpks2mMHkcmaGU1w5JbEI"
+    },
+    {
+      "termino": "joven desaparecida franchesca peralta",
+      "trafico": "200+",
+      "noticia": "Desaparición de Francheska Peralta, ¿qué dicen las autoridades?",
+      "enlace": "https://listindiario.com/la-republica/20261210/desaparicion-francheska-peralta-continua-investigacion_933314.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5WfxrzbqeDib9HxlaVbqYkjrjXLstqlGrYcYC_SZ-bxpeXeM9eYxacu30HBw"
+    },
     {
       "termino": "twitch",
       "trafico": "100+",
@@ -14,7 +28,7 @@
     },
     {
       "termino": "heat - cavaliers",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Heat seek defensive bounce-back against slumping Cavaliers",
       "enlace": "https://www.cbssports.com/nba/news/heat-seek-defensive-bounce-back-against-slumping-cavaliers/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2lDBZmiGZ3KBqUT7ZgLtCK4_7rywrA31xX1VXJUajenYb_l8uvXUn9cYmSRQ"
@@ -41,7 +55,7 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjm_E33RAWH-F4_J10tBseWSjx_555vwUAOSJf2XrTBrMSlrlga9TQ6OMQ-bQ"
     },
     {
-      "termino": "república dominicana",
+      "termino": "miguel mejía",
       "trafico": "1000+",
       "noticia": "Miguel Mejía responde a embajadora de EE. UU. y defiende la entrada de Viettel al país",
       "enlace": "https://www.diariolibre.com/politica/general/2026/12/10/miguel-mejia-responde-a-injerencia-diplomatica-en-republica-dominicana/3745900",
@@ -57,23 +71,9 @@
     {
       "termino": "samuel basallo",
       "trafico": "500+",
-      "noticia": "Licey envía a Samuel Basallo al Escogido a cambio de Carlos Jiménez y el infielder Elián Peña",
-      "enlace": "https://robertocavada.com/licey-envia-a-samuel-basallo-al-escogido-a-cambio-de-carlos-jimenez-y-el-infielder-elian-pena/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCBIqdV_gWSE9qgSgC2egeD9B9v_BNPiFxzsS3jmqWGM6JDLLCMuJOEKm-SiU"
-    },
-    {
-      "termino": "real sociedad - sport clube união torreense",
-      "trafico": "1000+",
-      "noticia": "Real Sociedad vs. Torreense - Game Highlights",
-      "enlace": "https://www.cbssports.com/watch/general/video/real-sociedad-vs-torreense-game-highlights",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqXUk5YnvedfFQ4-U4YLvOGnoV-4oAG4VGldo5KoYRPrZuXn_gA1r4bCKCwgs"
-    },
-    {
-      "termino": "milan - sunderland afc",
-      "trafico": "200+",
-      "noticia": "Watch: Goncalo Ramos screamer gives AC Milan an early lead vs. Sunderland",
-      "enlace": "https://sempremilan.com/watch-goncalo-ramos-screamer-milan-sunderland",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk6nIXn_8h9UAeeLgbKayjQTRq5b84bCL_5FrSHfYfupUZOabi3ej3pGNbXNo"
+      "noticia": "Elián Peña y Carlos Jiménez llegan al Licey desde el Escogido",
+      "enlace": "https://noticiassin.com/deportes/mas-deportes/2026/12/09/licey-adquiere-a-elian-pena-y-carlos-jimenez-por-basallo-2186061/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrG9SWggSTR00Iy2BulNuFcmbA720ZmvciG6pxUMhYAUCQmJEQBa7Wug1Xa0g"
     }
   ]
 }
