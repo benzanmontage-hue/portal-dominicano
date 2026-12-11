@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-10T21:23:43.916026-04:00",
-  "hora": "21:23",
+  "updated": "2026-12-10T21:34:06.270393-04:00",
+  "hora": "21:34",
   "fecha": "10/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "twitch",
+      "trafico": "100+",
+      "noticia": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
+      "enlace": "https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTLFnlYBz2bYIS0yGSaQtiNiAW2gaE2Q9l7IlWpw64WsnDA6265D4tEgaZblI"
+    },
     {
       "termino": "heat - cavaliers",
       "trafico": "100+",
@@ -50,9 +57,9 @@
     {
       "termino": "samuel basallo",
       "trafico": "500+",
-      "noticia": "Elián Peña y Carlos Jiménez llegan al Licey desde el Escogido",
-      "enlace": "https://noticiassin.com/deportes/mas-deportes/2026/12/09/licey-adquiere-a-elian-pena-y-carlos-jimenez-por-basallo-2186061/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrG9SWggSTR00Iy2BulNuFcmbA720ZmvciG6pxUMhYAUCQmJEQBa7Wug1Xa0g"
+      "noticia": "Licey envía a Samuel Basallo al Escogido a cambio de Carlos Jiménez y el infielder Elián Peña",
+      "enlace": "https://robertocavada.com/licey-envia-a-samuel-basallo-al-escogido-a-cambio-de-carlos-jimenez-y-el-infielder-elian-pena/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCBIqdV_gWSE9qgSgC2egeD9B9v_BNPiFxzsS3jmqWGM6JDLLCMuJOEKm-SiU"
     },
     {
       "termino": "real sociedad - sport clube união torreense",
@@ -67,13 +74,6 @@
       "noticia": "Watch: Goncalo Ramos screamer gives AC Milan an early lead vs. Sunderland",
       "enlace": "https://sempremilan.com/watch-goncalo-ramos-screamer-milan-sunderland",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk6nIXn_8h9UAeeLgbKayjQTRq5b84bCL_5FrSHfYfupUZOabi3ej3pGNbXNo"
-    },
-    {
-      "termino": "europa league",
-      "trafico": "200+",
-      "noticia": "Besiktas take wrong turn, arrive late and lose 4-0 at Leverkusen without Vlahovic",
-      "enlace": "https://twaslnews1.twaslnews.com/9306009/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7u67BXneKuBdo4Al8GagJk6niEqpQsTVj_jJ1oPMaIfmzWe2drgXUaj56Pn4"
     }
   ]
 }
