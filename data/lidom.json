@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:49:43-04:00",
+ "updated": "2026-12-11T00:00:05-04:00",
  "temporada": "2026",
  "inicio": "2026-10-15",
  "fin_regular": "2026-12-16",
@@ -491,6 +491,51 @@
    "local_id": 667,
    "carreras_l": null,
    "estadio": "Estadio Cibao",
+   "serie": "Regular Season"
+  },
+  {
+   "id": 851472,
+   "fecha": "2026-12-15",
+   "hora": "19:15",
+   "estado": "Preview",
+   "detalle": "Scheduled",
+   "visitante": "Gigantes del Cibao",
+   "visitante_id": 670,
+   "carreras_v": null,
+   "local": "Leones del Escogido",
+   "local_id": 671,
+   "carreras_l": null,
+   "estadio": "Estadio Quisqueya Juan Marichal",
+   "serie": "Regular Season"
+  },
+  {
+   "id": 851533,
+   "fecha": "2026-12-15",
+   "hora": "19:30",
+   "estado": "Preview",
+   "detalle": "Scheduled",
+   "visitante": "Estrellas Orientales",
+   "visitante_id": 669,
+   "carreras_v": null,
+   "local": "Aguilas Cibaenas",
+   "local_id": 667,
+   "carreras_l": null,
+   "estadio": "Estadio Cibao",
+   "serie": "Regular Season"
+  },
+  {
+   "id": 851417,
+   "fecha": "2026-12-15",
+   "hora": "19:30",
+   "estado": "Preview",
+   "detalle": "Scheduled",
+   "visitante": "Tigres del Licey",
+   "visitante_id": 672,
+   "carreras_v": null,
+   "local": "Toros del Este",
+   "local_id": 668,
+   "carreras_l": null,
+   "estadio": "Estadio Francisco Micheli",
    "serie": "Regular Season"
   }
  ],

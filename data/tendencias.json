@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-10T23:49:38.672203-04:00",
-  "hora": "23:49",
-  "fecha": "10/12/2026",
+  "updated": "2026-12-11T00:00:01.803272-04:00",
+  "hora": "00:00",
+  "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "karl-anthony towns",
-      "trafico": "100+",
-      "noticia": "Even the Knicks’ worst-case scenario may enhance their legacy",
-      "enlace": "https://nypost.com/2026/12/10/sports/even-knicks-worst-case-scenario-may-enhance-their-legacy/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZqjUBcbPfP0P0piW6c7vIoliqLEAfi2GcD-IMBPD4QBKmxQ0LdSw_R_KXt7E"
-    },
     {
       "termino": "lakers - jazz",
       "trafico": "200+",
@@ -28,17 +21,17 @@
     },
     {
       "termino": "warriors - nuggets",
-      "trafico": "500+",
-      "noticia": "How to watch Warriors vs. Nuggets",
-      "enlace": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-nuggets-230000211.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVCJyMZn7dAlRLU899kVKfNBpXsKF9yQN8urwfqX8jrhKujCpOuf33rpI0fDc"
+      "trafico": "1000+",
+      "noticia": "Preview: Curry is back, but the Warriors still have work to do",
+      "enlace": "https://dubnationhq.com/p/preview-curry-is-back-but-the-warriors",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvA7utn5Bo2IPwa-Cx57QaZhnU1GpkzVpxPkQa7gim6V4xYpq7_nPRJVejcQI"
     },
     {
       "termino": "mavericks - trail blazers",
       "trafico": "200+",
-      "noticia": "Blazers Resume Action vs. Dallas Mavericks Tonight",
-      "enlace": "https://www.blazersedge.com/gameday-coverage/119537/portland-trail-blazers-dallas-mavericks-nba-preview-tv-start-time-injuries-deni-avdija-cooper-flagg-lillard-ja-morant",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKCQzHzksTJg0Yf2gyti_Org9QMXCNq9W3-PHC7yMwG7JVAnGN00-rnbPknBo"
+      "noticia": "Trail Blazers vs. Mavericks (Dec 10, 2026) Live Score",
+      "enlace": "https://www.espn.com/nba/game/_/gameId/401938765/trail-blazers-mavericks",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBtOYlmZilXaKmuBmjFNwsO1KSOViyogD_jN2cJXXpks2mMHkcmaGU1w5JbEI"
     },
     {
       "termino": "joven desaparecida franchesca peralta",
@@ -64,9 +57,9 @@
     {
       "termino": "heat - cavaliers",
       "trafico": "200+",
-      "noticia": "Heat seek defensive bounce-back against slumping Cavaliers",
-      "enlace": "https://www.cbssports.com/nba/news/heat-seek-defensive-bounce-back-against-slumping-cavaliers/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2lDBZmiGZ3KBqUT7ZgLtCK4_7rywrA31xX1VXJUajenYb_l8uvXUn9cYmSRQ"
+      "noticia": "Heat crush Cavaliers by 50 points in 139-89 rout",
+      "enlace": "https://www.cbssports.com/nba/news/heat-crush-cavaliers-by-50-points-in-139-89-rout/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpfNZ0kupNny1sfcTCioIyrXeWhOA71a8r5oho3BZGWGLXfFNJ8UAQSISW9A4"
     },
     {
       "termino": "hornets - knicks",
@@ -74,6 +67,13 @@
       "noticia": "Karl-Anthony Towns, Knicks rally past Hornets to snap 5-game skid",
       "enlace": "https://www.cbssports.com/nba/news/karl-anthony-towns-knicks-rally-past-hornets-to-snap-5-game-skid/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7hBlMU3vg7FtZ34C2DmrSYw6OLbMbwXWPbAy-gYFAWDCanxDQnfC65u_EDA"
+    },
+    {
+      "termino": "76ers - pistons",
+      "trafico": "1000+",
+      "noticia": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated",
+      "enlace": "https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDzL035DpPBpES__1YgHJmf69D3MVwtVs5EFBDwKRCaxrOdHlNOTyl2dUmS8A"
     }
   ]
 }
