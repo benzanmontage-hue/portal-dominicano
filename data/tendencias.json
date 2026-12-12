@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T22:06:39.001355-04:00",
-  "hora": "22:06",
+  "updated": "2026-12-11T22:16:59.265871-04:00",
+  "hora": "22:16",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tyson fury",
+      "trafico": "100+",
+      "noticia": "Fury vs Joshua LIVE: Boxing fight updates, undercard, results   text commentary",
+      "enlace": "https://www.bbc.com/sport/boxing/live/c61wr913dl8xt",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8T5Ns4GQvMVSJPFuaC7liHdjTSHgJywDu0MwO4AYz2yMfgAt5yKLtoGcYhX8"
+    },
     {
       "termino": "ethel caterham",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Bomberos controlan en un 90 % incendio en tienda de repuestos de vehículos",
       "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/11/lbc-auto-parts-incendio-controlado-por-bomberos-en-tienda/3746837",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0jeiOo4crYj4rLQTC9sSJdWStGU708cL4vsy319OjaX_Ce_QE9iP6acLadv0"
-    },
-    {
-      "termino": "leonor de borbón",
-      "trafico": "1000+",
-      "noticia": "La reina Letizia, Leonor y Sofía apuestan por los vaqueros en su felicitación de Navidad 2026",
-      "enlace": "https://www.elle.com/es/star-style/el-estilo-de/a74627683/reina-letizia-leonor-infanta-sofia-apuestan-por-vaqueros-felicitacion-navidad-2026/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT95JjIQvXr5fQSGuy4ueyqvASPoM1bqh3k5VdTjYSJ_7I90-WybIw5f87H-U"
     }
   ]
 }
