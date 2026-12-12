@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T20:43:36.388331-04:00",
-  "hora": "20:43",
+  "updated": "2026-12-11T20:54:04.379616-04:00",
+  "hora": "20:54",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "celtics - spurs",
+      "trafico": "1000+",
+      "noticia": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
+      "enlace": "https://www.nba.com/game/sas-vs-bos-0062600001",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE"
+    },
     {
       "termino": "festival presidente 2026 artistas",
       "trafico": "100+",
@@ -50,9 +57,9 @@
     {
       "termino": "incendio",
       "trafico": "100+",
-      "noticia": "Incendio afecta tienda de repuestos para vehículos en la avenida 27 de Febrero",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/11/bomberos-combaten-incendio-en-tienda-de-repuestos-lbc-auto-parts/3746804",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-ph94ssgejfs6rzPsytINzoq-_JePHIgdZ5lxnnoYKmg0i6Aco3Cuky6zLMQ"
+      "noticia": "Incendio en almacén de repuestos en la avenida 27 de Febrero moviliza a unos 60 bomberos",
+      "enlace": "https://listindiario.com/la-republica/20261211/reporta-incendio-cerca-estacion-gas-avenida-27-febrero_933440.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuQc2bZVVsAzhrngNHk9fuxmbMGp7c-1p9xlFMmLcqsDCtobbrVsZuImbbXzk"
     },
     {
       "termino": "leonor de borbón",
@@ -67,13 +74,6 @@
       "noticia": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
       "enlace": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSISnBtcbNmJU1ur_KkCTMTlgiHpxBN7sTm7AiOPqkosLGs7afLd1PNjZxSsTc"
-    },
-    {
-      "termino": "real",
-      "trafico": "500+",
-      "noticia": "Michael Olise’s ‘Dream Destination’ Revealed—and It’s Not Real Madrid",
-      "enlace": "https://www.si.com/soccer/michael-olise-dream-destination-revealed-not-real-madrid",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgJ1eK1E8Waojrdp7ytd8jdRuBB1PBTXSqM8KhBzEe6Th5xlqjkoziVMJ-aDo"
     }
   ]
 }
