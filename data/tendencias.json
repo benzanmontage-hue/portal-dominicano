@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-12T11:48:47.586884-04:00",
-  "hora": "11:48",
+  "updated": "2026-12-12T11:59:12.029323-04:00",
+  "hora": "11:59",
   "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "villarreal - rayo vallecano",
+      "trafico": "100+",
+      "noticia": "Iñigo: “Reencontrarse con personas a las que se quiere mucho es ilusionante”",
+      "enlace": "https://as.com/futbol/inigo-reencontrarse-con-personas-a-las-que-se-quiere-mucho-es-ilusionante-f202612-n/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIPWnt28Glb16txbjoHPGqpVHreE8lXLnkhvU2vCn88J-ZVD0Q3Z51vDd7SPI"
+    },
     {
       "termino": "levante - alavés",
       "trafico": "1000+",
@@ -15,9 +22,9 @@
     {
       "termino": "daniel ortega nicaragua",
       "trafico": "200+",
-      "noticia": "What Happens to Costa Rica if Daniel Ortega Dies",
-      "enlace": "https://ticotimes.net/2026/12/11/daniel-ortega-ill-nicaragua-succession-costa-rica",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTOlhNdjxfq-FiTFvxxGqORb7Dg5nFYR6XllOZW0Mn2KvZNjGiN8VOhkWIsbM"
+      "noticia": "Reportan a Daniel Ortega hospitalizado y en estado grave",
+      "enlace": "https://elnacional.com.do/mundo/reportan-daniel-ortega-hospitalizado-grave_588624.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvqj63HPtc9uxCluvcvvBM60cRPS8ciVCc4Sq5p0pBtL_RBUu3dizDSi361Gg"
     },
     {
       "termino": "leones del escogido",
@@ -29,9 +36,9 @@
     {
       "termino": "seguridad social",
       "trafico": "100+",
-      "noticia": "CNSS destaca avances en salud, pensiones y riesgos laborales",
-      "enlace": "https://almomento.net/cnss-destaca-avances-en-salud-pensiones-y-riesgos-laborales/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb8LYfIfcHNfSHnRWHlZu4NHeYJ4_8f0lCX1HVMjWE8H-4P-rzUttsnYFNpfA"
+      "noticia": "Dong Nai Social Insurance lanza una campaña para promover el aumento de la participación en los seguros sociales y de salud.",
+      "enlace": "https://www.vietnam.vn/es/bao-hiem-xa-hoi-dong-nai-ra-quan-tuyen-truyen-phat-trien-nguoi-tham-gia-bao-hiem-xa-hoi-bao-hiem-y-te",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3rZhC533YDVOan7tDxhwMXkysh-aenJm6JugTfU_k_DIq_0kINpZKh5ippas"
     },
     {
       "termino": "prisión preventiva",
@@ -55,13 +62,6 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
     },
     {
-      "termino": "tabla de posiciones",
-      "trafico": "200+",
-      "noticia": "Celtics 94-84 Spurs (11 de Dic., 2026) Resultado Final",
-      "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401909456/spurs-celtics",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4gCGCPzgxzUasUqgsM0vd3pBGRg9fAvidNMV1OBAW_8G8AYWfuCeF8YwaKHc"
-    },
-    {
       "termino": "resultados lidom",
       "trafico": "200+",
       "noticia": "La mejor temporada de debut en la historia de cada equipo",
@@ -71,9 +71,9 @@
     {
       "termino": "lidom",
       "trafico": "2000+",
-      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
+      "noticia": "Águilas, Escogido y Estrellas dominan jornada béisbol de RD",
+      "enlace": "https://almomento.net/aguilas-escogido-y-estrellas-dominan-jornada-beisbol-de-rd/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLJfo93DKu6ED6eFVs82eHUp3PggdffvhINfv3gmF9T0eKZgXLu8gmpdJ0Rug"
     }
   ]
 }
