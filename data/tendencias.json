@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-12T13:01:47.234773-04:00",
-  "hora": "13:01",
+  "updated": "2026-12-12T13:12:13.212078-04:00",
+  "hora": "13:12",
   "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "málaga - barcelona",
+      "trafico": "500+",
+      "noticia": "Barcelona: alineación y probabilidades vs Málaga",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17629776/barcelona-vs-malaga-laliga-alineaciones-probabilidades",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqptWsV6XBwiJf_Hw476Avqzrmgb4Zi4G7NSWkT5Hys0g8IbgBlMw6mjDNsvk"
+    },
+    {
+      "termino": "manchester city - chelsea",
+      "trafico": "200+",
+      "noticia": "Chelsea fans’ preferred lineup against Manchester City: The Next Strongest XI",
+      "enlace": "https://weaintgotnohistory.sbnation.com/premier-league/174744/chelsea-fans-preferred-lineup-against-manchester-city-the-next-strongest-xi",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHahxjoSvj1u-cresHmlqCAcu36wDkqDEtwFWkK1OChzEm0qWyBdkKBZPxaac"
+    },
     {
       "termino": "al-nassr - al-shabab",
       "trafico": "200+",
@@ -14,10 +28,17 @@
     },
     {
       "termino": "psg - paris fc",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Le Derby de Paris en direct ! PSG - PFC sur ICI Paris Ile de France",
       "enlace": "https://www.ici.fr/ile-de-france/paris-75/paris/le-derby-de-paris-en-direct-psg-pfc-sur-ici-paris-ile-de-france-5409210",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIvg4GAWxFSOweYFLx6hV8R8RblAWXPIvWW_lHEAPKAJiDM5fjDswQ-TbgNQI"
+    },
+    {
+      "termino": "liverpool - leeds",
+      "trafico": "100+",
+      "noticia": "Team news: Confirmed Liverpool line-up v Leeds United",
+      "enlace": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-leeds-united",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOlTw44HsgTZlSS91kA0A6_oZBPnAqxTXNdnISJF-g01-QMT7Wd23WyXYpL-c"
     },
     {
       "termino": "villarreal - rayo vallecano",
@@ -28,7 +49,7 @@
     },
     {
       "termino": "estrellas orientales",
-      "trafico": "100+",
+      "trafico": "2000+",
       "noticia": "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
       "enlace": "https://www.mlb.com/es/news/mateo-y-lester-encabezan-triunfo-de-estrellas-en-la-lidom",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHqf42La1Z5-Mv0n6sEjyv1T5Aeh9ui5WPEGWxpLJ2oc516CVRuL0EJmlpOjA"
@@ -53,27 +74,6 @@
       "noticia": "EN VIVO: Leones del Escogido vs. Toros del Este",
       "enlace": "https://www.mlb.com/es/video/lidom-live-escogido-vs-toros-251663",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-EKdN_R1P4Q7M0xLTKuxRWRddPrSh0frsU9A9a5fxzg1qW2VWhbeFR6Ah7r8"
-    },
-    {
-      "termino": "seguridad social",
-      "trafico": "100+",
-      "noticia": "CNSS destaca avances en salud, pensiones y riesgos laborales",
-      "enlace": "https://almomento.net/cnss-destaca-avances-en-salud-pensiones-y-riesgos-laborales/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb8LYfIfcHNfSHnRWHlZu4NHeYJ4_8f0lCX1HVMjWE8H-4P-rzUttsnYFNpfA"
-    },
-    {
-      "termino": "prisión preventiva",
-      "trafico": "500+",
-      "noticia": "Caso Rompeolas: dictan 18 meses de prisión preventiva a Willi Zorrilla y César Augusto Rodríguez",
-      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/11/imponen-18-meses-de-prision-preventiva-a-dos-en-caso-rompeolas/3747155",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvuPCQgDLXbXLz3mWCtQlYF21cpjmijlsnpLE6vttdBRmhql-du93bGFeFo94"
-    },
-    {
-      "termino": "acusación",
-      "trafico": "100+",
-      "noticia": "Venció el plazo para presentar acusación por el Caso SENASA",
-      "enlace": "https://almomento.net/vencio-el-plazo-para-presentar-acusacion-por-el-caso-senasa/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm1UKoVGpMsd5CYSOL79Uw8QhvHaLDJf4gTFB8JhNVUiOSJAcioarUuC6xyF8"
     }
   ]
 }
