@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-12T12:09:34.473724-04:00",
-  "hora": "12:09",
+  "updated": "2026-12-12T12:19:58.009383-04:00",
+  "hora": "12:19",
   "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "al-nassr - al-shabab",
+      "trafico": "200+",
+      "noticia": "Third match running: Double foreign absence blow for Al-Nassr ahead of Al-Shabab derby",
+      "enlace": "https://www.goal.com/en/news/third-match-running-double-foreign-absence-blow-for-al-nassr-ahead-of-al-shabab-derby/blt816587f3cccdb857",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRw9yMlvetw0-f7Lx5xNieqJTSqDpozecBXIh9T1Xha9-LhCajIIRYLKRXlM"
+    },
     {
       "termino": "psg - paris fc",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "EN VIVO: Águilas Cibaeñas vs. Tigres del Licey",
       "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251664",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
-    },
-    {
-      "termino": "resultados lidom",
-      "trafico": "200+",
-      "noticia": "La mejor temporada de debut en la historia de cada equipo",
-      "enlace": "https://www.mlb.com/es/news/la-mejor-temporada-de-debut-en-la-historia-de-cada-equipo-de-mlb",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZl46EGHgBGInOcOqozzT1NMG_3U4NnvN2vNQ-HSmySe56NW8o0fFTgvW_-m8"
     }
   ]
 }
