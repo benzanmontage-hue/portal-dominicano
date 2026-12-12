@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T23:51:24.742247-04:00",
-  "hora": "23:51",
-  "fecha": "11/12/2026",
+  "updated": "2026-12-12T00:02:01.143548-04:00",
+  "hora": "00:02",
+  "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "aguilas cibaeñas",
+      "trafico": "500+",
+      "noticia": "EN VIVO: Águilas Cibaeñas vs. Tigres del Licey",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251664",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
+    },
     {
       "termino": "resultados lidom",
       "trafico": "200+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "baylor scheierman",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "How Celtics used NBA Cup and travel to rally and save season",
       "enlace": "https://www.celticsblog.com/boston-celtics-news/152084/how-celtics-used-nba-cup-and-travel-to-rally-and-save-season",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQathhz5jjAIOQKn4YXh1gcT1Ewhn7qD80OziaX7EXZL2Hwo0WxTf-FDmi11qI"
@@ -35,7 +42,7 @@
     },
     {
       "termino": "ethel caterham",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "World’s oldest person, Ethel Caterham, dies aged 117 in England",
       "enlace": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuZ9ddKHVicjwD84Up5S-rnOaUevgXt52fYZhFqLViFeLYgaVWe7iy3_OEH6o"
@@ -50,16 +57,16 @@
     {
       "termino": "festival presidente 2026 artistas",
       "trafico": "200+",
-      "noticia": "Festival Presidente 2026: revelan los horarios de los artistas",
-      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/10/festival-presidente-2026-artistas-y-horarios-confirmados/3746251",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0I0pYeqQTLFVSSPU0GeCmdS72VEad2piAYe92UKZ5njz-CKWM9HQPaXWECvw"
+      "noticia": "Programación de Festival Presidente 2026: cartelera, horarios y escenarios",
+      "enlace": "https://listindiario.com/entretenimiento/conciertos/20261210/programacion-festival-presidente-2026-cartel-horarios-escenarios_933322.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNiiEK42JpjObRGyIpdowGjwy9wB1hIb5KPX3AgUUgrj6X2rFTW-p9lC0YweQ"
     },
     {
       "termino": "cuba",
       "trafico": "200+",
-      "noticia": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
-      "enlace": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtklAlVh6GqC_9yHjQEuBNj2CllYKh2boXu5NcMUbg_Mk4rcZMoP-uXTtAig"
+      "noticia": "A Cuban Coup for the Holidays",
+      "enlace": "https://www.theatlantic.com/national-security/2026/12/cuba-regime-venezuela-trump/689758/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRt-IfWj3j9UjjDYrPan2lF5aw5p3sqVLnKXSexRc9Wq9BNXzbZRLahug06QMc"
     },
     {
       "termino": "pista de aterrizaje",
@@ -67,13 +74,6 @@
       "noticia": "Arranca construcción de pista del aeropuerto internacional de Playa Grande",
       "enlace": "https://www.arecoa.com/aeropuertos/2026/12/11/arranca-construccion-de-pista-del-aeropuerto-internacional-de-playa-grande/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSRdbbfdoLF1DYQkoaCj3rLal0b2wTjdDq7nj86zkNLzzHc7mbj0M1O4tj8w8"
-    },
-    {
-      "termino": "elche – séville",
-      "trafico": "100+",
-      "noticia": "Séville vise une troisième victoire d affilée face à l Elche",
-      "enlace": "https://www.tufutbolero.com/fr/actualites/seville-vise-une-troisieme-victoire-d-affilee-face-a-l-elche-d77a77",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCvdYy93mZ49qLpVK02VXd4D5zdlE5JWdPBWZRSALgITyQxolKx44Zf0n9-UI"
     }
   ]
 }
