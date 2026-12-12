@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T22:48:11.967830-04:00",
-  "hora": "22:48",
+  "updated": "2026-12-11T22:58:34.503095-04:00",
+  "hora": "22:58",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "baylor scheierman",
+      "trafico": "100+",
+      "noticia": "How Celtics used NBA Cup and travel to rally and save season",
+      "enlace": "https://www.celticsblog.com/boston-celtics-news/152084/how-celtics-used-nba-cup-and-travel-to-rally-and-save-season",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQathhz5jjAIOQKn4YXh1gcT1Ewhn7qD80OziaX7EXZL2Hwo0WxTf-FDmi11qI"
+    },
     {
       "termino": "lidom hoy",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "ethel caterham",
       "trafico": "200+",
-      "noticia": "World’s oldest person, Ethel Caterham, dies aged 117 in England",
-      "enlace": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuZ9ddKHVicjwD84Up5S-rnOaUevgXt52fYZhFqLViFeLYgaVWe7iy3_OEH6o"
+      "noticia": "British woman who was world s oldest person dies aged 117",
+      "enlace": "https://www.bbc.com/news/articles/cj1dv1576x6qo",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4dS8Frpp2I6vhRuC5TgpAotOHoWkVFx5Q0QNl1QDGD4B4t_gYXonfRT9PuK4"
     },
     {
       "termino": "celtics - spurs",
@@ -67,13 +74,6 @@
       "noticia": "Con Dituro en duda y Cepeda como alternativa, Elche buscará frenar al Sevilla de Suazo",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17623223/dituro-lucas-cepeda-elche-vs-sevilla-gabriel-suazo-laliga",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcy5Qbt1NM8hOrz8_rKZ0Urn7uw2NlcBgxLte5p8_ApxAnA4lcIkzLKpJPogo"
-    },
-    {
-      "termino": "embargo",
-      "trafico": "2000+",
-      "noticia": "Embargan cuentas de la ADP por reclamo de RD$800 millones",
-      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/11/embargan-cuentas-de-la-adp-por-reclamo-de-rd800-millones/3746820",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNBHwhf47jyKNG02ejLmK4uBeaMkV6oW3vXDXj02wIHNOrnEH9Coj4MIHkPbU"
     }
   ]
 }
