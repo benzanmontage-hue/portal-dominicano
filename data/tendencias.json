@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T09:43:21.081852-04:00",
-  "hora": "09:43",
+  "updated": "2026-12-12T09:53:44.502440-04:00",
+  "hora": "09:53",
   "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -22,9 +22,9 @@
     {
       "termino": "leones del escogido",
       "trafico": "200+",
-      "noticia": "Leones del Escogido realizan cambios en su cuerpo de entrenadores",
-      "enlace": "https://www.mlb.com/es/news/leones-realizan-cambios-en-su-coaching-staff",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDNDbuziPKqUqUqYRbHxnOmiYsM72mKURGF8lo2wu3Mavqfwk1PDyr-KvGT2Q"
+      "noticia": "EN VIVO: Leones del Escogido vs. Toros del Este",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-escogido-vs-toros-251663",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-EKdN_R1P4Q7M0xLTKuxRWRddPrSh0frsU9A9a5fxzg1qW2VWhbeFR6Ah7r8"
     },
     {
       "termino": "seguridad social",
@@ -48,6 +48,13 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaj7Q6RD4LjYCDP0yUkcAJrqT_yK3sJRVfTFDW7Lq3E0j27GstBtrn1G-XbzY"
     },
     {
+      "termino": "lidom posiciones",
+      "trafico": "500+",
+      "noticia": "Águilas, Escogido y Estrellas dominan jornada béisbol de RD",
+      "enlace": "https://almomento.net/aguilas-escogido-y-estrellas-dominan-jornada-beisbol-de-rd/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLJfo93DKu6ED6eFVs82eHUp3PggdffvhINfv3gmF9T0eKZgXLu8gmpdJ0Rug"
+    },
+    {
       "termino": "tabla de posiciones",
       "trafico": "200+",
       "noticia": "Celtics 94-84 Spurs (11 de Dic., 2026) Resultado Final",
@@ -63,17 +70,10 @@
     },
     {
       "termino": "lidom",
-      "trafico": "2000+",
-      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
-    },
-    {
-      "termino": "cavan biggio",
-      "trafico": "200+",
-      "noticia": "Águilas suman experiencia de MLB con la firma del utility Cavan Biggio",
-      "enlace": "https://aguilas.com.do/aguilas-suman-experiencia-de-mlb-con-la-firma-del-utility-cavan-biggio/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI2-1VwYGZFkxdz28Wgk-tsHQ12czwLl3w5sNioU5648wR2uYqt_RoiGcNkVk"
+      "trafico": "1000+",
+      "noticia": "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
+      "enlace": "https://www.mlb.com/es/news/mateo-y-lester-encabezan-triunfo-de-estrellas-en-la-lidom",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHqf42La1Z5-Mv0n6sEjyv1T5Aeh9ui5WPEGWxpLJ2oc516CVRuL0EJmlpOjA"
     }
   ]
 }
