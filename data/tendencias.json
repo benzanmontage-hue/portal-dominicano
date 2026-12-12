@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T12:19:58.009383-04:00",
-  "hora": "12:19",
+  "updated": "2026-12-12T12:30:24.630296-04:00",
+  "hora": "12:30",
   "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -17,7 +17,7 @@
       "trafico": "200+",
       "noticia": "Le Derby de Paris en direct ! PSG - PFC sur ICI Paris Ile de France",
       "enlace": "https://www.ici.fr/ile-de-france/paris-75/paris/le-derby-de-paris-en-direct-psg-pfc-sur-ici-paris-ile-de-france-5409210",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYws3ZTrCq2I6u0cBk_akS4IfsHYlrz2vjeyYfRs-BsxAAD72JDIHm0U6eVLs"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIvg4GAWxFSOweYFLx6hV8R8RblAWXPIvWW_lHEAPKAJiDM5fjDswQ-TbgNQI"
     },
     {
       "termino": "villarreal - rayo vallecano",
@@ -25,6 +25,13 @@
       "noticia": "Iñigo: “Reencontrarse con personas a las que se quiere mucho es ilusionante”",
       "enlace": "https://as.com/futbol/inigo-reencontrarse-con-personas-a-las-que-se-quiere-mucho-es-ilusionante-f202612-n/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIPWnt28Glb16txbjoHPGqpVHreE8lXLnkhvU2vCn88J-ZVD0Q3Z51vDd7SPI"
+    },
+    {
+      "termino": "estrellas orientales",
+      "trafico": "100+",
+      "noticia": "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
+      "enlace": "https://www.mlb.com/es/news/mateo-y-lester-encabezan-triunfo-de-estrellas-en-la-lidom",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHqf42La1Z5-Mv0n6sEjyv1T5Aeh9ui5WPEGWxpLJ2oc516CVRuL0EJmlpOjA"
     },
     {
       "termino": "levante - alavés",
@@ -67,13 +74,6 @@
       "noticia": "Este viernes vence plazo para que MP presente acusación contra Santiago Hazim y demás imputados",
       "enlace": "https://listindiario.com/la-republica/20261211/viernes-vence-plazo-mp-presente-acusacion-santiago-hazim-imputados_933427.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaj7Q6RD4LjYCDP0yUkcAJrqT_yK3sJRVfTFDW7Lq3E0j27GstBtrn1G-XbzY"
-    },
-    {
-      "termino": "aguilas cibaeñas",
-      "trafico": "100+",
-      "noticia": "EN VIVO: Águilas Cibaeñas vs. Tigres del Licey",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-licey-251664",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAVCW_vLBHfdhfEvOVicrvXTAW3oUO87PoBywquGLuqKqsA28Mre6aYOOgEn0"
     }
   ]
 }
