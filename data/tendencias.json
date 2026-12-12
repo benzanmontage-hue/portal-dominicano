@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T22:58:34.503095-04:00",
-  "hora": "22:58",
+  "updated": "2026-12-11T23:08:54.346427-04:00",
+  "hora": "23:08",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lidom",
+      "trafico": "1000+",
+      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
+    },
     {
       "termino": "baylor scheierman",
       "trafico": "100+",
@@ -13,16 +20,16 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQathhz5jjAIOQKn4YXh1gcT1Ewhn7qD80OziaX7EXZL2Hwo0WxTf-FDmi11qI"
     },
     {
-      "termino": "lidom hoy",
-      "trafico": "200+",
-      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
+      "termino": "cavan biggio",
+      "trafico": "500+",
+      "noticia": "Águilas suman experiencia de MLB con la firma del utility Cavan Biggio",
+      "enlace": "https://aguilas.com.do/aguilas-suman-experiencia-de-mlb-con-la-firma-del-utility-cavan-biggio/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI2-1VwYGZFkxdz28Wgk-tsHQ12czwLl3w5sNioU5648wR2uYqt_RoiGcNkVk"
     },
     {
       "termino": "tyson fury",
       "trafico": "100+",
-      "noticia": "Fury vs Joshua LIVE: Boxing fight updates, undercard, results   text commentary",
+      "noticia": "Fury vs Joshua LIVE: Result, scorecards, stats   reaction as Anthony Joshua defeats Tyson Fury",
       "enlace": "https://www.bbc.com/sport/boxing/live/c61wr913dl8xt",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRVYdov_T0hxe0k_XUkQTtUfNNUYdPiPpUNatjRXNcAOzJVn-ZbnfzdS5diik"
     },
@@ -67,13 +74,6 @@
       "noticia": "Séville vise une troisième victoire d affilée face à l Elche",
       "enlace": "https://www.tufutbolero.com/fr/actualites/seville-vise-une-troisieme-victoire-d-affilee-face-a-l-elche-d77a77",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCvdYy93mZ49qLpVK02VXd4D5zdlE5JWdPBWZRSALgITyQxolKx44Zf0n9-UI"
-    },
-    {
-      "termino": "elche c. f. - sevilla",
-      "trafico": "500+",
-      "noticia": "Con Dituro en duda y Cepeda como alternativa, Elche buscará frenar al Sevilla de Suazo",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17623223/dituro-lucas-cepeda-elche-vs-sevilla-gabriel-suazo-laliga",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcy5Qbt1NM8hOrz8_rKZ0Urn7uw2NlcBgxLte5p8_ApxAnA4lcIkzLKpJPogo"
     }
   ]
 }
