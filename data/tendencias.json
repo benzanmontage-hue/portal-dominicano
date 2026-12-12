@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T20:54:04.379616-04:00",
-  "hora": "20:54",
+  "updated": "2026-12-11T21:04:24.934691-04:00",
+  "hora": "21:04",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "ethel caterham",
+      "trafico": "100+",
+      "noticia": "British woman who was world s oldest person dies aged 117",
+      "enlace": "https://www.bbc.com/news/articles/cj1dv1576x6qo",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4dS8Frpp2I6vhRuC5TgpAotOHoWkVFx5Q0QNl1QDGD4B4t_gYXonfRT9PuK4"
+    },
     {
       "termino": "celtics - spurs",
       "trafico": "1000+",
@@ -57,9 +64,9 @@
     {
       "termino": "incendio",
       "trafico": "100+",
-      "noticia": "Incendio en almacén de repuestos en la avenida 27 de Febrero moviliza a unos 60 bomberos",
-      "enlace": "https://listindiario.com/la-republica/20261211/reporta-incendio-cerca-estacion-gas-avenida-27-febrero_933440.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuQc2bZVVsAzhrngNHk9fuxmbMGp7c-1p9xlFMmLcqsDCtobbrVsZuImbbXzk"
+      "noticia": "Bomberos controlan en un 90 % incendio en tienda de repuestos de vehículos",
+      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/11/lbc-auto-parts-incendio-controlado-por-bomberos-en-tienda/3746837",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0jeiOo4crYj4rLQTC9sSJdWStGU708cL4vsy319OjaX_Ce_QE9iP6acLadv0"
     },
     {
       "termino": "leonor de borbón",
@@ -67,13 +74,6 @@
       "noticia": "Juan Avellaneda analiza los looks de los Reyes y sus hijas en la felicitación de Navidad: «Habría jugado co...",
       "enlace": "https://okdiario.com/cool/casa-real/juan-avellaneda-analiza-looks-reyes-sus-hijas-felicitacion-navidad-habria-jugado-mirada-mas-invernal-elevada-21374383",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK8fjFYJIWdHM23IML-3_B7HQwjCm7ZX6kwmfkVpcKX83CcD-wAag_FT7ja_w"
-    },
-    {
-      "termino": "injustice 3",
-      "trafico": "200+",
-      "noticia": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
-      "enlace": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSISnBtcbNmJU1ur_KkCTMTlgiHpxBN7sTm7AiOPqkosLGs7afLd1PNjZxSsTc"
     }
   ]
 }
