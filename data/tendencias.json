@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-12T09:32:59.244468-04:00",
-  "hora": "09:32",
+  "updated": "2026-12-12T09:43:21.081852-04:00",
+  "hora": "09:43",
   "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "levante – deportivo alavés",
+      "trafico": "100+",
+      "noticia": "Levante vs Alavés: Spanish La Liga stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/c3j4r0j700qkt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+    },
     {
       "termino": "levante - alavés",
       "trafico": "200+",
@@ -20,8 +27,15 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDNDbuziPKqUqUqYRbHxnOmiYsM72mKURGF8lo2wu3Mavqfwk1PDyr-KvGT2Q"
     },
     {
-      "termino": "prisión preventiva",
+      "termino": "seguridad social",
       "trafico": "100+",
+      "noticia": "CNSS destaca avances en salud, pensiones y riesgos laborales",
+      "enlace": "https://almomento.net/cnss-destaca-avances-en-salud-pensiones-y-riesgos-laborales/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb8LYfIfcHNfSHnRWHlZu4NHeYJ4_8f0lCX1HVMjWE8H-4P-rzUttsnYFNpfA"
+    },
+    {
+      "termino": "prisión preventiva",
+      "trafico": "200+",
       "noticia": "Prisión preventiva para Eliezel Salvador (el Chey), imputado de violación con anulación química de la voluntad y feminicidio en contexto sexualizado",
       "enlace": "https://pgr.gob.do/prision-preventiva-para-eliezel-salvador-el-chey-imputado-de-violacion-con-anulacion-quimica-de-la-voluntad-y-feminicidio-en-contexto-sexualizado/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfmiC17DNzpuvPr7T77gRWl7Q9ldBMZLoB12WX2VrouArV6CLgeGUS_nVaTG4"
@@ -60,20 +74,6 @@
       "noticia": "Águilas suman experiencia de MLB con la firma del utility Cavan Biggio",
       "enlace": "https://aguilas.com.do/aguilas-suman-experiencia-de-mlb-con-la-firma-del-utility-cavan-biggio/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI2-1VwYGZFkxdz28Wgk-tsHQ12czwLl3w5sNioU5648wR2uYqt_RoiGcNkVk"
-    },
-    {
-      "termino": "tyson fury",
-      "trafico": "200+",
-      "noticia": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
-      "enlace": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7fx3mfmOY1jH5yHYxVhA64DMskrrs8mh_fxErZd9OThMJ6QHC7vlVHKH3SEo"
-    },
-    {
-      "termino": "ethel caterham",
-      "trafico": "500+",
-      "noticia": "Ethel Caterham, World’s Oldest Person, Dies at 117",
-      "enlace": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQTWU9TvgxuKuenbpE1SKMThe_jP7pdsr_IGxmvzMslIIirLTGTttspyFeW_U"
     }
   ]
 }
