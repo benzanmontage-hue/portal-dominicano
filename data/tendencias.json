@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-11T22:16:59.265871-04:00",
-  "hora": "22:16",
+  "updated": "2026-12-11T22:27:19.632366-04:00",
+  "hora": "22:27",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "cavan biggio",
+      "trafico": "500+",
+      "noticia": "Águilas suman experiencia de MLB con la firma del utility Cavan Biggio",
+      "enlace": "https://aguilas.com.do/aguilas-suman-experiencia-de-mlb-con-la-firma-del-utility-cavan-biggio/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI2-1VwYGZFkxdz28Wgk-tsHQ12czwLl3w5sNioU5648wR2uYqt_RoiGcNkVk"
+    },
+    {
       "termino": "tyson fury",
       "trafico": "100+",
       "noticia": "Fury vs Joshua LIVE: Boxing fight updates, undercard, results   text commentary",
       "enlace": "https://www.bbc.com/sport/boxing/live/c61wr913dl8xt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8T5Ns4GQvMVSJPFuaC7liHdjTSHgJywDu0MwO4AYz2yMfgAt5yKLtoGcYhX8"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuhikfWPnb1DpMi-bKo4ggRFM2xsdhgpuFZqGxpAJE4zDiHjtaqWMdu2cNIec"
     },
     {
       "termino": "ethel caterham",
       "trafico": "200+",
-      "noticia": "British woman who was world s oldest person dies aged 117",
-      "enlace": "https://www.bbc.com/news/articles/cj1dv1576x6qo",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4dS8Frpp2I6vhRuC5TgpAotOHoWkVFx5Q0QNl1QDGD4B4t_gYXonfRT9PuK4"
+      "noticia": "World’s oldest person, Ethel Caterham, dies aged 117 in England",
+      "enlace": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuZ9ddKHVicjwD84Up5S-rnOaUevgXt52fYZhFqLViFeLYgaVWe7iy3_OEH6o"
     },
     {
       "termino": "celtics - spurs",
@@ -67,13 +74,6 @@
       "noticia": "Embargan cuentas de la ADP por reclamo de RD$800 millones",
       "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/11/embargan-cuentas-de-la-adp-por-reclamo-de-rd800-millones/3746820",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNBHwhf47jyKNG02ejLmK4uBeaMkV6oW3vXDXj02wIHNOrnEH9Coj4MIHkPbU"
-    },
-    {
-      "termino": "incendio",
-      "trafico": "100+",
-      "noticia": "Bomberos controlan en un 90 % incendio en tienda de repuestos de vehículos",
-      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/11/lbc-auto-parts-incendio-controlado-por-bomberos-en-tienda/3746837",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0jeiOo4crYj4rLQTC9sSJdWStGU708cL4vsy319OjaX_Ce_QE9iP6acLadv0"
     }
   ]
 }
