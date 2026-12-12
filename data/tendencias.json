@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-12T11:59:12.029323-04:00",
-  "hora": "11:59",
+  "updated": "2026-12-12T12:09:34.473724-04:00",
+  "hora": "12:09",
   "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "psg - paris fc",
+      "trafico": "200+",
+      "noticia": "Le Derby de Paris en direct ! PSG - PFC sur ICI Paris Ile de France",
+      "enlace": "https://www.ici.fr/ile-de-france/paris-75/paris/le-derby-de-paris-en-direct-psg-pfc-sur-ici-paris-ile-de-france-5409210",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYws3ZTrCq2I6u0cBk_akS4IfsHYlrz2vjeyYfRs-BsxAAD72JDIHm0U6eVLs"
+    },
     {
       "termino": "villarreal - rayo vallecano",
       "trafico": "100+",
@@ -36,9 +43,9 @@
     {
       "termino": "seguridad social",
       "trafico": "100+",
-      "noticia": "Dong Nai Social Insurance lanza una campaña para promover el aumento de la participación en los seguros sociales y de salud.",
-      "enlace": "https://www.vietnam.vn/es/bao-hiem-xa-hoi-dong-nai-ra-quan-tuyen-truyen-phat-trien-nguoi-tham-gia-bao-hiem-xa-hoi-bao-hiem-y-te",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3rZhC533YDVOan7tDxhwMXkysh-aenJm6JugTfU_k_DIq_0kINpZKh5ippas"
+      "noticia": "CNSS destaca avances en salud, pensiones y riesgos laborales",
+      "enlace": "https://almomento.net/cnss-destaca-avances-en-salud-pensiones-y-riesgos-laborales/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb8LYfIfcHNfSHnRWHlZu4NHeYJ4_8f0lCX1HVMjWE8H-4P-rzUttsnYFNpfA"
     },
     {
       "termino": "prisión preventiva",
@@ -67,13 +74,6 @@
       "noticia": "La mejor temporada de debut en la historia de cada equipo",
       "enlace": "https://www.mlb.com/es/news/la-mejor-temporada-de-debut-en-la-historia-de-cada-equipo-de-mlb",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZl46EGHgBGInOcOqozzT1NMG_3U4NnvN2vNQ-HSmySe56NW8o0fFTgvW_-m8"
-    },
-    {
-      "termino": "lidom",
-      "trafico": "2000+",
-      "noticia": "Águilas, Escogido y Estrellas dominan jornada béisbol de RD",
-      "enlace": "https://almomento.net/aguilas-escogido-y-estrellas-dominan-jornada-beisbol-de-rd/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLJfo93DKu6ED6eFVs82eHUp3PggdffvhINfv3gmF9T0eKZgXLu8gmpdJ0Rug"
     }
   ]
 }
