@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12T09:53:41.499159-04:00",
+  "updated": "2026-12-12T10:04:05.000788-04:00",
   "fecha": "12/12/2026",
-  "hora": "09:53",
+  "hora": "10:04",
   "total_juegos": 53,
   "juegos": [
     {
       "compania": "Nacional",
       "juego": "Billetes Domingo",
       "numeros": [
-        "140910",
-        "109080",
-        "080020"
+        "140908",
+        "109073",
+        "080011"
       ],
       "fecha": "2026-11-08T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d488"
@@ -19,9 +19,9 @@
       "compania": "Nacional",
       "juego": "Gana Más",
       "numeros": [
-        "27",
-        "82",
-        "64"
+        "25",
+        "73",
+        "62"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d482"
@@ -30,11 +30,11 @@
       "compania": "Nacional",
       "juego": "Juega + Pega +",
       "numeros": [
-        "06",
-        "07",
-        "22",
-        "18",
-        "28"
+        "04",
+        "01",
+        "20",
+        "16",
+        "25"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d48e"
@@ -43,9 +43,9 @@
       "compania": "Nacional",
       "juego": "Lotería Nacional",
       "numeros": [
-        "07",
-        "28",
-        "57"
+        "00",
+        "19",
+        "48"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d47c"
@@ -54,11 +54,11 @@
       "compania": "Loteria Real",
       "juego": "Chance Real",
       "numeros": [
-        "71",
-        "55",
-        "57",
-        "43",
-        "29"
+        "68",
+        "46",
+        "51",
+        "42",
+        "21"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "69fd98465e76585b602695be"
@@ -67,9 +67,9 @@
       "compania": "Loteria Real",
       "juego": "Lotería Real Noche",
       "numeros": [
-        "12",
-        "81",
-        "85"
+        "07",
+        "80",
+        "83"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a97691c445bdb3562dc7f17"
@@ -78,10 +78,10 @@
       "compania": "Loteria Real",
       "juego": "Loto Pool",
       "numeros": [
-        "85",
-        "47",
-        "83",
-        "44"
+        "78",
+        "42",
+        "79",
+        "35"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4c6"
@@ -90,10 +90,10 @@
       "compania": "Loteria Real",
       "juego": "Loto Pool Noche",
       "numeros": [
-        "29",
-        "87",
-        "00",
-        "82"
+        "26",
+        "83",
+        "98",
+        "75"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "69fd98465e76585b602695cc"
@@ -102,12 +102,12 @@
       "compania": "Loteria Real",
       "juego": "Loto Real",
       "numeros": [
-        "22",
-        "13",
-        "37",
-        "41",
-        "34",
-        "09"
+        "15",
+        "04",
+        "35",
+        "38",
+        "28",
+        "06"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4a8"
@@ -116,9 +116,9 @@
       "compania": "Loteria Real",
       "juego": "Nueva Yol Real",
       "numeros": [
-        "91",
-        "66",
-        "76"
+        "84",
+        "59",
+        "71"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4cc"
@@ -127,10 +127,10 @@
       "compania": "Loteria Real",
       "juego": "Pega 4 Real",
       "numeros": [
-        "0",
-        "5",
-        "7",
-        "8"
+        "3",
+        "8",
+        "2",
+        "0"
       ],
       "fecha": "2026-03-31T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4c0"
@@ -139,9 +139,9 @@
       "compania": "Loteria Real",
       "juego": "Quiniela Real",
       "numeros": [
-        "24",
-        "57",
-        "95"
+        "16",
+        "50",
+        "88"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4ae"
@@ -150,7 +150,7 @@
       "compania": "Loteria Real",
       "juego": "Repartidera Real",
       "numeros": [
-        "52"
+        "51"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "69fd98465e76585b602695c5"
@@ -159,8 +159,8 @@
       "compania": "Loteria Real",
       "juego": "Super Palé",
       "numeros": [
-        "24",
-        "34"
+        "16",
+        "25"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4b4"
@@ -169,7 +169,7 @@
       "compania": "Loteria Real",
       "juego": "Tu Fecha Real",
       "numeros": [
-        "12"
+        "10"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4ba"
@@ -178,20 +178,20 @@
       "compania": "Anguila",
       "juego": "Anguila 10:00 AM",
       "numeros": [
-        "09",
-        "61",
-        "15"
+        "83",
+        "47",
+        "90"
       ],
-      "fecha": "2026-12-11T04:00:00.000Z",
+      "fecha": "2026-12-12T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d635"
     },
     {
       "compania": "Anguila",
       "juego": "Anguila 10:00 PM",
       "numeros": [
-        "49",
-        "72",
-        "18"
+        "42",
+        "65",
+        "15"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a511b0a07d516b9c5107d05"
@@ -200,9 +200,9 @@
       "compania": "Anguila",
       "juego": "Anguila 11:00 AM",
       "numeros": [
-        "28",
-        "08",
-        "97"
+        "21",
+        "06",
+        "89"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a3e935d5036a431f5f3e8b2"
@@ -211,9 +211,9 @@
       "compania": "Anguila",
       "juego": "Anguila 12:00 PM",
       "numeros": [
-        "00",
-        "11",
-        "77"
+        "96",
+        "03",
+        "76"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a3e94f85036a431f5f407b0"
@@ -222,9 +222,9 @@
       "compania": "Anguila",
       "juego": "Anguila 1:00 PM",
       "numeros": [
-        "72",
-        "51",
-        "85"
+        "64",
+        "44",
+        "83"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d611"
@@ -233,9 +233,9 @@
       "compania": "Anguila",
       "juego": "Anguila 2:00 PM",
       "numeros": [
-        "83",
-        "53",
-        "55"
+        "77",
+        "45",
+        "47"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a3e96e25036a431f5f40c87"
@@ -244,9 +244,9 @@
       "compania": "Anguila",
       "juego": "Anguila 3:00 PM",
       "numeros": [
-        "11",
-        "77",
-        "38"
+        "02",
+        "75",
+        "31"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a3e97a25036a431f5f41eef"
@@ -255,9 +255,9 @@
       "compania": "Anguila",
       "juego": "Anguila 4:00 PM",
       "numeros": [
-        "33",
-        "02",
-        "55"
+        "31",
+        "98",
+        "50"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a5116a607d516b9c5102db7"
@@ -266,9 +266,9 @@
       "compania": "Anguila",
       "juego": "Anguila 5:00 PM",
       "numeros": [
-        "97",
-        "50",
-        "40"
+        "90",
+        "48",
+        "32"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a5116f607d516b9c510302f"
@@ -277,9 +277,9 @@
       "compania": "Anguila",
       "juego": "Anguila 6:00 PM",
       "numeros": [
-        "93",
-        "71",
-        "99"
+        "85",
+        "69",
+        "93"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d617"
@@ -288,9 +288,9 @@
       "compania": "Anguila",
       "juego": "Anguila 7:00 PM",
       "numeros": [
-        "16",
-        "66",
-        "90"
+        "12",
+        "59",
+        "81"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a51185b07d516b9c5104c69"
@@ -299,9 +299,9 @@
       "compania": "Anguila",
       "juego": "Anguila 8:00  AM",
       "numeros": [
-        "47",
-        "95",
-        "22"
+        "38",
+        "87",
+        "17"
       ],
       "fecha": "2026-12-12T04:00:00.000Z",
       "game_id": "6a5114d907d516b9c5101dd5"
@@ -310,9 +310,9 @@
       "compania": "Anguila",
       "juego": "Anguila 8:00 PM",
       "numeros": [
-        "21",
-        "80",
-        "10"
+        "19",
+        "72",
+        "08"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6a511ab407d516b9c510788d"
@@ -321,9 +321,9 @@
       "compania": "Anguila",
       "juego": "Anguila 9:00 AM",
       "numeros": [
-        "49",
-        "90",
-        "16"
+        "42",
+        "89",
+        "14"
       ],
       "fecha": "2026-12-12T04:00:00.000Z",
       "game_id": "6a3e91bd5036a431f5f3e801"
@@ -332,9 +332,9 @@
       "compania": "Anguila",
       "juego": "Anguila 9:00 PM",
       "numeros": [
-        "14",
-        "53",
-        "72"
+        "11",
+        "45",
+        "66"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d61d"
@@ -343,22 +343,22 @@
       "compania": "Anguila",
       "juego": "La Cuarteta 10:00 AM",
       "numeros": [
-        "74",
-        "91",
-        "28",
-        "47"
+        "12",
+        "16",
+        "99",
+        "46"
       ],
-      "fecha": "2026-12-11T04:00:00.000Z",
+      "fecha": "2026-12-12T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d63b"
     },
     {
       "compania": "Anguila",
       "juego": "La Cuarteta 1:00 PM",
       "numeros": [
-        "11",
-        "03",
-        "58",
-        "49"
+        "02",
+        "94",
+        "56",
+        "45"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d623"
@@ -367,10 +367,10 @@
       "compania": "Anguila",
       "juego": "La Cuarteta 6:00 PM",
       "numeros": [
-        "81",
-        "32",
-        "20",
-        "97"
+        "76",
+        "24",
+        "16",
+        "93"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d629"
@@ -379,10 +379,10 @@
       "compania": "Anguila",
       "juego": "La Cuarteta 9:00 PM",
       "numeros": [
-        "59",
-        "54",
-        "07",
-        "55"
+        "50",
+        "53",
+        "02",
+        "51"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d62f"
@@ -391,7 +391,7 @@
       "compania": "Loteka",
       "juego": "MC Repartidera",
       "numeros": [
-        "08"
+        "05"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4ec"
@@ -400,11 +400,11 @@
       "compania": "Loteka",
       "juego": "Mega Chances",
       "numeros": [
-        "10",
-        "33",
-        "09",
-        "17",
-        "98"
+        "06",
+        "29",
+        "03",
+        "11",
+        "90"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4dd"
@@ -413,14 +413,14 @@
       "compania": "Loteka",
       "juego": "MegaLotto",
       "numeros": [
-        "41",
-        "13",
-        "22",
-        "40",
-        "10",
-        "15",
+        "35",
+        "04",
+        "20",
+        "33",
+        "01",
         "12",
-        "09"
+        "04",
+        "08"
       ],
       "fecha": "2026-12-10T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4e6"
@@ -429,9 +429,9 @@
       "compania": "Loteka",
       "juego": "Quiniela Loteka Día",
       "numeros": [
-        "26",
-        "49",
-        "63"
+        "20",
+        "43",
+        "54"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6abd4faeacdb2c1c557c84c2"
@@ -440,9 +440,9 @@
       "compania": "Loteka",
       "juego": "Quiniela Loteka Noche",
       "numeros": [
-        "59",
-        "12",
-        "07"
+        "50",
+        "11",
+        "02"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4d7"
@@ -451,9 +451,9 @@
       "compania": "Loteka",
       "juego": "Toca 3",
       "numeros": [
-        "4",
-        "9",
-        "5"
+        "0",
+        "5",
+        "1"
       ],
       "fecha": "2026-10-31T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4f2"
@@ -462,7 +462,7 @@
       "compania": "La Primera",
       "juego": "El Quinielón Día",
       "numeros": [
-        "66"
+        "61"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5d2"
@@ -471,7 +471,7 @@
       "compania": "La Primera",
       "juego": "El Quinielón Noche",
       "numeros": [
-        "45"
+        "37"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5d8"
@@ -480,9 +480,9 @@
       "compania": "La Primera",
       "juego": "La Primera Día",
       "numeros": [
-        "09",
-        "97",
-        "50"
+        "01",
+        "91",
+        "49"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5c0"
@@ -491,12 +491,12 @@
       "compania": "La Primera",
       "juego": "Loto 5",
       "numeros": [
-        "16",
-        "19",
-        "11",
-        "41",
-        "24",
-        "07"
+        "12",
+        "10",
+        "04",
+        "38",
+        "23",
+        "05"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5cc"
@@ -505,9 +505,9 @@
       "compania": "La Primera",
       "juego": "Primera Noche",
       "numeros": [
-        "51",
-        "01",
-        "43"
+        "43",
+        "93",
+        "38"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5c6"
@@ -516,9 +516,9 @@
       "compania": "La Suerte",
       "juego": "La Suerte 12:30",
       "numeros": [
-        "74",
-        "24",
-        "03"
+        "65",
+        "17",
+        "00"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d5e3"
@@ -527,9 +527,9 @@
       "compania": "La Suerte",
       "juego": "La Suerte 18:00",
       "numeros": [
-        "39",
-        "30",
-        "80"
+        "34",
+        "23",
+        "73"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d5e9"
@@ -538,14 +538,14 @@
       "compania": "Leidsa",
       "juego": "Loto - Super Loto Más",
       "numeros": [
-        "40",
-        "26",
         "39",
-        "17",
+        "21",
         "36",
-        "41",
-        "13",
-        "04"
+        "11",
+        "29",
+        "35",
+        "09",
+        "01"
       ],
       "fecha": "2026-12-09T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d44d"
@@ -554,11 +554,11 @@
       "compania": "Leidsa",
       "juego": "Loto Pool",
       "numeros": [
-        "33",
-        "12",
-        "24",
-        "25",
-        "03"
+        "31",
+        "08",
+        "18",
+        "22",
+        "02"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d45f"
@@ -567,9 +567,9 @@
       "compania": "Leidsa",
       "juego": "Pega 3 Más",
       "numeros": [
-        "37",
-        "12",
-        "28"
+        "33",
+        "08",
+        "23"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d471"
@@ -578,9 +578,9 @@
       "compania": "Leidsa",
       "juego": "Quiniela Leidsa",
       "numeros": [
-        "67",
-        "28",
-        "57"
+        "66",
+        "22",
+        "51"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d453"
@@ -589,26 +589,26 @@
       "compania": "Leidsa",
       "juego": "Super Kino TV",
       "numeros": [
+        "02",
+        "14",
+        "60",
+        "44",
         "11",
-        "18",
-        "69",
-        "47",
-        "15",
-        "53",
-        "29",
-        "59",
-        "19",
-        "85",
-        "28",
-        "72",
-        "03",
-        "17",
-        "32",
-        "39",
+        "49",
         "23",
-        "73",
-        "74",
-        "86"
+        "57",
+        "12",
+        "78",
+        "22",
+        "66",
+        "01",
+        "09",
+        "28",
+        "31",
+        "18",
+        "68",
+        "64",
+        "79"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d459"
@@ -617,8 +617,8 @@
       "compania": "Leidsa",
       "juego": "Super Palé",
       "numeros": [
-        "67",
-        "05"
+        "66",
+        "00"
       ],
       "fecha": "2026-12-11T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d465"
@@ -629,9 +629,9 @@
       "compania": "Nacional",
       "juego": "Lotería Nacional",
       "numeros": [
-        "07",
-        "28",
-        "57"
+        "00",
+        "19",
+        "48"
       ],
       "fecha": "2026-12-11"
     },
@@ -639,9 +639,9 @@
       "compania": "Loteria Real",
       "juego": "Lotería Real Noche",
       "numeros": [
-        "12",
-        "81",
-        "85"
+        "07",
+        "80",
+        "83"
       ],
       "fecha": "2026-12-11"
     },
@@ -649,9 +649,9 @@
       "compania": "La Primera",
       "juego": "Primera Noche",
       "numeros": [
-        "51",
-        "01",
-        "43"
+        "43",
+        "93",
+        "38"
       ],
       "fecha": "2026-12-11"
     },
@@ -659,9 +659,9 @@
       "compania": "La Suerte",
       "juego": "La Suerte 12:30",
       "numeros": [
-        "74",
-        "24",
-        "03"
+        "65",
+        "17",
+        "00"
       ],
       "fecha": "2026-12-11"
     },
@@ -669,9 +669,9 @@
       "compania": "Leidsa",
       "juego": "Quiniela Leidsa",
       "numeros": [
-        "67",
-        "28",
-        "57"
+        "66",
+        "22",
+        "51"
       ],
       "fecha": "2026-12-11"
     }
