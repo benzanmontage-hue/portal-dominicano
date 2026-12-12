@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-11T23:19:14.663495-04:00",
-  "hora": "23:19",
+  "updated": "2026-12-11T23:29:35.396253-04:00",
+  "hora": "23:29",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "resultados lidom",
+      "trafico": "200+",
+      "noticia": "MLB Gameday: Aguilas vs. Tigres, lanzadores probables, alineaciones, y más",
+      "enlace": "https://www.mlb.com/es/gameday/aguilas-vs-tigres/2026/12/11/851444/live",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTajosaCVOKl8aZ6Nz5cEx1ZScGPWTospaECrF0iTBJ3zeTbDWHkXQqjQ95FkA"
+    },
+    {
       "termino": "lidom",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
@@ -20,13 +27,6 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQathhz5jjAIOQKn4YXh1gcT1Ewhn7qD80OziaX7EXZL2Hwo0WxTf-FDmi11qI"
     },
     {
-      "termino": "cavan biggio",
-      "trafico": "500+",
-      "noticia": "Águilas suman experiencia de MLB con la firma del utility Cavan Biggio",
-      "enlace": "https://aguilas.com.do/aguilas-suman-experiencia-de-mlb-con-la-firma-del-utility-cavan-biggio/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI2-1VwYGZFkxdz28Wgk-tsHQ12czwLl3w5sNioU5648wR2uYqt_RoiGcNkVk"
-    },
-    {
       "termino": "tyson fury",
       "trafico": "200+",
       "noticia": "Fury vs Joshua LIVE: Result, scorecards, stats   reaction as Anthony Joshua defeats Tyson Fury",
@@ -36,9 +36,9 @@
     {
       "termino": "ethel caterham",
       "trafico": "200+",
-      "noticia": "British woman who was world s oldest person dies aged 117",
-      "enlace": "https://www.bbc.com/news/articles/cj1dv1576x6qo",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4dS8Frpp2I6vhRuC5TgpAotOHoWkVFx5Q0QNl1QDGD4B4t_gYXonfRT9PuK4"
+      "noticia": "World’s oldest person, Ethel Caterham, dies aged 117 in England",
+      "enlace": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuZ9ddKHVicjwD84Up5S-rnOaUevgXt52fYZhFqLViFeLYgaVWe7iy3_OEH6o"
     },
     {
       "termino": "celtics - spurs",
