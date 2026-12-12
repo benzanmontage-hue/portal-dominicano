@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-11T20:12:24.457717-04:00",
-  "hora": "20:12",
+  "updated": "2026-12-11T20:22:46.392359-04:00",
+  "hora": "20:22",
   "fecha": "11/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "festival presidente 2026 artistas",
+      "trafico": "100+",
+      "noticia": "Festival Presidente 2026: revelan los horarios de los artistas",
+      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/10/festival-presidente-2026-artistas-y-horarios-confirmados/3746251",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0I0pYeqQTLFVSSPU0GeCmdS72VEad2piAYe92UKZ5njz-CKWM9HQPaXWECvw"
+    },
     {
       "termino": "cuba",
       "trafico": "200+",
@@ -28,7 +35,7 @@
     },
     {
       "termino": "embargo",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Embargan cuentas de la ADP por reclamo de RD$800 millones",
       "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/11/embargan-cuentas-de-la-adp-por-reclamo-de-rd800-millones/3746820",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNBHwhf47jyKNG02ejLmK4uBeaMkV6oW3vXDXj02wIHNOrnEH9Coj4MIHkPbU"
@@ -36,9 +43,9 @@
     {
       "termino": "incendio",
       "trafico": "100+",
-      "noticia": "Incendio en almacén de repuestos en la avenida 27 de Febrero moviliza a unos 60 bomberos",
-      "enlace": "https://listindiario.com/la-republica/20261211/reporta-incendio-cerca-estacion-gas-avenida-27-febrero_933440.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuQc2bZVVsAzhrngNHk9fuxmbMGp7c-1p9xlFMmLcqsDCtobbrVsZuImbbXzk"
+      "noticia": "Incendio afecta tienda de repuestos para vehículos en la avenida 27 de Febrero",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/11/bomberos-combaten-incendio-en-tienda-de-repuestos-lbc-auto-parts/3746804",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-ph94ssgejfs6rzPsytINzoq-_JePHIgdZ5lxnnoYKmg0i6Aco3Cuky6zLMQ"
     },
     {
       "termino": "leonor de borbón",
@@ -57,9 +64,9 @@
     {
       "termino": "real",
       "trafico": "500+",
-      "noticia": "2027 Women s World Cup: USWNT to face familiar foe Sweden after tough draw",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50752386/2027-womens-world-cup-draw-usa-sweden-brazil-group-stage",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjt9zdIMXncH4Mgk-a32Mnp5y0PUxUdO0q1QUi_PVGRxL57vIXtVzqUr9HZhU"
+      "noticia": "Michael Olise’s ‘Dream Destination’ Revealed—and It’s Not Real Madrid",
+      "enlace": "https://www.si.com/soccer/michael-olise-dream-destination-revealed-not-real-madrid",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgJ1eK1E8Waojrdp7ytd8jdRuBB1PBTXSqM8KhBzEe6Th5xlqjkoziVMJ-aDo"
     },
     {
       "termino": "la primera",
@@ -67,13 +74,6 @@
       "noticia": "La primera mujer directora de la Academia de la Historia de España deja el cargo tras doce años",
       "enlace": "https://elnuevodiario.com.do/la-primera-mujer-directora-de-la-academia-de-la-historia-de-espana-deja-el-cargo-tras-doce-anos/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7iyXxVoWlp2HACDCa97meyiqGWQVT40aS6Zp5e0x5IJeMdOiLEybvDjOP9YM"
-    },
-    {
-      "termino": "lotería la primera",
-      "trafico": "1000+",
-      "noticia": "Resultados de la lotería, viernes 11 de diciembre 2026",
-      "enlace": "https://eldia.com.do/resultados-de-la-loteria-viernes-11-de-diciembre-2026/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsKh7DGhNrqjfoOlKc2fafSyIrW8u4ze6EOsx2I_KmrgK7jJTHjQg1MrbQSvo"
     }
   ]
 }
