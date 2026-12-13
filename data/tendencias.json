@@ -1,16 +1,44 @@
 {
-  "updated": "2026-12-13T13:34:13.207910-04:00",
-  "hora": "13:34",
+  "updated": "2026-12-13T13:44:41.650501-04:00",
+  "hora": "13:44",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "coventry city - aston villa",
+      "trafico": "100+",
+      "noticia": "Premier League LIVE: Coventry vs Aston Villa after wins for Arsenal and Brighton",
+      "enlace": "https://www.bbc.com/sport/football/live/c6vg29dnv97rt",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlZCF7BWl0_xBk0x65uYrd4Ka3ykRLMsr6k1rwAJlinYKLu9upCLmxPcpnw9A"
+    },
+    {
+      "termino": "la real de hoy",
+      "trafico": "200+",
+      "noticia": "Real Madrid: posible alineación y lo que debes saber vs Osasuna",
+      "enlace": "https://www.espn.com.do/futbol/espana/nota/_/id/17634021/real-madrid-vs-osasuna-alineacion-probabilidades-laliga",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS04drTGtUfjE9Zlm3xq5AjEP2-uRIos5P-vkOIXU2pRBPTUEbpOwxahpyb1JE"
+    },
+    {
+      "termino": "lotería real",
+      "trafico": "2000+",
+      "noticia": "Números ganadores de las loterías de este sábado 12/12/2026: ¿Te sacaste esos chelitos?",
+      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-sabado-12-12-2026-te-sacaste-chelitos_1111725.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+    },
     {
       "termino": "combustible de aviación",
       "trafico": "100+",
       "noticia": "Haití enfrenta escasez de combustible de aviación y evalúa abastecerse en RD",
       "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/13/haiti-evalua-abastecerse-de-rd-tras-escasez-de-combustible-de-aviacion/3748065",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzCBe9eOIiwUWJ7jqZ6QdseWdSE-h2BXbJtOBdXCy2xTSJjAKajzJnLodh0IY"
+    },
+    {
+      "termino": "posiciones de arsenal contra afc bournemouth",
+      "trafico": "2000+",
+      "noticia": "Arsenal vs Bournemouth: Premier League preview, team news, stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQChKtsM05OhkGG0E6OmFtfJCgv2fPi-C4Vpa3zpR5a-Ap4wgOiJ4iqvGl4oqc"
     },
     {
       "termino": "hoffenheim - bayern",
@@ -35,7 +63,7 @@
     },
     {
       "termino": "deportivo - athletic",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Deportivo - Athletic en directo | Última hora de LALIGA EA Sports en vivo hoy",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-athletic/2026/12/13/01_0101_20261213_180_174-directo.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR04oi_keLrMUuc9GcoLiRUULha7Ovp3tTWMklDSc07hV8C2GbqPcOVNPyhpaA"
@@ -43,37 +71,9 @@
     {
       "termino": "sunderland afc - nottingham forest",
       "trafico": "100+",
-      "noticia": "Premier League LIVE: Coventry vs Aston Villa after wins for Arsenal and Brighton",
-      "enlace": "https://www.bbc.com/sport/football/live/c6vg29dnv97rt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlZCF7BWl0_xBk0x65uYrd4Ka3ykRLMsr6k1rwAJlinYKLu9upCLmxPcpnw9A"
-    },
-    {
-      "termino": "inter - torino",
-      "trafico": "500+",
-      "noticia": "Un grande Torino ferma l Inter: a San Siro finisce 3-3, Chivu frena ancora e scivola a -5 dalla Lazio",
-      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/13-12-2026/inter-torino-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk4S0XK-h4cvd39OtSoCUN_rYDiqCJyNGx1BoaWxIH4KomdZn-kJT0tHoof4Y"
-    },
-    {
-      "termino": "terremoto",
-      "trafico": "2000+",
-      "noticia": "10 atletas realizan un desafío de ultrarresistencia solidario en Cali",
-      "enlace": "https://caracol.com.co/2026/12/11/10-atletas-realizan-un-desafio-de-ultraresistencia-solidario-en-cali/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9iCkbkNmAEL98FxhpmW95F1H9Kpo10h6RIxqNC87IVqJWJ5WQeCqqe6dK_6E"
-    },
-    {
-      "termino": "arsenal - bournemouth",
-      "trafico": "2000+",
-      "noticia": "Arsenal vs Bournemouth: Premier League preview, team news, stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQChKtsM05OhkGG0E6OmFtfJCgv2fPi-C4Vpa3zpR5a-Ap4wgOiJ4iqvGl4oqc"
-    },
-    {
-      "termino": "lazio - roma",
-      "trafico": "100+",
-      "noticia": "La Lazio non si ferma: Noslin e Zaccagni regalano il derby a Gattuso. Alla Roma non basta la rete di Malen",
-      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/13-12-2026/lazio-roma-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqxaLLI4CQVXSdd6U9g1QfN10VaslIv_6yXtFQwJGfTu4THAHX11zdOMw2xfo"
+      "noticia": "Sunderland 2-2 Nottingham Forest: Entertaining draw at Stadium of Light leaves Regis Le Bris  side hovering over relegation zone",
+      "enlace": "https://www.skysports.com/football/news/13622330/sunderland-2-2-nottingham-forest-entertaining-draw-at-stadium-of-light-leaves-regis-le-bris-side-hovering-over-relegation-zone",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqx2v3ynlUHfEvVj7VwAKMdg-FIVT-kPzqYZYcmWnMeDVEYME6BN2W6zWcd4U"
     }
   ]
 }
