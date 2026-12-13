@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T00:37:27.649494-04:00",
-  "hora": "00:37",
+  "updated": "2026-12-13T00:47:47.713310-04:00",
+  "hora": "00:47",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -8,9 +8,9 @@
     {
       "termino": "wason brazoban",
       "trafico": "100+",
-      "noticia": "Yiyo Sarante estrena canción de su hermano y cierra a ritmo de merengue",
-      "enlace": "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/yiyo-sarante-estrena-cancion-hermano-cierra-ritmo-merengue_588676.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcXrzjQCL9wgck-eUyNr03hkGkl9lJKs1Kcaz0rbeethLoIsrB8CjG9oyAfVI"
+      "noticia": "¿Una falta de respeto? Wason Brazobán asegura que Yiyo Sarante merecía un horario estelar",
+      "enlace": "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/falta-respeto-wason-brazoban-asegura-yiyo-sarante-merecia-horario-estelar_588679.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNtZzkDIXAo5LM_IqZyGrOjadNqpT4k8WpmT4kBG60J6OY60yArlTuaJ69dqU"
     },
     {
       "termino": "tabla de posiciones",
@@ -41,13 +41,6 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGkzd7JCR9aKR8pdBAsCSKZgS3Xhlp0tKOYbHuMpVcolK9LUv3Mk5jHWPryyA"
     },
     {
-      "termino": "warriors - cavaliers",
-      "trafico": "500+",
-      "noticia": "Warriors look to keep rolling against reeling Cavaliers",
-      "enlace": "https://www.cbssports.com/nba/news/warriors-look-to-keep-rolling-against-reeling-cavaliers/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7miXqIiobzbhZmrMCp0laNtp6UhjsTQq6FXgug7PyxaMTP0svCoIpMF8Cfo"
-    },
-    {
       "termino": "coral mall",
       "trafico": "500+",
       "noticia": "¡Otro incendio! Evacúan plaza Coral Mall tras registrarse humo en su segundo nivel",
@@ -74,6 +67,13 @@
       "noticia": "Met Office weather maps show UK to be drenched with heavy rain in 46 counties - full list",
       "enlace": "https://www.mirror.co.uk/weather/met-office-weather-maps-rain-37951062",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNP18nuQL0sIh8uuY6mC_oVItqZuqoSi7YT4dfb2ilsO8Sh2IB4bGL3QLJ-aU"
+    },
+    {
+      "termino": "cavaliers - warriors",
+      "trafico": "2000+",
+      "noticia": "Warriors look to keep rolling against reeling Cavaliers",
+      "enlace": "https://www.cbssports.com/nba/news/warriors-look-to-keep-rolling-against-reeling-cavaliers/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7miXqIiobzbhZmrMCp0laNtp6UhjsTQq6FXgug7PyxaMTP0svCoIpMF8Cfo"
     }
   ]
 }
