@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T08:55:16.488659-04:00",
-  "hora": "08:55",
+  "updated": "2026-12-13T09:05:33.686035-04:00",
+  "hora": "09:05",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "atlético madrid – valence",
+      "trafico": "200+",
+      "noticia": "Antoine Griezmann est de retour à Madrid",
+      "enlace": "https://www.footmercato.net/a2019917083098306723-antoine-griezmann-est-de-retour-a-madrid",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRswTnOMBw6uwrDF4069hTgWh1ayYNvywktlmsgKiybwOJ4-Ct2gGUQ6V282ks"
+    },
     {
       "termino": "atlético madrid - valencia c. f.",
       "trafico": "200+",
@@ -64,16 +71,9 @@
     {
       "termino": "yaxel lendeborg",
       "trafico": "200+",
-      "noticia": "Rookie Yaxel Lendeborg made ESPN’s top 25 players under 25",
-      "enlace": "https://www.goldenstateofmind.com/general/113984/rookie-yaxel-lendeborg-made-espns-top-25-players-under-25",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVeX_sNToAxZf_qKYhmdrIMTpiyrvD7CUpLay0oJHaM5xCmE3yqzG6fWzvCEk"
-    },
-    {
-      "termino": "tabla de posiciones",
-      "trafico": "200+",
-      "noticia": "Resumen del partido Heat 104-98 Knicks (12 de Dic., 2026)",
-      "enlace": "https://espndeportes.espn.com/basquetbol/nba/cronica/_/juegoId/401910094",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ZaPP8tyzkf3K7a8Dr7q4NEwjtUhZ9NVFfzUfKOnQwPZGXhmpDEXdSgohpnk"
+      "noticia": "Cavs shrug off boos, have  no doubt  they will overcome slump",
+      "enlace": "https://www.espn.com/nba/story/_/id/50767516/cavs-shrug-boos-no-doubt-overcome-slump",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8gVQBHA7Ce-B0MrTnjcHRRkpYCwvbOqx2zHIdGHZp6GEpRBkHHntEdNNv51k"
     }
   ]
 }
