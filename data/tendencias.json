@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-13T13:00:36.685254-04:00",
-  "hora": "13:00",
+  "updated": "2026-12-13T13:11:22.968299-04:00",
+  "hora": "13:11",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "hoffenheim - bayern",
+      "trafico": "200+",
+      "noticia": "Kompany ändert Startaufstellung der Bayern auf 3 Positionen",
+      "enlace": "https://www.bild.de/sport/fussball/kompany-aendert-startaufstellung-der-bayern-auf-3-positionen-6b1eb7bc474072c725050f99",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt6Snk25QyOxyKlQPgAo07htKPUujMZOqSM095-tDL4QgYstGtSPWORI97_jg"
+    },
+    {
+      "termino": "lee majors",
+      "trafico": "100+",
+      "noticia": "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
+      "enlace": "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqsEqDJFcpdp3k0P5ERxsQtC8A9M61p5fFHmmxQvc5fEZJohVyR7xa7g4GqhY"
+    },
     {
       "termino": "primera",
       "trafico": "200+",
@@ -49,31 +63,17 @@
     },
     {
       "termino": "arsenal - bournemouth",
-      "trafico": "1000+",
-      "noticia": "Team news: Saliba returns as Arteta makes five changes",
-      "enlace": "https://www.arsenal.com/news/team-news-saliba-returns-as-arteta-makes-five-changes-aVd3F9y1Si4V",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbvTDqqw2KKQg9i1-P9ioPm1ifZk8Wxm527pnsWFw4HJ3KBuPoLuWfIgvAR9o"
+      "trafico": "2000+",
+      "noticia": "Premier League LIVE: Arsenal vs Bournemouth, Brighton vs Everton and Sunderland vs Nottingham Forest",
+      "enlace": "https://www.bbc.com/sport/football/live/c6vg29dnv97rt",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTL_Za8dxMDpAb2pksXAWiXys9eSI7p1H8HdgZ8ebzKicLWiAMlEKj4te3WRhE"
     },
     {
       "termino": "lazio - roma",
       "trafico": "100+",
       "noticia": "La Lazio non si ferma: Noslin e Zaccagni regalano il derby a Gattuso. Alla Roma non basta la rete di Malen",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/13-12-2026/lazio-roma-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW3saAVspRCOAODGEPlcC9JEwck1DGnhWeLa-hoM__JUI9vtstABiLG1zd-38"
-    },
-    {
-      "termino": "atlético madrid – valence",
-      "trafico": "1000+",
-      "noticia": "Antoine Griezmann est de retour à Madrid",
-      "enlace": "https://www.footmercato.net/a2019917083098306723-antoine-griezmann-est-de-retour-a-madrid",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRswTnOMBw6uwrDF4069hTgWh1ayYNvywktlmsgKiybwOJ4-Ct2gGUQ6V282ks"
-    },
-    {
-      "termino": "atlético madrid - valencia c. f.",
-      "trafico": "2000+",
-      "noticia": "Metropolitano: sírvase el que quiera",
-      "enlace": "https://www.marca.com/futbol/primera-division/cronica/2026/12/13/metropolitano-sirvase-quiera.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV0Fin3k6-yhOzF9J1lxmKqALIxTvVaUkss4Ntzek3FslrlwuofLBFMDMIIM0"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqxaLLI4CQVXSdd6U9g1QfN10VaslIv_6yXtFQwJGfTu4THAHX11zdOMw2xfo"
     }
   ]
 }
