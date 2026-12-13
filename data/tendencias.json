@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T11:21:24.443405-04:00",
-  "hora": "11:21",
+  "updated": "2026-12-13T11:32:25.611723-04:00",
+  "hora": "11:32",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "sunderland afc - nottingham forest",
+      "trafico": "100+",
+      "noticia": "Sunderland vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to stream and watch",
+      "enlace": "https://www.skysports.com/football/live-blog/13610611/sunderland-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-stream-and-watch",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqx2v3ynlUHfEvVj7VwAKMdg-FIVT-kPzqYZYcmWnMeDVEYME6BN2W6zWcd4U"
+    },
     {
       "termino": "inter - torino",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "ANSES pagará un bono de $ 406.400 por 12 meses a las personas desempleadas que cumplan estos requisitos",
       "enlace": "https://www.cronista.com/informacion-gral/anses-pagara-un-bono-de-406400-por-12-meses-a-las-personas-desempleadas-que-cumplan-estos-requisitos/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwgmJf3D7NFh1YZCZr9fyTl7NqMGh8ptwm95S8bJCTbL7EwUBiFsQMYl4-cUA"
-    },
-    {
-      "termino": "weather",
-      "trafico": "200+",
-      "noticia": "Pope prays for those suffering severe weather across Latin America and Caribbean",
-      "enlace": "https://cruxnow.com/vatican/2026/12/pope-prays-for-those-suffering-severe-weather-across-latin-america-and-caribbean/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-_7x_fBZr-vF6-LoNaLKhFA3whbZ8-jwFUanhSjatUAf1Ut1tWNKlpByNZ4s"
     }
   ]
 }
