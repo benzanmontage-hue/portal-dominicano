@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T14:57:32.283519-04:00",
-  "hora": "14:57",
+  "updated": "2026-12-13T15:07:57.073716-04:00",
+  "hora": "15:07",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "crystal palace - manchester united",
+      "trafico": "200+",
+      "noticia": "Premier League LIVE: Crystal Palace vs Man Utd after Nicolas Jackson scores hat-trick as Aston Villa beat Coventry",
+      "enlace": "https://www.bbc.com/sport/football/live/c6vg29dnv97rt",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShXYA3Hqi41iU9jSQ0PHjH071quTa_TfXLTVi-UrIWFQ6JZsCEQmbGa0jBjIk"
+    },
     {
       "termino": "real sociedad - getafe",
       "trafico": "200+",
@@ -43,20 +50,13 @@
     {
       "termino": "hoffenheim - bayern",
       "trafico": "500+",
-      "noticia": "Krise beim FC Bayern immer schlimmer: Kompany-Team verliert 1:3 in Hoffenheim",
-      "enlace": "https://www.bild.de/sport/fussball/zweite-niederlage-der-woche-bayern-krise-immer-schlimmer-6b1ec4258324fcf23b7432a7",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRed9bnv8TWQ6EWr2PWh0bJ3oA4GDZ-aE-3GzQBxXdct_yC1hvAZGLv7d60NBI"
-    },
-    {
-      "termino": "posiciones de arsenal contra afc bournemouth",
-      "trafico": "2000+",
-      "noticia": "Arsenal 4-1 Bournemouth: Martin Odegaard double as champions end winless Premier League run",
-      "enlace": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgCEgpIG-v7ppYLbkUar-pZ4q_Iu0f9bM5St--RMK_bEQ3Jx3d6TBvph0tCpc"
+      "noticia": "Nur 2 Siege aus 7 Spielen: Beim FC Bayern häufen sich die Probleme",
+      "enlace": "https://www.20min.ch/story/bundesliga-zweite-pleite-in-der-woche-fc-bayern-steckt-tief-in-der-krise-143273245706",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWGjEWeOqcwrODYjMuLeGYG-yI3up0lA2CdFnDpra0p6rc22RVm1jSYihf2tU"
     },
     {
       "termino": "lee majors",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Lee Majors, Star of ‘The Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at Age 87",
       "enlace": "https://people.com/lee-majors-dead-the-six-million-dollar-man-actor-was-87-7557695",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDh4kO8Cmu2fmYtPvrGKm1BG58xXUKu_PEvtfjJah714NZ_20e9tzwPTvIuq8"
