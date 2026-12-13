@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:29:42.906298-04:00",
+ "updated": "2026-12-13T19:40:05.821777-04:00",
  "juegos": [
   {
    "compania": "Americanas",
@@ -358,6 +358,17 @@
   },
   {
    "compania": "Haiti Bolet",
+   "juego": "Haiti Bolet 6:30 PM",
+   "numeros": [
+    "89",
+    "23",
+    "73"
+   ],
+   "fecha": "2026-12-13T04:00:00.000Z",
+   "game_id": "6a4414d17f178816db95aca1"
+  },
+  {
+   "compania": "Haiti Bolet",
    "juego": "Haiti Bolet 7:30 PM",
    "numeros": [
     "11",
@@ -393,11 +404,11 @@
    "compania": "King Lottery",
    "juego": "King Lottery Noche",
    "numeros": [
-    "69",
-    "14",
-    "56"
+    "67",
+    "12",
+    "18"
    ],
-   "fecha": "2026-12-12T04:00:00.000Z",
+   "fecha": "2026-12-13T04:00:00.000Z",
    "game_id": "6966a6d3ea7015c3b8a3d670"
   },
   {
@@ -416,12 +427,12 @@
    "compania": "King Lottery",
    "juego": "Loto Pool Noche",
    "numeros": [
-    "09",
-    "12",
-    "08",
-    "24"
+    "92",
+    "99",
+    "19",
+    "07"
    ],
-   "fecha": "2026-12-12T04:00:00.000Z",
+   "fecha": "2026-12-13T04:00:00.000Z",
    "game_id": "6966a6d3ea7015c3b8a3d64c"
   },
   {
@@ -439,11 +450,11 @@
    "compania": "King Lottery",
    "juego": "Philipsburg Noche",
    "numeros": [
-    "8902",
-    "8510",
-    "0215"
+    "9372",
+    "8101",
+    "8124"
    ],
-   "fecha": "2026-12-12T04:00:00.000Z",
+   "fecha": "2026-12-13T04:00:00.000Z",
    "game_id": "6966a6d3ea7015c3b8a3d67c"
   },
   {
@@ -461,11 +472,11 @@
    "compania": "King Lottery",
    "juego": "Pick 3 Noche",
    "numeros": [
+    "0",
     "6",
-    "6",
-    "9"
+    "7"
    ],
-   "fecha": "2026-12-12T04:00:00.000Z",
+   "fecha": "2026-12-13T04:00:00.000Z",
    "game_id": "6966a6d3ea7015c3b8a3d658"
   },
   {
@@ -485,11 +496,11 @@
    "juego": "Pick 4 Noche",
    "numeros": [
     "1",
-    "4",
-    "5",
-    "6"
+    "2",
+    "1",
+    "8"
    ],
-   "fecha": "2026-12-12T04:00:00.000Z",
+   "fecha": "2026-12-13T04:00:00.000Z",
    "game_id": "6966a6d3ea7015c3b8a3d664"
   },
   {
