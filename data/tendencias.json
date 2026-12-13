@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T09:46:55.273629-04:00",
-  "hora": "09:46",
+  "updated": "2026-12-13T09:57:14.571440-04:00",
+  "hora": "09:57",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "arsenal - bournemouth",
+      "trafico": "200+",
+      "noticia": "Go Inside Training before we host Bournemouth",
+      "enlace": "https://www.arsenal.com/news/go-inside-training-before-we-host-bournemouth-aQE0t9r5kHxR",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBEBqya9iPhnGwn-LXoQ746NSyE1wVVNvYBG5OzFmzjwy62ZYtp0eipCASiKQ"
+    },
     {
       "termino": "lazio - roma",
       "trafico": "100+",
@@ -22,9 +29,9 @@
     {
       "termino": "atlético madrid - valencia c. f.",
       "trafico": "1000+",
-      "noticia": "¡EN VIVO! Atlético de Madrid recibe a Valencia, en busca de seguir firme en LaLiga",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17624356/atletico-de-madrid-vs-valencia-en-vivo-laliga",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHZLjybkxDJm7y6ADo-pZSeEyplvfbvY0GLSP5TN-1ZyYzlCl-DBl5AIvvSLE"
+      "noticia": "Atlético - Valencia, en directo | Última hora de LaLiga EA Sports hoy en vivo",
+      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/atletico-valencia/2026/12/13/01_0101_20261213_175_191-directo.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJh28_ouGhzQOUT5CQSKmkx372YV4awats6xKEwJO1nDRFq6mqmew2AuDC3mk"
     },
     {
       "termino": "acusación",
@@ -62,18 +69,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTupwdzVDd38q5RGL8eM2Sl6cQ9lT_ArwjSvCzVv-Ge5GWiNtJVw0GfyqlAi1o"
     },
     {
-      "termino": "wilson tamayo",
-      "trafico": "100+",
-      "noticia": "Falleció Wilson Tamayo, líder católico colombiano y subdirector de Lazos de Amor Mariano",
-      "enlace": "https://adn.celam.org/en/blog/cover-50/wilson-tamayo-colombian-catholic-leader-and-deputy-director-of-lazos-de-amor-mariano-has-died-10570",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgYqFIP27HUbXtSgGCJfKTqY686FH3SBsw-cC0S65dJqPNBiPeSTC4nvlJOlE"
-    },
-    {
-      "termino": "jazz - nuggets",
-      "trafico": "100+",
-      "noticia": "Denver beat Utah as Nurkić and Jokić lead the story",
-      "enlace": "https://karlobag.eu/en/sports/denver-defeat-utah-137-123-as-nurkic-shoots-perfectly-from-the-field-and-jokic-r-t9dh7/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY7br4dHwLY0IdMWgx3Rr7kr31SsOO1JK6YJkCgKPsHlRV1g5ILH5t_8qaWng"
+      "termino": "weather",
+      "trafico": "200+",
+      "noticia": "Cold Front Brings Light Rain and Snow to Eau Claire as Temperatures Drop",
+      "enlace": "https://wisevoter.com/world/us/wi/eau-claire/2026/12/13/cold-front-light-rain-snow-eau-claire",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPrA7Of_wVBW5yWYT7Hl5hW87Yox2ivmoaK7a6Aa_9F7hIVMCNeiuBx1WEw2A"
     }
   ]
 }
