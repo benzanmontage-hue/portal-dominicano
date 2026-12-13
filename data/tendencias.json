@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-13T18:16:48.913442-04:00",
-  "hora": "18:16",
+  "updated": "2026-12-13T18:27:14.950515-04:00",
+  "hora": "18:27",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "juego de hoy lidom",
+      "trafico": "500+",
+      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
+    },
+    {
+      "termino": "raul castro",
+      "trafico": "100+",
+      "noticia": "A Cuban Coup for the Holidays",
+      "enlace": "https://www.theatlantic.com/national-security/2026/12/cuba-regime-venezuela-trump/689758/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRt-IfWj3j9UjjDYrPan2lF5aw5p3sqVLnKXSexRc9Wq9BNXzbZRLahug06QMc"
+    },
     {
       "termino": "thunder - raptors",
       "trafico": "200+",
@@ -15,23 +29,23 @@
     {
       "termino": "la liga",
       "trafico": "100+",
-      "noticia": "Licensable picture: ESP: Real Madrid - Deportivo Alaves. La Liga EA Sports. Matchday 16.",
-      "enlace": "https://www.reutersconnect.com/item/esp-real-madrid-deportivo-alaves-la-liga-ea-sports-matchday-16/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxSkgxVFI",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-wU7-Rke_SUi1IauwYMCjyzV7yE9pPDLfrWmEMAzHc-jX8uJy9UXZuzNPWqo"
+      "noticia": "Real Madrid players rush to congratulate Bernardo Silva for his first La Liga goal",
+      "enlace": "https://www.foxsports.com/articles/soccer/real-madrid-players-rush-to-congratulate-bernardo-silva-for-his-first-la-liga-goal",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
     },
     {
       "termino": "napoli - milan",
       "trafico": "200+",
-      "noticia": "McTominay risponde a Pulisic. Un gol e un palo a testa: Napoli e Milan, pari giusto. Amorim è secondo",
+      "noticia": "Riecco Pulisic, ma McTominay salva il Napoli. Milan secondo con l Inter, ma la Lazio scappa",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/13-12-2026/napoli-milan-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlgHOCcZIxO8t2v2WGN5iImyfVG2gPKkvM9kzWx78KNdzVKsAlcUzWLYxv1Vs"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2nE7vcqryZ1Epa1pfZpZpCHdDUXWvidF_0-XPifboVwCkp2dOVBLzX0FTknQ"
     },
     {
       "termino": "real madrid vs osasuna",
       "trafico": "1000+",
-      "noticia": "Licensable picture: Real Madrid v CA Osasuna - LaLiga EA Sports 2026/27",
-      "enlace": "https://www.reutersconnect.com/item/real-madrid-v-ca-osasuna-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFlLR0M3OA",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVCc-hP41ujXVQPqVTqDm49fT_hrO25lvj374yTz9d9-IQFu_prjKLrXw1fKs"
+      "noticia": "Licensable picture: REAL MADRID C.F. Vs. CA OSASUNA - 12.13.26",
+      "enlace": "https://www.reutersconnect.com/item/real-madrid-cf-vs-ca-osasuna-121326/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBGWTZHVzI",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhPNycBcpT-SVdTFnxGgsyLXo4b6JIjPkvQ8AdFbOUlrX_yALdpMREaO7vAo8"
     },
     {
       "termino": "nets - celtics",
@@ -52,7 +66,7 @@
       "trafico": "10000+",
       "noticia": "Real Madrid - Osasuna: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo hoy",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/r-madrid-osasuna/2026/12/13/01_0101_20261213_186_450-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKLS1SLfJ-Pu7C0xC8wtVK-1x0BkZsvD8Htp67f4sWrRG2x-iuOqsClzznIQY"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6WgUx_xzHJnhQZscXwkV-vgtrHb1VDPc-KeF0FGnVvHqcxcmhYPzssDqmnK8"
     },
     {
       "termino": "crystal palace - manchester united",
@@ -60,20 +74,6 @@
       "noticia": "Matheus Cunha and Matthijs de Ligt injury updates ahead of Arsenal vs Man Utd",
       "enlace": "https://metro.co.uk/2026/12/13/matheus-cunha-matthijs-de-ligt-injury-updates-ahead-arsenal-vs-man-utd-29848007/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUvdYwKrCbXkakCk1v_1b0-UBZetyxD421e6HwuxKsnbM2aUCyZvOwMLuEbGg"
-    },
-    {
-      "termino": "dirección nacional de control de drogas",
-      "trafico": "200+",
-      "noticia": "DNCD detiene a 77 personas múltiples intervenciones contra el microtráfico en Santo Domingo",
-      "enlace": "https://listindiario.com/la-republica/20261213/dncd-ocupa-mas-49-000-gramos-dogras-77-personas-detenidas-multiples-intervenciones-gsd_933562.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmmXVfQ-4sOGF4carGb7RW9cVtxb-HGtBzR3G8OPJ4thZtlbRKuE27nQomhLo"
-    },
-    {
-      "termino": "real sociedad - getafe",
-      "trafico": "1000+",
-      "noticia": "🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta!",
-      "enlace": "https://es-us.noticias.yahoo.com/deportes/onces-real-sociedad-getafe-ochieng-163500604.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoeQPGodAXYCTQKihtFhZe-mLvCuIIdolWdubLAuL4rYAhno_rnUctT4H84x8"
     }
   ]
 }
