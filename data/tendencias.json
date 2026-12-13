@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T08:34:29.397549-04:00",
-  "hora": "08:34",
+  "updated": "2026-12-13T08:44:56.172389-04:00",
+  "hora": "08:44",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "atlético madrid - valencia c. f.",
+      "trafico": "200+",
+      "noticia": "Javier Aguirre, confiado contra el Atlético:  Con la idea de ganar",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17631608/javier-aguirre-confiado-atletico-la-idea-de-ganar",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-WdjyIXg86ZINH-6b3RmRr8yr5NyQRNe4JcA9bDAqeVjOJGapXMb04xMoVtU"
+    },
     {
       "termino": "estrellas orientales",
       "trafico": "100+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "águilas cibaeñas",
-      "trafico": "1000+",
+      "trafico": "500+",
       "noticia": "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
       "enlace": "https://www.mlb.com/es/news/berroa-deja-tendidos-a-gigantes-con-panoramico-jonron-en-el-noveno",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTupwdzVDd38q5RGL8eM2Sl6cQ9lT_ArwjSvCzVv-Ge5GWiNtJVw0GfyqlAi1o"
@@ -62,18 +69,11 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ZaPP8tyzkf3K7a8Dr7q4NEwjtUhZ9NVFfzUfKOnQwPZGXhmpDEXdSgohpnk"
     },
     {
-      "termino": "resultados lidom",
-      "trafico": "200+",
-      "noticia": "Canó y Castro lideran la reacción de las Estrellas sobre Leones en R.D.",
-      "enlace": "https://www.mlb.com/es/news/cano-y-castro-lideran-la-reaccion-de-las-estrellas-sobre-leones-en-r-d",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT87Z-xDdL3sqXLj-ipziU8y3TlWH_sf30tirgkHGPl5jRf4bAxRIIBoPA2EY4"
-    },
-    {
-      "termino": "heat - knicks",
-      "trafico": "500+",
-      "noticia": "Heat 104-98 Knicks (Dec 12, 2026) Final Score",
-      "enlace": "https://www.espn.com/nba/odds/_/gameId/401910094",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD9swSXLvwBkOeCU9OfF-qnGwz9Kt0pXXg6of33NBmUIR-OkvwwCb7WDXBbGM"
+      "termino": "lidom posiciones",
+      "trafico": "1000+",
+      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
     }
   ]
 }
