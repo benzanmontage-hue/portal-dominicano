@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T07:41:05.116168-04:00",
-  "hora": "07:41",
+  "updated": "2026-12-13T07:51:26.970400-04:00",
+  "hora": "07:51",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "águilas cibaeñas",
+      "trafico": "1000+",
+      "noticia": "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
+      "enlace": "https://www.mlb.com/es/news/berroa-deja-tendidos-a-gigantes-con-panoramico-jonron-en-el-noveno",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTupwdzVDd38q5RGL8eM2Sl6cQ9lT_ArwjSvCzVv-Ge5GWiNtJVw0GfyqlAi1o"
+    },
     {
       "termino": "jazz - nuggets",
       "trafico": "100+",
@@ -38,7 +45,7 @@
       "trafico": "200+",
       "noticia": "Resumen del partido Heat 104-98 Knicks (12 de Dic., 2026)",
       "enlace": "https://espndeportes.espn.com/basquetbol/nba/cronica/_/juegoId/401910094",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_TcMwirILILIV9vyXXPJxw43xb2-_bTbxk9Wg78BGJpm4VHs1sHRHTooFOHc"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ZaPP8tyzkf3K7a8Dr7q4NEwjtUhZ9NVFfzUfKOnQwPZGXhmpDEXdSgohpnk"
     },
     {
       "termino": "resultados lidom",
@@ -60,13 +67,6 @@
       "noticia": "¿Plaza Coral Mall permanecerá cerrada tras incendio? Esto comunicaron",
       "enlace": "https://hoy.com.do/el-pais/plaza-coral-mall-permanecera-cerrada-incendio-esto-comunicaron_1111718.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSljqY9NeVpJ1IYvTxV1YekNi9ffMSK1Fwwkj-9yUVn6mRgXhH9ob5p2pI4Qc"
-    },
-    {
-      "termino": "aguilas cibaeñas",
-      "trafico": "1000+",
-      "noticia": "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
-      "enlace": "https://www.mlb.com/es/news/berroa-deja-tendidos-a-gigantes-con-panoramico-jonron-en-el-noveno",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTupwdzVDd38q5RGL8eM2Sl6cQ9lT_ArwjSvCzVv-Ge5GWiNtJVw0GfyqlAi1o"
     },
     {
       "termino": "juegos de hoy lidom",
