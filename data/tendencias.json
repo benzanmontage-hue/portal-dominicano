@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T11:32:25.611723-04:00",
-  "hora": "11:32",
+  "updated": "2026-12-13T11:43:20.887015-04:00",
+  "hora": "11:43",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "deportivo - athletic",
+      "trafico": "100+",
+      "noticia": "Con los pies en el suelo",
+      "enlace": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261213/1004262405/pies-suelo.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7vfLOb-9OGhizUJaaVAsoVuUOwCfpEQG5GBbEyjiczW1YewyNKy2R22c_NHo"
+    },
     {
       "termino": "sunderland afc - nottingham forest",
       "trafico": "100+",
@@ -14,28 +21,28 @@
     },
     {
       "termino": "inter - torino",
-      "trafico": "100+",
-      "noticia": "LIVE Inter-Torino 0-1: gran botta di Che Adams, granata in vantaggio",
+      "trafico": "200+",
+      "noticia": "LIVE Inter-Torino 2-3: Comuzzo, già ammonito, stende Spence e viene espulso",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/13-12-2026/inter-torino-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQL53YRbran7h5WZgWzGIFTXMj5u39z4iEg0ECPtwmA_OZGuanH9sC_BorMfI"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScMu6XKKMy6v3Uz8Qps1kcEMPe3VkdRvhJQH86XC0Nu6J4GO0WXNGdib57YRE"
     },
     {
       "termino": "terremoto",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Casi 100 sismos de magnitud 4,5 o más sacudieron el planeta en una semana, entre ellos el que estremeció Caracas",
       "enlace": "https://lapatilla.com/2026/12/13/casi-100-sismos-mundo-una-semana-caracas-10dic/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhsAh2Yqqg2K1TJCtO_mUYb8W6IStPaqie4Z7w2H_vOnvtAvtRi_oMCpx401c"
     },
     {
       "termino": "arsenal - bournemouth",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Arsenal vs Bournemouth: Premier League preview, team news, stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiYK75ZQRiT5CdP32JmwRW1WTVrvNxFAOAxUhgBgEs1E24dAH_7jorelU32A8"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfkk3l8F_jmB1ciLsQP-bpFcao6tLrqJWTDfeFSuXkxVNC7yFNAljlbHiIL8g"
     },
     {
       "termino": "lazio - roma",
-      "trafico": "200+",
+      "trafico": "100+",
       "noticia": "La Lazio non si ferma: Noslin e Zaccagni regalano il derby a Gattuso. Alla Roma non basta la rete di Malen",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/13-12-2026/lazio-roma-live-risultato-e-gol-in-diretta-serie-a.shtml",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqxaLLI4CQVXSdd6U9g1QfN10VaslIv_6yXtFQwJGfTu4THAHX11zdOMw2xfo"
@@ -50,9 +57,9 @@
     {
       "termino": "atlético madrid - valencia c. f.",
       "trafico": "2000+",
-      "noticia": "¡EN VIVO! Atlético de Madrid recibe a Valencia, en busca de seguir firme en LaLiga",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17624356/atletico-de-madrid-vs-valencia-en-vivo-laliga",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQrzk1a1i5Zm7Crfmsysdm8UUPlCBJXZxoR4grBCzxMKFl5ZifKI3m_H5YUKs"
+      "noticia": "Atlético 2-2 Valencia: resumen, goles y resultado",
+      "enlace": "https://as.com/futbol/primera/atletico-valencia-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPaBY1_6l4cDBMJSNYimPQwJAELLUthI35aqnl5-HbICrQe9-eTfb2lwPwb-Q"
     },
     {
       "termino": "acusación",
@@ -67,13 +74,6 @@
       "noticia": "Clientes llevan 9 días sin acceso a sus cuentas de jubilación tras un ciberataque a un importante proveedor de planes 401(k)",
       "enlace": "https://cnnespanol.cnn.com/2026/12/11/eeuu/principal-financial-ciberataque-cuentas-jubilacion-trax",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTseclvm8kZR4i-_zC7e3uomOa2blryHM5cdMXE91B-558fqIgJpe4IrtBaZcY"
-    },
-    {
-      "termino": "anses",
-      "trafico": "500+",
-      "noticia": "ANSES pagará un bono de $ 406.400 por 12 meses a las personas desempleadas que cumplan estos requisitos",
-      "enlace": "https://www.cronista.com/informacion-gral/anses-pagara-un-bono-de-406400-por-12-meses-a-las-personas-desempleadas-que-cumplan-estos-requisitos/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwgmJf3D7NFh1YZCZr9fyTl7NqMGh8ptwm95S8bJCTbL7EwUBiFsQMYl4-cUA"
     }
   ]
 }
