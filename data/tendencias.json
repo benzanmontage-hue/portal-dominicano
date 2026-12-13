@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-13T12:38:34.998478-04:00",
-  "hora": "12:38",
+  "updated": "2026-12-13T12:49:33.491993-04:00",
+  "hora": "12:49",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "primera",
+      "trafico": "200+",
+      "noticia": "MERCADO INMOBILIARIO EN CHARLOTTE: Comprar la primera casa toma cada vez más tiempo",
+      "enlace": "https://holanews.com/mercado-inmobiliario-en-charlotte-comprar-la-primera-casa-toma-cada-vez-mas-tiempo/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzztt0htbBp5kW-8nqiC_Ls0GmP_awOwOzCw_sUMLRcLtRLmcUV9lMNtXvx6g"
+    },
+    {
+      "termino": "la primera",
+      "trafico": "2000+",
+      "noticia": "Entre tecnología y política: los mensajes detrás del espectáculo de Katy Perry en RD",
+      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/13/katy-perry-y-su-espectaculo-en-festival-presidente-sobre-inteligencia/3748141",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Vk2FMy42gPSkqY1_Xi4grB9slu8pqWjA9hTKxvsO0U1CMsmxvopHIbd0Kyg"
+    },
     {
       "termino": "deportivo - athletic",
       "trafico": "200+",
@@ -29,16 +43,16 @@
     {
       "termino": "terremoto",
       "trafico": "2000+",
-      "noticia": "Colapsó edificio evacuado por riesgo tras el terremoto en el centro de Pereira",
-      "enlace": "https://risaraldahoy.com/colapso-edificio-evacuado-por-riesgo-tras-el-terremoto-en-el-centro-de-pereira/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMHHhuvmt4kHgusgMCp4rrHIyYyKnk00pft-ELdesR9HzWJh92Ms0WuShmjpQ"
+      "noticia": "10 atletas realizan un desafío de ultrarresistencia solidario en Cali",
+      "enlace": "https://caracol.com.co/2026/12/11/10-atletas-realizan-un-desafio-de-ultraresistencia-solidario-en-cali/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9iCkbkNmAEL98FxhpmW95F1H9Kpo10h6RIxqNC87IVqJWJ5WQeCqqe6dK_6E"
     },
     {
       "termino": "arsenal - bournemouth",
       "trafico": "1000+",
-      "noticia": "Arsenal 4-1 Bournemouth: Martin Odegaard double as champions end winless Premier League run",
-      "enlace": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIeXF3_X13XaGfykkJQGgg73xLCj3PThxhpZ1JFDx8-TVgb5kNr59b0_MYJg4"
+      "noticia": "Team news: Saliba returns as Arteta makes five changes",
+      "enlace": "https://www.arsenal.com/news/team-news-saliba-returns-as-arteta-makes-five-changes-aVd3F9y1Si4V",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbvTDqqw2KKQg9i1-P9ioPm1ifZk8Wxm527pnsWFw4HJ3KBuPoLuWfIgvAR9o"
     },
     {
       "termino": "lazio - roma",
@@ -57,23 +71,9 @@
     {
       "termino": "atlético madrid - valencia c. f.",
       "trafico": "2000+",
-      "noticia": "Atlético 2-2 Valencia: resumen, goles y resultado",
-      "enlace": "https://as.com/futbol/primera/atletico-valencia-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg74RNsU6dZv2xzI8mGfkOkdyecdaMCWXHNNUvHLoCdmLnHoM78Umhz9vQ_vQ"
-    },
-    {
-      "termino": "acusación",
-      "trafico": "100+",
-      "noticia": "Este viernes vence plazo para que MP presente acusación contra Santiago Hazim y demás imputados",
-      "enlace": "https://listindiario.com/la-republica/20261211/viernes-vence-plazo-mp-presente-acusacion-santiago-hazim-imputados_933427.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaj7Q6RD4LjYCDP0yUkcAJrqT_yK3sJRVfTFDW7Lq3E0j27GstBtrn1G-XbzY"
-    },
-    {
-      "termino": "jubilación",
-      "trafico": "200+",
-      "noticia": "Clientes llevan 9 días sin acceso a sus cuentas de jubilación tras un ciberataque a un importante proveedor de planes 401(k)",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/11/eeuu/principal-financial-ciberataque-cuentas-jubilacion-trax",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTseclvm8kZR4i-_zC7e3uomOa2blryHM5cdMXE91B-558fqIgJpe4IrtBaZcY"
+      "noticia": "Metropolitano: sírvase el que quiera",
+      "enlace": "https://www.marca.com/futbol/primera-division/cronica/2026/12/13/metropolitano-sirvase-quiera.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV0Fin3k6-yhOzF9J1lxmKqALIxTvVaUkss4Ntzek3FslrlwuofLBFMDMIIM0"
     }
   ]
 }
