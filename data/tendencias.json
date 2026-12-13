@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T09:15:52.754456-04:00",
-  "hora": "09:15",
+  "updated": "2026-12-13T09:26:15.384410-04:00",
+  "hora": "09:26",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -27,6 +27,13 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHZLjybkxDJm7y6ADo-pZSeEyplvfbvY0GLSP5TN-1ZyYzlCl-DBl5AIvvSLE"
     },
     {
+      "termino": "jubilación",
+      "trafico": "100+",
+      "noticia": "Clientes llevan 9 días sin acceso a sus cuentas de jubilación tras un ciberataque a un importante proveedor de planes 401(k)",
+      "enlace": "https://cnnespanol.cnn.com/2026/12/11/eeuu/principal-financial-ciberataque-cuentas-jubilacion-trax",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTseclvm8kZR4i-_zC7e3uomOa2blryHM5cdMXE91B-558fqIgJpe4IrtBaZcY"
+    },
+    {
       "termino": "estrellas orientales",
       "trafico": "100+",
       "noticia": "EN VIVO: Estrellas Orientales vs. Toros del Este",
@@ -42,7 +49,7 @@
     },
     {
       "termino": "águilas cibaeñas",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
       "enlace": "https://www.mlb.com/es/news/berroa-deja-tendidos-a-gigantes-con-panoramico-jonron-en-el-noveno",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTupwdzVDd38q5RGL8eM2Sl6cQ9lT_ArwjSvCzVv-Ge5GWiNtJVw0GfyqlAi1o"
@@ -50,9 +57,9 @@
     {
       "termino": "wilson tamayo",
       "trafico": "100+",
-      "noticia": "El último mensaje del predicador Wilson Tamayo antes de morir: la frase que compartió en sus redes",
-      "enlace": "https://www.minuto60.com/colombia/ultima-frase-que-publico-predicador-wilson-tamayo-antes-morir/20789",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyGIA-YYHPcgzk8JPMWXlDuGuWPaXnDGBzj1Kp9Twz14MwA6CdzEkUfWwmn3I"
+      "noticia": "Falleció Wilson Tamayo, líder católico colombiano y subdirector de Lazos de Amor Mariano",
+      "enlace": "https://adn.celam.org/en/blog/cover-50/wilson-tamayo-colombian-catholic-leader-and-deputy-director-of-lazos-de-amor-mariano-has-died-10570",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgYqFIP27HUbXtSgGCJfKTqY686FH3SBsw-cC0S65dJqPNBiPeSTC4nvlJOlE"
     },
     {
       "termino": "jazz - nuggets",
@@ -67,13 +74,6 @@
       "noticia": "El Festival Presidente cierra por todo lo alto: Katy Perry, Don Omar, Dalvin y otras estrellas",
       "enlace": "https://www.diariolibre.com/revista/musica/2026/12/13/el-festival-presidente-cierra-por-lo-alto-con-katy-perry-y-don-omar/3747967",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjnTXbdht5E5XjIoJuB4t5bqlVTBru1dg9x5iQwpyBAg8pXHPpD2pImp6L2GA"
-    },
-    {
-      "termino": "wason brazoban",
-      "trafico": "500+",
-      "noticia": "Yiyo Sarante estrena canción de su hermano y cierra a ritmo de merengue",
-      "enlace": "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/yiyo-sarante-estrena-cancion-hermano-cierra-ritmo-merengue_588676.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcXrzjQCL9wgck-eUyNr03hkGkl9lJKs1Kcaz0rbeethLoIsrB8CjG9oyAfVI"
     }
   ]
 }
