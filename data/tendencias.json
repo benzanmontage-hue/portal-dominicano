@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-12T23:45:21.275059-04:00",
-  "hora": "23:45",
+  "updated": "2026-12-12T23:55:52.930952-04:00",
+  "hora": "23:55",
   "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "yaxel lendeborg",
+      "termino": "wason brazoban",
       "trafico": "100+",
+      "noticia": "Yiyo Sarante estrena canción de su hermano y cierra a ritmo de merengue",
+      "enlace": "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/yiyo-sarante-estrena-cancion-hermano-cierra-ritmo-merengue_588676.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcXrzjQCL9wgck-eUyNr03hkGkl9lJKs1Kcaz0rbeethLoIsrB8CjG9oyAfVI"
+    },
+    {
+      "termino": "estadísticas de jugadores de partidos de cleveland cavaliers contra golden state warriors",
+      "trafico": "100+",
+      "noticia": "Meleek Thomas has six points and three rebounds",
+      "enlace": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/meleek-thomas-has-six-points-and-three-rebounds",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7KBDfPmGddIVz4qwGqzEWcR5HevDEwt2pX6l0XWKQ3vwBw3VyuLJnCBnTw9c"
+    },
+    {
+      "termino": "yaxel lendeborg",
+      "trafico": "200+",
       "noticia": "Warriors’ Brandin Podziemski is sending a message to his haters",
       "enlace": "https://www.mercurynews.com/2026/12/11/brandin-podziemski-haters-golden-state-warriors-stats/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyBgw-iU-v-3hSA3_-N9dOVCp7NY9-KK3MENoIWKbmJTItAn6CzZGmEJtgUX8"
@@ -15,9 +29,9 @@
     {
       "termino": "tabla de posiciones",
       "trafico": "500+",
-      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
+      "noticia": "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
+      "enlace": "https://www.mlb.com/es/news/mateo-y-lester-encabezan-triunfo-de-estrellas-en-la-lidom",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHqf42La1Z5-Mv0n6sEjyv1T5Aeh9ui5WPEGWxpLJ2oc516CVRuL0EJmlpOjA"
     },
     {
       "termino": "lidom",
@@ -25,13 +39,6 @@
       "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido",
       "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251673",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQECt3pFwgevQph3Po-Mn5aKlL6d0pJzO4VTEpiJDXbhsyGjQ1y1KisCnOk5iM"
-    },
-    {
-      "termino": "lidom posiciones",
-      "trafico": "100+",
-      "noticia": "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
-      "enlace": "https://www.mlb.com/es/news/mateo-y-lester-encabezan-triunfo-de-estrellas-en-la-lidom",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHqf42La1Z5-Mv0n6sEjyv1T5Aeh9ui5WPEGWxpLJ2oc516CVRuL0EJmlpOjA"
     },
     {
       "termino": "resultados lidom",
@@ -42,7 +49,7 @@
     },
     {
       "termino": "heat - knicks",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Knicks visit red-hot Heat after snapping five-game skid",
       "enlace": "https://www.cbssports.com/nba/news/knicks-visit-red-hot-heat-after-snapping-five-game-skid/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7miXqIiobzbhZmrMCp0laNtp6UhjsTQq6FXgug7PyxaMTP0svCoIpMF8Cfo"
@@ -62,18 +69,11 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQClshEn5Y-Rg8E_Y2TB_j1mviTMKu_S6w2htZ2JYmguRihYYJvVHbsVw1g7Jc"
     },
     {
-      "termino": "weather tomorrow",
-      "trafico": "500+",
-      "noticia": "Weather tomorrow UK: is Sunday going to rain? Drier and mild, wet and windy in the northwest later",
-      "enlace": "https://www.nacionale.com/en/articles/weather-tomorrow-uk-sunday-13-december-met-office-forecast-mild-rain-northwest-gales",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0OlhucyiXJi4FbcUbnWvYP2GrLjJLjM5NxwjSlMsFbiu1h5psyQPar-I81zA"
-    },
-    {
-      "termino": "cavaliers - warriors",
-      "trafico": "2000+",
-      "noticia": "Warriors look to keep rolling against reeling Cavaliers",
-      "enlace": "https://www.cbssports.com/nba/news/warriors-look-to-keep-rolling-against-reeling-cavaliers/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7miXqIiobzbhZmrMCp0laNtp6UhjsTQq6FXgug7PyxaMTP0svCoIpMF8Cfo"
+      "termino": "juegos de hoy lidom",
+      "trafico": "200+",
+      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
     }
   ]
 }
