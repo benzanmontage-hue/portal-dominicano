@@ -1,20 +1,34 @@
 {
-  "updated": "2026-12-13T17:12:56.842566-04:00",
-  "hora": "17:12",
+  "updated": "2026-12-13T17:23:20.974416-04:00",
+  "hora": "17:23",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "thunder - raptors",
+      "trafico": "100+",
+      "noticia": "Thunder host Raptors in European prime time as Celtics return after NBA Cup win",
+      "enlace": "https://m.dongqiudi.com/en/news/417721",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSINSGd6gYnhbFPjXV2eI3qvMuCScfyNSumaW7dyrEqznRw7lVtCavXcbCw70Q"
+    },
+    {
+      "termino": "la liga",
+      "trafico": "100+",
+      "noticia": "Licensable picture: Demonstration against police brutality held in Brussels",
+      "enlace": "https://www.reutersconnect.com/item/demonstration-against-police-brutality-held-in-brussels/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwTFFIWUE1",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3rw8xW-P-ILz0M8dn5MjkJgqH44s0LaQ2ZIKbljpwkw4rNmAyfxcDtiUpvBQ"
+    },
+    {
       "termino": "napoli - milan",
       "trafico": "200+",
-      "noticia": "Napoli-Milan: Formazioni ufficiali e Cronaca in diretta",
-      "enlace": "https://www.virgilio.it/sport/dirette/live/serie-a/13-12-2026/napoli-milan/2638269/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqUqBH1RVvuS8cRC6E7Tq87RXUMBiDLFAjI4mmqyNJlsJnquqz3uVtuJOE1bw"
+      "noticia": "Napoli-Milan: formazioni ufficiali, dove vederla (Sky o Dazn) in tv, orario e classifica Serie A",
+      "enlace": "https://www.ilmessaggero.it/sport/schede/napoli_milan_formazioni_ufficiali_dove_vederla_sky_dazn_orario_serie_a_classifica-9945564.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqw8x77lURmj_gKOZI7DA4nx8A9Y2YQK_TM8zOrRdEOCCOS6j4v5Vwz9b0_vM"
     },
     {
       "termino": "real madrid vs osasuna",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Vinícius and Bernardo Silva start against Osasuna, Diomande benched",
       "enlace": "https://www.tufutbolero.com/en/news/vinicius-and-bernardo-silva-start-against-osasuna-diomande-4c3e18",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTsnYn9g0OACBAFOb8y1Ah0fFM7oYHcMfxxXbG8Ax2SJVvs6pJ9x-KJOSu6jQ"
@@ -60,20 +74,6 @@
       "noticia": "La Real vuelve a sonreír para cerrar el año en Anoeta y deja tocado al Getafe",
       "enlace": "https://as.com/futbol/primera/la-real-vuelve-a-sonreir-para-cerrar-el-ano-en-anoeta-y-deja-tocado-al-getafe-f202612-n/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ6wvdkZj_HDYG7zSuxBJQI40wuK2m4J5gfVfiRWGkC1no2YXSrvD7-1-oaLI"
-    },
-    {
-      "termino": "coventry city - aston villa",
-      "trafico": "200+",
-      "noticia": "Coventry City 0-6 Aston Villa: Nicolas Jackson scores hat-trick in big Premier League win",
-      "enlace": "https://www.bbc.com/sport/football/live/cm3eg275z7gkt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQo3AQ7h9d2-2-gom4XdStbVKU2RK9dgcQZ1Z1a3Kf4Yi40noIxxp2fs3phL5w"
-    },
-    {
-      "termino": "combustible de aviación",
-      "trafico": "500+",
-      "noticia": "Haití enfrenta escasez de combustible de aviación y evalúa abastecerse en RD",
-      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/13/haiti-evalua-abastecerse-de-rd-tras-escasez-de-combustible-de-aviacion/3748065",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzCBe9eOIiwUWJ7jqZ6QdseWdSE-h2BXbJtOBdXCy2xTSJjAKajzJnLodh0IY"
     }
   ]
 }
