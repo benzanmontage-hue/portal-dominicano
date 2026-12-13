@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-13T18:58:25.221795-04:00",
-  "hora": "18:58",
+  "updated": "2026-12-13T19:08:48.653605-04:00",
+  "hora": "19:08",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rueda de prensa",
+      "trafico": "100+",
+      "noticia": "Rueda de prensa de la Policía Nacional",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/13/rueda-de-prensa-de-policia-nacional/3748239",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYIne5xtCmgxL3-_ZSaE4l5cZbPOktYlMkdQS9UycwSN8R9gH9AGG1G1Cl_kE"
+    },
+    {
+      "termino": "juegos de hoy lidom",
+      "trafico": "100+",
+      "noticia": "Cavan Biggio firma con las Águilas Cibaeñas en Dominicana",
+      "enlace": "https://www.mlb.com/es/news/cavan-biggio-firma-con-las-aguilas-cibaenas-en-dominicana",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6qZ9PhPousEZEjgZLHUdHHa8S10Ovb-Rqae1UN8njBbKqu3NTSBOfjpyzgdY"
+    },
     {
       "termino": "posiciones de crystal palace contra manchester united",
       "trafico": "1000+",
@@ -36,9 +50,9 @@
     {
       "termino": "la liga",
       "trafico": "100+",
-      "noticia": "Licensable picture: ESP: Real Madrid - Deportivo Alaves. La Liga EA Sports. Matchday 16.",
-      "enlace": "https://www.reutersconnect.com/item/esp-real-madrid-deportivo-alaves-la-liga-ea-sports-matchday-16/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxSklGSlY",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhuRbl2oFFqhj4fRwVuobMqFaTD4vILLuIqIzt_0B73ks6hSL474oXlCdTqxI"
+      "noticia": "Real Madrid 5-0 Osasuna: Bernardo Silva nets first La Liga goal in rout",
+      "enlace": "https://www.bbc.com/sport/football/live/c6y972n0812jt",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSijFxuu3qIki9bBcNc1jJIsOQWgaBDZrw6l1aR5iSVExSrrwtqyue4KqLhiEk"
     },
     {
       "termino": "napoli - milan",
@@ -48,32 +62,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2nE7vcqryZ1Epa1pfZpZpCHdDUXWvidF_0-XPifboVwCkp2dOVBLzX0FTknQ"
     },
     {
+      "termino": "crystal palace – man utd",
+      "trafico": "100+",
+      "noticia": "Rooney: Pochettino Hasn t Fixed Man Utd After 2-1 Crystal Palace Loss",
+      "enlace": "https://m.dongqiudi.com/en/news/419413",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf6K4Z8rwJtHVgOxpsjeUZQe0u6yfBaVV_o6iU9357ykzC1cNrz6JRcmU2Z-Y"
+    },
+    {
       "termino": "real madrid vs osasuna",
       "trafico": "1000+",
       "noticia": "Real Madrid Player Ratings vs. Osasuna: Los Blancos Dominate to Keep Title Hopes Alive",
       "enlace": "https://twaslnews1.twaslnews.com/9490828/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROrddIRn3N5_FfxgCL8XUPcHj4600qpmnlJzIjGcZs6YFVksk8wWMViQFlCjI"
-    },
-    {
-      "termino": "nets - celtics",
-      "trafico": "500+",
-      "noticia": "Nets seek fourth straight win, rare victory over Celtics",
-      "enlace": "https://www.cbssports.com/nba/news/nets-seek-fourth-straight-win-rare-victory-over-celtics/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3dq-R_hedwArP6DffHNLNNMSDRIS-mXmE3Ht5gJLZiQCd9klI_qxIsD3NM4"
-    },
-    {
-      "termino": "resultado de la lotería nacional",
-      "trafico": "100+",
-      "noticia": "Lotería Nacional: comprobar los resultados del sorteo de hoy sábado 12 de diciembre",
-      "enlace": "https://as.com/actualidad/sorteos/loteria-nacional-hoy-en-directo-comprobar-los-resultados-del-sorteo-del-sabado-12-de-diciembre-f202612-d/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwhGto5sLQhUgG9yGt6KXbIh-DPk1e6Bovq1m3kSUp4E7Au8KR3Jw58DLhj_k"
-    },
-    {
-      "termino": "real madrid - osasuna",
-      "trafico": "10000+",
-      "noticia": "Real Madrid - Osasuna: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/r-madrid-osasuna/2026/12/13/01_0101_20261213_186_450-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKLS1SLfJ-Pu7C0xC8wtVK-1x0BkZsvD8Htp67f4sWrRG2x-iuOqsClzznIQY"
     }
   ]
 }
