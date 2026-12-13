@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-13T08:23:52.868966-04:00",
-  "hora": "08:23",
+  "updated": "2026-12-13T08:34:29.397549-04:00",
+  "hora": "08:34",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "estrellas orientales",
+      "trafico": "100+",
+      "noticia": "EN VIVO: Estrellas Orientales vs. Toros del Este",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-toros-251676",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPH8JORQRMGp4KZq6C7GX8hnDqfHkHV6Y6vilnoKwoA50k_DaSVerL8MNpqoo"
+    },
     {
       "termino": "águilas cibaeñas",
       "trafico": "1000+",
       "noticia": "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
       "enlace": "https://www.mlb.com/es/news/berroa-deja-tendidos-a-gigantes-con-panoramico-jonron-en-el-noveno",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTupwdzVDd38q5RGL8eM2Sl6cQ9lT_ArwjSvCzVv-Ge5GWiNtJVw0GfyqlAi1o"
+    },
+    {
+      "termino": "wilson tamayo",
+      "trafico": "100+",
+      "noticia": "El último mensaje del predicador Wilson Tamayo antes de morir: la frase que compartió en sus redes",
+      "enlace": "https://www.minuto60.com/colombia/ultima-frase-que-publico-predicador-wilson-tamayo-antes-morir/20789",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyGIA-YYHPcgzk8JPMWXlDuGuWPaXnDGBzj1Kp9Twz14MwA6CdzEkUfWwmn3I"
     },
     {
       "termino": "jazz - nuggets",
@@ -21,17 +35,17 @@
     },
     {
       "termino": "katy perry",
-      "trafico": "500+",
-      "noticia": "Don Omar canta hoy en el Festival Presidente: a qué hora sale, cuánto dura y qué canciones no faltan",
-      "enlace": "https://revistamercado.do/lifestyle/experiencias/don-omar-festival-presidente-2026-a-que-hora-canta-cuanto-dura-canciones/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdNorM1-MQqEZW4QPQf8YOFeyKkXvYNOtPnyl3tj4XqSwHo8o5JYThZRMNMIQ"
+      "trafico": "2000+",
+      "noticia": "El Festival Presidente cierra por todo lo alto: Katy Perry, Don Omar, Dalvin y otras estrellas",
+      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/13/el-festival-presidente-cierra-por-lo-alto-con-katy-perry-y-don-omar/3747967",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjnTXbdht5E5XjIoJuB4t5bqlVTBru1dg9x5iQwpyBAg8pXHPpD2pImp6L2GA"
     },
     {
       "termino": "wason brazoban",
       "trafico": "500+",
-      "noticia": "El emotivo gesto de Yiyo Sarante con su hermano Julián Oro Duro en el Festival Presidente",
-      "enlace": "https://hoy.com.do/vivir/alegria/musica/emotivo-gesto-yiyo-sarante-hermano-julian-oro-duro-festival-presidente_1111716.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlPHoMcWRQ-DEkhKKjo2A8NpDPhG2n3I-5wxzYW-a78MIVXYKx1-M0nY5Htbs"
+      "noticia": "Yiyo Sarante estrena canción de su hermano y cierra a ritmo de merengue",
+      "enlace": "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/yiyo-sarante-estrena-cancion-hermano-cierra-ritmo-merengue_588676.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcXrzjQCL9wgck-eUyNr03hkGkl9lJKs1Kcaz0rbeethLoIsrB8CjG9oyAfVI"
     },
     {
       "termino": "suns - timberwolves",
@@ -60,20 +74,6 @@
       "noticia": "Heat 104-98 Knicks (Dec 12, 2026) Final Score",
       "enlace": "https://www.espn.com/nba/odds/_/gameId/401910094",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD9swSXLvwBkOeCU9OfF-qnGwz9Kt0pXXg6of33NBmUIR-OkvwwCb7WDXBbGM"
-    },
-    {
-      "termino": "coral mall",
-      "trafico": "500+",
-      "noticia": "¿Plaza Coral Mall permanecerá cerrada tras incendio? Esto comunicaron",
-      "enlace": "https://hoy.com.do/el-pais/plaza-coral-mall-permanecera-cerrada-incendio-esto-comunicaron_1111718.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSljqY9NeVpJ1IYvTxV1YekNi9ffMSK1Fwwkj-9yUVn6mRgXhH9ob5p2pI4Qc"
-    },
-    {
-      "termino": "juegos de hoy lidom",
-      "trafico": "500+",
-      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
     }
   ]
 }
