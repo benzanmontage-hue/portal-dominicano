@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T10:59:09.389076-04:00",
-  "hora": "10:59",
+  "updated": "2026-12-13T11:10:17.929440-04:00",
+  "hora": "11:10",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "inter - torino",
+      "trafico": "100+",
+      "noticia": "LIVE Inter-Torino 0-1: gran botta di Che Adams, granata in vantaggio",
+      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/13-12-2026/inter-torino-live-risultato-e-gol-in-diretta-serie-a.shtml",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQL53YRbran7h5WZgWzGIFTXMj5u39z4iEg0ECPtwmA_OZGuanH9sC_BorMfI"
+    },
     {
       "termino": "terremoto",
       "trafico": "500+",
@@ -24,7 +31,7 @@
       "trafico": "200+",
       "noticia": "La Lazio non si ferma: Noslin e Zaccagni regalano il derby a Gattuso. Alla Roma non basta la rete di Malen",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/13-12-2026/lazio-roma-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW3saAVspRCOAODGEPlcC9JEwck1DGnhWeLa-hoM__JUI9vtstABiLG1zd-38"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqxaLLI4CQVXSdd6U9g1QfN10VaslIv_6yXtFQwJGfTu4THAHX11zdOMw2xfo"
     },
     {
       "termino": "atlético madrid – valence",
@@ -67,13 +74,6 @@
       "noticia": "ANSES pagará un bono de $ 406.400 por 12 meses a las personas desempleadas que cumplan estos requisitos",
       "enlace": "https://www.cronista.com/informacion-gral/anses-pagara-un-bono-de-406400-por-12-meses-a-las-personas-desempleadas-que-cumplan-estos-requisitos/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwgmJf3D7NFh1YZCZr9fyTl7NqMGh8ptwm95S8bJCTbL7EwUBiFsQMYl4-cUA"
-    },
-    {
-      "termino": "weather",
-      "trafico": "200+",
-      "noticia": "Pope prays for those suffering severe weather across Latin America and Caribbean",
-      "enlace": "https://cruxnow.com/vatican/2026/12/pope-prays-for-those-suffering-severe-weather-across-latin-america-and-caribbean/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-_7x_fBZr-vF6-LoNaLKhFA3whbZ8-jwFUanhSjatUAf1Ut1tWNKlpByNZ4s"
     }
   ]
 }
