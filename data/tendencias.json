@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-12T23:13:33.400392-04:00",
-  "hora": "23:13",
+  "updated": "2026-12-12T23:24:28.210198-04:00",
+  "hora": "23:24",
   "fecha": "12/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "tabla de posiciones",
-      "trafico": "500+",
-      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
+      "trafico": "1000+",
+      "noticia": "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
+      "enlace": "https://www.mlb.com/es/news/mateo-y-lester-encabezan-triunfo-de-estrellas-en-la-lidom",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHqf42La1Z5-Mv0n6sEjyv1T5Aeh9ui5WPEGWxpLJ2oc516CVRuL0EJmlpOjA"
+    },
+    {
+      "termino": "lidom",
+      "trafico": "1000+",
+      "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251673",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQECt3pFwgevQph3Po-Mn5aKlL6d0pJzO4VTEpiJDXbhsyGjQ1y1KisCnOk5iM"
     },
     {
       "termino": "resultados lidom",
@@ -67,13 +74,6 @@
       "noticia": "76ers look to rebound against Magic after season-worst loss",
       "enlace": "https://www.cbssports.com/nba/news/76ers-look-to-rebound-against-magic-after-season-worst-loss/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7miXqIiobzbhZmrMCp0laNtp6UhjsTQq6FXgug7PyxaMTP0svCoIpMF8Cfo"
-    },
-    {
-      "termino": "lotería loteka",
-      "trafico": "1000+",
-      "noticia": "Resultados de las loterías del 11 de diciembre de 2026 en República Dominicana",
-      "enlace": "https://revistamercado.do/actualidad/resultados-de-las-loterias-del-11-de-diciembre-de-2026-en-republica-dominicana/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsMaQNhe_oN2lZZK3eVevE1s_EwrdFx9cmx7xMifiWBGztNgfhDguQrdjAZRs"
     }
   ]
 }
