@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T09:05:33.686035-04:00",
-  "hora": "09:05",
+  "updated": "2026-12-13T09:15:52.754456-04:00",
+  "hora": "09:15",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lazio - roma",
+      "trafico": "100+",
+      "noticia": "LIVE Lazio-Roma 1-0: Noslin vicinissimo alla doppietta, giallorossi in difficoltà",
+      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/13-12-2026/lazio-roma-live-risultato-e-gol-in-diretta-serie-a.shtml",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnskn07fPVrX4hHkjADYBrcMm3WF8g-AA9UwrMNixKPDF_JIlN0mmWf3KaffU"
+    },
     {
       "termino": "atlético madrid – valence",
       "trafico": "200+",
@@ -14,10 +21,10 @@
     },
     {
       "termino": "atlético madrid - valencia c. f.",
-      "trafico": "200+",
-      "noticia": "Javier Aguirre, confiado contra el Atlético:  Con la idea de ganar",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17631608/javier-aguirre-confiado-atletico-la-idea-de-ganar",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-WdjyIXg86ZINH-6b3RmRr8yr5NyQRNe4JcA9bDAqeVjOJGapXMb04xMoVtU"
+      "trafico": "500+",
+      "noticia": "¡EN VIVO! Atlético de Madrid recibe a Valencia, en busca de seguir firme en LaLiga",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17624356/atletico-de-madrid-vs-valencia-en-vivo-laliga",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHZLjybkxDJm7y6ADo-pZSeEyplvfbvY0GLSP5TN-1ZyYzlCl-DBl5AIvvSLE"
     },
     {
       "termino": "estrellas orientales",
@@ -27,8 +34,15 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPH8JORQRMGp4KZq6C7GX8hnDqfHkHV6Y6vilnoKwoA50k_DaSVerL8MNpqoo"
     },
     {
+      "termino": "anses",
+      "trafico": "100+",
+      "noticia": "Anses liquidó un beneficio pendiente de $129.096 a niños de AUH de hasta 3 años",
+      "enlace": "https://www.econoblog.com.ar/162083/anses-liquido-un-beneficio-pendiente-de-129-096-a-ninos-de-auh-de-hasta-3-anos/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJnKbzUoglD77SRB8gaNAmOq62lCqINeXr7ZrxCU9ZX66PBkXbwj8ksS8KUNE"
+    },
+    {
       "termino": "águilas cibaeñas",
-      "trafico": "1000+",
+      "trafico": "500+",
       "noticia": "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
       "enlace": "https://www.mlb.com/es/news/berroa-deja-tendidos-a-gigantes-con-panoramico-jonron-en-el-noveno",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTupwdzVDd38q5RGL8eM2Sl6cQ9lT_ArwjSvCzVv-Ge5GWiNtJVw0GfyqlAi1o"
@@ -50,9 +64,9 @@
     {
       "termino": "katy perry",
       "trafico": "2000+",
-      "noticia": "¡El Olímpico vuelve a vibrar! Festival Presidente reúne a miles en su gran regreso",
-      "enlace": "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/olimpico-vuelve-vibrar-festival-presidente-reune-miles-gran-regreso_588628.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSleQ-4g5xn_HBLSPxse3XLzuGooe12vl-U5PQlD5c5VrphyAz243rA6eRyh-o"
+      "noticia": "El Festival Presidente cierra por todo lo alto: Katy Perry, Don Omar, Dalvin y otras estrellas",
+      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/13/el-festival-presidente-cierra-por-lo-alto-con-katy-perry-y-don-omar/3747967",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjnTXbdht5E5XjIoJuB4t5bqlVTBru1dg9x5iQwpyBAg8pXHPpD2pImp6L2GA"
     },
     {
       "termino": "wason brazoban",
@@ -60,20 +74,6 @@
       "noticia": "Yiyo Sarante estrena canción de su hermano y cierra a ritmo de merengue",
       "enlace": "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/yiyo-sarante-estrena-cancion-hermano-cierra-ritmo-merengue_588676.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcXrzjQCL9wgck-eUyNr03hkGkl9lJKs1Kcaz0rbeethLoIsrB8CjG9oyAfVI"
-    },
-    {
-      "termino": "suns - timberwolves",
-      "trafico": "100+",
-      "noticia": "Bones Hyland Heats Up Quick To Get The Wolves Back On Track Vs The Phoenix Suns | 12.12.26",
-      "enlace": "https://bvmsports.com/2026/12/12/bones-hyland-heats-up-quick-to-get-the-wolves-back-on-track-vs-the-phoenix-suns-12-12-26/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-GzTc-n2NZPGTSB3U2KFEhzPZ16p8uG0WIwPP4fvot8YyUYkhwHjwVK2lZ58"
-    },
-    {
-      "termino": "yaxel lendeborg",
-      "trafico": "200+",
-      "noticia": "Cavs shrug off boos, have  no doubt  they will overcome slump",
-      "enlace": "https://www.espn.com/nba/story/_/id/50767516/cavs-shrug-boos-no-doubt-overcome-slump",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8gVQBHA7Ce-B0MrTnjcHRRkpYCwvbOqx2zHIdGHZp6GEpRBkHHntEdNNv51k"
     }
   ]
 }
