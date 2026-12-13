@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T13:12:39.575612-04:00",
-  "hora": "13:12",
+  "updated": "2026-12-13T13:23:44.048467-04:00",
+  "hora": "13:23",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "combustible de aviación",
+      "trafico": "100+",
+      "noticia": "Haití enfrenta escasez de combustible de aviación y evalúa abastecerse en RD",
+      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/13/haiti-evalua-abastecerse-de-rd-tras-escasez-de-combustible-de-aviacion/3748065",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzCBe9eOIiwUWJ7jqZ6QdseWdSE-h2BXbJtOBdXCy2xTSJjAKajzJnLodh0IY"
+    },
     {
       "termino": "hoffenheim - bayern",
       "trafico": "200+",
@@ -25,13 +32,6 @@
       "noticia": "MERCADO INMOBILIARIO EN CHARLOTTE: Comprar la primera casa toma cada vez más tiempo",
       "enlace": "https://holanews.com/mercado-inmobiliario-en-charlotte-comprar-la-primera-casa-toma-cada-vez-mas-tiempo/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzztt0htbBp5kW-8nqiC_Ls0GmP_awOwOzCw_sUMLRcLtRLmcUV9lMNtXvx6g"
-    },
-    {
-      "termino": "la primera",
-      "trafico": "2000+",
-      "noticia": "Entre tecnología y política: los mensajes detrás del espectáculo de Katy Perry en RD",
-      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/13/katy-perry-y-su-espectaculo-en-festival-presidente-sobre-inteligencia/3748141",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Vk2FMy42gPSkqY1_Xi4grB9slu8pqWjA9hTKxvsO0U1CMsmxvopHIbd0Kyg"
     },
     {
       "termino": "deportivo - athletic",
@@ -64,9 +64,9 @@
     {
       "termino": "arsenal - bournemouth",
       "trafico": "2000+",
-      "noticia": "Arsenal vs Bournemouth: Premier League preview, team news, stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/cwdd1pm2359jt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQChKtsM05OhkGG0E6OmFtfJCgv2fPi-C4Vpa3zpR5a-Ap4wgOiJ4iqvGl4oqc"
+      "noticia": "Martin Ødegaard double shifts Arsenal into gear against Bournemouth",
+      "enlace": "https://www.theguardian.com/football/2026/dec/13/arsenal-bournemouth-premier-league-match-report",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTENBth8HgDniNlJ3VyDzn_RKcZu82d1nRXtrwH5OdvWqM7S-uAWhZI78RT860"
     },
     {
       "termino": "lazio - roma",
