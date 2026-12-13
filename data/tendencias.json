@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-13T10:48:47.993626-04:00",
-  "hora": "10:48",
+  "updated": "2026-12-13T10:59:09.389076-04:00",
+  "hora": "10:59",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "terremoto",
+      "trafico": "500+",
+      "noticia": "Emergencia en edificio evacuado por riesgo de colapso en Pereira",
+      "enlace": "https://www.eje21.com.co/2026/12/emergencia-en-edificio-evacuado-por-riesgo-de-colapso-en-pereira/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRT0E8-rjjUSB9ZCngTO1oCLA8KF-zn0YEjCud057HD67tJ6jusCfLQ0GpayS4"
+    },
+    {
       "termino": "arsenal - bournemouth",
       "trafico": "500+",
-      "noticia": "Arsenal vs Bournemouth LIVE! Premier League score updates, news, prediction, line-ups",
-      "enlace": "https://www.skysports.com/football/live-blog/13610608/arsenal-vs-bournemouth-live-premier-league-score-updates-news-prediction-line-ups",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJBfDCDRQbLx_zPHlj-M182f6n_-SoPWEU9BTtYcPtxXKBhFYSukQnd7PYoxk"
+      "noticia": "Go Inside Training before we host Bournemouth",
+      "enlace": "https://www.arsenal.com/news/go-inside-training-before-we-host-bournemouth-aQE0t9r5kHxR",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBEBqya9iPhnGwn-LXoQ746NSyE1wVVNvYBG5OzFmzjwy62ZYtp0eipCASiKQ"
     },
     {
       "termino": "lazio - roma",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "La Lazio non si ferma: Noslin e Zaccagni regalano il derby a Gattuso. Alla Roma non basta la rete di Malen",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/13-12-2026/lazio-roma-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqxaLLI4CQVXSdd6U9g1QfN10VaslIv_6yXtFQwJGfTu4THAHX11zdOMw2xfo"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW3saAVspRCOAODGEPlcC9JEwck1DGnhWeLa-hoM__JUI9vtstABiLG1zd-38"
     },
     {
       "termino": "atlético madrid – valence",
@@ -31,7 +38,7 @@
       "trafico": "1000+",
       "noticia": "Atlético - Valencia, en directo | Última hora de LaLiga EA Sports hoy en vivo",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/atletico-valencia/2026/12/13/01_0101_20261213_175_191-directo.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0wAaohNAB5Mm-J78E4IWbxu70W0zpqwsMi56-mmhy8cL51NOBSGam0zVOhZk"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJh28_ouGhzQOUT5CQSKmkx372YV4awats6xKEwJO1nDRFq6mqmew2AuDC3mk"
     },
     {
       "termino": "acusación",
@@ -57,23 +64,16 @@
     {
       "termino": "anses",
       "trafico": "500+",
-      "noticia": "ANSES: cuánto paga la Prestación por Desempleo en diciembre de 2026 y quiénes acceden al tope de $406.400",
-      "enlace": "https://www.ambito.com/informacion-general/anses-cuanto-paga-la-prestacion-desempleo-diciembre-2026-y-quienes-acceden-al-tope-406400-n6353631",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf55eQhqfKyAJBippWqrSkExREGLwGYh3jlZp1FvC_cKCMi9capA2hAPUR3PY"
+      "noticia": "ANSES pagará un bono de $ 406.400 por 12 meses a las personas desempleadas que cumplan estos requisitos",
+      "enlace": "https://www.cronista.com/informacion-gral/anses-pagara-un-bono-de-406400-por-12-meses-a-las-personas-desempleadas-que-cumplan-estos-requisitos/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwgmJf3D7NFh1YZCZr9fyTl7NqMGh8ptwm95S8bJCTbL7EwUBiFsQMYl4-cUA"
     },
     {
       "termino": "weather",
       "trafico": "200+",
-      "noticia": "Panthers Target Saints as Chargers Face Raiders in Week 14",
-      "enlace": "https://www.limapagi.id/en/panthers-saints-chargers-raiders-week",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaxlCAMw6uU7mhAH6OJ-_kFGuVcK9R5ITiR7y7kOETTVfNUN1xHgAp8nZYjJo"
-    },
-    {
-      "termino": "wilson tamayo",
-      "trafico": "200+",
-      "noticia": "Falleció Wilson Tamayo, subdirector general de Lazos de Amor Mariano",
-      "enlace": "https://www.ewtnnews.com/es/mundo/america/fallecio-wilson-tamayo-lazos-amor-mariano",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHK9FvLGsUtj9nrSA7A8ro9GxZtAZAz7FC1RLvyNraY8xnu7D__KOrY8aFAOg"
+      "noticia": "Pope prays for those suffering severe weather across Latin America and Caribbean",
+      "enlace": "https://cruxnow.com/vatican/2026/12/pope-prays-for-those-suffering-severe-weather-across-latin-america-and-caribbean/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-_7x_fBZr-vF6-LoNaLKhFA3whbZ8-jwFUanhSjatUAf1Ut1tWNKlpByNZ4s"
     }
   ]
 }
