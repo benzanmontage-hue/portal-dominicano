@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-12T13:12:27.378058-04:00",
-  "hora": "13:12",
+  "updated": "2026-12-12T23:13:55.775233-04:00",
+  "hora": "23:13",
   "fecha": "12/12/2026",
-  "fuente_updated": "Sat, 12 Dec 2026 00:02:32 +0000",
+  "fuente_updated": "Sun, 13 Dec 2026 00:02:32 +0000",
   "dop_por_usd": 61.99,
   "conversiones": [
     {
@@ -18,16 +18,16 @@
       "codigo": "EUR",
       "bandera": "🇪🇺",
       "a": "DOP",
-      "valor": 66.9,
-      "texto": "1 EUR = 66.90 DOP"
+      "valor": 66.91,
+      "texto": "1 EUR = 66.91 DOP"
     },
     {
       "moneda": "Dólar (USD)",
       "codigo": "USD",
       "bandera": "🇺🇸",
       "a": "EUR",
-      "valor": 0.927,
-      "texto": "1 USD = 0.927 EUR"
+      "valor": 0.926,
+      "texto": "1 USD = 0.926 EUR"
     },
     {
       "moneda": "Peso mexicano (MXN)",
@@ -50,8 +50,8 @@
       "codigo": "GBP",
       "bandera": "🇬🇧",
       "a": "DOP",
-      "valor": 80.09,
-      "texto": "1 GBP = 80.09 DOP"
+      "valor": 80.11,
+      "texto": "1 GBP = 80.11 DOP"
     },
     {
       "moneda": "Peso colombiano (COP)",
