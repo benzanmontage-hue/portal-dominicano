@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T20:42:35.230814-04:00",
-  "hora": "20:42",
+  "updated": "2026-12-13T20:52:59.169020-04:00",
+  "hora": "20:52",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -13,13 +13,6 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTupwdzVDd38q5RGL8eM2Sl6cQ9lT_ArwjSvCzVv-Ge5GWiNtJVw0GfyqlAi1o"
     },
     {
-      "termino": "lidom juegos de hoy",
-      "trafico": "100+",
-      "noticia": "EN VIVO: Estrellas Orientales vs. Toros del Este",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-toros-251676",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPH8JORQRMGp4KZq6C7GX8hnDqfHkHV6Y6vilnoKwoA50k_DaSVerL8MNpqoo"
-    },
-    {
       "termino": "spurs - clippers",
       "trafico": "200+",
       "noticia": "Battered Spurs host struggling Clippers after NBA Cup loss",
@@ -28,14 +21,14 @@
     },
     {
       "termino": "bulls - rockets",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Kevin Durant, surging Rockets seek eighth straight win at Bulls",
       "enlace": "https://www.cbssports.com/nba/news/kevin-durant-surging-rockets-seek-eighth-straight-win-at-bulls/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW8q7wPWvnl8QIfdZHBrxn4DNkmvCxvF_jeV4acPFIQ0EkGG6tRdAlx2XBpKg"
     },
     {
       "termino": "juego del licey hoy",
-      "trafico": "1000+",
+      "trafico": "500+",
       "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
@@ -70,10 +63,17 @@
     },
     {
       "termino": "alerta meteorológica",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Fin de semana pasado por agua en Misiones: qué días serán los más complicados",
       "enlace": "https://www.elterritorio.com.ar/noticias/2026/12/12/932893-fin-de-semana-pasado-por-agua-en-misiones-que-dias-seran-los-mas-complicados",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4NB6YxKKp82fKXyWZm5rzF1QZgvgvnPe_lcC2VU2fP1lKtAe3YC3jocTDoxc"
+    },
+    {
+      "termino": "posiciones de real madrid contra osasuna",
+      "trafico": "2000+",
+      "noticia": "Real Madrid vs Osasuna: Spanish La Liga stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/c6y972n0812jt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     }
   ]
 }
