@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T10:24:16.684565-04:00",
-  "hora": "10:24",
+  "updated": "2026-12-14T10:34:41.325961-04:00",
+  "hora": "10:34",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -29,16 +29,23 @@
     {
       "termino": "instagram",
       "trafico": "1000+",
-      "noticia": "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
-      "enlace": "https://www.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQshk7_t4p3kMDmO14ddWq-4gR3qBKMTbDi2Nq0TyrcSc_jWWN0EqeE8n3Nvm0"
+      "noticia": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "enlace": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzR0YACn4qRECLJ6oH67wZSQiUzBn8YoBAlzEqxOwjq0sQLAiBt6F0O5emVww"
+    },
+    {
+      "termino": "fast",
+      "trafico": "100+",
+      "noticia": "Have Fast Food Chain Restaurants Lost Their Way? Reddit Chimes In",
+      "enlace": "https://www.tastingtable.com/2329386/chain-restaurants-lost-way-reddit/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGtcwWoiCXalj1W7ff9tL09bU_D_h67mJXVgrjBOPbZ1ZysvkAaHZxwhSumSc"
     },
     {
       "termino": "kings - pelicans",
       "trafico": "200+",
-      "noticia": "The New Orleans Pelicans controlled the fourth quarter with balanced scoring.",
-      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600354",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJOte5NUJL3fgXh27_dKVWJv5ynJbisY_inARd5_B81vNwE62yaO37Ev2I7Y0"
+      "noticia": "I played alongside some great players like Nikola …",
+      "enlace": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/14/i-played-alongside-some-great-players-like-nikola/93226917007/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-85LuF2NQShlHURxCvTmhxCS1X4_QP-XPmHgJYnV3jSQUUMwFYYNdY7Q6K2Q"
     },
     {
       "termino": "daniel ortega",
@@ -67,13 +74,6 @@
       "noticia": "NBA season live updates: Latest news, scores and reaction to another big Victor Wembanyama night",
       "enlace": "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwh1gT_hmpdw88TPCp53khzCJ7-lSc0Wg6Itoi4PPpqL7IukiF5fynmCZTUFw"
-    },
-    {
-      "termino": "entrenador",
-      "trafico": "200+",
-      "noticia": "Un mítico entrenador explica cómo Carlos Alcaraz  ha revolucionado  el tenis",
-      "enlace": "https://www.lasexta.com/noticias/deportes/tenis/mitico-entrenador-explica-como-carlos-alcaraz-revolucionado-tenis_202612146b1fe07cecb81f0eaeeb237c.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZHa4H9Dy-MSzKmGhb0ZKrjNqt8VK9F9C46Av4fw1_mTR9qbm2cFMkPqX51uo"
     }
   ]
 }
