@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-14T13:03:01.220863-04:00",
-  "hora": "13:03",
+  "updated": "2026-12-14T13:13:30.195115-04:00",
+  "hora": "13:13",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "dólar estadounidense",
+      "trafico": "200+",
+      "noticia": "Tasa del dólar y euro lunes 14 de diciembre de 2026",
+      "enlace": "https://eldia.com.do/tasa-del-dolar-y-euro-lunes-14-de-diciembre-de-2026/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Rfm2-w3LyS6fp27tQC2lPxSCMIJc9BybZV015BwYSlhXwpNFlatwoWfiZE8"
+    },
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Las Leonas golearon a China en su tercer partido de la Pro League 2026/27",
+      "enlace": "https://espndeportes.espn.com/hockey-sobre-cesped/nota/_/id/17633057/hockey-las-leonas-fih-pro-league-2026-27-como-ver-vivo-argentina-china-cordoba",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhiZM39EmQhf40EDrUjlZFX6mks-A_9DCFBY99y6bRRoigtKVwSepi5dgSMWw"
+    },
     {
       "termino": "wilmer barrientos",
       "trafico": "500+",
@@ -22,9 +36,9 @@
     {
       "termino": "hola",
       "trafico": "100+",
-      "noticia": "Mario Casas habla de sus padres, Ramón y Heidi, y su faceta como suegros:  Siempre me han dejado equivocarme",
-      "enlace": "https://www.divinity.es/actualidad/20261214/mario-casas-habla-padres-ramon-heidi-suegros-parejas-relaciones_18_020961173.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT76YvPavWHpPT-C3g8XSF9MBT-WVy0_xm1Wdx7me1zy4OB-ZrOfPgPf8C5_Dg"
+      "noticia": "Lindsey Vonn anuncia en redes sociales remoción de células cancerosas del párpado",
+      "enlace": "https://elnacional.com.do/deportes/lindsey-vonn-anuncia-redes-sociales-remocion-celulas-cancerosas-parpado_588761.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrZNluDrH51N4Qk0EAE7LdNpSdVLhSYeYfS3IPnGWTWrb2ozaJvkyqJ2ZoxRQ"
     },
     {
       "termino": "instagram",
@@ -43,9 +57,9 @@
     {
       "termino": "kings - pelicans",
       "trafico": "200+",
-      "noticia": "The New Orleans Pelicans controlled the fourth quarter with balanced scoring.",
-      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600354",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJOte5NUJL3fgXh27_dKVWJv5ynJbisY_inARd5_B81vNwE62yaO37Ev2I7Y0"
+      "noticia": "NBA: Darius Acuff, the rookie shining in defeat · SNA",
+      "enlace": "https://sportnewsafrica.com/en/news/nba-darius-acuff-scores-30-points-as-kings-keep-losing/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAEA0pwDq5Yu1QjVXfaSwGAM270NVvp0a3Yww_E7qnSmy8Sz43NTE6LMXkTNg"
     },
     {
       "termino": "daniel ortega",
@@ -60,20 +74,6 @@
       "noticia": "Siete juegos de espanto y brinco en el resto de la regular en Lidom",
       "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/14/lidom-tendra-siete-juegos-de-espanto-y-brinco-en-final-de-la-regular/3748538",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSH7Y9Iv_MLI2zjT7v4W96AlH2DVhHC-s8IG4mXiBg_KvIe0jacMrqWUBJWLEo"
-    },
-    {
-      "termino": "spurs - clippers",
-      "trafico": "1000+",
-      "noticia": "NBA season live updates: Latest news, scores and reaction to another big Victor Wembanyama night",
-      "enlace": "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwh1gT_hmpdw88TPCp53khzCJ7-lSc0Wg6Itoi4PPpqL7IukiF5fynmCZTUFw"
-    },
-    {
-      "termino": "entrenador",
-      "trafico": "200+",
-      "noticia": "Un mítico entrenador explica cómo Carlos Alcaraz  ha revolucionado  el tenis",
-      "enlace": "https://www.lasexta.com/noticias/deportes/tenis/mitico-entrenador-explica-como-carlos-alcaraz-revolucionado-tenis_202612146b1fe07cecb81f0eaeeb237c.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZHa4H9Dy-MSzKmGhb0ZKrjNqt8VK9F9C46Av4fw1_mTR9qbm2cFMkPqX51uo"
     }
   ]
 }

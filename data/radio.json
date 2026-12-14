@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T11:04:56+00:00",
+ "actualizado": "2026-12-14T17:13:30+00:00",
  "total": 40,
  "emisoras": [
   {
@@ -12,7 +12,7 @@
     "news",
     "talk"
    ],
-   "clics": 12
+   "clics": 14
   },
   {
    "nombre": "Disco 106.1",
@@ -21,7 +21,7 @@
    "bitrate": 128,
    "favicon": "",
    "tags": [],
-   "clics": 20
+   "clics": 23
   },
   {
    "nombre": "Dominicana FM 98.9 y 99.9 FM",
@@ -60,7 +60,7 @@
     "merengue",
     "news"
    ],
-   "clics": 12
+   "clics": 13
   },
   {
    "nombre": "Canal 105.1 FM",
@@ -73,7 +73,7 @@
     "latino",
     "merengue"
    ],
-   "clics": 30
+   "clics": 31
   },
   {
    "nombre": "CDN Radio",
@@ -95,7 +95,7 @@
    "bitrate": 128,
    "favicon": "",
    "tags": [],
-   "clics": 37
+   "clics": 39
   },
   {
    "nombre": "Bachata FM",
@@ -106,7 +106,7 @@
    "tags": [
     "bachata"
    ],
-   "clics": 27
+   "clics": 28
   },
   {
    "nombre": "El Bachatazo Radio Show",
@@ -152,7 +152,7 @@
    "tags": [
     "salsa"
    ],
-   "clics": 64
+   "clics": 69
   },
   {
    "nombre": "Reggaeton 92.3 FM",
@@ -163,7 +163,7 @@
    "tags": [
     "soft reggaeton"
    ],
-   "clics": 49
+   "clics": 50
   },
   {
    "nombre": "Top Merengue Radio",
@@ -174,7 +174,7 @@
    "tags": [
     "merengue"
    ],
-   "clics": 46
+   "clics": 50
   },
   {
    "nombre": "710 AM Radio Nacional Cristiana (RD)",
@@ -185,7 +185,7 @@
    "tags": [
     "cristiana"
    ],
-   "clics": 41
+   "clics": 43
   },
   {
    "nombre": "Tropical 100 Salsa",
@@ -196,7 +196,20 @@
    "tags": [
     "salsa"
    ],
-   "clics": 37
+   "clics": 40
+  },
+  {
+   "nombre": "Ritmo 96.5 FM",
+   "url": "https://stream-49.zeno.fm/y0br5ck4ququv?zs=2R5Njz6XShSzNF_ProbdIA",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "",
+   "tags": [
+    "pop latino",
+    "pop music",
+    "top 40"
+   ],
+   "clics": 36
   },
   {
    "nombre": "Los 40 República Dominicana",
@@ -205,7 +218,7 @@
    "bitrate": 128,
    "favicon": "",
    "tags": [],
-   "clics": 34
+   "clics": 35
   },
   {
    "nombre": "FieraMix",
@@ -221,19 +234,6 @@
    "clics": 33
   },
   {
-   "nombre": "Ritmo 96.5 FM",
-   "url": "https://stream-49.zeno.fm/y0br5ck4ququv?zs=2R5Njz6XShSzNF_ProbdIA",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "",
-   "tags": [
-    "pop latino",
-    "pop music",
-    "top 40"
-   ],
-   "clics": 31
-  },
-  {
    "nombre": "Top Urbano",
    "url": "https://radio.dominiserver.com/proxy/topurbano?mp=/stream",
    "codec": "MP3",
@@ -244,7 +244,20 @@
     "latino urbano",
     "pop urbano"
    ],
-   "clics": 30
+   "clics": 32
+  },
+  {
+   "nombre": "Alofoke FM 99.3 (antes Sonido Suave)",
+   "url": "https://radiordomi.com:8566/stream",
+   "codec": "MP3",
+   "bitrate": 192,
+   "favicon": "https://cdn.onlineradiobox.com/img/fblogo/7/126797.v4.png",
+   "tags": [
+    "reggaeton",
+    "talk",
+    "urban"
+   ],
+   "clics": 29
   },
   {
    "nombre": "Tropical 100 Mix",
@@ -279,7 +292,7 @@
     "merengue bachata",
     "radio dominicana"
    ],
-   "clics": 24
+   "clics": 26
   },
   {
    "nombre": "Top Balada Radio",
@@ -291,7 +304,7 @@
     "baladas",
     "boleros"
    ],
-   "clics": 23
+   "clics": 25
   },
   {
    "nombre": "Fuego 90.1",
@@ -303,7 +316,7 @@
     "latin music",
     "salsa"
    ],
-   "clics": 20
+   "clics": 21
   },
   {
    "nombre": "Palma 90.7 FM",
@@ -316,6 +329,15 @@
     "salsa 80s 90s",
     "tropical"
    ],
+   "clics": 19
+  },
+  {
+   "nombre": "WXM ONE RADIO",
+   "url": "https://jm8n.net/8024/stream",
+   "codec": "AAC+",
+   "bitrate": 128,
+   "favicon": "https://drive.google.com/file/d/1s5brpzszZh7v7ZmVyIqFbsmbrLFUu9o8/view?usp=sharing",
+   "tags": [],
    "clics": 18
   },
   {
@@ -331,13 +353,33 @@
    "clics": 17
   },
   {
-   "nombre": "WXM ONE RADIO",
-   "url": "https://jm8n.net/8024/stream",
-   "codec": "AAC+",
+   "nombre": "570 AM Radio Crystal",
+   "url": "https://stream.zeno.fm/fu9hfhw8na0uv",
+   "codec": "MP3",
    "bitrate": 128,
-   "favicon": "https://drive.google.com/file/d/1s5brpzszZh7v7ZmVyIqFbsmbrLFUu9o8/view?usp=sharing",
-   "tags": [],
+   "favicon": "https://i.imgur.com/XMkAxbX.png",
+   "tags": [
+    "religious"
+   ],
    "clics": 17
+  },
+  {
+   "nombre": "Turbo 98.3 FM",
+   "url": "https://cdn-embed.tunein.com/resources/media/blank.mp3",
+   "codec": "MP3",
+   "bitrate": 0,
+   "favicon": "https://cdn-profiles.tunein.com/s96665/images/logod.png?t=637250015740000000",
+   "tags": [],
+   "clics": 16
+  },
+  {
+   "nombre": "La X 102.1 FM",
+   "url": "https://audio.livecastnet.com:2535/stream",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "https://lax102.fm/wp-content/uploads/2024/08/cropped-logonegroArtboard-77-1-3-e1723742096164-32x32.png",
+   "tags": [],
+   "clics": 16
   },
   {
    "nombre": "Emisora Cristiana",
@@ -353,41 +395,12 @@
    "clics": 15
   },
   {
-   "nombre": "Turbo 98.3 FM",
-   "url": "https://cdn-embed.tunein.com/resources/media/blank.mp3",
-   "codec": "MP3",
-   "bitrate": 0,
-   "favicon": "https://cdn-profiles.tunein.com/s96665/images/logod.png?t=637250015740000000",
-   "tags": [],
-   "clics": 15
-  },
-  {
    "nombre": "Mortal 104.9 FM",
    "url": "https://radio.telemicro.com.do/mortal104",
    "codec": "MP3",
    "bitrate": 320,
    "favicon": "https://nexotuner.net/wp-content/uploads/2025/07/nvo-300x300-2.jpg",
    "tags": [],
-   "clics": 15
-  },
-  {
-   "nombre": "La X 102.1 FM",
-   "url": "https://audio.livecastnet.com:2535/stream",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://lax102.fm/wp-content/uploads/2024/08/cropped-logonegroArtboard-77-1-3-e1723742096164-32x32.png",
-   "tags": [],
-   "clics": 15
-  },
-  {
-   "nombre": "570 AM Radio Crystal",
-   "url": "https://stream.zeno.fm/fu9hfhw8na0uv",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://i.imgur.com/XMkAxbX.png",
-   "tags": [
-    "religious"
-   ],
    "clics": 15
   },
   {
@@ -447,19 +460,6 @@
     "dance",
     "latino",
     "reggaeton"
-   ],
-   "clics": 13
-  },
-  {
-   "nombre": "BUEN PASTOR RADIO",
-   "url": "https://c22.radioboss.fm:8394/stream",
-   "codec": "AAC+",
-   "bitrate": 64,
-   "favicon": "https://buenpastoradio.blogspot.com/favicon.ico",
-   "tags": [
-    "bachata",
-    "catolica",
-    "merengue"
    ],
    "clics": 13
   }
