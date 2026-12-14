@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-14T17:36:15.634921-04:00",
-  "hora": "17:36",
+  "updated": "2026-12-14T17:46:47.460417-04:00",
+  "hora": "17:46",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "juventus - monza",
+      "trafico": "100+",
+      "noticia": "Serie A Week 15 Liveblog: Juventus vs. Monza and Atalanta vs. Genoa",
+      "enlace": "https://football-italia.net/serie-a-liveblog-juventus-monza-atalanta-genoa/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIuAGgVga2kThmdIYdZ59LANeMRlBgFI9lHmi2IxSuoy1v8lS_2m68XF__A54"
+    },
     {
       "termino": "luis urueta",
       "trafico": "100+",
@@ -57,9 +64,9 @@
     {
       "termino": "dólar estadounidense",
       "trafico": "1000+",
-      "noticia": "Tasa del dólar y euro lunes 14 de diciembre de 2026",
-      "enlace": "https://eldia.com.do/tasa-del-dolar-y-euro-lunes-14-de-diciembre-de-2026/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Rfm2-w3LyS6fp27tQC2lPxSCMIJc9BybZV015BwYSlhXwpNFlatwoWfiZE8"
+      "noticia": "Dólar en República Dominicana: tasas de compra y venta para este 14 de diciembre",
+      "enlace": "https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-14-diciembre_1111805.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgmFa4skaKk6RO7foOIDJXxiR9GNAq3bBotRpCnb9BPs6VaIHAoqNn-pL80x4"
     },
     {
       "termino": "fraude",
@@ -67,13 +74,6 @@
       "noticia": "Estafas con paquetes en Navidad: los mensajes falsos por texto y WhatsApp y cómo detectarlos",
       "enlace": "https://revistamercado.do/market-brief/finanzas/estafas-con-paquetes-en-navidad-los-mensajes-falsos-por-texto-y-whatsapp-y-como-detectarlos/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjeREcIgEvgAo7EkoAc4OctWFjUJ1rwPQuTS_mZs5qO683YnCFKiGWYW_6WxU"
-    },
-    {
-      "termino": "wilmer barrientos",
-      "trafico": "1000+",
-      "noticia": "Wilmer Barrientos: “Venezuela prestará el apoyo de un vuelo para venir a buscar a sus nacionales",
-      "enlace": "https://www.diariolibre.com/actualidad/dialogo-libre/2026/12/14/wilmer-barrientos-consul-de-venezuela-en-rd/3748547",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtUkJ1w3bmnP9aKUxCgD0WGDkUF2JLQXnSJn0BMYy4GS180QlJwSU0c01Wx2o"
     }
   ]
 }
