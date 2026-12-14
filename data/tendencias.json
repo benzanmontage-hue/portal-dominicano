@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T20:52:59.169020-04:00",
-  "hora": "20:52",
+  "updated": "2026-12-13T21:03:23.108967-04:00",
+  "hora": "21:03",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tabla de posiciones lidom",
+      "trafico": "1000+",
+      "noticia": "EN VIVO: Estrellas Orientales vs. Toros del Este",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-toros-251676",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPH8JORQRMGp4KZq6C7GX8hnDqfHkHV6Y6vilnoKwoA50k_DaSVerL8MNpqoo"
+    },
     {
       "termino": "aguilas cibaeñas",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "Fin de semana pasado por agua en Misiones: qué días serán los más complicados",
       "enlace": "https://www.elterritorio.com.ar/noticias/2026/12/12/932893-fin-de-semana-pasado-por-agua-en-misiones-que-dias-seran-los-mas-complicados",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4NB6YxKKp82fKXyWZm5rzF1QZgvgvnPe_lcC2VU2fP1lKtAe3YC3jocTDoxc"
-    },
-    {
-      "termino": "posiciones de real madrid contra osasuna",
-      "trafico": "2000+",
-      "noticia": "Real Madrid vs Osasuna: Spanish La Liga stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/c6y972n0812jt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     }
   ]
 }
