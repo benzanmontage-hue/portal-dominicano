@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-14T15:50:25.441129-04:00",
-  "hora": "15:50",
+  "updated": "2026-12-14T16:00:53.156140-04:00",
+  "hora": "16:00",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "huevo",
+      "trafico": "100+",
+      "noticia": "Los colegios abren la puerta a la avicultura y 400 escolares aprenden de nutrición con el huevo",
+      "enlace": "https://www.agronewscomunitatvalenciana.com/los-colegios-abren-la-puerta-la-avicultura-y-400-escolares-aprenden-de-nutricion-con-el-huevo",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw1xiBl_mOJYSSB8RbTOE-S8g7_EcWRfdTYaQBGNfmECaBt5bX3NIowIRlEP8"
+    },
     {
       "termino": "real de hoy",
       "trafico": "1000+",
@@ -22,9 +29,9 @@
     {
       "termino": "dólar estadounidense",
       "trafico": "500+",
-      "noticia": "Dólar en República Dominicana: tasas de compra y venta para este 14 de diciembre",
-      "enlace": "https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-14-diciembre_1111805.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgmFa4skaKk6RO7foOIDJXxiR9GNAq3bBotRpCnb9BPs6VaIHAoqNn-pL80x4"
+      "noticia": "Tasa del dólar y euro lunes 14 de diciembre de 2026",
+      "enlace": "https://eldia.com.do/tasa-del-dolar-y-euro-lunes-14-de-diciembre-de-2026/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Rfm2-w3LyS6fp27tQC2lPxSCMIJc9BybZV015BwYSlhXwpNFlatwoWfiZE8"
     },
     {
       "termino": "wilmer barrientos",
@@ -67,13 +74,6 @@
       "noticia": "The New Orleans Pelicans controlled the fourth quarter with balanced scoring.",
       "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600354",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJOte5NUJL3fgXh27_dKVWJv5ynJbisY_inARd5_B81vNwE62yaO37Ev2I7Y0"
-    },
-    {
-      "termino": "daniel ortega",
-      "trafico": "100+",
-      "noticia": "Prensa nicaragüense en el exilio reporta que Daniel Ortega está hospitalizado y en estado grave",
-      "enlace": "https://eldia.com.do/prensa-nicaraguense-en-el-exilio-reporta-que-daniel-ortega-esta-hospitalizado-y-en-estado-grave/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOwo31A1JbvyQVKjtLKI3IQ7lgkF5ox4AK-NLnZQ3OW7Isa-P1ShmXgX8x6Vg"
     }
   ]
 }
