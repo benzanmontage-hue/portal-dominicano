@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-13T21:24:14.238565-04:00",
-  "hora": "21:24",
+  "updated": "2026-12-13T21:34:35.529024-04:00",
+  "hora": "21:34",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "tabla de posiciones lidom",
-      "trafico": "1000+",
+      "trafico": "500+",
       "noticia": "EN VIVO: Estrellas Orientales vs. Toros del Este",
       "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-toros-251676",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPH8JORQRMGp4KZq6C7GX8hnDqfHkHV6Y6vilnoKwoA50k_DaSVerL8MNpqoo"
+    },
+    {
+      "termino": "tabla de posiciones",
+      "trafico": "1000+",
+      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
     },
     {
       "termino": "aguilas cibaeñas",
@@ -27,6 +34,13 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3dq-R_hedwArP6DffHNLNNMSDRIS-mXmE3Ht5gJLZiQCd9klI_qxIsD3NM4"
     },
     {
+      "termino": "entrenador",
+      "trafico": "100+",
+      "noticia": "Los números lo respaldan: Nacional intenta renovar a Daniel Carreño, el DT más efectivo de los últimos 20 años",
+      "enlace": "https://www.elpais.com.uy/ovacion/futbol/los-numeros-lo-respaldan-nacional-intenta-renovar-a-daniel-carreno-el-dt-mas-efectivo-de-los-ultimos-20-anos",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQfJ4nDpO9iKisbjoinmaRq-0N7OX3_HcG0stzVxUWiRs1GhK4LDF1CwBITgA"
+    },
+    {
       "termino": "bulls - rockets",
       "trafico": "200+",
       "noticia": "Kevin Durant, surging Rockets seek eighth straight win at Bulls",
@@ -34,17 +48,10 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW8q7wPWvnl8QIfdZHBrxn4DNkmvCxvF_jeV4acPFIQ0EkGG6tRdAlx2XBpKg"
     },
     {
-      "termino": "juego del licey hoy",
-      "trafico": "500+",
-      "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
-    },
-    {
       "termino": "pacers - pistons",
       "trafico": "200+",
-      "noticia": "Tyrese Haliburton, Pacers face test against stingy Pistons",
-      "enlace": "https://www.cbssports.com/nba/news/tyrese-haliburton-pacers-face-test-against-stingy-pistons/",
+      "noticia": "Aaron Nesmith, Ivica Zubac power short-handed Pacers past Pistons",
+      "enlace": "https://www.cbssports.com/nba/news/aaron-nesmith-ivica-zubac-power-short-handed-pacers-past-pistons/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3dq-R_hedwArP6DffHNLNNMSDRIS-mXmE3Ht5gJLZiQCd9klI_qxIsD3NM4"
     },
     {
@@ -67,13 +74,6 @@
       "noticia": "Real Madrid : le bombazo exceptionnel de Vinicius Jr !",
       "enlace": "https://www.footmercato.net/a4294383558982977706-real-madrid-le-bombazo-exceptionnel-de-vinicius-jr",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9Jhkr5ig_qxzJ3qCF2W-1A0OPV8YFpiuP6RnY6tbAZ5plqGru0UsHGeD4Fe8"
-    },
-    {
-      "termino": "alerta meteorológica",
-      "trafico": "200+",
-      "noticia": "Se esperan fuertes ráfagas de viento en cinco provincias: hay alerta amarilla y el SMN advirtió cuáles son las zonas afectadas",
-      "enlace": "https://www.cronista.com/informacion-gral/se-esperan-fuertes-rafagas-de-viento-en-cinco-provincias-hay-alerta-amarilla-y-el-smn-advirtio-cuales-son-las-zonas-afectadas/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzQffI3w9EopefP05OjYWqiHZO-jky4-lI3XPklrQzrTCnjCLdV0WLnk_bNgU"
     }
   ]
 }
