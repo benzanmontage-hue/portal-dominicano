@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T14:58:18.261656-04:00",
-  "hora": "14:58",
+  "updated": "2026-12-14T15:08:45.089837-04:00",
+  "hora": "15:08",
   "fecha": "14/12/2026",
   "total": 15,
   "noticias": [
@@ -37,6 +37,14 @@
       "imagen": "https://www.agrolatam.com/files/image/85/85531/6b1fd527393d0_600_315!.jpg?s=fe9d8f77179a8a92bcebbe4dd5b91fac&d=1797248432"
     },
     {
+      "titulo": "República Dominicana amplía los plazos de su licitación de 900 MW renovables con almacenamiento - Review Energy",
+      "fuente": "Review Energy",
+      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORWxRdUVWbjJqeE16eHdJaVFuTXlObkFnNHdXTk9JeDRBTjdCVTVLSDF5X3hQenF6UzEtYzdzMG1QRFFFYTNhdzFZamhFNmVReUdBUk5xS214OUwySFBHSWZjcHFLRTZYUnNSbXpWY25aYXFxZDNrZWVSTzBkX1hxTEc0TGV0VlN5cHRsTW8zQjVKWmVaUjZQdnd3TkdVVW1aYWY2Yk1SWkRpWGV2TmVPbzNOMHJrOVg4V2xjbHJRZUc3Ym5KSC1vbnJhN2R5eXE1QlZaRXd3?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 14 Dec 2026 15:43:51 GMT",
+      "imagen": ""
+    },
+    {
       "titulo": "Rockefeller Center se viste de Caribe con el espíritu de República Dominicana - Travel + Leisure en Español",
       "fuente": "Travel + Leisure en Español",
       "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalNWdVRBQmc4N3BsTHQ1TGRsdUdjeXMyZGloUTFzSzVuMlNIY2FCTUV0cUNQQjJ5Q3pTbUlIUm9mSGV5RFktUlpjN21yQlRaWFVReVBncGNQQnBueGJIYzRJbDl4Z3RzM3BKVzdvaW12OTFzRm1SWS1XT2JJdk9SSDVLUnl0Q0otZEJadGg2X1E4Sk0tQnNWLXMtR0JMQVJMd0dVRHBDeEloZWZKaU1zbUJRNkZZM3BCcTFZdQ?oc=5",
@@ -50,14 +58,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT3ZYWC1ZYmN3al9wMU5OWURIRU02cHA2eHBmQjdwdVh4aGU2RzVGX3lHNGFXaWtuNk0weXpDQ00wSmZKRnRRaDRGbk5zN0lZWjF5T0VVZUJmcHAtRFpiT0x1cXhnYnpmeWx3TDhVTWlZRWxaYUI4MTM0NUJNOFNyRVB6N0prdw?oc=5",
       "dominio": "news.google.com",
       "fecha": "Mon, 14 Dec 2026 16:58:28 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana amplía los plazos de su licitación de 900 MW renovables con almacenamiento - Review Energy",
-      "fuente": "Review Energy",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORWxRdUVWbjJqeE16eHdJaVFuTXlObkFnNHdXTk9JeDRBTjdCVTVLSDF5X3hQenF6UzEtYzdzMG1QRFFFYTNhdzFZamhFNmVReUdBUk5xS214OUwySFBHSWZjcHFLRTZYUnNSbXpWY25aYXFxZDNrZWVSTzBkX1hxTEc0TGV0VlN5cHRsTW8zQjVKWmVaUjZQdnd3TkdVVW1aYWY2Yk1SWkRpWGV2TmVPbzNOMHJrOVg4V2xjbHJRZUc3Ym5KSC1vbnJhN2R5eXE1QlZaRXd3?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 14 Dec 2026 15:43:51 GMT",
       "imagen": ""
     },
     {
@@ -93,11 +93,19 @@
       "imagen": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
     },
     {
-      "titulo": "CAF aprueba USD 380 millones para el progreso de República Dominicana - CAF -banco de desarrollo de América Latina",
-      "fuente": "CAF -banco de desarrollo de América Latina",
-      "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVVBQZWQ3UFppSGlDZWQ3bmtXQzI4UmwxQlhXcDI0bk1Bd1dZckJ1czZ1YlZTUjdZZ2ZEY1IwMlpwbEJsQmI5ZHBZR3I0cTktX3hPdlNQaXRFcWlsaDR6ZDNuMEdIVFhQSmZBaVd4MXNNS3hGbFFvSzAxb25SbnJmaHgxZ3ByeEtmcWg0RHdpTDdKeXR2V2dqajB5RDVTOHptaTV0TUxROFNaSG9kYUJaN0FzVlBVYS16VVo3WXpLa2VndmtSVG42eXoxWURidFVZVzhzN0hDSFNycHhyTS10YzdjNkRsVmJKcW0zWXhOUkFLZEZPWkRjUFgwQUpYYUVaeGFqblBnWTl6Q0Fjd2VN?oc=5",
+      "titulo": "Jugadores menores de edad, prestamistas usureros: 7 hallazgos de nuestra investigación sobre el béisbol dominicano - ProPublica",
+      "fuente": "ProPublica",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDJkZ2Q2YlVFYjdpRTdNV0ozTmotUkJsNUdZNE1vYTlPNHRwVUIteDVlRXpfUFB4aENHeTk5RWhFT2VCb284ZmpjdmRSQXliMUwteDRVODUzM1V6TWRHN1ZlUGxJdm43ZlVTS3dqTDQ1SE1GZjlTT3F3eWdsUTlDZE5qNjd1OTUtZ0FpNmVyTTROc1RtQmxNQQ?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Fri, 11 Dec 2026 15:38:10 GMT",
+      "fecha": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana: congreso evangélico abordó la transparencia en los diezmos - es.christiandaily.com",
+      "fuente": "es.christiandaily.com",
+      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb3M5VnZOQ3pMRXRuQ3RvX3c0d1VIOTF1SHF3dkd4bWpLU2tTZTlfbWZjQTRURmJxYUtheU0xdG9VTHBZQnpUVks4d3BmNnhmLWcya3Z0WjQ3YWFBUWJlNlhna213bzBMTXAtUUNTdmt1b1o1UXFBZGdOeHVRakNLbE9CUG5WTkZ1UFBycTZKVU01TE1yQllJbTc5TXA2QnBPbFdVWVJXOTNVOGtiWGEwakctXzUta202a2E5VEJ3bWRkbFozVFRXMEZHaHVzTmVCS25yVHo3N2h3cm43TnhhTk5jQzJqT2N2T1E?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 14 Dec 2026 13:38:44 GMT",
       "imagen": ""
     },
     {
@@ -114,14 +122,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFdnaExQSVE3ZWZZMWhIRU1HMllRcEhiR2NReElYRDZHcjhUclJOeGJiYndUSWNhblpHcVFLUDg5S2NhZFA4QU05MGdJSGhHYXBzdWRIaHgzRWRIeUZ3RHRNbEJROVI4RXAwOVFQWVBmeTRPMXN6QUxlaVp2eHhHSFZOR2h2d1ZRMnc0RWxCZWxGTllvdkhrczRpRnQwckdIZDVncnBQTV81UVVhZXAxRW13?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sat, 12 Dec 2026 02:09:28 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Precio del euro hoy en República Dominicana: cotización de apertura del 14 de diciembre - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLWpVREJxT0JlZ0drb2ZJaXZJdzA2MDNRTF80NTgtajA3WEJ1M2duSHV4MXhyZURNaDBQbjBJZVYxaUpESE5MaXNJdjJvVG85NndsbmJPekVmVFBxNnlZWnlGWXpaWjhFc3lyOEFDcklROW1wUlN1YV8zVlE1SDZaSmxNb1ZJaFJKR2FFaU1CTGZibjJTTGJoSENCUGRTZXZiU0pwR1RTT0xORU1EYjlHbmd1OU8xSzBXbWoyeGZTdW1rRXd0MmNTZ2J1ONIB5gFBVV95cUxPdU9SNDZQLUNEakdISzQxR1VQYXN1RTVBbHRyU1R0eHdIbHlvVTFfX19od3NmZDhYRENPeVg1QnhzLXJONXlxc1RBUXhrS3ozMlFNdlllVXBwU0hfRkF0NGdHWTgwWDg4eGdhNFFKZmc5aFE3dDR3VWZTWGw0T0lGU0JyLTdvX0xQdi12M2Rrdk40R3Q2ZUg5ZGZRdWM2V213ZmZjOVMzaVRDRHRNTFdteWpPYnNiczhLX183NFhUVGRnTFhvaVhOQzByaUtJVTlDNDB5cjlaMGZkaGJZd1U5a2gzaWdJZw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 14 Dec 2026 12:17:00 GMT",
       "imagen": ""
     }
   ]
