@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-14T18:07:36.347143-04:00",
-  "hora": "18:07",
+  "updated": "2026-12-14T18:17:58.553471-04:00",
+  "hora": "18:17",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "estafa",
+      "trafico": "100+",
+      "noticia": "Alertan sobre estafa digital que suplanta al presidente Abinader con falso bono navideño de RD$5,000",
+      "enlace": "https://hoy.com.do/el-pais/alertan-sobre-estafa-digital-suplanta-presidente-abinader-falso-bono-navideno-rd-5-000_1111847.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoP5n1ik4KpVz02NI6_HKeQW6GwC3WVIhQ6wg71l5rTQds5RQadCKEL3NBkAE"
+    },
+    {
       "termino": "juventus - monza",
       "trafico": "100+",
-      "noticia": "Serie A Week 15 Liveblog: Juventus vs. Monza and Atalanta vs. Genoa",
-      "enlace": "https://football-italia.net/serie-a-liveblog-juventus-monza-atalanta-genoa/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIuAGgVga2kThmdIYdZ59LANeMRlBgFI9lHmi2IxSuoy1v8lS_2m68XF__A54"
+      "noticia": "Pope Leo XIV’s prayer to the Immaculate Conception",
+      "enlace": "https://aleteia.org/2026/12/10/pope-leo-xivs-prayer-to-the-immaculate-conception/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOmjNqr9kFAhPtMkGV9vPRyPET9w02vnCWXqBIYPfd8SAwZg5xMNXOlfxAa3Y"
     },
     {
       "termino": "luis urueta",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Urueta, con el peor récord de Lidom, ve repuntar a las Águilas mientras el Licey pierde terreno",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/14/lidom-urueta-tiene-el-peor-record-y-cervelli-lidera/3748858",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaZOyJfuc_M7b44KS-m9LoZa-mGh7WPlHYjCftiAMxahaHZ_WsUX_BGZBRtcs"
@@ -35,7 +42,7 @@
     },
     {
       "termino": "pandilla",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Retiran a miles de personas de Carrefour por los combates entre fuerzas de seguridad y pandilleros",
       "enlace": "https://listindiario.com/las-mundiales/20261214/retiran-miles-personas-carrefour-combates-fuerzas-seguridad-pandilleros_933683.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-QjsgVkjf5oFOxE79EwP0FlyhcQoZcjQJ8CdDRWwFj86eDCmoAcC_p05TxXY"
@@ -57,9 +64,9 @@
     {
       "termino": "lotería real",
       "trafico": "2000+",
-      "noticia": "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
-      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-14-12-2026-pegaste_1111798.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "dólar estadounidense",
@@ -67,13 +74,6 @@
       "noticia": "Tasa del dólar y euro lunes 14 de diciembre de 2026",
       "enlace": "https://eldia.com.do/tasa-del-dolar-y-euro-lunes-14-de-diciembre-de-2026/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Rfm2-w3LyS6fp27tQC2lPxSCMIJc9BybZV015BwYSlhXwpNFlatwoWfiZE8"
-    },
-    {
-      "termino": "fraude",
-      "trafico": "200+",
-      "noticia": "Estafas con paquetes en Navidad: los mensajes falsos por texto y WhatsApp y cómo detectarlos",
-      "enlace": "https://revistamercado.do/market-brief/finanzas/estafas-con-paquetes-en-navidad-los-mensajes-falsos-por-texto-y-whatsapp-y-como-detectarlos/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjeREcIgEvgAo7EkoAc4OctWFjUJ1rwPQuTS_mZs5qO683YnCFKiGWYW_6WxU"
     }
   ]
 }
