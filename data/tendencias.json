@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-14T07:47:45.511783-04:00",
-  "hora": "07:47",
+  "updated": "2026-12-14T07:58:23.409506-04:00",
+  "hora": "07:58",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "tigres del licey vs aguilas cibaeñas",
+      "termino": "wilmer barrientos",
+      "trafico": "100+",
+      "noticia": "Wilmer Barrientos: “Venezuela prestará el apoyo de un vuelo para venir a buscar a sus nacionales",
+      "enlace": "https://www.diariolibre.com/actualidad/dialogo-libre/2026/12/14/wilmer-barrientos-consul-de-venezuela-en-rd/3748547",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtUkJ1w3bmnP9aKUxCgD0WGDkUF2JLQXnSJn0BMYy4GS180QlJwSU0c01Wx2o"
+    },
+    {
+      "termino": "águilas cibaeñas",
       "trafico": "200+",
       "noticia": "Luis Peña lanza 6 sólidas entradas ante Licey",
       "enlace": "https://www.mlb.com/es/video/luis-pena-lanza-6-solidas-entradas-ante-licey",
@@ -22,9 +29,9 @@
     {
       "termino": "instagram",
       "trafico": "1000+",
-      "noticia": "Meta s Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-      "enlace": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZq5qKXgjrkd5f45gazdIqolwZbobwQpDuNm0SOidMKocMdAyAmJDYi0s755I"
+      "noticia": "Instagram, WhatsApp and other Meta products report outages, says internet watchdog",
+      "enlace": "https://www.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQshk7_t4p3kMDmO14ddWq-4gR3qBKMTbDi2Nq0TyrcSc_jWWN0EqeE8n3Nvm0"
     },
     {
       "termino": "kings - pelicans",
@@ -36,9 +43,9 @@
     {
       "termino": "daniel ortega",
       "trafico": "100+",
-      "noticia": "Nicaraguan President Ortega is in hospital in serious condition, exiled news outlets say",
-      "enlace": "https://apnews.com/article/nicaragua-ortega-rosario-murillo-sandinist-86c8ed0baf3838ad605b66874ddd59aa",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7uv83DpAq9sdjlV_A-2JMHikMTkNR8uHeR3zeASsiZ9_kbrfAZDqXIWnRHx0"
+      "noticia": "El estado de salud de Daniel Ortega vuelve a llenar de incertidumbre a Nicaragua",
+      "enlace": "https://elpais.com/america/2026-12-12/el-estado-de-salud-de-daniel-ortega-vuelve-a-llenar-de-incertidumbre-a-nicaragua.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV889347JNVLY7tSrWc00GgthLa9hThYeuzg35TdQw8MjJu4-_YFnvt-OHCro"
     },
     {
       "termino": "tabla de posiciones lidom",
@@ -67,13 +74,6 @@
       "noticia": "River Plate derrota por penales a Rosario Central y es campeón del Clausura argentino",
       "enlace": "https://listindiario.com/el-deporte/futbol/20261213/river-plate-derrota-penales-rosario-central-campeon-clausura-argentino_933602.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbaf52S504tB97nTpvQQEghVY_2RPUonDFEMkNmAusEQs3AShDSVyc9ZNg7zM"
-    },
-    {
-      "termino": "bulls - rockets",
-      "trafico": "200+",
-      "noticia": "Kevin Durant: “Tonight was one of our worst games”",
-      "enlace": "https://www.talkbasket.net/233972-kevin-durant-tonight-was-one-of-our-worst-games",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6Gr4LTAcezSc1zsfbFVgXNej6Woy_nQHbfgjPnt_vgjZiwXnjKyBWGQqp4cc"
     }
   ]
 }
