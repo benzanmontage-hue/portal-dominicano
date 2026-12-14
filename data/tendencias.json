@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T16:42:38.182257-04:00",
-  "hora": "16:42",
+  "updated": "2026-12-14T16:53:05.220659-04:00",
+  "hora": "16:53",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -48,6 +48,13 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Rfm2-w3LyS6fp27tQC2lPxSCMIJc9BybZV015BwYSlhXwpNFlatwoWfiZE8"
     },
     {
+      "termino": "fraude",
+      "trafico": "100+",
+      "noticia": "Experto del ITLA llama a reforzar la seguridad de WhatsApp ante aumento de fraudes",
+      "enlace": "https://z101digital.com/experto-del-itla-llama-a-reforzar-la-seguridad-de-whatsapp-ante-aumento-de-fraudes/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7Fr6HxNuAHcauIH9aOSAAV9N7GubGzA8sKrXyPXgZ0r2j4TZb9eZqlFcOLz0"
+    },
+    {
       "termino": "wilmer barrientos",
       "trafico": "1000+",
       "noticia": "Wilmer Barrientos: “Venezuela prestará el apoyo de un vuelo para venir a buscar a sus nacionales",
@@ -67,13 +74,6 @@
       "noticia": "La reina Máxima cancela in extremis su agenda: dos explicaciones y una ausencia que se alarga hasta enero",
       "enlace": "https://www.hola.com/realeza/casa_holanda/20261214940887/reina-maxima-cancela-agenda-explicaciones-ausencia-enero/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7vGZ3ST9sJJOtY87AJfC-ESAnv7vW7Z0qr_Y11K01PYtVpbQ2BZMRyKuF47o"
-    },
-    {
-      "termino": "instagram",
-      "trafico": "1000+",
-      "noticia": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "enlace": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6QUXUuC5YjZVlerw_aSUn-4sJda7lutvldkI7fAaFcuwVyFtoDuVuxL9uYik"
     }
   ]
 }
