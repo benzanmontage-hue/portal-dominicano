@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-14T16:21:47.737836-04:00",
-  "hora": "16:21",
+  "updated": "2026-12-14T16:32:13.783549-04:00",
+  "hora": "16:32",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rcd espanyol - celta de vigo",
+      "trafico": "200+",
+      "noticia": "Celta vs Espanyol: Giráldez topa con su  coco  en horas bajas",
+      "enlace": "https://www.marca.com/futbol/primera-division/2026/12/14/celta-vs-espanyol-giraldez-topa-coco-horas-bajas.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5pZse1DwWLnfLj5aXqbOqtoAjhVXsg5FBZ93PEsm495QHSTKm6t5UgRwI4RM"
+    },
     {
       "termino": "pandilla",
       "trafico": "200+",
@@ -15,9 +22,9 @@
     {
       "termino": "huevo",
       "trafico": "100+",
-      "noticia": "Los colegios abren la puerta a la avicultura y 400 escolares aprenden de nutrición con el huevo",
-      "enlace": "https://www.agronewscomunitatvalenciana.com/los-colegios-abren-la-puerta-la-avicultura-y-400-escolares-aprenden-de-nutricion-con-el-huevo",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw1xiBl_mOJYSSB8RbTOE-S8g7_EcWRfdTYaQBGNfmECaBt5bX3NIowIRlEP8"
+      "noticia": "Pepe, 100 años:  Hay que trabajar, comer un buen huevo frito con longaniza, rodearse de buenas personas y salir a pasear",
+      "enlace": "https://www.trendencias.com/silver/pepe-100-anos-hay-que-trabajar-comer-buen-huevo-frito-longaniza-rodearse-buenas-personas-salir-a-pasear",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8k37kNSDDgS5NOxeQs29IPAW6mkl-YzX5shMWkE86LIyhLbHqd3Y_vI_KQdY"
     },
     {
       "termino": "real de hoy",
@@ -36,9 +43,9 @@
     {
       "termino": "dólar estadounidense",
       "trafico": "500+",
-      "noticia": "Dólar australiano: el RBA afronta riesgos de recesión y perturbaciones de oferta – Rabobank",
-      "enlace": "https://www.tmgm.com/es/analysis/market-news/article/australian-dollar-rba-faces-recession-risks-and-supply-shocks-rabobank-202612140957",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkpHtbPGRk2WDeIZAPgR2jQ2UFtYPd_RMM-d52K7okzpO19tbY5zYq4EczEcU"
+      "noticia": "Dólar en República Dominicana: tasas de compra y venta para este 14 de diciembre",
+      "enlace": "https://hoy.com.do/economia/dolar-republica-dominicana-tasas-compra-venta-14-diciembre_1111805.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgmFa4skaKk6RO7foOIDJXxiR9GNAq3bBotRpCnb9BPs6VaIHAoqNn-pL80x4"
     },
     {
       "termino": "wilmer barrientos",
@@ -57,9 +64,9 @@
     {
       "termino": "hola",
       "trafico": "100+",
-      "noticia": "Hallan sin vida el cuerpo de José Manuel Saborido, cuñado del exfutbolista Joaquín Sánchez",
-      "enlace": "https://www.lecturas.com/actualidad/hallan-sin-vida-cuerpo-jose-manuel-saborido-cunado-exfutbolista-joaquin-sanchez_202841",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwzsI9FMv9gmLCvQFPx57pFDNFXFPcXlPKGdZwhKYfIeodHxhSs2QuqdqwNIw"
+      "noticia": "La reina Máxima cancela in extremis su agenda: dos explicaciones y una ausencia que se alarga hasta enero",
+      "enlace": "https://www.hola.com/realeza/casa_holanda/20261214940887/reina-maxima-cancela-agenda-explicaciones-ausencia-enero/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7vGZ3ST9sJJOtY87AJfC-ESAnv7vW7Z0qr_Y11K01PYtVpbQ2BZMRyKuF47o"
     },
     {
       "termino": "instagram",
@@ -67,13 +74,6 @@
       "noticia": "Meta outage disrupts Instagram, Facebook and WhatsApp",
       "enlace": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6QUXUuC5YjZVlerw_aSUn-4sJda7lutvldkI7fAaFcuwVyFtoDuVuxL9uYik"
-    },
-    {
-      "termino": "fast",
-      "trafico": "100+",
-      "noticia": "HP Stock’s Run as an Anti-AI Safe Haven Is Fading Fast",
-      "enlace": "https://www.barrons.com/articles/hp-stock-ai-tech-computers-4890cc4d",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKeTKE57tPlhGeN21290X6N4oYQMvx3hIm-PtPpXob1kVx_XZxeAFO_vJDpPI"
     }
   ]
 }
