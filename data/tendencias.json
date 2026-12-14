@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-13T20:32:13.014301-04:00",
-  "hora": "20:32",
+  "updated": "2026-12-13T20:42:35.230814-04:00",
+  "hora": "20:42",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "aguilas cibaeñas",
+      "trafico": "1000+",
+      "noticia": "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
+      "enlace": "https://www.mlb.com/es/news/berroa-deja-tendidos-a-gigantes-con-panoramico-jonron-en-el-noveno",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTupwdzVDd38q5RGL8eM2Sl6cQ9lT_ArwjSvCzVv-Ge5GWiNtJVw0GfyqlAi1o"
+    },
+    {
+      "termino": "lidom juegos de hoy",
+      "trafico": "100+",
+      "noticia": "EN VIVO: Estrellas Orientales vs. Toros del Este",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-toros-251676",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPH8JORQRMGp4KZq6C7GX8hnDqfHkHV6Y6vilnoKwoA50k_DaSVerL8MNpqoo"
+    },
     {
       "termino": "spurs - clippers",
       "trafico": "200+",
@@ -21,7 +35,7 @@
     },
     {
       "termino": "juego del licey hoy",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
@@ -57,23 +71,9 @@
     {
       "termino": "alerta meteorológica",
       "trafico": "100+",
-      "noticia": "Se esperan fuertes ráfagas de viento en cinco provincias: hay alerta amarilla y el SMN advirtió cuáles son las zonas afectadas",
-      "enlace": "https://www.cronista.com/informacion-gral/se-esperan-fuertes-rafagas-de-viento-en-cinco-provincias-hay-alerta-amarilla-y-el-smn-advirtio-cuales-son-las-zonas-afectadas/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzQffI3w9EopefP05OjYWqiHZO-jky4-lI3XPklrQzrTCnjCLdV0WLnk_bNgU"
-    },
-    {
-      "termino": "posiciones de real madrid contra osasuna",
-      "trafico": "2000+",
-      "noticia": "Real Madrid vs Osasuna: Spanish La Liga stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/c6y972n0812jt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-    },
-    {
-      "termino": "raul castro",
-      "trafico": "200+",
-      "noticia": "A Cuban Coup for the Holidays",
-      "enlace": "https://www.theatlantic.com/national-security/2026/12/cuba-regime-venezuela-trump/689758/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRt-IfWj3j9UjjDYrPan2lF5aw5p3sqVLnKXSexRc9Wq9BNXzbZRLahug06QMc"
+      "noticia": "Fin de semana pasado por agua en Misiones: qué días serán los más complicados",
+      "enlace": "https://www.elterritorio.com.ar/noticias/2026/12/12/932893-fin-de-semana-pasado-por-agua-en-misiones-que-dias-seran-los-mas-complicados",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4NB6YxKKp82fKXyWZm5rzF1QZgvgvnPe_lcC2VU2fP1lKtAe3YC3jocTDoxc"
     }
   ]
 }
