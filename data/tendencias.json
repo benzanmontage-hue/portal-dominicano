@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-13T22:48:58.131200-04:00",
-  "hora": "22:48",
+  "updated": "2026-12-13T22:59:27.260305-04:00",
+  "hora": "22:59",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "tabla lidom",
+      "termino": "kings - pelicans",
       "trafico": "100+",
+      "noticia": "Michael Porter Jr. set to make Pelicans debut against Kings",
+      "enlace": "https://www.cbssports.com/nba/news/michael-porter-jr-set-to-make-pelicans-debut-against-kings/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3dq-R_hedwArP6DffHNLNNMSDRIS-mXmE3Ht5gJLZiQCd9klI_qxIsD3NM4"
+    },
+    {
+      "termino": "tabla de posiciones lidom",
+      "trafico": "1000+",
       "noticia": "EN VIVO: Estrellas Orientales vs. Toros del Este",
       "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-toros-251676",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPH8JORQRMGp4KZq6C7GX8hnDqfHkHV6Y6vilnoKwoA50k_DaSVerL8MNpqoo"
     },
     {
-      "termino": "tabla de posiciones lidom",
-      "trafico": "2000+",
+      "termino": "tabla de posiciones",
+      "trafico": "1000+",
       "noticia": "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/todo-por-definir-a-falta-de-10-partidos-aguilas-y-licey-en-la-capital/3746205",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUXXdRGRQCs1i30PxXn_ydlC9hKGZgUZIRuwhtOvXKH9-2rjKBcEyuaZlwSM"
@@ -36,9 +43,9 @@
     {
       "termino": "entrenador",
       "trafico": "200+",
-      "noticia": "Los números lo respaldan: Nacional intenta renovar a Daniel Carreño, el DT más efectivo de los últimos 20 años",
-      "enlace": "https://www.elpais.com.uy/ovacion/futbol/los-numeros-lo-respaldan-nacional-intenta-renovar-a-daniel-carreno-el-dt-mas-efectivo-de-los-ultimos-20-anos",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQfJ4nDpO9iKisbjoinmaRq-0N7OX3_HcG0stzVxUWiRs1GhK4LDF1CwBITgA"
+      "noticia": "Leonardo Ponzio, el hombre que en medio de la tormenta plantó bandera, fue campeón y clasificó a River a la Copa Libertadores",
+      "enlace": "https://www.lanacion.com.ar/deportes/futbol/leonardo-ponzio-el-hombre-que-en-medio-de-la-tormenta-planto-bandera-fue-campeon-y-clasifico-a-river-nid12122026/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNILFDDgR_yFjdIiJJ6FwBJyc866hF-cLnGP--EG-fwMshQlE5xaRGX0Lb_Gc"
     },
     {
       "termino": "bulls - rockets",
@@ -67,13 +74,6 @@
       "noticia": "Cavan Biggio firma con las Águilas Cibaeñas en Dominicana",
       "enlace": "https://www.mlb.com/es/news/cavan-biggio-firma-con-las-aguilas-cibaenas-en-dominicana",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6qZ9PhPousEZEjgZLHUdHHa8S10Ovb-Rqae1UN8njBbKqu3NTSBOfjpyzgdY"
-    },
-    {
-      "termino": "alerta meteorológica",
-      "trafico": "200+",
-      "noticia": "La Rioja bajo alerta amarilla por tormentas fuertes",
-      "enlace": "https://www.identidadcorrentina.com.ar/noticia/48963_la-rioja-bajo-alerta-amarilla-por-tormentas-fuertes.htm",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTREoplA_KSPlw6kN42f_1PSV1AzF6Uh10ptgpMfkP2E9t-Rf4JDe17LoHR1rE"
     }
   ]
 }
