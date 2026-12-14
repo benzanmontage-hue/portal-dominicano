@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13T20:11:24.527838-04:00",
-  "hora": "20:11",
+  "updated": "2026-12-13T20:21:49.839585-04:00",
+  "hora": "20:21",
   "fecha": "13/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "spurs - clippers",
+      "trafico": "200+",
+      "noticia": "Battered Spurs host struggling Clippers after NBA Cup loss",
+      "enlace": "https://www.cbssports.com/nba/news/battered-spurs-host-struggling-clippers-after-nba-cup-loss/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3dq-R_hedwArP6DffHNLNNMSDRIS-mXmE3Ht5gJLZiQCd9klI_qxIsD3NM4"
+    },
     {
       "termino": "bulls - rockets",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Shai Gilgeous-Alexander scores 32 as Thunder rally past Raptors",
       "enlace": "https://www.cbssports.com/nba/news/shai-gilgeous-alexander-scores-32-as-thunder-rally-past-raptors/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3dq-R_hedwArP6DffHNLNNMSDRIS-mXmE3Ht5gJLZiQCd9klI_qxIsD3NM4"
-    },
-    {
-      "termino": "la liga",
-      "trafico": "100+",
-      "noticia": "Licensable picture: ESP: Real Madrid - Deportivo Alaves. La Liga EA Sports. Matchday 16.",
-      "enlace": "https://www.reutersconnect.com/item/esp-real-madrid-deportivo-alaves-la-liga-ea-sports-matchday-16/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxSkhPM0Y",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6n7k2z6nudRdlIjVw0TNxYEyKvv02c1iapDiOBUQN_AnMuSnmKYQPUuqA5mA"
     }
   ]
 }
