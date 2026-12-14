@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-14T17:25:44.207343-04:00",
-  "hora": "17:25",
+  "updated": "2026-12-14T17:36:15.634921-04:00",
+  "hora": "17:36",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "luis urueta",
+      "trafico": "100+",
+      "noticia": "Urueta, con el peor récord de Lidom, ve repuntar a las Águilas mientras el Licey pierde terreno",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/14/lidom-urueta-tiene-el-peor-record-y-cervelli-lidera/3748858",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaZOyJfuc_M7b44KS-m9LoZa-mGh7WPlHYjCftiAMxahaHZ_WsUX_BGZBRtcs"
+    },
+    {
       "termino": "espanyol – celta vigo",
       "trafico": "100+",
-      "noticia": "Preview: Espanyol vs Celta Vigo - prediction, team news, lineups",
-      "enlace": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzeSBUccz0eCSmYgLdQXChT5i7gKReHNSg4KsizgJTrfnFpmbFhLVcLgIgVwo"
+      "noticia": "Espanyol vs Celta Vigo: Spanish La Liga stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     },
     {
       "termino": "rcd espanyol - celta de vigo",
@@ -43,9 +50,9 @@
     {
       "termino": "lotería real",
       "trafico": "2000+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
+      "noticia": "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
+      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-14-12-2026-pegaste_1111798.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
     },
     {
       "termino": "dólar estadounidense",
@@ -57,9 +64,9 @@
     {
       "termino": "fraude",
       "trafico": "100+",
-      "noticia": "Estafas navideñas: Señales que no se deben ignorar a la hora de comprar",
-      "enlace": "https://hoy.com.do/vivir/estafas-navidenas-senales-deben-ignorar-hora-comprar_1111694.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtHnKr7qX8VfURh0F2aoZBJY972ZTtFS6uvXMsm6AVJcuPLfwC3DYgfwVAX8"
+      "noticia": "Estafas con paquetes en Navidad: los mensajes falsos por texto y WhatsApp y cómo detectarlos",
+      "enlace": "https://revistamercado.do/market-brief/finanzas/estafas-con-paquetes-en-navidad-los-mensajes-falsos-por-texto-y-whatsapp-y-como-detectarlos/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjeREcIgEvgAo7EkoAc4OctWFjUJ1rwPQuTS_mZs5qO683YnCFKiGWYW_6WxU"
     },
     {
       "termino": "wilmer barrientos",
@@ -67,13 +74,6 @@
       "noticia": "Wilmer Barrientos: “Venezuela prestará el apoyo de un vuelo para venir a buscar a sus nacionales",
       "enlace": "https://www.diariolibre.com/actualidad/dialogo-libre/2026/12/14/wilmer-barrientos-consul-de-venezuela-en-rd/3748547",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtUkJ1w3bmnP9aKUxCgD0WGDkUF2JLQXnSJn0BMYy4GS180QlJwSU0c01Wx2o"
-    },
-    {
-      "termino": "águilas cibaeñas",
-      "trafico": "200+",
-      "noticia": "Luis Peña lanza 6 sólidas entradas ante Licey",
-      "enlace": "https://www.mlb.com/es/video/luis-pena-lanza-6-solidas-entradas-ante-licey",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxb8h4BfOM7QtphGYOORlZRwjzd_52GUL1b5BxHsAFKIs7YSVTb5rJ-oNmu94"
     }
   ]
 }
