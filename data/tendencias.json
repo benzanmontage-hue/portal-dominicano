@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-14T20:43:33.948066-04:00",
-  "hora": "20:43",
+  "updated": "2026-12-14T20:53:56.755653-04:00",
+  "hora": "20:53",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "grizzlies - warriors",
+      "trafico": "200+",
+      "noticia": "Stephen Curry leads surging Warriors into clash with Grizzlies",
+      "enlace": "https://www.cbssports.com/nba/news/stephen-curry-leads-surging-warriors-into-clash-with-grizzlies/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnsgApyfDhukGJQrKX2Q7f0dfP_pOGt3CbaTpJWEikp31PLne7zQ3fCW0PGnM"
+    },
     {
       "termino": "magic - 76ers",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "aeropuerto",
       "trafico": "100+",
-      "noticia": "Aeropuerto de Punta Cana realizó jornada de reforestación junto a la comunidad aeroportuaria",
-      "enlace": "https://www.arecoa.com/aeropuertos/2026/12/14/aeropuerto-de-punta-cana-realizo-jornada-de-reforestacion-junto-a-la-comunidad-aeroportuaria/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKqUO0wDt6E_dVY39Ld3IEMdpxYKD--1uIwkq2udciR6RPinJRP1lEjcAUigA"
+      "noticia": "Comunidad del Aeropuerto de Punta Cana sembró más de 400 árboles nativos en jornada de reforestación",
+      "enlace": "https://puntacana-bavaro.com/eco/sostenibilidad/comunidad-del-aeropuerto-de-punta-cana-sembro-mas-de-400-arboles-nativos-en-jornada-de-reforestacion/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpLSeBgys98HaBJHaRfSLyKUJAUbYmZ3SEaJj3fDhakoIqHY9R5Smswh70v-Y"
     },
     {
       "termino": "terremoto sismo temblor hoy epicentro",
@@ -36,9 +43,9 @@
     {
       "termino": "estafa",
       "trafico": "200+",
-      "noticia": "Localizan a mujer engañada con falso premio de lotería",
-      "enlace": "https://remolacha.net/2026/12/fiordaliza-beltre/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT17Lb1l4mQAwy7seYeTiqN1IHnVj-iguzPmIiamU4YVVU-KcGm6a4_tM49Mck"
+      "noticia": "Localizan en SD a mujer de Santiago que salió a cobrar supuesto premio de RD$2 millones",
+      "enlace": "https://elnuevodiario.com.do/localizan-en-sd-a-mujer-de-santiago-que-salio-a-cobrar-supuesto-premio-de-rd2-millones/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-VTBak1pzz27SnIunsVpnVP75QQ9WXs5O7xesEI9l3kING9PJ1rETYkodQ_Y"
     },
     {
       "termino": "juventus - monza",
@@ -67,13 +74,6 @@
       "noticia": "Espanyol - Celta en directo | Última hora de LALIGA EA Sports en vivo hoy",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/espanyol-celta/2026/12/14/01_0101_20261214_177_176-directo.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRu2imOljgMvyvimtiY35TiulmpktJCs6NdUsh4m1mfatTQLwmfaCWle8-22cM"
-    },
-    {
-      "termino": "pandilla",
-      "trafico": "1000+",
-      "noticia": "Retiran a miles de personas de Carrefour por los combates entre fuerzas de seguridad y pandilleros",
-      "enlace": "https://listindiario.com/las-mundiales/20261214/retiran-miles-personas-carrefour-combates-fuerzas-seguridad-pandilleros_933683.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-QjsgVkjf5oFOxE79EwP0FlyhcQoZcjQJ8CdDRWwFj86eDCmoAcC_p05TxXY"
     }
   ]
 }
