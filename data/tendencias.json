@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T23:52:15.099297-04:00",
-  "hora": "23:52",
-  "fecha": "14/12/2026",
+  "updated": "2026-12-15T00:02:37.469648-04:00",
+  "hora": "00:02",
+  "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
@@ -25,6 +25,13 @@
       "noticia": "Resumen del partido Spurs 111-106 Clippers (13 de Dic., 2026)",
       "enlace": "https://espndeportes.espn.com/basquetbol/nba/cronica/_/juegoId/401910102",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLWOgfrYQmaPdTNbRjTlt8o0A8pQ4LttOsWap3W2xCDFAiuCSmIzYw4ecEP6A"
+    },
+    {
+      "termino": "cedric coward",
+      "trafico": "1000+",
+      "noticia": "Curry’s 40 not enough to outduel Coward as Grizzlies snap Warriors winning streak",
+      "enlace": "https://www.mercurynews.com/2026/12/14/currys-40-not-enough-to-outduel-coward-as-grizzlies-snap-warriors-winning-streak/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdKtyOlEsMY71K9fIHhmf7J8rPalwqTRFVeAXkUmuGqsVshdwTI4NGHvKFd80"
     },
     {
       "termino": "rockets - knicks",
@@ -57,9 +64,9 @@
     {
       "termino": "magic - 76ers",
       "trafico": "1000+",
-      "noticia": "Magic look to overcome home woes against 76ers",
-      "enlace": "https://www.cbssports.com/nba/news/magic-look-to-overcome-home-woes-against-76ers/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnsgApyfDhukGJQrKX2Q7f0dfP_pOGt3CbaTpJWEikp31PLne7zQ3fCW0PGnM"
+      "noticia": "Jalen Suggs leads Magic in 133-101 rout of slumping 76ers",
+      "enlace": "https://www.cbssports.com/nba/news/jalen-suggs-leads-magic-in-133-101-rout-of-slumping-76ers/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
     },
     {
       "termino": "nicolás maduro",
@@ -67,13 +74,6 @@
       "noticia": "Ayudó a derrocar a Maduro. Su recompensa fue un gran acuerdo petrolero",
       "enlace": "https://www.nytimes.com/es/2026/12/11/espanol/america-latina/betancourt-trump-maduro-petroleo-venezuela.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSecWPbmaGzJxtqFsoZsF9J-GYMjZF7hQqORu5gAvpx41efAbWHYEUh2yo2fk"
-    },
-    {
-      "termino": "aeropuerto",
-      "trafico": "200+",
-      "noticia": "Aeropuerto de la capital de Haití sufre escasez de combustible por la violencia",
-      "enlace": "https://listindiario.com/las-mundiales/20261213/aeropuerto-capital-haiti-sufre-escasez-combustible-violencia_933679.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSigWrInf-LCUWFfELaiwGnNC5bGWXWMmKabx3aDKGSBwjcT0GdKjilFHYdQhU"
     }
   ]
 }

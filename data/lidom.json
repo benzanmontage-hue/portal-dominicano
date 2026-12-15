@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:52:20-04:00",
+ "updated": "2026-12-15T00:02:44-04:00",
  "temporada": "2026",
  "inicio": "2026-10-15",
  "fin_regular": "2026-12-16",
@@ -491,6 +491,51 @@
    "local_id": 667,
    "carreras_l": null,
    "estadio": "Estadio Cibao",
+   "serie": "Regular Season"
+  },
+  {
+   "id": 851512,
+   "fecha": "2026-12-19",
+   "hora": "19:00",
+   "estado": "Preview",
+   "detalle": "Scheduled",
+   "visitante": "Toros del Este",
+   "visitante_id": 668,
+   "carreras_v": null,
+   "local": "Estrellas Orientales",
+   "local_id": 669,
+   "carreras_l": null,
+   "estadio": "Estadio Tetelo Vargas",
+   "serie": "Regular Season"
+  },
+  {
+   "id": 851493,
+   "fecha": "2026-12-19",
+   "hora": "19:00",
+   "estado": "Preview",
+   "detalle": "Scheduled",
+   "visitante": "Aguilas Cibaenas",
+   "visitante_id": 667,
+   "carreras_v": null,
+   "local": "Gigantes del Cibao",
+   "local_id": 670,
+   "carreras_l": null,
+   "estadio": "Estadio Julian Javier",
+   "serie": "Regular Season"
+  },
+  {
+   "id": 851470,
+   "fecha": "2026-12-19",
+   "hora": "19:00",
+   "estado": "Preview",
+   "detalle": "Scheduled",
+   "visitante": "Tigres del Licey",
+   "visitante_id": 672,
+   "carreras_v": null,
+   "local": "Leones del Escogido",
+   "local_id": 671,
+   "carreras_l": null,
+   "estadio": "Estadio Quisqueya Juan Marichal",
    "serie": "Regular Season"
   }
  ],
