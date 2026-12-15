@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-14T22:39:12.564926-04:00",
-  "hora": "22:39",
+  "updated": "2026-12-14T22:49:35.936899-04:00",
+  "hora": "22:49",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nba hoy",
+      "trafico": "200+",
+      "noticia": "Resumen del partido Spurs 111-106 Clippers (13 de Dic., 2026)",
+      "enlace": "https://espndeportes.espn.com/basquetbol/nba/cronica/_/juegoId/401910102",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLWOgfrYQmaPdTNbRjTlt8o0A8pQ4LttOsWap3W2xCDFAiuCSmIzYw4ecEP6A"
+    },
     {
       "termino": "cedric coward",
       "trafico": "200+",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "grizzlies - warriors",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Stephen Curry leads surging Warriors into clash with Grizzlies",
       "enlace": "https://www.cbssports.com/nba/news/stephen-curry-leads-surging-warriors-into-clash-with-grizzlies/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnsgApyfDhukGJQrKX2Q7f0dfP_pOGt3CbaTpJWEikp31PLne7zQ3fCW0PGnM"
@@ -67,13 +74,6 @@
       "noticia": "Videos | Terremoto hoy 14 de diciembre en Francia: magnitud y epicentro del sismo",
       "enlace": "https://www.minuto60.com/mundo/terermoto-hoy-14-diciembre-francia-magnitud-epicentro-hora/20897",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvhOX8HiMVl9-BdaBADefVL57klYaPFfwSqHCNErZcWk5cYSsPy3yp7CnL3sk"
-    },
-    {
-      "termino": "estafa",
-      "trafico": "200+",
-      "noticia": "Localizan a mujer engañada con falso premio de lotería",
-      "enlace": "https://remolacha.net/2026/12/fiordaliza-beltre/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT17Lb1l4mQAwy7seYeTiqN1IHnVj-iguzPmIiamU4YVVU-KcGm6a4_tM49Mck"
     }
   ]
 }
