@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-14T21:04:20.242637-04:00",
-  "hora": "21:04",
+  "updated": "2026-12-14T21:14:42.904597-04:00",
+  "hora": "21:14",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nba score",
+      "trafico": "200+",
+      "noticia": "NBA Fantasy: High Score perfect lineup from Week 8",
+      "enlace": "https://www.nba.com/news/nba-fantasy-high-score-perfect-lineup-from-week-8",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYSzwNcPS_lswRNypEGYQtCa2Cc6iwQb8TFANuoj7ynFmk6eV8HXLwofqjNg"
+    },
+    {
+      "termino": "tiempo de mañana",
+      "trafico": "5000+",
+      "noticia": "Meteorología prevé lluvias débiles en el país",
+      "enlace": "https://hoy.com.do/el-pais/meteorologia-preve-lluvias-debiles-en-rd_1111779.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStIC04DlcYZ2hBynz6XUlqA-9-rSAmz46ZTNCBGbd7fP5Cbw_hStt4loRGsZc"
+    },
     {
       "termino": "celtics - wizards",
       "trafico": "100+",
@@ -14,14 +28,14 @@
     },
     {
       "termino": "grizzlies - warriors",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Stephen Curry leads surging Warriors into clash with Grizzlies",
       "enlace": "https://www.cbssports.com/nba/news/stephen-curry-leads-surging-warriors-into-clash-with-grizzlies/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnsgApyfDhukGJQrKX2Q7f0dfP_pOGt3CbaTpJWEikp31PLne7zQ3fCW0PGnM"
     },
     {
       "termino": "magic - 76ers",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Magic look to overcome home woes against 76ers",
       "enlace": "https://www.cbssports.com/nba/news/magic-look-to-overcome-home-woes-against-76ers/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnsgApyfDhukGJQrKX2Q7f0dfP_pOGt3CbaTpJWEikp31PLne7zQ3fCW0PGnM"
@@ -36,9 +50,9 @@
     {
       "termino": "aeropuerto",
       "trafico": "200+",
-      "noticia": "Aeropuerto de Punta Cana realizó jornada de reforestación junto a la comunidad aeroportuaria",
-      "enlace": "https://www.arecoa.com/aeropuertos/2026/12/14/aeropuerto-de-punta-cana-realizo-jornada-de-reforestacion-junto-a-la-comunidad-aeroportuaria/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKqUO0wDt6E_dVY39Ld3IEMdpxYKD--1uIwkq2udciR6RPinJRP1lEjcAUigA"
+      "noticia": "Comunidad del Aeropuerto de Punta Cana sembró más de 400 árboles nativos en jornada de reforestación",
+      "enlace": "https://puntacana-bavaro.com/eco/sostenibilidad/comunidad-del-aeropuerto-de-punta-cana-sembro-mas-de-400-arboles-nativos-en-jornada-de-reforestacion/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpLSeBgys98HaBJHaRfSLyKUJAUbYmZ3SEaJj3fDhakoIqHY9R5Smswh70v-Y"
     },
     {
       "termino": "terremoto sismo temblor hoy epicentro",
@@ -60,20 +74,6 @@
       "noticia": "Juventus 1 - Monza 2: Initial reaction and random observations",
       "enlace": "https://www.blackwhitereadallover.com/previews-reviews/43738/juventus-monza-2026-serie-a-matchday-15-final-score-result-initial-reaction-random-observations",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuu_E_G-ODRdA53fNPasmQS1VpDVTJ6OCAxqupGTgEmU40YHnsblPFR2pBPi4"
-    },
-    {
-      "termino": "luis urueta",
-      "trafico": "500+",
-      "noticia": "Urueta, con el peor récord de Lidom, ve repuntar a las Águilas mientras el Licey pierde terreno",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/14/lidom-urueta-tiene-el-peor-record-y-cervelli-lidera/3748858",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaZOyJfuc_M7b44KS-m9LoZa-mGh7WPlHYjCftiAMxahaHZ_WsUX_BGZBRtcs"
-    },
-    {
-      "termino": "espanyol – celta vigo",
-      "trafico": "100+",
-      "noticia": "Espanyol vs Celta Vigo: Spanish La Liga stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
     }
   ]
 }
