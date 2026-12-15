@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-15T08:31:16.268793-04:00",
-  "hora": "08:31",
+  "updated": "2026-12-15T08:41:42.413949-04:00",
+  "hora": "08:41",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "leonor de borbón",
+      "trafico": "100+",
+      "noticia": "Leonor más alta que Sofía (y casi tanto como el rey) o cuando Photoshop llegó a Zarzuela: breve historia de los tropiezos de los christmas reales",
+      "enlace": "https://www.revistavanityfair.es/articulos/leonor-mas-alta-que-sofia-y-casi-tanto-como-el-rey-o-cuando-photoshop-llego-a-zarzuela-breve-historia-de-los-tropiezos-de-los-christmas-reales",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyR95DxCuOZ-tyDfcXBaMcOOQss6bapwG-lCtEGTz9JLRG7j6wKdaXyqySHVw"
+    },
+    {
+      "termino": "haití",
+      "trafico": "100+",
+      "noticia": "Tratados fronterizos con Haití le han costado a RD más de 5,000 kilómetros de territorio",
+      "enlace": "https://listindiario.com/la-republica/20261214/tratados-fronterizos-haiti-le-han-costado-rd-mas-5-000-kilometros-territorio_933792.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX8axzf_139jVPenZCKOWkz0jvVQ77-8isSiyOasE2dqfd56Wq1GipS8aS0Kg"
+    },
     {
       "termino": "jazz - timberwolves",
       "trafico": "100+",
@@ -36,16 +50,16 @@
     {
       "termino": "nba hoy",
       "trafico": "200+",
-      "noticia": "Bridges y Towns lideran triunfo de Knicks sobre Houston",
-      "enlace": "https://elnacional.com.do/deportes/bridges-towns-lideran-triunfo-knicks-sobre-houston_588844.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHK6glWE59JXLnvhSNZneg7p4a7ULXd0FskrssJ7Q-x7R6QvL0TTvZ78MBI7c"
+      "noticia": "Knicks, Heat y Lakers, los ganadores de la jornada en la NBA, mientras los Sixers se hunden",
+      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17642516/resumen-nba-lunes-knicks-heat-lakers-ganadores-mientras-sixers-se-hunde",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGb_9S6qE8-j9l-gNuWUVUNaO89tsGJfVdZeaGkos-JyVJIH1Ww_p5Bvqp5UE"
     },
     {
       "termino": "cedric coward",
       "trafico": "1000+",
-      "noticia": "Coward logra su mejor actuación en la NBA ante los Golden State Warriors",
-      "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/15/nba-coward-logra-su-mejor-actuacion-en-la-liga-ante-golden-state/3749843",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8SxVmJNO29U4y_zxCVilbshLRA4y9DRkcIFUehuQqVoUjaG9ixa0d0qcyHiw"
+      "noticia": "NBA : Coward, Curry, Davis et le mercato du 15 décembre",
+      "enlace": "https://www.bebasket.fr/nba-curry-depasse-derozan-coward-affole-les-compteurs-anthony-davis-vers-philadelphie-les-10-infos-du-jour",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsDYMWjqqA_pEwZyl5Yi81IJXc_MjdJM_bQpl7VZUtHHxv75UfbqtRLaWivy8"
     },
     {
       "termino": "rockets - knicks",
@@ -60,20 +74,6 @@
       "noticia": "China: Mueren al menos 61 personas tras un terremoto de magnitud 5,8",
       "enlace": "https://www.bbc.com/mundo/articles/cr894j8jv35eo",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTNJ8unonLgvjP6mwWsu_rRtZ5dZ_DqQ4TwEExyJjnDhPgvsSuvR4jdRxPLEQ"
-    },
-    {
-      "termino": "celtics - wizards",
-      "trafico": "200+",
-      "noticia": "Washington Wizards vs. Boston Celtics Live Score and Stats - December 14, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261214_WAS@BOS/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq8JjAjRMJ_1tS1Vaqk9q3Busst4YwfOeUen_y2vU63h9L8qffU4QBckFMOw8"
-    },
-    {
-      "termino": "grizzlies - warriors",
-      "trafico": "2000+",
-      "noticia": "Warriors still asking an awful lot of Stephen Curry",
-      "enlace": "https://hoopswire.com/warriors-still-asking-an-awful-lot-of-stephen-curry/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjZGIttOC1jviwjyppkrntTdfnUTgNM5Q7ZjFEcHihAejPuNX_HuHyoGX89nQ"
     }
   ]
 }
