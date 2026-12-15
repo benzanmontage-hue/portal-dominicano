@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-15T07:59:57.380025-04:00",
-  "hora": "07:59",
+  "updated": "2026-12-15T08:10:25.102495-04:00",
+  "hora": "08:10",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "haití",
+      "trafico": "100+",
+      "noticia": "Tratados fronterizos con Haití le han costado a RD más de 5,000 kilómetros de territorio",
+      "enlace": "https://listindiario.com/la-republica/20261214/tratados-fronterizos-haiti-le-han-costado-rd-mas-5-000-kilometros-territorio_933792.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX8axzf_139jVPenZCKOWkz0jvVQ77-8isSiyOasE2dqfd56Wq1GipS8aS0Kg"
+    },
+    {
       "termino": "jazz - timberwolves",
       "trafico": "100+",
-      "noticia": "Surging Timberwolves look to cap road trip with win over Jazz",
-      "enlace": "https://www.cbssports.com/nba/news/surging-timberwolves-look-to-cap-road-trip-with-win-over-jazz/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
+      "noticia": "Game Recap: Timberwolves 119, Jazz 115 (Dec. 14)",
+      "enlace": "https://www.nba.com/watch/video/game-recap-timberwolves-119-jazz-115-dec-14",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYkgWqBJDCWQa4OK9rdMeUev0DTQjEeM9PZP_PXha7V7rPo1meZ26_PjGFiDQ"
     },
     {
       "termino": "bulls - heat",
@@ -50,9 +57,9 @@
     {
       "termino": "rockets - knicks",
       "trafico": "500+",
-      "noticia": "Rockets look to refocus on defense as struggling Knicks visit",
-      "enlace": "https://www.cbssports.com/nba/news/rockets-look-to-refocus-on-defense-as-struggling-knicks-visit/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
+      "noticia": "Rockets coach Ime Udoka ejected after yelling at officials",
+      "enlace": "https://www.espn.com/nba/story/_/id/50785573/rockets-coach-ime-udoka-ejected-yelling-officials",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAsqZbRnIBNEyQ4sKDbCj_3MsgW1H5r3IGDCjuyRbrZgXRphUbzyqJt__Ap_0"
     },
     {
       "termino": "terremoto china",
@@ -67,13 +74,6 @@
       "noticia": "Washington Wizards vs. Boston Celtics Live Score and Stats - December 14, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261214_WAS@BOS/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq8JjAjRMJ_1tS1Vaqk9q3Busst4YwfOeUen_y2vU63h9L8qffU4QBckFMOw8"
-    },
-    {
-      "termino": "grizzlies - warriors",
-      "trafico": "2000+",
-      "noticia": "Warriors still asking an awful lot of Stephen Curry",
-      "enlace": "https://hoopswire.com/warriors-still-asking-an-awful-lot-of-stephen-curry/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjZGIttOC1jviwjyppkrntTdfnUTgNM5Q7ZjFEcHihAejPuNX_HuHyoGX89nQ"
     }
   ]
 }
