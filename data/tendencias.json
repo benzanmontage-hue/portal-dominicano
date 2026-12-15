@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-15T19:11:23.039278-04:00",
-  "hora": "19:11",
+  "updated": "2026-12-15T19:21:44.303909-04:00",
+  "hora": "19:21",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "avengers doomsday",
+      "trafico": "100+",
+      "noticia": "Avengers: Doomsday  is dividing critics. One calls it  the worst movie in the MCU.",
+      "enlace": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-is-dividing-critics-one-calls-it-the-worst-movie-in-the-mcu-104418645.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxTXgBazOcaOA5gzeeP7bSbK7zDDYrXN9QGZY6U83ztCe5pNiW1c9HBAqTKG0"
+    },
     {
       "termino": "cartagena - sevilla",
       "trafico": "200+",
@@ -15,16 +22,9 @@
     {
       "termino": "antequera - villarreal",
       "trafico": "500+",
-      "noticia": "Dónde ver en televisión y online el Antequera - Villarreal y a qué hora es el partido de Copa del Rey hoy",
-      "enlace": "https://www.abc.es/espana/andalucia/malaga/ver-television-online-antequera-villarreal-hora-partido-copa-rey-20261215050000-nts.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD-W2pPh3dmw1S7rQv3cUXOFTyJ9CpfYreDbEUx8Iw8GHOnP--pxHp2oHC2KI"
-    },
-    {
-      "termino": "monorriel santiago",
-      "trafico": "200+",
-      "noticia": "Monorriel de Santiago alcanza el 95.7 % de ejecución y realizó otra prueba dinámica este lunes",
-      "enlace": "https://www.diariolibre.com/actualidad/ciudad/2026/12/14/monorriel-santiago-avanza-en-pruebas-dinamicas-de-transporte/3749332",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBc2S6BmSOCadbvQnhNb1aJbiAY0cN79_NzOmKT86xx_Q5LVyVQjrrNANESiw"
+      "noticia": "Copa del Rey: Antequera y Villarreal, sígalo en directo",
+      "enlace": "https://elsoldeantequera.com/deportes/copa-del-rey-antequera-y-villarreal-sigalo-en-directo/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlpB1A9YYmU8O6ERlotsUx98QBCPGa62OQCxz-rzYI0Xf8PadMlX5TqcsbOwg"
     },
     {
       "termino": "vladimir guerrero jr.",
@@ -36,9 +36,9 @@
     {
       "termino": "barcelona vs",
       "trafico": "200+",
-      "noticia": "Málaga vs Barcelona: estadísticas previas y datos en directo | LALIGA EA Sports 2026/2027",
-      "enlace": "https://chile.as.com/resultados/futbol/primera/2026_2027/directo/regular_a_16_6a4496c62a7da65/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-RxzmbjltYYykQ09UV9rdsoKMHeC8fJodbPGnqCRY1M71DcbhVgZegF82BMM"
+      "noticia": "El Barcelona alcanza otra victoria abultada en la Liga de España",
+      "enlace": "https://listindiario.com/el-deporte/20261212/barcelona-alcanza-victoria-abultada-liga-espana_933568.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIiUXhIFRYJX7vffocm-EG_hixw7HZO_KfTWshvNJ41weGrEqO8LGCpeiRpvA"
     },
     {
       "termino": "manchester city - bradford",
