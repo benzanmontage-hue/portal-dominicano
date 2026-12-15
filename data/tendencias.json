@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-15T09:02:28.533096-04:00",
-  "hora": "09:02",
+  "updated": "2026-12-15T09:12:54.641449-04:00",
+  "hora": "09:12",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "aeropuerto internacional john f. kennedy",
+      "trafico": "500+",
+      "noticia": "Dos aviones chocaron en el aeropuerto JFK, dejando tres personas heridas, según informaron las autoridades",
+      "enlace": "https://cnnespanol.cnn.com/2026/12/15/eeuu/dos-aviones-chocaron-en-la-pista-del-aeropuerto-jfk-segun-informaron-las-autoridades",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9Rc_RP68frysEfy8kAIxczTb3J_174c5a_HNXkXzkIYo7sf825oDeDVUft_c"
+    },
+    {
       "termino": "leonor de borbón",
       "trafico": "100+",
-      "noticia": "Leonor más alta que Sofía (y casi tanto como el rey) o cuando Photoshop llegó a Zarzuela: breve historia de los tropiezos de los christmas reales",
-      "enlace": "https://www.revistavanityfair.es/articulos/leonor-mas-alta-que-sofia-y-casi-tanto-como-el-rey-o-cuando-photoshop-llego-a-zarzuela-breve-historia-de-los-tropiezos-de-los-christmas-reales",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyR95DxCuOZ-tyDfcXBaMcOOQss6bapwG-lCtEGTz9JLRG7j6wKdaXyqySHVw"
+      "noticia": "Leonor y Sofía, a unos días de sus vacaciones navideñas: reencuentro de hermanas, jornadas de estudio en la Zarzuela y una tradición familiar que nadie se quiere perder",
+      "enlace": "https://www.revistavanityfair.es/articulos/leonor-y-sofia-a-unos-dias-de-sus-vacaciones-navidenas",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPF_yzGJJfQ8Im9GZKvb-k4pu1FplbD5FkS0xhzzXzsAsATw3oh8XV49r_8Zo"
     },
     {
       "termino": "monorriel de santiago de los caballeros",
@@ -49,17 +56,17 @@
     },
     {
       "termino": "nba hoy",
-      "trafico": "200+",
-      "noticia": "Knicks, Heat y Lakers, los ganadores de la jornada en la NBA, mientras los Sixers se hunden",
-      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17642516/resumen-nba-lunes-knicks-heat-lakers-ganadores-mientras-sixers-se-hunde",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGb_9S6qE8-j9l-gNuWUVUNaO89tsGJfVdZeaGkos-JyVJIH1Ww_p5Bvqp5UE"
+      "trafico": "500+",
+      "noticia": "San Antonio Spurs remontó una enorme desventaja y Chicago Bulls consiguió un gran triunfo en la NBA",
+      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17639479/resumen-nba-domingo-spurs-remontaron-thunder-celtics-bulls-ganaron",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBQLLrlxlNOKu9BFuUzyffv_aSopfIJVZ6RBUbniDV-BFFYx_WdL_4MC3X7oA"
     },
     {
       "termino": "cedric coward",
       "trafico": "1000+",
-      "noticia": "Coward anota 44 y Grizzlies superan los 40 de Curry",
-      "enlace": "https://elnacional.com.do/deportes/coward-anota-44-grizzlies-superan-40-curry_588845.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcjpC47OYJ0nJR75spFpmv5w4GG2YfFopflPVoiHND12VT5MBXkmIY37k2z4o"
+      "noticia": "Coward logra su mejor actuación en la NBA ante los Golden State Warriors",
+      "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/15/nba-coward-logra-su-mejor-actuacion-en-la-liga-ante-golden-state/3749843",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8SxVmJNO29U4y_zxCVilbshLRA4y9DRkcIFUehuQqVoUjaG9ixa0d0qcyHiw"
     },
     {
       "termino": "rockets - knicks",
@@ -67,13 +74,6 @@
       "noticia": "Rockets look to refocus on defense as struggling Knicks visit",
       "enlace": "https://www.cbssports.com/nba/news/rockets-look-to-refocus-on-defense-as-struggling-knicks-visit/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
-    },
-    {
-      "termino": "terremoto china",
-      "trafico": "200+",
-      "noticia": "China: Mueren al menos 61 personas tras un terremoto de magnitud 5,8",
-      "enlace": "https://www.bbc.com/mundo/articles/cr894j8jv35eo",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTNJ8unonLgvjP6mwWsu_rRtZ5dZ_DqQ4TwEExyJjnDhPgvsSuvR4jdRxPLEQ"
     }
   ]
 }
