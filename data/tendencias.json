@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T18:09:15.256085-04:00",
-  "hora": "18:09",
+  "updated": "2026-12-15T18:19:34.592051-04:00",
+  "hora": "18:19",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -27,13 +27,6 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwkvXli3HZhL9z1n7hbBnneKmlIEDCVL7zg8eTj1x7zoPElk571iYAIdx-2ZA"
     },
     {
-      "termino": "barcelona vs",
-      "trafico": "1000+",
-      "noticia": "Zaragoza - Barcelona en directo: ¡roja a Cancelo! | Última hora de la Copa del Rey en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/copa-del-rey/zaragoza-barcelona/2026/12/15/01_0105_20261215_190_178-directo.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQueca5oE_qpUTiHvF7zjMU5uq7aPsjk415iAn21bLK9Feytv_u2XpiHnvW4GY"
-    },
-    {
       "termino": "manchester city - bradford",
       "trafico": "1000+",
       "noticia": "Carabao Cup Quarter-final LIVE: Manchester City vs Bradford City - score, lineups, commentary   updates",
@@ -42,7 +35,7 @@
     },
     {
       "termino": "real zaragoza - barcelona",
-      "trafico": "5000+",
+      "trafico": "10000+",
       "noticia": "Lamine Yamal y Pedri lideran las 6 ausencias de Barcelona ante Real Zaragoza",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17642655/barcelona-lamine-yamal-pedri-6-ausencias-zaragoza",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-T1HKBTMhVFNM15qRp94j7P2WGTPPi9-iVc-fLVqdqzHM40fXQTvE1CgvCJ4"
@@ -57,9 +50,9 @@
     {
       "termino": "zamora - real betis",
       "trafico": "500+",
-      "noticia": "Álvaro Fidalgo se reencuentra con el gol, ¿desde cuándo no anotaba?",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644224/alvaro-fidalgo-gol-betis-copa-del-rey-desde-cuando-no-anotaba",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6v5Mh0-BGhxMc2YFe169Lp6v9WN3YtSTJPecd5qkgwhcXkIP-AIGQW_4dw1I"
+      "noticia": "Betis de Pellegrini sigue a paso firme y avanza a octavos en Copa del Rey",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644259/betis-manuel-pellegrini-octavos-de-final-copa-del-rey",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw1O2yNLzQwPTBFNdkfLBur06ajVLTzrLs7xB2YiK3fLX273HJPSSSxkjxGMM"
     },
     {
       "termino": "ronny simon",
@@ -71,9 +64,16 @@
     {
       "termino": "lotería real",
       "trafico": "2000+",
-      "noticia": "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
-      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-14-12-2026-pegaste_1111798.html",
+      "noticia": "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?",
+      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-13-12-2026-pegaste_1111798.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+    },
+    {
+      "termino": "real",
+      "trafico": "500+",
+      "noticia": "PREVIEW | Real Zaragoza v FC Barcelona",
+      "enlace": "https://www.fcbarcelona.com/en/football/first-team/news/4623446/preview-real-zaragoza-v-fc-barcelona",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbWTHM1gaC-qIhfkZxeM4vsBwo4Az8tqwPF4EIF64lhH5JSgm7Jo1hd_1jV_4"
     }
   ]
 }
