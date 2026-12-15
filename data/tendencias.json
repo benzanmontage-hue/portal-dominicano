@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-15T12:43:29.144253-04:00",
-  "hora": "12:43",
+  "updated": "2026-12-15T12:53:57.203594-04:00",
+  "hora": "12:53",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Crystal Lake  tendrá una segunda temporada tras el éxito de la primera",
+      "enlace": "https://noticiassin.com/vida-y-estilo/streaming/2026/12/15/crystal-lake-tendra-segunda-temporada-tras-su-exito-en-peacock-2188989/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdaaieCj8124BEu5jBthoCccTFaejEb_-b4fgDbJ37bBN8bloPA5vtJehkFzs"
+    },
     {
       "termino": "aeropuerto internacional john f. kennedy",
       "trafico": "500+",
@@ -28,7 +35,7 @@
     },
     {
       "termino": "liga de béisbol profesional de la república dominicana",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Peña Reyes pide investigar presuntos vínculos de un equipo de Lidom con el narcotráfico",
       "enlace": "https://noticiassin.com/deportes/santo-domingo-2026/2026/12/15/pena-reyes-pide-investigar-vinculos-con-narcotrafico-en-lidom-2188893/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsUX2-uLLRrwncLPfTPPhp_v76rVvYIj7lLZlAf5mZNYbAZEP76DO3jMJQu78"
@@ -67,13 +74,6 @@
       "noticia": "Warriors  Brandon Williams: Scores season-high 22 points",
       "enlace": "https://www.cbssports.com/fantasy/basketball/news/warriors-brandon-williams-scores-season-high-22-points/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQzWPBPaYrC8g0NuP2jpuWXIwFf9CGTaPhF-JKmMneHh4YkZZf2WUgqcJG_bI"
-    },
-    {
-      "termino": "nba hoy",
-      "trafico": "500+",
-      "noticia": "Resumen del partido Spurs 111-106 Clippers (13 de Dic., 2026)",
-      "enlace": "https://espndeportes.espn.com/basquetbol/nba/cronica/_/juegoId/401910102",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLWOgfrYQmaPdTNbRjTlt8o0A8pQ4LttOsWap3W2xCDFAiuCSmIzYw4ecEP6A"
     }
   ]
 }
