@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-14T23:10:29.976597-04:00",
-  "hora": "23:10",
+  "updated": "2026-12-14T23:20:56.369376-04:00",
+  "hora": "23:20",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lakers - pelicans",
+      "trafico": "200+",
+      "noticia": "Lakers aim to bounce back against new-look Pelicans",
+      "enlace": "https://www.cbssports.com/nba/news/lakers-aim-to-bounce-back-against-new-look-pelicans/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
+    },
     {
       "termino": "brandon williams",
       "trafico": "200+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "cedric coward",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Cedric Coward is giving Grizzlies  offense a boost with improved playmaking",
       "enlace": "https://bealestreetbears.com/cedric-coward-giving-grizzlies-offense-boost-with-improved-playmaking",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNDgoWFy63Imw3xOR_hWqks3WjQsmvIW7qUBVFHtvSJlTCB5efmK8F30OdWeM"
@@ -63,17 +70,10 @@
     },
     {
       "termino": "nicolás maduro",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Ayudó a derrocar a Maduro. Su recompensa fue un gran acuerdo petrolero",
       "enlace": "https://www.nytimes.com/es/2026/12/11/espanol/america-latina/betancourt-trump-maduro-petroleo-venezuela.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSecWPbmaGzJxtqFsoZsF9J-GYMjZF7hQqORu5gAvpx41efAbWHYEUh2yo2fk"
-    },
-    {
-      "termino": "aeropuerto",
-      "trafico": "200+",
-      "noticia": "El Aeropuerto de Badajoz bate su récord histórico anual de pasajeros a falta de un mes para finalizar 2026",
-      "enlace": "https://www.juntaex.es/w/20261214-el-aeropuerto-de-badajoz-bate-su-record-historico-anual-de-pasajeros",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtf2AajA8qwNAwbXCgXwucwL2AxUG6IJ9mtbQW_HYZOlbGWSBYHMIK6XNg4F8"
     }
   ]
 }
