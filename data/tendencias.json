@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T00:13:04.792160-04:00",
-  "hora": "00:13",
+  "updated": "2026-12-15T00:23:35.081418-04:00",
+  "hora": "00:23",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -28,7 +28,7 @@
     },
     {
       "termino": "cedric coward",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Spencer y Coward sobresalen en la victoria de los Grizzlies",
       "enlace": "https://listindiario.com/el-deporte/20261212/spencer-coward-sobresalen-victoria-grizzlies_933582.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyAucG96XEpLSZDu8EX4xtoaCJ5t1RB9i7xqVVHd4ZtHbJgWW03iHCwLMDFDw"
@@ -39,6 +39,13 @@
       "noticia": "Rockets look to refocus on defense as struggling Knicks visit",
       "enlace": "https://www.cbssports.com/nba/news/rockets-look-to-refocus-on-defense-as-struggling-knicks-visit/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
+    },
+    {
+      "termino": "terremoto china",
+      "trafico": "100+",
+      "noticia": "China: Mueren al menos 61 personas tras un terremoto de magnitud 5,8",
+      "enlace": "https://www.bbc.com/mundo/articles/cr894j8jv35eo",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTNJ8unonLgvjP6mwWsu_rRtZ5dZ_DqQ4TwEExyJjnDhPgvsSuvR4jdRxPLEQ"
     },
     {
       "termino": "nba score",
@@ -64,16 +71,9 @@
     {
       "termino": "magic - 76ers",
       "trafico": "1000+",
-      "noticia": "Jalen Suggs leads Magic in 133-101 rout of slumping 76ers",
-      "enlace": "https://www.cbssports.com/nba/news/jalen-suggs-leads-magic-in-133-101-rout-of-slumping-76ers/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
-    },
-    {
-      "termino": "nicolás maduro",
-      "trafico": "500+",
-      "noticia": "Ayudó a derrocar a Maduro. Su recompensa fue un gran acuerdo petrolero",
-      "enlace": "https://www.nytimes.com/es/2026/12/11/espanol/america-latina/betancourt-trump-maduro-petroleo-venezuela.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSecWPbmaGzJxtqFsoZsF9J-GYMjZF7hQqORu5gAvpx41efAbWHYEUh2yo2fk"
+      "noticia": "Philadelphia 76ers vs. Orlando Magic Live Score and Stats - December 14, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261214_PHI@ORL/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyR60VyO_s0eVqbC5FoFMoLvQrzfrD26MOcEbzPJBoOFusmSV1io9ykm5cs54"
     }
   ]
 }
