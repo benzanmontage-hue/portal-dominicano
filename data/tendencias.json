@@ -1,44 +1,72 @@
 {
-  "updated": "2026-12-15T00:54:48.954745-04:00",
-  "hora": "00:54",
+  "updated": "2026-12-15T07:06:06.516369-04:00",
+  "hora": "07:06",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "lakers - pelicans",
-      "trafico": "200+",
-      "noticia": "Lakers aim to bounce back against new-look Pelicans",
-      "enlace": "https://www.cbssports.com/nba/news/lakers-aim-to-bounce-back-against-new-look-pelicans/",
+      "termino": "haití",
+      "trafico": "100+",
+      "noticia": "Tratados fronterizos con Haití le han costado a RD más de 5,000 kilómetros de territorio",
+      "enlace": "https://listindiario.com/la-republica/20261214/tratados-fronterizos-haiti-le-han-costado-rd-mas-5-000-kilometros-territorio_933792.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX8axzf_139jVPenZCKOWkz0jvVQ77-8isSiyOasE2dqfd56Wq1GipS8aS0Kg"
+    },
+    {
+      "termino": "jazz - timberwolves",
+      "trafico": "100+",
+      "noticia": "Surging Timberwolves look to cap road trip with win over Jazz",
+      "enlace": "https://www.cbssports.com/nba/news/surging-timberwolves-look-to-cap-road-trip-with-win-over-jazz/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
     },
     {
+      "termino": "lakers - pelicans",
+      "trafico": "500+",
+      "noticia": "NBA: New Orleans Pelicans at Los Angeles Lakers",
+      "enlace": "https://www.reutersconnect.com/item/nba-new-orleans-pelicans-at-los-angeles-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1OTM0Mjc",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnxNzTciWZUqCtBgolpECkIUVj_jXiSpPEmzYkNIfhssnE6txOVajUGWYaelM"
+    },
+    {
       "termino": "brandon williams",
-      "trafico": "200+",
-      "noticia": "Steph Curry has the Warriors winning. Reinforcements could make them dangerous",
-      "enlace": "https://sfstandard.com/2026/12/11/warriors-beat-nuggets-stephen-curry-moses-moody-update/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-UmL64AC23kQ_L3ggn_Op5mVjrbQKc4UtKU_TA-fPzdJ5G-CNxChAvrnd4eg"
+      "trafico": "500+",
+      "noticia": "Warriors  Brandon Williams: Scores season-high 22 points",
+      "enlace": "https://www.cbssports.com/fantasy/basketball/news/warriors-brandon-williams-scores-season-high-22-points/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQzWPBPaYrC8g0NuP2jpuWXIwFf9CGTaPhF-JKmMneHh4YkZZf2WUgqcJG_bI"
     },
     {
       "termino": "nba hoy",
       "trafico": "200+",
-      "noticia": "Resumen del partido Spurs 111-106 Clippers (13 de Dic., 2026)",
-      "enlace": "https://espndeportes.espn.com/basquetbol/nba/cronica/_/juegoId/401910102",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLWOgfrYQmaPdTNbRjTlt8o0A8pQ4LttOsWap3W2xCDFAiuCSmIzYw4ecEP6A"
+      "noticia": "NBA: Boston persigue la cima con viento favorable",
+      "enlace": "https://www.prensa-latina.cu/2026/12/14/nba-boston-persigue-la-cima-con-viento-favorable/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgnQ9w-mbfjx4oa-9haAFo2XEYsPk95NOMf8a7QnhnVHgse1RJNsc5AZz7z5I"
+    },
+    {
+      "termino": "cedric coward",
+      "trafico": "1000+",
+      "noticia": "Coward marque 44 points, Memphis bat les Warriors NBA",
+      "enlace": "https://karlobag.eu/fr/sport/cedric-coward-inscrit-44-points-et-domine-stephen-curry-memphis-bat-golden-state-8fqg7/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFHClr6v92zuN5DhSCsT80O3N0gtGjmm3r9tK3WA4qebpVjxl6kZ5VQ3DXa1I"
     },
     {
       "termino": "rockets - knicks",
       "trafico": "500+",
-      "noticia": "Houston Rockets vs Chicago Bulls Dec 13, 2026 Box Scores",
-      "enlace": "https://www.nba.com/game/hou-vs-chi-0022600352/box-score",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiOhlxFZXNm3_QPeayEd24sIo9Zg5N2ZVoGHWIhL8Rn1DgvhSMAoVGKKUngjU"
+      "noticia": "Rockets look to refocus on defense as struggling Knicks visit",
+      "enlace": "https://www.cbssports.com/nba/news/rockets-look-to-refocus-on-defense-as-struggling-knicks-visit/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
     },
     {
       "termino": "terremoto china",
-      "trafico": "100+",
-      "noticia": "China: Mueren al menos 61 personas tras un terremoto de magnitud 5,8",
-      "enlace": "https://www.bbc.com/mundo/articles/cr894j8jv35eo",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTNJ8unonLgvjP6mwWsu_rRtZ5dZ_DqQ4TwEExyJjnDhPgvsSuvR4jdRxPLEQ"
+      "trafico": "200+",
+      "noticia": "Terremoto de 5.8 grados deja 62 muertos y un centenar de heridos en el noroeste de China",
+      "enlace": "https://listindiario.com/las-mundiales/ee-uu/20261214/terremoto-deja-62-muertos-centenar-heridos-noroeste-china_933694.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgt3Dx8bxhO1T7qBHAE8jFrUY-8lC92Jj_Bo5GkIait4xc0WWVy8YOOP3lK_0"
+    },
+    {
+      "termino": "nba score",
+      "trafico": "200+",
+      "noticia": "Milwaukee Bucks vs Dallas Mavericks Dec 14, 2026 Box Scores",
+      "enlace": "https://www.nba.com/game/mil-vs-dal-0022600360/box-score",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpFW27OwTbVg6C8k5d6rB14RoS8i3bBhf-9QYlqexYrmeeit0azt4abAwlNAU"
     },
     {
       "termino": "celtics - wizards",
@@ -46,34 +74,6 @@
       "noticia": "Washington Wizards vs. Boston Celtics Live Score and Stats - December 14, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261214_WAS@BOS/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq8JjAjRMJ_1tS1Vaqk9q3Busst4YwfOeUen_y2vU63h9L8qffU4QBckFMOw8"
-    },
-    {
-      "termino": "grizzlies - warriors",
-      "trafico": "2000+",
-      "noticia": "Stephen Curry leads surging Warriors into clash with Grizzlies",
-      "enlace": "https://www.cbssports.com/nba/news/stephen-curry-leads-surging-warriors-into-clash-with-grizzlies/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnsgApyfDhukGJQrKX2Q7f0dfP_pOGt3CbaTpJWEikp31PLne7zQ3fCW0PGnM"
-    },
-    {
-      "termino": "magic - 76ers",
-      "trafico": "1000+",
-      "noticia": "Philadelphia 76ers vs. Orlando Magic Live Score and Stats - December 14, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261214_PHI@ORL/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyR60VyO_s0eVqbC5FoFMoLvQrzfrD26MOcEbzPJBoOFusmSV1io9ykm5cs54"
-    },
-    {
-      "termino": "nicolás maduro",
-      "trafico": "500+",
-      "noticia": "Ayudó a derrocar a Maduro. Su recompensa fue un gran acuerdo petrolero",
-      "enlace": "https://www.nytimes.com/es/2026/12/11/espanol/america-latina/betancourt-trump-maduro-petroleo-venezuela.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSecWPbmaGzJxtqFsoZsF9J-GYMjZF7hQqORu5gAvpx41efAbWHYEUh2yo2fk"
-    },
-    {
-      "termino": "aeropuerto",
-      "trafico": "200+",
-      "noticia": "Aeropuerto de la capital de Haití sufre escasez de combustible por la violencia",
-      "enlace": "https://listindiario.com/las-mundiales/20261213/aeropuerto-capital-haiti-sufre-escasez-combustible-violencia_933679.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSigWrInf-LCUWFfELaiwGnNC5bGWXWMmKabx3aDKGSBwjcT0GdKjilFHYdQhU"
     }
   ]
 }

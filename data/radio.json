@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T23:20:13+00:00",
+ "actualizado": "2026-12-15T11:06:06+00:00",
  "total": 40,
  "emisoras": [
   {
@@ -12,7 +12,7 @@
     "news",
     "talk"
    ],
-   "clics": 14
+   "clics": 15
   },
   {
    "nombre": "Disco 106.1",
@@ -21,7 +21,7 @@
    "bitrate": 128,
    "favicon": "",
    "tags": [],
-   "clics": 26
+   "clics": 27
   },
   {
    "nombre": "Dominicana FM 98.9 y 99.9 FM",
@@ -34,7 +34,7 @@
     "government",
     "latino"
    ],
-   "clics": 21
+   "clics": 23
   },
   {
    "nombre": "Amor Fm",
@@ -60,7 +60,7 @@
     "merengue",
     "news"
    ],
-   "clics": 15
+   "clics": 19
   },
   {
    "nombre": "Canal 105.1 FM",
@@ -73,7 +73,7 @@
     "latino",
     "merengue"
    ],
-   "clics": 31
+   "clics": 34
   },
   {
    "nombre": "CDN Radio",
@@ -86,7 +86,7 @@
     "beisbol",
     "deportes"
    ],
-   "clics": 20
+   "clics": 24
   },
   {
    "nombre": "Top Bachata Radio",
@@ -95,7 +95,7 @@
    "bitrate": 128,
    "favicon": "",
    "tags": [],
-   "clics": 43
+   "clics": 47
   },
   {
    "nombre": "Bachata FM",
@@ -106,7 +106,7 @@
    "tags": [
     "bachata"
    ],
-   "clics": 31
+   "clics": 34
   },
   {
    "nombre": "El Bachatazo Radio Show",
@@ -132,7 +132,7 @@
     "entretenimiento",
     "merengue"
    ],
-   "clics": 16
+   "clics": 17
   },
   {
    "nombre": "Estelar 106",
@@ -141,7 +141,7 @@
    "bitrate": 112,
    "favicon": "https://admin.nexotuner.net/nexopro/nexo/public/images/favicons/16/favicon.png",
    "tags": [],
-   "clics": 9
+   "clics": 11
   },
   {
    "nombre": "Top Salsa Radio",
@@ -152,18 +152,7 @@
    "tags": [
     "salsa"
    ],
-   "clics": 72
-  },
-  {
-   "nombre": "Reggaeton 92.3 FM",
-   "url": "https://streampanel.online/8495/stream",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "",
-   "tags": [
-    "soft reggaeton"
-   ],
-   "clics": 56
+   "clics": 81
   },
   {
    "nombre": "Top Merengue Radio",
@@ -174,7 +163,18 @@
    "tags": [
     "merengue"
    ],
-   "clics": 56
+   "clics": 66
+  },
+  {
+   "nombre": "Reggaeton 92.3 FM",
+   "url": "https://streampanel.online/8495/stream",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "",
+   "tags": [
+    "soft reggaeton"
+   ],
+   "clics": 62
   },
   {
    "nombre": "710 AM Radio Nacional Cristiana (RD)",
@@ -185,7 +185,7 @@
    "tags": [
     "cristiana"
    ],
-   "clics": 46
+   "clics": 54
   },
   {
    "nombre": "Tropical 100 Salsa",
@@ -196,7 +196,16 @@
    "tags": [
     "salsa"
    ],
-   "clics": 41
+   "clics": 47
+  },
+  {
+   "nombre": "Los 40 República Dominicana",
+   "url": "https://stream.zeno.fm/sse58hcighnvv?dist=los40-web-live_streaming_play",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "",
+   "tags": [],
+   "clics": 43
   },
   {
    "nombre": "Ritmo 96.5 FM",
@@ -209,16 +218,7 @@
     "pop music",
     "top 40"
    ],
-   "clics": 37
-  },
-  {
-   "nombre": "Los 40 República Dominicana",
-   "url": "https://stream.zeno.fm/sse58hcighnvv?dist=los40-web-live_streaming_play",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "",
-   "tags": [],
-   "clics": 37
+   "clics": 41
   },
   {
    "nombre": "FieraMix",
@@ -231,7 +231,16 @@
     "merengue",
     "musica latina"
    ],
-   "clics": 35
+   "clics": 41
+  },
+  {
+   "nombre": "Salsa 92.7 FM",
+   "url": "https://stream.zeno.fm/h7lnwv51bh5uv",
+   "codec": "AAC",
+   "bitrate": 96,
+   "favicon": "",
+   "tags": [],
+   "clics": 38
   },
   {
    "nombre": "Top Urbano",
@@ -244,42 +253,7 @@
     "latino urbano",
     "pop urbano"
    ],
-   "clics": 33
-  },
-  {
-   "nombre": "Salsa 92.7 FM",
-   "url": "https://stream.zeno.fm/h7lnwv51bh5uv",
-   "codec": "AAC",
-   "bitrate": 96,
-   "favicon": "",
-   "tags": [],
-   "clics": 31
-  },
-  {
-   "nombre": "Alofoke FM 99.3 (antes Sonido Suave)",
-   "url": "https://radiordomi.com:8566/stream",
-   "codec": "MP3",
-   "bitrate": 192,
-   "favicon": "https://cdn.onlineradiobox.com/img/fblogo/7/126797.v4.png",
-   "tags": [
-    "reggaeton",
-    "talk",
-    "urban"
-   ],
-   "clics": 31
-  },
-  {
-   "nombre": "Tropical 100 Mix",
-   "url": "https://stream-107.zeno.fm/esgo1lafgtstv?zs=o1G7UIERS3Gdtn2B7Jdt7Q",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "",
-   "tags": [
-    "bachata",
-    "latin",
-    "merengue"
-   ],
-   "clics": 28
+   "clics": 38
   },
   {
    "nombre": "Top Balada Radio",
@@ -291,7 +265,7 @@
     "baladas",
     "boleros"
    ],
-   "clics": 28
+   "clics": 34
   },
   {
    "nombre": "Latina 104",
@@ -304,19 +278,20 @@
     "merengue bachata",
     "radio dominicana"
    ],
-   "clics": 27
+   "clics": 33
   },
   {
-   "nombre": "Fuego 90.1",
-   "url": "https://radiordomi.com/8390/stream",
-   "codec": "AAC+",
+   "nombre": "Tropical 100 Mix",
+   "url": "https://stream-107.zeno.fm/esgo1lafgtstv?zs=o1G7UIERS3Gdtn2B7Jdt7Q",
+   "codec": "MP3",
    "bitrate": 128,
-   "favicon": "https://www.rdmusica.com/wp-content/uploads/2023/05/fuego90-560x560.png",
+   "favicon": "",
    "tags": [
-    "latin music",
-    "salsa"
+    "bachata",
+    "latin",
+    "merengue"
    ],
-   "clics": 21
+   "clics": 32
   },
   {
    "nombre": "Palma 90.7 FM",
@@ -329,28 +304,19 @@
     "salsa 80s 90s",
     "tropical"
    ],
-   "clics": 20
+   "clics": 24
   },
   {
-   "nombre": "WXM ONE RADIO",
-   "url": "https://jm8n.net/8024/stream",
+   "nombre": "Fuego 90.1",
+   "url": "https://radiordomi.com/8390/stream",
    "codec": "AAC+",
    "bitrate": 128,
-   "favicon": "https://drive.google.com/file/d/1s5brpzszZh7v7ZmVyIqFbsmbrLFUu9o8/view?usp=sharing",
-   "tags": [],
-   "clics": 18
-  },
-  {
-   "nombre": "La Z101 Fm",
-   "url": "https://streaming.z101digital.com/z101?cb=1779372229211",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "",
+   "favicon": "https://www.rdmusica.com/wp-content/uploads/2023/05/fuego90-560x560.png",
    "tags": [
-    "news",
-    "noticias"
+    "latin music",
+    "salsa"
    ],
-   "clics": 17
+   "clics": 22
   },
   {
    "nombre": "570 AM Radio Crystal",
@@ -361,7 +327,7 @@
    "tags": [
     "religious"
    ],
-   "clics": 17
+   "clics": 20
   },
   {
    "nombre": "Emisora Cristiana",
@@ -374,16 +340,16 @@
     "do",
     "dominican-republic"
    ],
-   "clics": 16
+   "clics": 19
   },
   {
-   "nombre": "Turbo 98.3 FM",
-   "url": "https://cdn-embed.tunein.com/resources/media/blank.mp3",
-   "codec": "MP3",
-   "bitrate": 0,
-   "favicon": "https://cdn-profiles.tunein.com/s96665/images/logod.png?t=637250015740000000",
+   "nombre": "WXM ONE RADIO",
+   "url": "https://jm8n.net/8024/stream",
+   "codec": "AAC+",
+   "bitrate": 128,
+   "favicon": "https://drive.google.com/file/d/1s5brpzszZh7v7ZmVyIqFbsmbrLFUu9o8/view?usp=sharing",
    "tags": [],
-   "clics": 16
+   "clics": 19
   },
   {
    "nombre": "La X 102.1 FM",
@@ -392,7 +358,16 @@
    "bitrate": 128,
    "favicon": "https://lax102.fm/wp-content/uploads/2024/08/cropped-logonegroArtboard-77-1-3-e1723742096164-32x32.png",
    "tags": [],
-   "clics": 16
+   "clics": 19
+  },
+  {
+   "nombre": "Tropical 100 Bolero",
+   "url": "https://stream.zeno.fm/b34hotasejstv",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "https://cdn-profiles.tunein.com/s102276/images/logod.png?t=637903326480000000",
+   "tags": [],
+   "clics": 18
   },
   {
    "nombre": "Radio Cima 100.5",
@@ -405,28 +380,28 @@
     "merengue",
     "tropical"
    ],
-   "clics": 15
+   "clics": 18
   },
   {
-   "nombre": "Mortal 104.9 FM",
-   "url": "https://radio.telemicro.com.do/mortal104",
+   "nombre": "La Z101 Fm",
+   "url": "https://streaming.z101digital.com/z101?cb=1779372229211",
    "codec": "MP3",
-   "bitrate": 320,
-   "favicon": "https://nexotuner.net/wp-content/uploads/2025/07/nvo-300x300-2.jpg",
-   "tags": [],
-   "clics": 15
-  },
-  {
-   "nombre": "Exclusive Radio",
-   "url": "https://servidor25-3.brlogic.com:7110/live",
-   "codec": "MP3",
-   "bitrate": 192,
+   "bitrate": 128,
    "favicon": "",
    "tags": [
-    "chill house",
-    "chillout+lounge"
+    "news",
+    "noticias"
    ],
-   "clics": 14
+   "clics": 18
+  },
+  {
+   "nombre": "Turbo 98.3 FM",
+   "url": "https://cdn-embed.tunein.com/resources/media/blank.mp3",
+   "codec": "MP3",
+   "bitrate": 0,
+   "favicon": "https://cdn-profiles.tunein.com/s96665/images/logod.png?t=637250015740000000",
+   "tags": [],
+   "clics": 18
   },
   {
    "nombre": "Super K FM",
@@ -435,7 +410,7 @@
    "bitrate": 128,
    "favicon": "",
    "tags": [],
-   "clics": 14
+   "clics": 18
   },
   {
    "nombre": "Air Romana Radio",
@@ -448,7 +423,16 @@
     "latino",
     "reggaeton"
    ],
-   "clics": 14
+   "clics": 18
+  },
+  {
+   "nombre": "Mortal 104.9 FM",
+   "url": "https://radio.telemicro.com.do/mortal104",
+   "codec": "MP3",
+   "bitrate": 320,
+   "favicon": "https://nexotuner.net/wp-content/uploads/2025/07/nvo-300x300-2.jpg",
+   "tags": [],
+   "clics": 18
   },
   {
    "nombre": "Radio Cristiana Dominicana",
@@ -461,7 +445,19 @@
     "do",
     "dominican-republic"
    ],
-   "clics": 13
+   "clics": 17
+  },
+  {
+   "nombre": "Exclusive Radio",
+   "url": "https://servidor25-3.brlogic.com:7110/live",
+   "codec": "MP3",
+   "bitrate": 192,
+   "favicon": "",
+   "tags": [
+    "chill house",
+    "chillout+lounge"
+   ],
+   "clics": 16
   }
  ]
 }
