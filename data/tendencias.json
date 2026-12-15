@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-14T20:01:53.834033-04:00",
-  "hora": "20:01",
+  "updated": "2026-12-14T20:12:19.190008-04:00",
+  "hora": "20:12",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "magic - 76ers",
+      "trafico": "200+",
+      "noticia": "Magic look to overcome home woes against 76ers",
+      "enlace": "https://www.cbssports.com/nba/news/magic-look-to-overcome-home-woes-against-76ers/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnsgApyfDhukGJQrKX2Q7f0dfP_pOGt3CbaTpJWEikp31PLne7zQ3fCW0PGnM"
+    },
+    {
+      "termino": "nicolás maduro",
+      "trafico": "100+",
+      "noticia": "Ayudó a derrocar a Maduro. Su recompensa fue un gran acuerdo petrolero",
+      "enlace": "https://www.nytimes.com/es/2026/12/11/espanol/america-latina/betancourt-trump-maduro-petroleo-venezuela.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSecWPbmaGzJxtqFsoZsF9J-GYMjZF7hQqORu5gAvpx41efAbWHYEUh2yo2fk"
+    },
+    {
       "termino": "aeropuerto",
       "trafico": "100+",
-      "noticia": "Aeropuerto de Punta Cana realizó jornada de reforestación junto a la comunidad aeroportuaria",
-      "enlace": "https://www.arecoa.com/aeropuertos/2026/12/14/aeropuerto-de-punta-cana-realizo-jornada-de-reforestacion-junto-a-la-comunidad-aeroportuaria/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKqUO0wDt6E_dVY39Ld3IEMdpxYKD--1uIwkq2udciR6RPinJRP1lEjcAUigA"
+      "noticia": "Comunidad del Aeropuerto de Punta Cana sembró más de 400 árboles nativos en jornada de reforestación",
+      "enlace": "https://puntacana-bavaro.com/eco/sostenibilidad/comunidad-del-aeropuerto-de-punta-cana-sembro-mas-de-400-arboles-nativos-en-jornada-de-reforestacion/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpLSeBgys98HaBJHaRfSLyKUJAUbYmZ3SEaJj3fDhakoIqHY9R5Smswh70v-Y"
     },
     {
       "termino": "estafa",
       "trafico": "200+",
-      "noticia": "Localizan en SD a mujer de Santiago que salió a cobrar supuesto premio de RD$2 millones",
-      "enlace": "https://elnuevodiario.com.do/localizan-en-sd-a-mujer-de-santiago-que-salio-a-cobrar-supuesto-premio-de-rd2-millones/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-VTBak1pzz27SnIunsVpnVP75QQ9WXs5O7xesEI9l3kING9PJ1rETYkodQ_Y"
+      "noticia": "24 detenidos por estafa, blanqueo de capitales y organización criminal",
+      "enlace": "https://extrajaen.com/sucesos/24-detenidos-por-estafa-blanqueo-de-capitales-y-organizacion-criminal",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6j64VZDmaWWTN0aEC0Ou6p6WX6u2ZxHVz_4pezTXLMOZUBWKFdasjv0oKoEU"
     },
     {
       "termino": "juventus - monza",
@@ -60,20 +74,6 @@
       "noticia": "Pepe, 100 años:  Hay que trabajar, comer un buen huevo frito con longaniza, rodearse de buenas personas y salir a pasear",
       "enlace": "https://www.trendencias.com/silver/pepe-100-anos-hay-que-trabajar-comer-buen-huevo-frito-longaniza-rodearse-buenas-personas-salir-a-pasear",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8k37kNSDDgS5NOxeQs29IPAW6mkl-YzX5shMWkE86LIyhLbHqd3Y_vI_KQdY"
-    },
-    {
-      "termino": "real de hoy",
-      "trafico": "1000+",
-      "noticia": "Barcelona: Flick pone freno a Pedri y Espart y anuncia rotaciones para la Copa",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17639900/barcelona-hansi-flick-pedri-espart-copa-rey-rotaciones",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZwd3udzetGjxKQFpZuTV4slnIu4PjVbYOUQr8Oz4HhLi62B4WicBeln1ti6E"
-    },
-    {
-      "termino": "lotería real",
-      "trafico": "2000+",
-      "noticia": "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
-      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-14-12-2026-pegaste_1111798.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
     }
   ]
 }
