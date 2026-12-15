@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T23:41:49.396812-04:00",
-  "hora": "23:41",
+  "updated": "2026-12-14T23:52:15.099297-04:00",
+  "hora": "23:52",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -27,13 +27,6 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLWOgfrYQmaPdTNbRjTlt8o0A8pQ4LttOsWap3W2xCDFAiuCSmIzYw4ecEP6A"
     },
     {
-      "termino": "cedric coward",
-      "trafico": "500+",
-      "noticia": "Cedric Coward is giving Grizzlies  offense a boost with improved playmaking",
-      "enlace": "https://bealestreetbears.com/cedric-coward-giving-grizzlies-offense-boost-with-improved-playmaking",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNDgoWFy63Imw3xOR_hWqks3WjQsmvIW7qUBVFHtvSJlTCB5efmK8F30OdWeM"
-    },
-    {
       "termino": "rockets - knicks",
       "trafico": "200+",
       "noticia": "Rockets look to refocus on defense as struggling Knicks visit",
@@ -50,9 +43,9 @@
     {
       "termino": "celtics - wizards",
       "trafico": "200+",
-      "noticia": "Celtics look to extend win streak against Wizards",
-      "enlace": "https://www.cbssports.com/nba/news/celtics-look-to-extend-win-streak-against-wizards/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnsgApyfDhukGJQrKX2Q7f0dfP_pOGt3CbaTpJWEikp31PLne7zQ3fCW0PGnM"
+      "noticia": "Baylor Scheierman leads Celtics past Wizards for sixth straight win",
+      "enlace": "https://www.cbssports.com/nba/news/baylor-scheierman-leads-celtics-past-wizards-for-sixth-straight-win/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GcJ49MQ9ogjdnQk8R5utljxDwKrXur-SMcIOTUrY8rA1icfmEcxdDL1CDW8"
     },
     {
       "termino": "grizzlies - warriors",
@@ -74,6 +67,13 @@
       "noticia": "Ayudó a derrocar a Maduro. Su recompensa fue un gran acuerdo petrolero",
       "enlace": "https://www.nytimes.com/es/2026/12/11/espanol/america-latina/betancourt-trump-maduro-petroleo-venezuela.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSecWPbmaGzJxtqFsoZsF9J-GYMjZF7hQqORu5gAvpx41efAbWHYEUh2yo2fk"
+    },
+    {
+      "termino": "aeropuerto",
+      "trafico": "200+",
+      "noticia": "Aeropuerto de la capital de Haití sufre escasez de combustible por la violencia",
+      "enlace": "https://listindiario.com/las-mundiales/20261213/aeropuerto-capital-haiti-sufre-escasez-combustible-violencia_933679.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSigWrInf-LCUWFfELaiwGnNC5bGWXWMmKabx3aDKGSBwjcT0GdKjilFHYdQhU"
     }
   ]
 }
