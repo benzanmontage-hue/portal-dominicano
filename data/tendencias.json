@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-14T20:53:56.755653-04:00",
-  "hora": "20:53",
+  "updated": "2026-12-14T21:04:20.242637-04:00",
+  "hora": "21:04",
   "fecha": "14/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "celtics - wizards",
+      "trafico": "100+",
+      "noticia": "Celtics look to extend win streak against Wizards",
+      "enlace": "https://www.cbssports.com/nba/news/celtics-look-to-extend-win-streak-against-wizards/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnsgApyfDhukGJQrKX2Q7f0dfP_pOGt3CbaTpJWEikp31PLne7zQ3fCW0PGnM"
+    },
     {
       "termino": "grizzlies - warriors",
       "trafico": "200+",
@@ -28,10 +35,10 @@
     },
     {
       "termino": "aeropuerto",
-      "trafico": "100+",
-      "noticia": "Comunidad del Aeropuerto de Punta Cana sembró más de 400 árboles nativos en jornada de reforestación",
-      "enlace": "https://puntacana-bavaro.com/eco/sostenibilidad/comunidad-del-aeropuerto-de-punta-cana-sembro-mas-de-400-arboles-nativos-en-jornada-de-reforestacion/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpLSeBgys98HaBJHaRfSLyKUJAUbYmZ3SEaJj3fDhakoIqHY9R5Smswh70v-Y"
+      "trafico": "200+",
+      "noticia": "Aeropuerto de Punta Cana realizó jornada de reforestación junto a la comunidad aeroportuaria",
+      "enlace": "https://www.arecoa.com/aeropuertos/2026/12/14/aeropuerto-de-punta-cana-realizo-jornada-de-reforestacion-junto-a-la-comunidad-aeroportuaria/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKqUO0wDt6E_dVY39Ld3IEMdpxYKD--1uIwkq2udciR6RPinJRP1lEjcAUigA"
     },
     {
       "termino": "terremoto sismo temblor hoy epicentro",
@@ -43,9 +50,9 @@
     {
       "termino": "estafa",
       "trafico": "200+",
-      "noticia": "Localizan en SD a mujer de Santiago que salió a cobrar supuesto premio de RD$2 millones",
-      "enlace": "https://elnuevodiario.com.do/localizan-en-sd-a-mujer-de-santiago-que-salio-a-cobrar-supuesto-premio-de-rd2-millones/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-VTBak1pzz27SnIunsVpnVP75QQ9WXs5O7xesEI9l3kING9PJ1rETYkodQ_Y"
+      "noticia": "Caravanas Osito, investigada por presunta estafa",
+      "enlace": "https://www.lawyerpress.com/2026/12/14/la-justicia-abre-una-investigacion-penal-por-presunta-estafa-contra-caravanas-osito-tras-la-querella-de-soriano-i-piqueras/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJQUBpigmqBl-mKB8bx0WArm_XjJDBr-rqC3mx-9TYybI0_h6b-GYMcrcX-NI"
     },
     {
       "termino": "juventus - monza",
@@ -67,13 +74,6 @@
       "noticia": "Espanyol vs Celta Vigo: Spanish La Liga stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-    },
-    {
-      "termino": "rcd espanyol - celta de vigo",
-      "trafico": "500+",
-      "noticia": "Espanyol - Celta en directo | Última hora de LALIGA EA Sports en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/espanyol-celta/2026/12/14/01_0101_20261214_177_176-directo.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRu2imOljgMvyvimtiY35TiulmpktJCs6NdUsh4m1mfatTQLwmfaCWle8-22cM"
     }
   ]
 }
