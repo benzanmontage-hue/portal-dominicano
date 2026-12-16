@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-16T17:11:42.084895-04:00",
-  "hora": "17:11",
+  "updated": "2026-12-16T17:22:08.652962-04:00",
+  "hora": "17:22",
   "fecha": "16/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
-      "fuente": "El Nacional — La voz de todos",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
-      "imagen": ""
-    },
     {
       "titulo": "Jefe policial de Puerto Rico matiza sus declaraciones sobre RD y el narcotráfico - Diario Libre",
       "fuente": "Diario Libre",
@@ -19,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Wed, 16 Dec 2026 02:29:00 GMT",
       "imagen": "https://resources.diariolibre.com/images/2026/12/15/joseph-gonzalez-falcon-x-230b7d21-focus-0-0-1200-675_wam.jpg"
+    },
+    {
+      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
+      "fuente": "El Nacional — La voz de todos",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
+      "imagen": ""
     },
     {
       "titulo": "Joseph González aclara expresiones sobre República Dominicana - Metro Puerto Rico",
@@ -37,11 +37,11 @@
       "imagen": ""
     },
     {
-      "titulo": "Piloto dominicano comanda el vuelo inaugural de Air Canada entre Montreal y Santo Domingo - Diario Libre",
+      "titulo": "República Dominicana frente a Estados Unidos: ¿estamos viendo el escenario completo? - Diario Libre",
       "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdkdhSTJVYWx4emxER2x6WVBLT3BCYmoxR0cwcE1fTDBhY2t0emo1RlBjN3Zzd1hzc2cxUGtOZV9oeDlhVDE3VWVtUTB5eHhvcHRYdEh0dl91Ukw0S1hFS3lucVB5N1V5Z3E1WlFKV011UWdwcWM5ZTVEMEhlcXNaNDQ0di1lOFc1Y3JrVUpiZU5NQmNwZjJHQy0yZkVvbndzVkxjUXMwVi1uZ21vc3FRS2ZCTHROUXg5TGk0clFwTE9pd0XSAcgBQVVfeXFMTmNTeTYwdkh5V0JYaS1KdlNhTjZZQ3haV1NBend3LXFpdDVlUll6R3c4VGtGa3E5VXQ0ajNCdDNkZVREUUpoM2ZYdHZZYXZiQ1ZwLVVVYlN0RjR1U0ZZV3Z3U0NFQzZycjQxd1Q0ZjhZX0ItaXZsWlUyWktHMFRYZFBiWDh4WFlDUURHY3V0VmctWXZ6RXdOODYzenhyQVItaHl0b2JJOU13NnNJVy1NQW9ZWWNnLTY3RFc5cVhnYkloSmhxUThJemw?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0U0a3d0VTJmNFp4RHZ0cTFSUDctYjVMeWpTeC0wSDJGdnByT2UwYlptMEQwWXlldWV6eGc0SnR2VW0tS0lmeHprc0pGQjk1S0xJZlFZOHo4SHpkN1d5VFNqOGc1QjBlaWhKaEctMTFrUXZuTGZPSlBCT2F6QXRrT3F5bmpwamt2WWo4dXFjdnRMWE1ROENCRjVaM0ZHQ1lLY0tmcWJsYzNFNmw1bmNB0gG0AUFVX3lxTE45Rl9SSnpISHY1REpSd3p3SGlRdVRuek1KOExOUWpMbU9mVm50SHppQS0wRnN4UDdWc1V0Rlpidk42S2RfR0pqRDREVXUxWnBIY0JlQnRwYUVWQ3ZWVTVqSXhOY0hLZnN4d3lMRURYVXZFZHhrVy1TUnN4RVByNG55bnFaUWl6WHJCaFhmczE0MWU5UERjalpRNm1TbGhUd0liV1FHbFpEVEV0a3BxNHg1elliVw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 16:17:00 GMT",
+      "fecha": "Wed, 16 Dec 2026 03:00:00 GMT",
       "imagen": ""
     },
     {
@@ -69,11 +69,19 @@
       "imagen": "https://listindiario.com/files/main_image/uploads/2026/12/15/6b2186ec9c3de.jpeg"
     },
     {
-      "titulo": "Madre de Francheska pide ayuda a Abinader - Remolacha",
+      "titulo": "Los datos inexplicables de caso de Francheska (video) - Remolacha",
       "fuente": "Remolacha",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzOW1GdjBJQWI2aVFCWjlCdmhQS3h2aVdycWpjWVJtZkxZdTJzMVdtWmdaX2VreEJTaklXTE9odFVsUjhfNkhUZ1ZkOC10VV9SN2RiWVpWRUYteEdobXZTRU44dTdpdWEyRlhwN0RnWjB0bGhwTS1DakxGYzjSAYIBQVVfeXFMT1RVeUo2bVl1RE9aNVNOYWV0TmlMX0hheGQybXJ4MWlyZ1JMbW9URk54OWVWRU5PbW9NME4wSkR4eXJxdjVPTm1JTmtVa3RmR0hIZzFsXzdfRGxzYlAxWGZmU29KSVhCLU5qR3JnbWZlWDFRTTJYUmxBMDNVMWpneTVydw?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NQlpPX2F0cEx0VmNwdkltZnhaRFY1aDRVVEtlQlRiUDhMMjlFSlgycnZHZ0NvanZ2VXhLMW1tbk5aLUlKY3VaRW85X3RVRzhfVGp1TmlOU1ZHS09pcUFvem1B0gFnQVVfeXFMTkRieFMyNzE3bUlBZFQ3ZXl6NUdVS0VhazJIZTBnRGVsUkRhYnhhd19pR1VTRktPZnhEOURBV2R5RG50d3huQzZtay1sTTZhVTdESFlpa19nS2xLUThlcl9qVTJTSnpFYw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 15:51:31 GMT",
+      "fecha": "Tue, 15 Dec 2026 11:50:38 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana acusa a tres personas por falsificar documentos de gemelas panameñas - La Prensa Panamá",
+      "fuente": "La Prensa Panamá",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkVPUk9panJlcThlNllLV0NUdGpFNmJjTmgtZHExYzQyQnlxbWw2UGY4bGJLX3A2enp2cmtJc00xd3RsWGh0ejBkTGszcDBqSWV3OVc4WVlkcmlmRW9seFEyanR0UFlUU0FxSTc4Um5ubm9fTXFpZ1hFUmE2OUgxSlNUUjRoNkMyM2NRVTBzVklYQWVkWDB2cTRYRzVJLXhLRVBBS2dDQzVsa3FzVlNiNGRuLVIxUmtSTnprVGFzOVliQlhTamNn?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 15 Dec 2026 04:45:46 GMT",
       "imagen": ""
     },
     {
@@ -90,14 +98,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ0hEb1l6RmxVd2pETVN6d0hubjVQSUpvc1J4dHktaHpRQnFKSzBWR1lGMVZWV3hCSGd5Tnp4X25xQjVXSk85MGdwQ2oyaHc1MGxiNlgzUXdrWFN2d2UzdmI4WEQ2ZVJrS1ZvTW9VUWxMTTA5SFhzckprVXZnVmtsY1J3WmZzU3RvNTFNVVNhN0xKT2Naa1AwM3hVaVEyYmllbUI1V1Frc2NuWk1OUmdpbGdpMEViNEkzVnBWMm9CTzdreEJwajMwU2gyYk9jbWtXc0E?oc=5",
       "dominio": "news.google.com",
       "fecha": "Wed, 16 Dec 2026 19:49:01 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana acusa a tres personas por falsificar documentos de gemelas panameñas - La Prensa Panamá",
-      "fuente": "La Prensa Panamá",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWkVPUk9panJlcThlNllLV0NUdGpFNmJjTmgtZHExYzQyQnlxbWw2UGY4bGJLX3A2enp2cmtJc00xd3RsWGh0ejBkTGszcDBqSWV3OVc4WVlkcmlmRW9seFEyanR0UFlUU0FxSTc4Um5ubm9fTXFpZ1hFUmE2OUgxSlNUUjRoNkMyM2NRVTBzVklYQWVkWDB2cTRYRzVJLXhLRVBBS2dDQzVsa3FzVlNiNGRuLVIxUmtSTnprVGFzOVliQlhTamNn?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 15 Dec 2026 04:45:46 GMT",
       "imagen": ""
     },
     {
