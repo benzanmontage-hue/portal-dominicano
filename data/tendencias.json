@@ -1,13 +1,34 @@
 {
-  "updated": "2026-12-16T18:24:44.989879-04:00",
-  "hora": "18:24",
+  "updated": "2026-12-16T18:35:13.519590-04:00",
+  "hora": "18:35",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "carolina mejía",
+      "termino": "aeropuerto internacional john f. kennedy",
       "trafico": "100+",
+      "noticia": "Colas de dos aviones chocan en pista del aeropuerto JFK; tres personas resultan heridas",
+      "enlace": "https://www.telemundo47.com/noticias/local/colas-aviones-chocan-aeropuerto-jfk-nueva-york-heridos/2672040/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDsXGKKGMgcD7cZFNiQ3ljXgNJehILxuHz6uRU1V28giOqvoH8SoA-mc58deg"
+    },
+    {
+      "termino": "napoli - fiorentina",
+      "trafico": "100+",
+      "noticia": "Napoli-Fiorentina, il Maradona mezzo vuoto nonostante i prezzi bassi",
+      "enlace": "https://www.tufutbolero.com/it/notizie/napoli-fiorentina-il-maradona-mezzo-vuoto-nonostante-i-063bdd",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGTaUngJzESBfv3Y1XgMNQGPFOGqKNuMw9TJFCs2lbV0nNgvJb9uGdZZVV0iQ"
+    },
+    {
+      "termino": "sant andreu - valencia c. f.",
+      "trafico": "100+",
+      "noticia": "Javier Aguirre sobre el Valencia:  no hemos hecho nada aún",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17642953/javier-aguirre-valencia-no-hemos-hecho-nada-aun",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaIhy7j1nMh8HFHtS7O9S-V6E6hWm7_HVROWLjKUJLs_3sgmnsqlz_BnU-vOI"
+    },
+    {
+      "termino": "carolina mejía",
+      "trafico": "200+",
       "noticia": "Envían a prisión a dos hombres por sustituir a Carolina Mejía por el Chey en foto de Luis Abinader",
       "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/16/prision-preventiva-por-manipular-foto-de-abinader-y-carolina-mejia/3751477",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXsu3uegcd4ThwyTxympARyYRInoUUJPmMPWvxLN4z0vqNanvykN_sueECn-4"
@@ -16,8 +37,8 @@
       "termino": "rayo majadahonda - osasuna",
       "trafico": "100+",
       "noticia": "2-1. El Rayo Majadahonda resiste ante el Osasuna y consigue una clasificación histórica",
-      "enlace": "https://es-us.noticias.yahoo.com/deportes/rayo-majadahonda-octavos-copa-rey-215912105.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFw0y9CczmvhYvC1X_iDGKJUwjiBZptarboJwUmVR6h0ngfuMeXvCKym2dCco"
+      "enlace": "https://www.infobae.com/espana/agencias/2026/12/16/2-1-el-rayo-majadahonda-resiste-ante-el-osasuna-y-consigue-una-clasificacion-historica/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
     },
     {
       "termino": "bayern de múnich - barcelona",
@@ -50,30 +71,9 @@
     {
       "termino": "liverpool - bournemouth",
       "trafico": "500+",
-      "noticia": "I want to win a trophy with Liverpool, it s a dream  - Giorgi Mamardashvili s Carabao Cup preview",
-      "enlace": "https://www.liverpoolfc.com/news/giorgi-mamardashvili-previews-liverpool-bournemouth-carabao-cup",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1HhSawMmhmfNnDf5rytoCcLIcIi4u75JCYv6wBfnsCK0VVK18IYpth-SAZDo"
-    },
-    {
-      "termino": "francisco cervelli",
-      "trafico": "100+",
-      "noticia": "Las Águilas buscan mantener el ritmo pese a las bajas por enfermedad y lesiones",
-      "enlace": "https://elnuevodiario.com.do/las-aguilas-buscan-mantener-el-ritmo-pese-a-las-bajas-por-enfermedad-y-lesiones/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYfZ3CyxgairpRdPun1OgQdLb6-iJ3CmDQzHDqHAwZSOdWygqevn3cKMV-lXY"
-    },
-    {
-      "termino": "nueva york",
-      "trafico": "200+",
-      "noticia": "Fiscalía de Nueva York investiga a Nvidia por el escándalo de Jensen Huang, según medios",
-      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/16/fiscalia-de-ny-investiga-a-nvidia-por-el-escandalo-de-jensen-huang/3751491",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaj5vmoLnxG12eUWjAS8PlEd1NFeuA6fCKMpyOsfy4tLhGF5yqOwmTP5T75Rk"
-    },
-    {
-      "termino": "reus fcr – real sociedad",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
+      "noticia": "Team news: Confirmed Liverpool line-up v AFC Bournemouth",
+      "enlace": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-afc-bournemouth",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyOwg6HKdmD9YajKliFdTBzFDOVBaUDW0pNpTd310u6wfoJdpFUPWThM2J2DM"
     }
   ]
 }
