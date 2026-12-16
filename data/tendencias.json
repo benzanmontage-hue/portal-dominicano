@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-15T21:48:57.846924-04:00",
-  "hora": "21:48",
+  "updated": "2026-12-15T21:59:27.838565-04:00",
+  "hora": "21:59",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lidom hoy",
+      "trafico": "200+",
+      "noticia": "Brilla Bauer y Estrellas consiguen su quinto triunfo al hilo en la LIDOM",
+      "enlace": "https://www.mlb.com/es/news/brilla-bauer-y-estrellas-consiguen-su-quinto-triunfo-al-hilo-en-la-lidom",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR3Xgus81SbKxUzi3vNu34ejN-dzmc3zsgcl-Ung8L-jIzejbHfC1CQ8YraGs"
+    },
     {
       "termino": "resultado lotería",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Málaga vs Barcelona: estadísticas previas y datos en directo | LALIGA EA Sports 2026/2027",
       "enlace": "https://chile.as.com/resultados/futbol/primera/2026_2027/directo/regular_a_16_6a4496c62a7da65/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-RxzmbjltYYykQ09UV9rdsoKMHeC8fJodbPGnqCRY1M71DcbhVgZegF82BMM"
-    },
-    {
-      "termino": "manchester city - bradford",
-      "trafico": "2000+",
-      "noticia": "Manchester City 5-0 Bradford City: Rayan Cherki stars as holders reach Carabao Cup semi-finals",
-      "enlace": "https://www.bbc.com/sport/football/live/cr2kly8xeg2vt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShSsqZQvoLC8sUhlEMFFaGi9OA3MmZ6NA7z3ls8iz2AjyRPb3uePped9Ir1aM"
     }
   ]
 }
