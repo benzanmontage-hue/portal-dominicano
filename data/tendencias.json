@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-16T16:26:37.550571-04:00",
-  "hora": "16:26",
+  "updated": "2026-12-16T16:38:40.667222-04:00",
+  "hora": "16:38",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "liverpool - bournemouth",
+      "trafico": "100+",
+      "noticia": "I want to win a trophy with Liverpool, it s a dream  - Giorgi Mamardashvili s Carabao Cup preview",
+      "enlace": "https://www.liverpoolfc.com/news/giorgi-mamardashvili-previews-liverpool-bournemouth-carabao-cup",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1HhSawMmhmfNnDf5rytoCcLIcIi4u75JCYv6wBfnsCK0VVK18IYpth-SAZDo"
+    },
     {
       "termino": "francisco cervelli",
       "trafico": "100+",
@@ -43,9 +50,9 @@
     {
       "termino": "trevor bauer",
       "trafico": "200+",
-      "noticia": "Yankees’ Luis Garcia Jr. Goes Viral for Moment Against Former Cy Young Pitcher",
-      "enlace": "https://heavy.com/sports/mlb/new-york-yankees/yankees-luis-garcia-jr-viral-moment-against-trevor-bauer/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-uqRZz8pXEvwzgpotsaqO8cLtsY5vz_Ui6Mh8lR_saL8UjqZCEbxFRj0QE1U"
+      "noticia": "“Says the Guy Begging To Get Back in MLB” – Fans Call Out Trevor Bauer Over His Bold ‘Elite’ Claim After LIDOM Success",
+      "enlace": "https://sports.yahoo.com/mlb/articles/says-guy-begging-back-mlb-131738202.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBHbPrSujUO5pD8h5x4qNHV06GnQ2Tv8XS3KxsLMQbHrvC7JkJ1op2ivvAkwI"
     },
     {
       "termino": "psg",
@@ -64,16 +71,9 @@
     {
       "termino": "real de hoy",
       "trafico": "5000+",
-      "noticia": "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?",
-      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-13-12-2026-pegaste_1111798.html",
+      "noticia": "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
+      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-14-12-2026-pegaste_1111798.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
-    },
-    {
-      "termino": "al feiha – al-nassr fc",
-      "trafico": "200+",
-      "noticia": "Al Fayha vs Al Nassr: Saudi Pro League stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
     }
   ]
 }
