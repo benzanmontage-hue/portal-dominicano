@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-15T20:45:05.569148-04:00",
-  "hora": "20:45",
+  "updated": "2026-12-15T20:55:28.865092-04:00",
+  "hora": "20:55",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "cavaliers - spurs",
+      "trafico": "200+",
+      "noticia": "Victor Wembanyama, league-best Spurs visit reeling Cavaliers",
+      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-league-best-spurs-visit-reeling-cavaliers/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQzWPBPaYrC8g0NuP2jpuWXIwFf9CGTaPhF-JKmMneHh4YkZZf2WUgqcJG_bI"
+    },
     {
       "termino": "condenado",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "avengers doomsday",
       "trafico": "100+",
-      "noticia": "Avengers: Doomsday  is dividing critics. One calls it  the worst movie in the MCU.",
-      "enlace": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-is-dividing-critics-one-calls-it-the-worst-movie-in-the-mcu-104418645.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxTXgBazOcaOA5gzeeP7bSbK7zDDYrXN9QGZY6U83ztCe5pNiW1c9HBAqTKG0"
+      "noticia": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
+      "enlace": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrdNdsMmy3h5_GTb6-xvnPZxh95fiGAtQWZQL8wbbCef1EiD1fE7SB0NCjS1w"
     },
     {
       "termino": "cartagena - sevilla",
@@ -50,9 +57,9 @@
     {
       "termino": "manchester city - bradford",
       "trafico": "2000+",
-      "noticia": "Carabao Cup Quarter-final LIVE: Manchester City vs Bradford City - score, lineups, commentary   updates",
+      "noticia": "Manchester City 5-0 Bradford City: Rayan Cherki stars as holders reach Carabao Cup semi-finals",
       "enlace": "https://www.bbc.com/sport/football/live/cr2kly8xeg2vt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJy2Spz091d-bXeCic1KYl20dPGvzdQqWKrSKF9SuMe9fq9dNzVjc0A7lAw4Y"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShSsqZQvoLC8sUhlEMFFaGi9OA3MmZ6NA7z3ls8iz2AjyRPb3uePped9Ir1aM"
     },
     {
       "termino": "real zaragoza - barcelona",
@@ -67,13 +74,6 @@
       "noticia": "Football : jets de pierres et vitres brisées… Les images saisissantes du bus du FC Barcelone pris pour cible à Saragosse",
       "enlace": "https://www.lefigaro.fr/sports/football/football-jets-de-pierres-et-vitres-brisees-les-images-saisissantes-du-bus-du-fc-barcelone-pris-pour-cible-a-saragosse-20261215",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8Dh0Fl9uHSKsRfBTHV36-yhrE4qnIqCUrvVmkcjISDJ8Rki3pN4Z0Db3YQM4"
-    },
-    {
-      "termino": "zamora - real betis",
-      "trafico": "500+",
-      "noticia": "Betis de Pellegrini sigue a paso firme y avanza a octavos en Copa del Rey",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644259/betis-manuel-pellegrini-octavos-de-final-copa-del-rey",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw1O2yNLzQwPTBFNdkfLBur06ajVLTzrLs7xB2YiK3fLX273HJPSSSxkjxGMM"
     }
   ]
 }
