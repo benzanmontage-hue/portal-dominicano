@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-16T18:03:50.452899-04:00",
-  "hora": "18:03",
+  "updated": "2026-12-16T18:14:16.042366-04:00",
+  "hora": "18:14",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rayo majadahonda - osasuna",
+      "trafico": "100+",
+      "noticia": "Rayo Majadahonda - Osasuna en directo hoy | Última hora de Copa del Rey en vivo",
+      "enlace": "https://www.marca.com/futbol/copa-del-rey/majadahonda-osasuna/2026/12/16/01_0105_20261216_11106_450-directo.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8PGBASVk9vwHTU-MaqnBjMRMaH1LUtWuV2F8M929dNM1YFhmOxoTtrLg6r8w"
+    },
     {
       "termino": "bayern de múnich - barcelona",
       "trafico": "100+",
       "noticia": "Bayern Múnich - Barcelona en directo | Última hora de Champions League Femenina en vivo hoy",
       "enlace": "https://www.marca.com/futbol/champions-league-femenina/bayern-munich-barcelona/2026/12/16/01_0183_20261216_6597_9121-directo.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO2N_Hg_75WGpra4AUvlyIhXOR97DTmCYHn6NcgOdzVDwX_Fi7pwlRN2hvI2k"
+    },
+    {
+      "termino": "crystal palace - sunderland afc",
+      "trafico": "200+",
+      "noticia": "Thomas Frank makes nine changes for Palace vs Sunderland",
+      "enlace": "https://www.tufutbolero.com/en/news/thomas-frank-makes-nine-changes-for-palace-vs-sunderland-4ec16e",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN_9BSKFoqeHeyD_tWaj2bpojIPodgAn_bzlQO9hjXCEmNH_IujiwON1U8fBs"
     },
     {
       "termino": "arosa sociedad cultural – atlético madrid",
@@ -29,9 +43,9 @@
     {
       "termino": "liverpool - bournemouth",
       "trafico": "500+",
-      "noticia": "Thomas Frank makes nine changes for Palace vs Sunderland",
-      "enlace": "https://www.tufutbolero.com/en/news/thomas-frank-makes-nine-changes-for-palace-vs-sunderland-4ec16e",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN_9BSKFoqeHeyD_tWaj2bpojIPodgAn_bzlQO9hjXCEmNH_IujiwON1U8fBs"
+      "noticia": "Team news: Confirmed Liverpool line-up v AFC Bournemouth",
+      "enlace": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-afc-bournemouth",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyOwg6HKdmD9YajKliFdTBzFDOVBaUDW0pNpTd310u6wfoJdpFUPWThM2J2DM"
     },
     {
       "termino": "francisco cervelli",
@@ -43,9 +57,9 @@
     {
       "termino": "nueva york",
       "trafico": "200+",
-      "noticia": "La fiscal general de Nueva York, Letitia James, inició una investigación sobre Nvidia",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/16/eeuu/latetita-james-nueva-york-investigacion-nvidia-trax",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQGFjFeLJc8aA48lj1hXHrAtSLaIMScZL6KpQJLGOSrhn08rV1e8k3BKZLktY"
+      "noticia": "Fiscalía de Nueva York investiga a Nvidia por el escándalo de Jensen Huang, según medios",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/16/fiscalia-de-ny-investiga-a-nvidia-por-el-escandalo-de-jensen-huang/3751491",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaj5vmoLnxG12eUWjAS8PlEd1NFeuA6fCKMpyOsfy4tLhGF5yqOwmTP5T75Rk"
     },
     {
       "termino": "reus fcr - real sociedad",
@@ -56,24 +70,10 @@
     },
     {
       "termino": "posiciones de al feiha contra al-nassr",
-      "trafico": "2000+",
-      "noticia": "Cristiano Ronaldo 9 goals away from 1,000 after scoring brace in Al Nassr win",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50800918/cristiano-ronaldo-1000-goals-al-nassr-saudi-pro-league",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpFAEyMeaG8Jy2tuEkSoUXKGeE7IWMHSMBp2zrX6gLMZT0Xdi4VsZxv6B0njU"
-    },
-    {
-      "termino": "girona - alavés",
       "trafico": "500+",
-      "noticia": "Aleñá se gusta en Montilivi",
-      "enlace": "https://as.com/futbol/alena-se-gusta-en-montilivi-f202612-n/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxwYSnJlf6DymXrmqufNPv9uVqJ7BVRIi1eFhRAadKENrBXZMIbR0M9ItCqYM"
-    },
-    {
-      "termino": "trevor bauer",
-      "trafico": "200+",
-      "noticia": "Luis García Jr. y Trevor Bauer son los MVP de la Semana en Lidom",
-      "enlace": "https://elnuevodiario.com.do/luis-garcia-jr-y-trevor-bauer-son-los-mvp-de-la-semana-en-lidom/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqHbPKXn9Q4kwENYX9rdA_vYbM19wetIY3QyB1C0k50GXC7gwIdDQySZ7r9OI"
+      "noticia": "Al-Fayha FC vs. Al-Nassr FC - Final Score - December 16, 2026",
+      "enlace": "https://www.foxsports.com/soccer/saudi-pro-league-al-fayha-fc-vs-al-nassr-fc-dec-16-2026-game-boxscore-1101134",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvNVjT7d5fNZDfK9VfBxoWaKXRuqYbFYj51UqpRiBjsO6YQbEO_madDDyXxzo"
     }
   ]
 }
