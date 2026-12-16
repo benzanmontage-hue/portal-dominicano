@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-16T15:53:49.151243-04:00",
-  "hora": "15:53",
+  "updated": "2026-12-16T15:55:04.120190-04:00",
+  "hora": "15:55",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "francisco cervelli",
+      "trafico": "100+",
+      "noticia": "Las Águilas buscan mantener el ritmo pese a las bajas por enfermedad y lesiones",
+      "enlace": "https://elnuevodiario.com.do/las-aguilas-buscan-mantener-el-ritmo-pese-a-las-bajas-por-enfermedad-y-lesiones/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYfZ3CyxgairpRdPun1OgQdLb6-iJ3CmDQzHDqHAwZSOdWygqevn3cKMV-lXY"
+    },
+    {
       "termino": "nueva york",
       "trafico": "100+",
-      "noticia": "Choque entre dos aviones en el aeropuerto JFK de Nueva York deja tres heridos",
-      "enlace": "https://listindiario.com/las-mundiales/20261215/choque-aviones-pista-aeropuerto-jfk-nueva-york-deja-tres-heridos_933838.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3uElBTTY_1BrZNPBF93xIb60mSKTreMVzkIzqn7TB4P_BkbpwYZQkG1Cxyjk"
+      "noticia": "Estaciones del metro NYC con más delitos en 2026",
+      "enlace": "https://hoy.com.do/el-mundo/estados-unidos/estaciones-metro-nyc-delitos-2026_1112057.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlHLWFfAybsiM1YMSDO4obSEqrUhWfETAdX0VwJ5cFnoEVe2QnifE_I6LnK_4"
     },
     {
       "termino": "reus fcr - real sociedad",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Bryanna Preston hits the shot vs. Little Rock Trojans",
       "enlace": "https://www.espn.com/video/clip/_/id/50800476/bryanna-preston-hits-shot-vs-little-rock-trojans",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLYcGx7tdJskv2qJoH_3qG1nV5DcAuV5sSZbRsN0BWon2kENLhpmdo2QHWb34"
@@ -29,9 +36,9 @@
     {
       "termino": "girona - alavés",
       "trafico": "500+",
-      "noticia": "Girona - Alavés en directo | Última hora de Copa del Rey en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/copa-del-rey/girona-alaves/2026/12/16/01_0105_20261216_2893_173-directo.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuxEzYyBjBwK2sDj7E3XHRlf3lT-HOoPZNac9wIXu6vtGkHN4h7SmOSk7oeow"
+      "noticia": "Boyé se cae de la convocatoria en la Copa",
+      "enlace": "https://www.elcorreo.com/alaves/alaves-girona-boye-cae-convocatoria-copa-20261216121632-nt.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0J-dNTOtCwkAxdP0ZJQeSANjsP0DS8LEDFsK1oG3e873p0mbGDwoiTs6C1Yg"
     },
     {
       "termino": "trevor bauer",
@@ -64,16 +71,9 @@
     {
       "termino": "la primera",
       "trafico": "1000+",
-      "noticia": "Abinader inaugura estancia infantil en Barahona con inversión superior a RD$50 millones",
-      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/16/abinader-inaugura-una-estancia-infantil-en-barahona/3751455",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh-A5JG8VoIlb03iWUAa0Uqpx1nDKUaHUMzR9WkebbAtH37I9nyum6wlf7hYE"
-    },
-    {
-      "termino": "al feiha - al-nassr",
-      "trafico": "1000+",
-      "noticia": "Cristiano Ronaldo 9 goals away from 1,000 after scoring brace in Al Nassr win",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50800918/cristiano-ronaldo-1000-goals-al-nassr-saudi-pro-league",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpFAEyMeaG8Jy2tuEkSoUXKGeE7IWMHSMBp2zrX6gLMZT0Xdi4VsZxv6B0njU"
+      "noticia": "Porsche Center Santo Domingo pone en marcha la primera edición del Porsche Drive Experience",
+      "enlace": "https://robertocavada.com/porsche-center-santo-domingo-pone-en-marcha-la-primera-edicion-del-porsche-drive-experience/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQU0Al1_YOaeT8YwFJDsn2js1REMhUqR6TXNC3nfk3t6q3hDyoUppQMGLKPMsI"
     }
   ]
 }
