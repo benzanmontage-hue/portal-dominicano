@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-16T17:53:28.731686-04:00",
-  "hora": "17:53",
+  "updated": "2026-12-16T18:03:52.150251-04:00",
+  "hora": "18:03",
   "fecha": "16/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
-      "fuente": "El Nacional — La voz de todos",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
-      "imagen": ""
-    },
     {
       "titulo": "Jefe policial de Puerto Rico matiza sus declaraciones sobre RD y el narcotráfico - Diario Libre",
       "fuente": "Diario Libre",
@@ -19,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Wed, 16 Dec 2026 02:29:00 GMT",
       "imagen": "https://resources.diariolibre.com/images/2026/12/15/joseph-gonzalez-falcon-x-230b7d21-focus-0-0-1200-675_wam.jpg"
+    },
+    {
+      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
+      "fuente": "El Nacional — La voz de todos",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
+      "imagen": ""
     },
     {
       "titulo": "Joseph González aclara expresiones sobre República Dominicana - Metro Puerto Rico",
@@ -37,20 +37,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Piloto dominicano comanda el vuelo inaugural de Air Canada entre Montreal y Santo Domingo - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdkdhSTJVYWx4emxER2x6WVBLT3BCYmoxR0cwcE1fTDBhY2t0emo1RlBjN3Zzd1hzc2cxUGtOZV9oeDlhVDE3VWVtUTB5eHhvcHRYdEh0dl91Ukw0S1hFS3lucVB5N1V5Z3E1WlFKV011UWdwcWM5ZTVEMEhlcXNaNDQ0di1lOFc1Y3JrVUpiZU5NQmNwZjJHQy0yZkVvbndzVkxjUXMwVi1uZ21vc3FRS2ZCTHROUXg5TGk0clFwTE9pd0XSAcgBQVVfeXFMTmNTeTYwdkh5V0JYaS1KdlNhTjZZQ3haV1NBend3LXFpdDVlUll6R3c4VGtGa3E5VXQ0ajNCdDNkZVREUUpoM2ZYdHZZYXZiQ1ZwLVVVYlN0RjR1U0ZZV3Z3U0NFQzZycjQxd1Q0ZjhZX0ItaXZsWlUyWktHMFRYZFBiWDh4WFlDUURHY3V0VmctWXZ6RXdOODYzenhyQVItaHl0b2JJOU13NnNJVy1NQW9ZWWNnLTY3RFc5cVhnYkloSmhxUThJemw?oc=5",
+      "titulo": "Republica Dominicana inaugura XXIV Conferencia Iberoamericana de Juventud - Listín Diario",
+      "fuente": "Listín Diario",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQTR3MW15SmpFS0w1bDFnOU1TZnlCSy13eHNUZWVxU1MyU3Y1NVNPUWc5TWY2T0ZsdFFzVTFOeVlkbUx6a0VVeHRscXNyTS1Tbm1MTnlrVUIwb3duZ0JISFA1QU4zSzhkRGMzQkduc0cwZFB5ZGxRelpmOThrcC1KY2xDdC02Njd4R3VLQVVLOTZWUmU2UEJidW9fYzQ5NnQ1eUNSUzZuZWVKZk1faV8xWFQzWVNSTnN1bkRMeVp2Rk9rQzhISUpQOdIBzgFBVV95cUxNRlVVNUFnbW9sWllobFlCOUlDcm1hUVlWLUhheHVkNzRhaHE1MHFlYmtwNXZWV1Z6ZTc5ZkFJTUpBdkQ4S0FSS3pFWmVsZm5ORE9SWldwWThRd3JVSHA5Mmg0VFBaSmRwc1JxXzJBQm5UNjVhVjdXRUV4TjN5OG1FWi1PVExXQzR5U09xTi0xU3JkaDlwRGU5Uy1IbU9FU3pzeFNHbFZCT3M5VjNXdWRCcndDMTd5RFJ2Z3NBSk9mZVFLbG9EYkJvSEFzRWhBZw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 16:17:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "La DEA reconoce a las autoridades dominicanas por la cooperación antidrogas y los resultados operativos de 2026 - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORXJ3OG9zemZVWHEweHNRNjAtUTRyT2VrN3NxMzNycVZIaXJENEVnajVHMmhFLXRuTHNLUEMzX0IwaUpEQ1FGc2cyRDFXeE9lOTNNNEZtNHZCRENTdmxwSjZ0a3ZQS2p6UWFiNEEzRC1BcWRRZFdvVjFLN2hXQ1VGLUtfQXplMmhrc2ppMlRqVG9mVWlQamREcXRmREtXN0h2dzBXcmNYRE9HZy1nX0d5NU5TQzI2Y3VnSkdoM3JFQS13b1diN2FKMnRwOWRHVDVxX25DbUlLZE1TNUVXcUkzMUdLQUFucUhsaUFzVXdBT2UxcjJDQ3IxQmJjMGPSAZcCQVVfeXFMUHlFTGU4Ty13YTVaOThqUmdTRlhEa3d4RmdpSHBsaW90TzlDTjNLb3dZTUhJWEdFeTF4RUxUcnJJeWthSWRMR2h6TkFjVzdpZzBXVE5lNGt1OGdBUGd0MWtHM3F5cTg0MW9zcHVMMFBybHd3cFpkRUZ3M1d3bmVWaW9ISTdrU2FpQlFQQkpfakt3ZDBLZmtWMVJBNkxGR1d6VExfMnFyX01HSXNCX3dWME1PWGNYb0NUTHNtY09UV2VRYlZrNGpSXy14UnVCZ29VbnItQnVnUTV6dDk5c29ZcnVwRG9MWjNUZG80ZGRTWEtvUUZHV3VLUGhYZTQ1cUpmTmpXeHJUTXNtdnh2NTgtWUc2TEhZYzAw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 21:31:00 GMT",
-      "imagen": ""
+      "fecha": "Tue, 15 Dec 2026 23:23:59 GMT",
+      "imagen": "https://listindiario.com/files/main_image/uploads/2026/12/15/6b2186ec9c3de.jpeg"
     },
     {
       "titulo": "DOM: Epidemia - 12-2026 - República Dominicana: Alerta Inminente de Brote de Dengue (DENV-2) - diciembre 2026 (2026-12-16) - ReliefWeb",
@@ -61,19 +53,19 @@
       "imagen": ""
     },
     {
-      "titulo": "Republica Dominicana inaugura XXIV Conferencia Iberoamericana de Juventud - Listín Diario",
-      "fuente": "Listín Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQTR3MW15SmpFS0w1bDFnOU1TZnlCSy13eHNUZWVxU1MyU3Y1NVNPUWc5TWY2T0ZsdFFzVTFOeVlkbUx6a0VVeHRscXNyTS1Tbm1MTnlrVUIwb3duZ0JISFA1QU4zSzhkRGMzQkduc0cwZFB5ZGxRelpmOThrcC1KY2xDdC02Njd4R3VLQVVLOTZWUmU2UEJidW9fYzQ5NnQ1eUNSUzZuZWVKZk1faV8xWFQzWVNSTnN1bkRMeVp2Rk9rQzhISUpQOdIBzgFBVV95cUxNRlVVNUFnbW9sWllobFlCOUlDcm1hUVlWLUhheHVkNzRhaHE1MHFlYmtwNXZWV1Z6ZTc5ZkFJTUpBdkQ4S0FSS3pFWmVsZm5ORE9SWldwWThRd3JVSHA5Mmg0VFBaSmRwc1JxXzJBQm5UNjVhVjdXRUV4TjN5OG1FWi1PVExXQzR5U09xTi0xU3JkaDlwRGU5Uy1IbU9FU3pzeFNHbFZCT3M5VjNXdWRCcndDMTd5RFJ2Z3NBSk9mZVFLbG9EYkJvSEFzRWhBZw?oc=5",
+      "titulo": "República Dominicana lanza un plan para sus adultos mayores: pensiones, cuidados y un país que envejece más rápido de lo previsto - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUy1KcjdFcDNiTWJCakduc1ZuMExKSmxuOVRUcGpRVU5vWWtlNEhvMU1nUTVzeUZ6X3E4NThVOWN6bC16MTZRNFBxbUJ5Szk4dWhEVU01RTN6ZXFBOHRWOUtSU0lfRjNOWG5jQWJ5V3JIMi1CejR6QTczSDl5T2pINDlzLW9YakJtNHplUGhCZkNqTHBSNkp3R3A5OW5FWHA0TFk0c1I0M25ITFBtbWZJbXRqUWJ2WERSWDdvVlNqNHhUSXRoMi1FTTgzX2F4YzBkRFNZUjdSQXhvTlpSQVhsbDE5YmFCWE03Wk5tRG9KaDNueXhsS0huLWxvVG8zdFFmcXo3aFVmY0Z4TjVZekJUS2Z30gGsAkFVX3lxTE1ra3pEczJHdTYyc3k5VXd0QjRzM1dqdGl5V1BFYUxhTnN2d0N2cWV6ZEVONlZhNW54bTVRQXBGNkhFRndQVkwzNU03Y0g2VzVCVDdCajZMdVBkaUhkUXFMOFJqWlJKRG5pVm1NQ2VGTzlpbTM4bHcyMGJ2UnBZajlsZFl3MURXbzRLTm9tcU00aFBrLUxHVTl1NUxZZThoMm9TSWR6dXA2c2tzYm5tN1JndlB2VlNtT09HVFp6OEVGbjBkNllITjJDaHpUN3VUcDlOZGV0Z3dVdG5Ua2RKR0JTaERZemZWbTlSeEE2dEU1MjZ4cVpCVTRSMDF3SzRNbDFlNG1HbF83NGdSd0xGUEEydUIxZ0luVHZ6Y2l0Rzc3SmVaWDNEVFpndWhzTw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Tue, 15 Dec 2026 23:23:59 GMT",
-      "imagen": "https://listindiario.com/files/main_image/uploads/2026/12/15/6b2186ec9c3de.jpeg"
+      "fecha": "Tue, 15 Dec 2026 21:31:00 GMT",
+      "imagen": "https://www.infobae.com/resizer/v2/YOHPQY4XGFDYRPXW6AST7OEPII.png?auth=a1038b4548b3aba9af3d0d553a787c2f5d78d4d859718833f36a3904327676ef&smart=true&width=1200&height=630&quality=85"
     },
     {
-      "titulo": "Madre de Francheska pide ayuda a Abinader - Remolacha",
+      "titulo": "Los datos inexplicables de caso de Francheska (video) - Remolacha",
       "fuente": "Remolacha",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzOW1GdjBJQWI2aVFCWjlCdmhQS3h2aVdycWpjWVJtZkxZdTJzMVdtWmdaX2VreEJTaklXTE9odFVsUjhfNkhUZ1ZkOC10VV9SN2RiWVpWRUYteEdobXZTRU44dTdpdWEyRlhwN0RnWjB0bGhwTS1DakxGYzjSAYIBQVVfeXFMT1RVeUo2bVl1RE9aNVNOYWV0TmlMX0hheGQybXJ4MWlyZ1JMbW9URk54OWVWRU5PbW9NME4wSkR4eXJxdjVPTm1JTmtVa3RmR0hIZzFsXzdfRGxzYlAxWGZmU29KSVhCLU5qR3JnbWZlWDFRTTJYUmxBMDNVMWpneTVydw?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NQlpPX2F0cEx0VmNwdkltZnhaRFY1aDRVVEtlQlRiUDhMMjlFSlgycnZHZ0NvanZ2VXhLMW1tbk5aLUlKY3VaRW85X3RVRzhfVGp1TmlOU1ZHS09pcUFvem1B0gFnQVVfeXFMTkRieFMyNzE3bUlBZFQ3ZXl6NUdVS0VhazJIZTBnRGVsUkRhYnhhd19pR1VTRktPZnhEOURBV2R5RG50d3huQzZtay1sTTZhVTdESFlpa19nS2xLUThlcl9qVTJTSnpFYw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 15:51:31 GMT",
+      "fecha": "Tue, 15 Dec 2026 11:50:38 GMT",
       "imagen": ""
     },
     {
@@ -101,11 +93,11 @@
       "imagen": ""
     },
     {
-      "titulo": "República Dominicana: militantes del PLD en Nueva York se comprometen a redoblar su trabajo político en 2027 - Prensa Mercosur",
-      "fuente": "Prensa Mercosur",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTktTTGQ3czR4ZmRfcU1CQnB3NFVDbWRDbHFzajBFN1l6QVItMzJvRXV3VGJvOFo5R1FQRTNELXlZWW9LeUlqWlAtaXRCU2ZRdmZLeURZVURDc1gzNjB0MFVwMDB0emZtRVVKNjg4MXZyem1WTGlOVjRUYlAtcHI0ck8zYVZjS2gxbjRmbEtrYU5maEhMYjhJLTN5QXV1VG1OdVdkOTNxZ0tPeGFZTXRrMUJ3RzNjWk5fSGxSaXZuTHBURDlFbnV1R3paZWZwdG5UclRuMkFqN0E2a3ZKa3pN?oc=5",
+      "titulo": "Piloto dominicano comanda el vuelo inaugural de Air Canada entre Montreal y Santo Domingo - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdkdhSTJVYWx4emxER2x6WVBLT3BCYmoxR0cwcE1fTDBhY2t0emo1RlBjN3Zzd1hzc2cxUGtOZV9oeDlhVDE3VWVtUTB5eHhvcHRYdEh0dl91Ukw0S1hFS3lucVB5N1V5Z3E1WlFKV011UWdwcWM5ZTVEMEhlcXNaNDQ0di1lOFc1Y3JrVUpiZU5NQmNwZjJHQy0yZkVvbndzVkxjUXMwVi1uZ21vc3FRS2ZCTHROUXg5TGk0clFwTE9pd0XSAcgBQVVfeXFMTmNTeTYwdkh5V0JYaS1KdlNhTjZZQ3haV1NBend3LXFpdDVlUll6R3c4VGtGa3E5VXQ0ajNCdDNkZVREUUpoM2ZYdHZZYXZiQ1ZwLVVVYlN0RjR1U0ZZV3Z3U0NFQzZycjQxd1Q0ZjhZX0ItaXZsWlUyWktHMFRYZFBiWDh4WFlDUURHY3V0VmctWXZ6RXdOODYzenhyQVItaHl0b2JJOU13NnNJVy1NQW9ZWWNnLTY3RFc5cVhnYkloSmhxUThJemw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 15:20:21 GMT",
+      "fecha": "Wed, 16 Dec 2026 16:17:00 GMT",
       "imagen": ""
     },
     {
@@ -122,6 +114,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPSnE1V2tWeXJwT1l6VXlXMUJ5M1JNa29wZXphZDZGMTlJX1plSFFBZEkyZ3EwX2hOTHpZX294Q2FCNHNxNjhrMHBkNnJRM2FhcmpjWHdrd3RPdkhULVRmdm5RTTJLMk1lNS0zQ2lWZDFPX2FPY05maTE5eUp6NE9ES3F5THFSYV9RVGY1Mk5waW53R0MxNUNYelFXNll5ckszSWZlUGktU191N2J1OVJ5ck5MR0JXR3UyMGs3VGdidjA5dktLNkVoRzE1M3VCZkUyQ09KODkwUklqZi1uTnFFel9VMExwNDZFRWJwa2dZOHowd3UwbUVlZkVrbEhFSzNhVkFHMnZsemY4QV9VY2hRWmowTGR6dVXSAasCQVVfeXFMTU5Xc2pyVktnbFliNldGblF1Njg4MFRSeUd0ZE9FWHRsMUZHc0E0YmRSdTQ3OHhRNTVDTnJ6SVF1d0dqYVNtOW9zR2plQmJfckJibHZxdnc0VlNwTFluWmw3SDAwbGphaHRWVkxqdXhKT0lYN2NiMEtMMDh1NXF2WXZkc2xNN0djOUVBTWNUeGptVE4wVnR4RENhMzZtR0N3STV6dFZKMWR3ajdmeVhSQnVNc0d3Tk5VQURtcXBIYlR0eEgwbURyYmt3REU3THVkVzR5blVsVlFPNFROMzBjNTZkUS1YZVRZMWczZ3RfYjFadkdSck1DLUhsMlBFZV9TbUQ4RVJwUDZlNUZ5ekh4cVc1S3pIMS1VenlCOFNheVdYNEdGenRxa3BycTg?oc=5",
       "dominio": "news.google.com",
       "fecha": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "La DEA reconoce a las autoridades dominicanas por la cooperación antidrogas y los resultados operativos de 2026 - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORXJ3OG9zemZVWHEweHNRNjAtUTRyT2VrN3NxMzNycVZIaXJENEVnajVHMmhFLXRuTHNLUEMzX0IwaUpEQ1FGc2cyRDFXeE9lOTNNNEZtNHZCRENTdmxwSjZ0a3ZQS2p6UWFiNEEzRC1BcWRRZFdvVjFLN2hXQ1VGLUtfQXplMmhrc2ppMlRqVG9mVWlQamREcXRmREtXN0h2dzBXcmNYRE9HZy1nX0d5NU5TQzI2Y3VnSkdoM3JFQS13b1diN2FKMnRwOWRHVDVxX25DbUlLZE1TNUVXcUkzMUdLQUFucUhsaUFzVXdBT2UxcjJDQ3IxQmJjMGPSAZcCQVVfeXFMUHlFTGU4Ty13YTVaOThqUmdTRlhEa3d4RmdpSHBsaW90TzlDTjNLb3dZTUhJWEdFeTF4RUxUcnJJeWthSWRMR2h6TkFjVzdpZzBXVE5lNGt1OGdBUGd0MWtHM3F5cTg0MW9zcHVMMFBybHd3cFpkRUZ3M1d3bmVWaW9ISTdrU2FpQlFQQkpfakt3ZDBLZmtWMVJBNkxGR1d6VExfMnFyX01HSXNCX3dWME1PWGNYb0NUTHNtY09UV2VRYlZrNGpSXy14UnVCZ29VbnItQnVnUTV6dDk5c29ZcnVwRG9MWjNUZG80ZGRTWEtvUUZHV3VLUGhYZTQ1cUpmTmpXeHJUTXNtdnh2NTgtWUc2TEhZYzAw?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 21:31:00 GMT",
       "imagen": ""
     }
   ]
