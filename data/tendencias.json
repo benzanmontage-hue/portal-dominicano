@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T13:27:05.715325-04:00",
-  "hora": "13:27",
+  "updated": "2026-12-16T13:37:32.739520-04:00",
+  "hora": "13:37",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -41,13 +41,6 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuUelSmgAHpUeocFl7nF7CKvYk1xAYSyLoXAI4pXB0fqlhbR5diFZU3hB9nvE"
     },
     {
-      "termino": "lotería nacional hoy",
-      "trafico": "1000+",
-      "noticia": "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?",
-      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-13-12-2026-pegaste_1111798.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
-    },
-    {
       "termino": "google",
       "trafico": "100+",
       "noticia": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
@@ -74,6 +67,13 @@
       "noticia": "Exclusive | Trump to Spend 23 Days in Florida, Longest Stretch of His Presidency",
       "enlace": "https://www.wsj.com/politics/policy/trump-to-spend-23-days-in-florida-longest-stretch-of-his-presidency-daa2220d",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTSeTMYT17N43UbUTblq8y0WMOPSbXAkNnUQFCNa4GIFooIoHTqFAIAaX1fdA"
+    },
+    {
+      "termino": "lidom hoy",
+      "trafico": "500+",
+      "noticia": "LIDOM: Héctor Borg paga confianza de Estrellas con clasificación al Round Robin",
+      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17643609/lidom-borg-paga-confianza-estrellas-clasificacion-playoffs",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkekpScoP_285C88TC8JnOfuZf5FrC1IdFC2g7VagY4zW2MZiJW_Yt1csLFCA"
     }
   ]
 }
