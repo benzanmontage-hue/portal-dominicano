@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-16T11:31:39.873825-04:00",
-  "hora": "11:31",
+  "updated": "2026-12-16T11:42:12.596457-04:00",
+  "hora": "11:42",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "psg - mamelodi sundowns",
+      "trafico": "200+",
+      "noticia": "PSG Face Mamelodi Sundowns in Intercontinental Cup Final in Doha Tonight",
+      "enlace": "https://www.dawan.africa/news/psg-face-mamelodi-sundowns-in-intercontinental-cup-final-in-doha-tonight",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRj7xhC1CyAZE0xIHKRkbsSC9B0wQwPo8CcAc4m6OQTQkY6L23hmjJ6ftF6LR8"
+    },
     {
       "termino": "bono",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Bonoloto de hoy: comprobar resultados del sorteo del martes 15 de diciembre",
       "enlace": "https://www.marca.com/loteria/bonoloto/2026/12/15/bonoloto-hoy-comprobar-resultados-sorteo-martes-15-diciembre.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCjkigrvCsvvIUMaKevYsk1k9Uxa0s8Eqmr42r4tGXecSs_kdLemi5bG4iUuA"
-    },
-    {
-      "termino": "cavaliers - spurs",
-      "trafico": "2000+",
-      "noticia": "San Antonio Spurs vs. Cleveland Cavaliers Live Score and Stats - December 15, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261215_SA@CLE/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFT_Dkj0oKHIoplmc2s61XhlWhN0uLi0GYqSS-V2bMDoKf2_xzaz8fzESz6k"
     }
   ]
 }
