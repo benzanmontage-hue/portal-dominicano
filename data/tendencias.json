@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-16T13:58:31.000794-04:00",
-  "hora": "13:58",
+  "updated": "2026-12-16T14:09:04.856387-04:00",
+  "hora": "14:09",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "trevor bauer",
+      "trafico": "100+",
+      "noticia": "Luis García Jr. y Trevor Bauer ganan premios al mejor de la semana en Lidom",
+      "enlace": "https://noticiassin.com/deportes/beisbol/2026/12/16/luis-garcia-jr-y-trevor-bauer-mejores-de-la-semana-en-lidom-2189596/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzxj6XufkvlnnzxnZaRERplpC6h12nacSxjCxNiHJsod1erRMaiQtdXrJP7T4"
+    },
     {
       "termino": "daniel ortega",
       "trafico": "100+",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "psg - mamelodi sundowns",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "How to watch FIFA Intercontinental Cup Final 2026 for FREE: live streams for PSG vs Mamelodi Sundowns, team news",
       "enlace": "https://www.techradar.com/entertainment/football/watch-fifa-intercontinental-cup-final-2026-psg-vs-mamelodi-sundowns-free",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfOxO0se8JCV9mHyocUVCzXahVoqix8bWHDuFmGpxy9Ug3TJdxxY8qZokxKpk"
@@ -50,9 +57,9 @@
     {
       "termino": "iphone",
       "trafico": "500+",
-      "noticia": "Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try.",
-      "enlace": "https://www.wsj.com/tech/personal-tech/apple-health-app-aging-update-cedb2484",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuUelSmgAHpUeocFl7nF7CKvYk1xAYSyLoXAI4pXB0fqlhbR5diFZU3hB9nvE"
+      "noticia": "Some iPhone owners could be owed $95: Time is running out to claim your payout",
+      "enlace": "https://www.wbaltv.com/article/apple-settlement-file-a-claim-ai-1797430651/74720344",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQF4Mib6baDygLHSdklGQoOhlJFRN3QVuBaF9mDgp0c4BIiQUlOZtxq93fq8k"
     },
     {
       "termino": "google",
@@ -67,13 +74,6 @@
       "noticia": "Cámara de Cuentas responde a Fuerza del Pueblo sobre solicitud de auditorías a Supérate y ADESS",
       "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/15/camara-de-cuentas-responde-a-fuerza-del-pueblo-a-pedido-de-auditorias/3750538",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuWTRBHGjIEKbU1T6Y0f7iaf2WR41PU7J3IVXKMlN3Cbo_tGDZXckxXCpPQoE"
-    },
-    {
-      "termino": "trail blazers - nuggets",
-      "trafico": "500+",
-      "noticia": "Nuggets  Nikola Jokic, Trail Blazers  Ja Morant ejected after late-game scuffle",
-      "enlace": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF83RHg_-F8js6FPILmYpSVGrBYvgmqOTHe0e-99d2tQroCSAaEhpxIhBLdaU"
     }
   ]
 }
