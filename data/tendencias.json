@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T08:53:08.021515-04:00",
-  "hora": "08:53",
+  "updated": "2026-12-16T09:03:29.833064-04:00",
+  "hora": "09:03",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -11,6 +11,13 @@
       "noticia": "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?",
       "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-13-12-2026-pegaste_1111798.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+    },
+    {
+      "termino": "google",
+      "trafico": "100+",
+      "noticia": "Lyria 4: Evolving music generation into co-production",
+      "enlace": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGBRhB0lTUXvWEhtru1HiFPLnpj_r9svio1Q1FwszjG8KX_xLACOV3vTn_wuo"
     },
     {
       "termino": "cámara de cuentas de la república",
@@ -36,9 +43,9 @@
     {
       "termino": "lidom hoy",
       "trafico": "500+",
-      "noticia": "Brilla Bauer y Estrellas consiguen su quinto triunfo al hilo en la LIDOM",
-      "enlace": "https://www.mlb.com/es/news/brilla-bauer-y-estrellas-consiguen-su-quinto-triunfo-al-hilo-en-la-lidom",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR3Xgus81SbKxUzi3vNu34ejN-dzmc3zsgcl-Ung8L-jIzejbHfC1CQ8YraGs"
+      "noticia": "LIDOM: Héctor Borg paga confianza de Estrellas con clasificación al Round Robin",
+      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17643609/lidom-borg-paga-confianza-estrellas-clasificacion-playoffs",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkekpScoP_285C88TC8JnOfuZf5FrC1IdFC2g7VagY4zW2MZiJW_Yt1csLFCA"
     },
     {
       "termino": "resultado lotería",
@@ -49,7 +56,7 @@
     },
     {
       "termino": "cavaliers - spurs",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "San Antonio Spurs vs. Cleveland Cavaliers Live Score and Stats - December 15, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261215_SA@CLE/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFT_Dkj0oKHIoplmc2s61XhlWhN0uLi0GYqSS-V2bMDoKf2_xzaz8fzESz6k"
@@ -64,16 +71,9 @@
     {
       "termino": "condenado",
       "trafico": "200+",
-      "noticia": "Condenado a cuatro años de inhabilitación el exalcalde de Navalcarnero por prevaricación",
-      "enlace": "https://www.madridiario.es/condenado-cuatro-anos-inhabilitacion-exalcalde-navalcarnero-prevaricacion",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpK8zAzbLg7QLZ3KNRckDEvz7dtUJuw1IMIZB9vBZPlYfIImm-tAzHgH8epAA"
-    },
-    {
-      "termino": "avengers doomsday",
-      "trafico": "1000+",
-      "noticia": "Avengers: Doomsday  Review: Messy but Diverting Dystopian Fan Service",
-      "enlace": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX2EgqbQnvb4mbsvKOOZp6Q4z9NYSeRwh2ZXFY90ytzsn0X6D7P0at-Pl03xw"
+      "noticia": "Condenado el exalcalde de Navalcarnero a cuatro años de inhabilitación por prevaricación",
+      "enlace": "https://www.europapress.es/madrid/noticia-condenado-exalcalde-navalcarnero-cuatro-anos-inhabilitacion-prevaricacion-20261216124732.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIBL4VVInAf17yc0yh5Eb9ez45F4fUm4fuB2o_P08wLRc1R2iSvSVBqHPzlqM"
     }
   ]
 }
