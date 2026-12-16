@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-16T09:45:18.819208-04:00",
-  "hora": "09:45",
+  "updated": "2026-12-16T09:55:46.574361-04:00",
+  "hora": "09:55",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bono",
+      "trafico": "100+",
+      "noticia": "En el Senado se contradicen sobre los bonos navideños de 2025",
+      "enlace": "https://listindiario.com/la-republica/20261216/politicas-sociales-asegura-entrego-bonos-director-financiero-senado-niega_933906.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMXIZt8N4lTSFFryIdk3nQmQGA4nScYdpRM04vo80Cfhtb_-_pwNoxvPrVFUk"
+    },
     {
       "termino": "iphone",
       "trafico": "100+",
@@ -50,9 +57,9 @@
     {
       "termino": "lidom hoy",
       "trafico": "500+",
-      "noticia": "LIDOM: Héctor Borg paga confianza de Estrellas con clasificación al Round Robin",
-      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17643609/lidom-borg-paga-confianza-estrellas-clasificacion-playoffs",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkekpScoP_285C88TC8JnOfuZf5FrC1IdFC2g7VagY4zW2MZiJW_Yt1csLFCA"
+      "noticia": "Brilla Bauer y Estrellas consiguen su quinto triunfo al hilo en la LIDOM",
+      "enlace": "https://www.mlb.com/es/news/brilla-bauer-y-estrellas-consiguen-su-quinto-triunfo-al-hilo-en-la-lidom",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR3Xgus81SbKxUzi3vNu34ejN-dzmc3zsgcl-Ung8L-jIzejbHfC1CQ8YraGs"
     },
     {
       "termino": "resultado lotería",
@@ -67,13 +74,6 @@
       "noticia": "San Antonio Spurs vs. Cleveland Cavaliers Live Score and Stats - December 15, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261215_SA@CLE/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFT_Dkj0oKHIoplmc2s61XhlWhN0uLi0GYqSS-V2bMDoKf2_xzaz8fzESz6k"
-    },
-    {
-      "termino": "lotería loteka",
-      "trafico": "500+",
-      "noticia": "Resultados de las principales loterías del martes 15 de diciembre de 2026",
-      "enlace": "https://eldia.com.do/resultados-de-las-principales-loterias-del-martes-15-de-diciembre-de-2026/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSshibdpGIwdA2_JMBLxj9fazGcl19vhvVPcs2z8pyK8DNXDk6GhmYE4acc8YU"
     }
   ]
 }
