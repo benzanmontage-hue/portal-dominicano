@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-16T09:13:59.011539-04:00",
-  "hora": "09:13",
+  "updated": "2026-12-16T09:24:25.478411-04:00",
+  "hora": "09:24",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "iphone",
+      "trafico": "100+",
+      "noticia": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday",
+      "enlace": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuiVdOVscV4lhmFrXSse-dgVk0qApRQ63hlW9c3xJ49zYKChCawqi5tbkNWLY"
+    },
     {
       "termino": "lotería nacional hoy",
       "trafico": "1000+",
@@ -29,16 +36,16 @@
     {
       "termino": "trail blazers - nuggets",
       "trafico": "500+",
-      "noticia": "Nikola Jokic, Ja Morant ejected late as Nuggets top Trail Blazers",
-      "enlace": "https://www.cbssports.com/nba/news/nikola-jokic-ja-morant-ejected-late-as-nuggets-top-trail-blazers/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFT_Dkj0oKHIoplmc2s61XhlWhN0uLi0GYqSS-V2bMDoKf2_xzaz8fzESz6k"
+      "noticia": "NBA: Denver Nuggets at Portland Trail Blazers",
+      "enlace": "https://www.reutersconnect.com/item/nba-denver-nuggets-at-portland-trail-blazers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MDA2NDU",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbqtn6qk1VUMb21rOwoHTS5AQDW4aQIn3Ko3A0UAS0p6sd9uVwcIlsYzxAFH8"
     },
     {
       "termino": "donald trump",
       "trafico": "100+",
-      "noticia": "5 Takeaways From the G20 Summit",
-      "enlace": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfWymWs0NF65X9tl9MvymkMo9LNNWjUtUOdb_3WuIIk8aLzayKXhvlVN0E-AE"
+      "noticia": "G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine",
+      "enlace": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-4tidhc2uB_EqMEIlK5g96FRdqwOn10AAOoaQP-mv21rOngw5cxI9nHqVBGA"
     },
     {
       "termino": "lidom hoy",
@@ -67,13 +74,6 @@
       "noticia": "Resultados de las principales loterías del martes 15 de diciembre de 2026",
       "enlace": "https://eldia.com.do/resultados-de-las-principales-loterias-del-martes-15-de-diciembre-de-2026/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSshibdpGIwdA2_JMBLxj9fazGcl19vhvVPcs2z8pyK8DNXDk6GhmYE4acc8YU"
-    },
-    {
-      "termino": "condenado",
-      "trafico": "200+",
-      "noticia": "Condenado a tres años de cárcel por amputar la mano de un machetazo a un hombre tras una pelea en Lucena",
-      "enlace": "https://www.abc.es/espana/andalucia/cordoba/condenado-tres-anos-carcel-amputar-mano-machetazo-20261216124656-nts.html",
-      "imagen": ""
     }
   ]
 }
