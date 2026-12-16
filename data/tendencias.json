@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T22:41:10.197641-04:00",
-  "hora": "22:41",
+  "updated": "2026-12-15T22:51:31.815010-04:00",
+  "hora": "22:51",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -20,13 +20,6 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCjkigrvCsvvIUMaKevYsk1k9Uxa0s8Eqmr42r4tGXecSs_kdLemi5bG4iUuA"
     },
     {
-      "termino": "doomsday",
-      "trafico": "200+",
-      "noticia": "Avengers: Doomsday  Review: Messy but Diverting Dystopian Fan Service",
-      "enlace": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX2EgqbQnvb4mbsvKOOZp6Q4z9NYSeRwh2ZXFY90ytzsn0X6D7P0at-Pl03xw"
-    },
-    {
       "termino": "cavaliers - spurs",
       "trafico": "1000+",
       "noticia": "Victor Wembanyama, league-best Spurs visit reeling Cavaliers",
@@ -43,9 +36,16 @@
     {
       "termino": "condenado",
       "trafico": "200+",
-      "noticia": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
-      "enlace": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMbZ15536MRzOI0VjU6PcdsskFdhOS5SLDnlbDaaAoldeDCO57pwPgFqd2Z3s"
+      "noticia": "Mario Marín podría abandonar la cárcel tras sentencia por caso Lidya Cacho",
+      "enlace": "https://curul.com.mx/mario-marin-podria-abandonar-la-carcel-tras-sentencia-por-caso-lidya-cacho/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq_x22Mry32tVpWK00H0hdjMUBExN6ie5TGNYHbX6h4t42p5lmscxGM-J3jyM"
+    },
+    {
+      "termino": "avengers doomsday",
+      "trafico": "200+",
+      "noticia": "Avengers: Doomsday  Review: Messy but Diverting Dystopian Fan Service",
+      "enlace": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX2EgqbQnvb4mbsvKOOZp6Q4z9NYSeRwh2ZXFY90ytzsn0X6D7P0at-Pl03xw"
     },
     {
       "termino": "cartagena - sevilla",
@@ -71,9 +71,9 @@
     {
       "termino": "barcelona vs",
       "trafico": "200+",
-      "noticia": "Posible alineación del Barça ante el Málaga: rotaciones a la vista",
-      "enlace": "https://as.com/futbol/posible-alineacion-del-barca-ante-el-malaga-rotaciones-a-la-vista-f202612-n/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5AAx7KdZb6vWoc3ylboLEEhrcEKb1-IoulB1RhiQ5OGzRK4l3jsKCC_NLzeM"
+      "noticia": "Doblete de Gabriel Jesus en la fiesta goleadora en Málaga",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262314/doblete-gabriel-jesus-fiesta-goleadora-malaga.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoQADTed97TCCzcZTxyT92w2dyVH4b6bo6EvPeL6j9aQiIwcfVbpFaA_dJ3D8"
     }
   ]
 }
