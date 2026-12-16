@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-15T20:34:42.106780-04:00",
-  "hora": "20:34",
+  "updated": "2026-12-15T20:45:05.569148-04:00",
+  "hora": "20:45",
   "fecha": "15/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "condenado",
+      "trafico": "100+",
+      "noticia": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
+      "enlace": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMbZ15536MRzOI0VjU6PcdsskFdhOS5SLDnlbDaaAoldeDCO57pwPgFqd2Z3s"
+    },
     {
       "termino": "avengers doomsday",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "cartagena - sevilla",
       "trafico": "200+",
-      "noticia": "Cartagena - Sevilla en directo | Última hora de Copa del Rey en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/copa-del-rey/cartagena-sevilla/2026/12/15/01_0105_20261215_3554_179-directo.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTutOM64G0k8GZlAcP6N_2E6ZGtuEWS3hCvcFdIvg8Fuqm6qxs1kgQFPTmHfvQ"
+      "noticia": "Resumen y goles del Cartagena vs Sevilla, dieciseisavos de final Copa del Rey 24-25",
+      "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-cartagena-vs-sevilla-dieciseisavos-de-final-copa-del-rey-24-25-f202612-v/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1AROxJidCYPCPnrHK9scHRKlcjF2-WW4k8COCutrDVlNs7uBlk6dhX0F5KbU"
     },
     {
       "termino": "antequera - villarreal",
@@ -35,10 +42,10 @@
     },
     {
       "termino": "barcelona vs",
-      "trafico": "200+",
-      "noticia": "El Barcelona alcanza otra victoria abultada en la Liga de España",
-      "enlace": "https://listindiario.com/el-deporte/20261212/barcelona-alcanza-victoria-abultada-liga-espana_933568.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIiUXhIFRYJX7vffocm-EG_hixw7HZO_KfTWshvNJ41weGrEqO8LGCpeiRpvA"
+      "trafico": "1000+",
+      "noticia": "Why Joao Cancelo was sent off for Barcelona vs Real Zaragoza",
+      "enlace": "https://sports.yahoo.com/soccer/articles/why-joao-cancelo-sent-off-222006083.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vscTSezOJqGGvRLMuBBawgLxrS8k427N8kmivx3T1WnG89rG01NBLq9gTBo"
     },
     {
       "termino": "manchester city - bradford",
@@ -67,13 +74,6 @@
       "noticia": "Betis de Pellegrini sigue a paso firme y avanza a octavos en Copa del Rey",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644259/betis-manuel-pellegrini-octavos-de-final-copa-del-rey",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw1O2yNLzQwPTBFNdkfLBur06ajVLTzrLs7xB2YiK3fLX273HJPSSSxkjxGMM"
-    },
-    {
-      "termino": "ronny simon",
-      "trafico": "500+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
