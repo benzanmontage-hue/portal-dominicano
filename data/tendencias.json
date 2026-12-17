@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-17T11:25:30.577942-04:00",
-  "hora": "11:25",
+  "updated": "2026-12-17T11:36:04.610664-04:00",
+  "hora": "11:36",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "geraldo perdomo",
-      "trafico": "200+",
+      "trafico": "100+",
+      "noticia": "Cavan Biggio firma con las Águilas Cibaeñas en Dominicana",
+      "enlace": "https://www.mlb.com/es/news/cavan-biggio-firma-con-las-aguilas-cibaenas-en-dominicana",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6qZ9PhPousEZEjgZLHUdHHa8S10Ovb-Rqae1UN8njBbKqu3NTSBOfjpyzgdY"
+    },
+    {
+      "termino": "vladimir guerrero jr",
+      "trafico": "100+",
       "noticia": "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
       "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17644961/lidom-licey-aguilas-perdomo-guerrero-jr-cerca-de-debut",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDqSR0gNxd46RX5hw8LMSiefwaxLMzY5G_3x8k-OtKG1GE3N3_7atglYZ-Cw"
@@ -29,9 +36,9 @@
     {
       "termino": "timberwolves - lakers",
       "trafico": "2000+",
-      "noticia": "JJ Redick explained his decision not to foul at end of Wolves win",
-      "enlace": "https://www.silverscreenandroll.com/lakers-news/130297/lakers-news-jj-redick-wolves",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD3NsA7ggaHWFsvDwR_YPJh_nc0e1cuW48GOHUV0r14WMF6r5131KTbsXOkxk"
+      "noticia": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday s action",
+      "enlace": "https://www.nba.com/news/starting-5-december-17-2026",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoPQIZtTEN6T6yuiAAojyf_r14YBRSNtzKKG89-Kg9weM_A5wBKFrYzw7IK-o"
     },
     {
       "termino": "pelicans - knicks",
@@ -50,8 +57,8 @@
     {
       "termino": "lotería leidsa",
       "trafico": "2000+",
-      "noticia": "Resultados Leidsa: Números ganadores 15 de diciembre 2026",
-      "enlace": "https://cdn.com.do/evergreen/resultados-leidsa-numeros-ganadores-15-de-diciembre-2026/",
+      "noticia": "Resultados Leidsa: Números ganadores 13 de diciembre 2026",
+      "enlace": "https://cdn.com.do/evergreen/resultados-leidsa-del-13-de-diciembre-de-2026-numeros-ganadores/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVwDMEW5xqhyuyhwnzAYSuMFKVoz91NgPc43X3c0Iu-FsD11kFCnYc0NzmHu4"
     },
     {
@@ -67,13 +74,6 @@
       "noticia": "Jueves con algunos chubascos por débil vaguada y fuerte oleaje",
       "enlace": "https://listindiario.com/la-republica/20261217/jueves-chubascos-debil-vaguada-fuerte-oleaje_934103.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiZ_NIC2ZyxtRoe4_ePvzSP0535hd8pj91pNjDLT7p_5mmKauqQsnWMGeA8HA"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "500+",
-      "noticia": "Weather Tomorrow USA, Friday, December 18, 2026 – Heavy Rain, Mountain Snow and Colder Temperatures",
-      "enlace": "https://aktualita.co/en/weather/weather-tomorrow-usa-december-18-2026",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC35NoxwJWVk2vmszzW3GPsoaXZ69f901wHIdZkbXSnVyI359Mtck4r_yk2mY"
     }
   ]
 }
