@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-17T17:01:38.677814-04:00",
-  "hora": "17:01",
+  "updated": "2026-12-17T17:12:07.359938-04:00",
+  "hora": "17:12",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real madrid vs",
+      "trafico": "200+",
+      "noticia": "¿Quién es más favorito para la Champions, Madrid o Barça?",
+      "enlace": "https://as.com/futbol/champions/quien-es-mas-favorito-para-la-champions-madrid-o-barca-f202612-n/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUX80YYcvXA6Esw-X8ZmmWS8abgGF-hmBjkrGTiAKtFpDwUh4ZGnxuKouv-xQ"
+    },
     {
       "termino": "real madrid",
       "trafico": "2000+",
@@ -22,9 +29,9 @@
     {
       "termino": "real ávila - real madrid",
       "trafico": "5000+",
-      "noticia": "Real Avila vs. Real Madrid Predictions: Los Blancos Face Down Ultimate Copa del Rey Underdog",
-      "enlace": "https://www.si.com/soccer/real-avila-vs-real-madrid-predictions-copa-del-rey-12-17-26",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcvtAU_zgHx4Mr1jWR0jfPGkWbJW3khh8OToFwgH-OCWRDZHxlXIZa75u1hl0"
+      "noticia": "Ávila-Real Madrid: Copa del Rey begins",
+      "enlace": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS17GtR_Q84_EZJFmxEb-soyj44NzsLYouvgJWdgNege6RRjjxAju_k1SlqS3Q"
     },
     {
       "termino": "lotería real",
@@ -67,13 +74,6 @@
       "noticia": "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
       "enlace": "https://www.espn.com.do/beisbol/beisbolinvernal/nota/_/id/17644961/lidom-licey-aguilas-perdomo-guerrero-jr-cerca-de-debut",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDqSR0gNxd46RX5hw8LMSiefwaxLMzY5G_3x8k-OtKG1GE3N3_7atglYZ-Cw"
-    },
-    {
-      "termino": "facebook",
-      "trafico": "100+",
-      "noticia": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
-      "enlace": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6rWGcnGUg4tKoTbgQfLUUYbwaXeVtut2xppupwc0v-u3qfTqyNf4f9RHYgMQ"
     }
   ]
 }
