@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-17T07:23:45.849527-04:00",
-  "hora": "07:23",
+  "updated": "2026-12-17T07:34:16.589204-04:00",
+  "hora": "07:34",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "clima",
+      "trafico": "5000+",
+      "noticia": "Emitieron alerta naranja por precipitaciones en Comodoro Rivadavia y la región",
+      "enlace": "https://www.diariocronica.com.ar/noticias/2026/12/12/182950-emitieron-alerta-naranja-por-precipitaciones-en-comodoro-rivadavia-y-la-region/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMkDpanK6ErbmSIWkVemPrb1aoR5vqbmvBl5ZmbxpMghSj5cQxgYCiOu_ycDQ"
+    },
     {
       "termino": "loto leidsa",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "Washington Wizards vs. Boston Celtics Live Score and Stats - December 16, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_WAS@BOS/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnK4TKo522_JDqIBMwKzxZkvvXoDyGcCPtvq1A5NRk2kdIjW3E0LzToQcksIE"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "500+",
-      "noticia": "Loves Park, IDOT prepare plows ahead of first expected snowfall",
-      "enlace": "https://www.rockfordnewsfirst.com/2026/12/17/loves-park-idot-prepare-plows-ahead-first-expected-snowfall/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTGt8x9j8mDSwVZE5oGH3YHi_Gb_NITroES8rM4F9M5L1b9z2Gif_N_1DeNh0"
     }
   ]
 }

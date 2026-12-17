@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-17T07:23:52.523704-04:00",
-  "hora": "07:23",
+  "updated": "2026-12-17T07:34:18.554397-04:00",
+  "hora": "07:34",
   "fecha": "17/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
-      "fuente": "El Nacional — La voz de todos",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
-      "imagen": ""
-    },
     {
       "titulo": "Jefe policial de Puerto Rico matiza sus declaraciones sobre RD y el narcotráfico - Diario Libre",
       "fuente": "Diario Libre",
@@ -19,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Wed, 16 Dec 2026 02:29:00 GMT",
       "imagen": "https://resources.diariolibre.com/images/2026/12/15/joseph-gonzalez-falcon-x-230b7d21-focus-0-0-1200-675_wam.jpg"
+    },
+    {
+      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
+      "fuente": "El Nacional — La voz de todos",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
+      "imagen": ""
     },
     {
       "titulo": "Superintendente de la Policía aclara expresiones sobre República Dominicana y el narcotráfico - NotiCel",
@@ -61,14 +61,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Las implicaciones legales de manipular imágenes con inteligencia artificial en RD - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaE9XbmVLOVo4TzYyQk1Oc0Z0TUpGRkpKME00cUctODZ3OUZ4X0FBNzlfU3dKN2NHbmgzVklDYTd0cGs1MU5WeWcyckpzR2pLbUx6aW9kdDNXREc5QXY2NUtGTlNITkx1UnpQdTRIeElrTkxDQ2I1OFB0VF9hQ2NYYVE1ZWN5U3dYV2NnTjBSb3Nkb0VrWmpwa3hoY0FaSkEtZEpZWUNDdnc4QzQydERjM2RxSVgxUW8xWkZQMlZFa9IBxAFBVV95cUxObGtra2d6cnhiQjVMQ0dxTkhkaWpnUTRwNTJmZTlhVzdtNXhRcTZqZFZObk9TMlk5ampkYTgzV2ZQTU1lVnRPOUFDWjViVWw2ZjFmREJxVkpZQmlBZmt2Q0pSeVVsSjNrV2FTd2U4ZlZoWTM4MHRqcU9peHBOU3VjVjd2OTA3WllWNGtOVmF2R2h1bmphejRBYVJqT24xM1YyR2IwSFg0NzRiMFlEUFhfczVmTlRidVlFSm8wQ0NnTW9CVjNC?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 17 Dec 2026 00:11:00 GMT",
-      "imagen": ""
-    },
-    {
       "titulo": "República Dominicana avanza a semifinal del Campeonato Panamericano U10 en Panamá - El Nuevo Diario",
       "fuente": "El Nuevo Diario",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFlhQ3NDdXhsRExsSk1yN2FjYTZha255UEFvdW02dEpYNHJhaWExYzFXR09VWi11NmFzMDMwVnYwRUpZM0YybWgyQXYxUHRacmY1WDJOT09TdjRMNnk5c0lOVkYxdThBM0FzNVJwcUYwNDU1ZF9jZnB6Q1ZVekIyaS1zZks5WDdIOWNUZkFNMkJ1VWlLNEoxV1VMSm11bFo0TnVXRVRxUEJDU2FlS0RxWg?oc=5",
@@ -77,12 +69,12 @@
       "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/CEB06B88-F8BE-4E30-8757-B23C958CD126.jpeg?resize=1170%2C732&quality=100&ssl=1"
     },
     {
-      "titulo": "Registro de agresores sexuales comenzaría en enero - Remolacha",
-      "fuente": "Remolacha",
-      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JV2NEREdkWFUxck9lSnBKWGt4elJxTk44NXhEQndCV3FjLWQzUzdNLTVTOWhqMzRPWm16dTMtd0JXT0U0LW94a3Y4REwyZDUyeDcwVTlUbVFhMnZ5MTkyT1NRbXFFQ2x3UlVuQmVB0gFzQVVfeXFMT3cwSDVOVDVnU013cE5aWjFvTU52bkFjamttVVc2M0F3SmFqS0pRXzA4MGhWUGFuOUp0T0RUd0xZSkpGdFJvMmZYcVpFcmw1SkxhcE1ORDhFZF84OFVQb2J0akRMOFJBenJIamNVXzU1RFVTcw?oc=5",
+      "titulo": "República Dominicana frente a Estados Unidos: ¿estamos viendo el escenario completo? - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0U0a3d0VTJmNFp4RHZ0cTFSUDctYjVMeWpTeC0wSDJGdnByT2UwYlptMEQwWXlldWV6eGc0SnR2VW0tS0lmeHprc0pGQjk1S0xJZlFZOHo4SHpkN1d5VFNqOGc1QjBlaWhKaEctMTFrUXZuTGZPSlBCT2F6QXRrT3F5bmpwamt2WWo4dXFjdnRMWE1ROENCRjVaM0ZHQ1lLY0tmcWJsYzNFNmw1bmNB0gG0AUFVX3lxTE45Rl9SSnpISHY1REpSd3p3SGlRdVRuek1KOExOUWpMbU9mVm50SHppQS0wRnN4UDdWc1V0Rlpidk42S2RfR0pqRDREVXUxWnBIY0JlQnRwYUVWQ3ZWVTVqSXhOY0hLZnN4d3lMRURYVXZFZHhrVy1TUnN4RVByNG55bnFaUWl6WHJCaFhmczE0MWU5UERjalpRNm1TbGhUd0liV1FHbFpEVEV0a3BxNHg1elliVw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 23:14:50 GMT",
-      "imagen": ""
+      "fecha": "Wed, 16 Dec 2026 03:00:00 GMT",
+      "imagen": "https://resources.diariolibre.com/images/2021/12/16/26-d1faf40e-focus-0-0-240-240.jpg"
     },
     {
       "titulo": "El extraño caso de gemelas panameñas declaradas de forma fraudulenta en República Dominicana - Listín Diario",
@@ -90,6 +82,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZVMxWjFrMEpZUkNLVzRJbm1IUG5WdjltSVJTOHlPY2ZLc3pkcGNmRXF3bXRUclg2MFNBeUFxNVBkTWlsZGtDUXBLQ2lfeHdOSDVQSTlyTXcxZWtiMzkxZVhJNkNvWTJxOVdRR3JpVlBVeXAxUGxmTVpuWmg0b1Z0eVpoakhBdGthYVJRN2FvNkt0SHF2QlZHVVhJWEdYeHY4VmdMcFN6eFRhZ2lYci15U2Y0Umdxa2N3SXF6V0FCMF9jc1dUNTNEa3JuV0hvUnlnTGtnTkNWTGU1TFHSAeABQVVfeXFMT2ZHYkxBblFaM0dfSXg3YVc0OWRxUnNWd0xCMkUtSHJlcFFUV3JXTGxLWjQ3cjNhVDhpY2hnT1NsVmNGaFpPalNyNDg5MlhJVDlHTV82M0FkLXFmcThuU29XN1JIWjBSSGdrdVRLVDI1THhrT0ttNFZWOWpOOHpqTlkxaTl5Vi1vRDJKaERGX3Y3MHVtaUxLX1RiLTdhZlpHbTdPTWZlcDlLT0FIUkZCNFhyYVh6N2lCVnpGVkV3VmF3UkNnOGVsN1FrdU54cy16YUY4XzQxYUZJX2Vad3UteWk?oc=5",
       "dominio": "news.google.com",
       "fecha": "Tue, 15 Dec 2026 14:43:19 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "‘¡Aaachú!’ - Remolacha",
+      "fuente": "Remolacha",
+      "enlace": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IZG5XWlJNalR1SmdvQ1VGYUlZd3NJc1p3SXNJVUd0aEtvZ2poUzQxRDdLUm9YQk9yV2NHaWRiY0Z1WFo4M2lmdnIzUGhRQdIBU0FVX3lxTE1uRXdQb2tmcExpYUhybjZpN0poUXVTWTR4M3A5c1RQdktUVUpiVFdVdlVvMDAzaVdiVHdSQm5GdGpGcDlyM3R0RUp4ZlViRFFJZDY0?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 17 Dec 2026 10:52:33 GMT",
       "imagen": ""
     },
     {
@@ -117,11 +117,11 @@
       "imagen": ""
     },
     {
-      "titulo": "Estados Unidos — República Dominicana: la Embajada de EE.… - Prensa Mercosur",
-      "fuente": "Prensa Mercosur",
-      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcElWazdWVVhoT3NYT3QwaE53VG1tRDdUUWFBc3haQ3NFbVI0QlJkOUZlczZFZjNHX2lUUXZiTGg5OUdqVzhpcF9FYVBUOWgtV3FSNVo4a1h0NzJqV0pXblFFLVdJTzlkQmc5V1VhOWpYZHpKZm1hY05VOW5sbFA1amh3dS1PZHFPWWdjX05zenY2NW1zRTVVY2RuY0RMOHJiLUJ6UlRqV21MY3Q4VkZ5UXNULUxnZTJZMnBPSE9EUko4YkxGZmdRYTBLcGdLOEh5aU91c0tURVlCSGY0VDBaTWFfaTVGMXFYNDFBdklzRUZEUU1ndUJzYlpfeXJwQ0FwS2lBRQ?oc=5",
+      "titulo": "DOM: Epidemia - 12-2026 - República Dominicana: Alerta Inminente de Brote de Dengue (DENV-2) - diciembre 2026 (2026-12-16) - ReliefWeb",
+      "fuente": "ReliefWeb",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ1FjRk1GcHByam5HQS1yazVhXzFDNkx4bi1aYW5NOGNwTGtQSjhWVkZLbEdMU2VmSlhFeVFPUUxMSUpXX0s4aEF3THFXU19QazRGdFJUcmNsc3ZOQWRrcmlteHhMOV9NbDZlZDEyM1ZUeVNwRmxRQVhGOXBlX0NFYWY3UTRyY0lEX3F0NENrNXFKS253SVpNc1MtZHZDVWhXU3Y1SVhHY0t2YjctbFEydlhNeF8zcU9PLWUxNUY2RTBKNVNaeHN0N3FNbzNTVmZjRWt3bVpsb2tvOUM4RGJQd18xOVZNS0JDUWozZlRuTQ?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Thu, 17 Dec 2026 07:47:24 GMT",
+      "fecha": "Wed, 16 Dec 2026 00:20:10 GMT",
       "imagen": ""
     }
   ]
