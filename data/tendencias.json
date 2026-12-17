@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-17T13:52:31.392965-04:00",
-  "hora": "13:52",
+  "updated": "2026-12-17T14:02:58.634240-04:00",
+  "hora": "14:02",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lotería real",
+      "trafico": "2000+",
+      "noticia": "El segundo premio de la Lotería Nacional, agraciado con 120.000 euros al número, cae en Palma del Río",
+      "enlace": "https://www.abc.es/espana/andalucia/cordoba/segundo-premio-loteria-nacional-agraciado-120000-euros-20261212183951-nts.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKzpl2qFxKlMhy46NYkFN_-jV4HZmjwtdsrbK5yRBrHmGn6F1CrynyFyLVrd4"
+    },
     {
       "termino": "real de hoy",
       "trafico": "1000+",
@@ -29,9 +36,9 @@
     {
       "termino": "campocorto",
       "trafico": "200+",
-      "noticia": "Ángel Feliz emerge como pieza clave en el campocorto del Licey",
-      "enlace": "https://www.superregional.com/noticias/angel-feliz-emerge-como-pieza-clave-en-el-campocorto-del-licey",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1TZNet7wf8awFPOfG70RdLMt6nKhrZbTeKYjqzklc4lWaLbXqTzzgC50x_j4"
+      "noticia": "El Licey entrega el campocorto a Ángel Feliz, una joya de 19 años",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/el-licey-usa-en-el-campocorto-a-angel-feliz-una-joya-de-19-anos-/3751811",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtLMYtKNyZPdGMB1Av6kclDxA4fN6NgnYyTXvdVEgaTQNzlPXlyeuVFxsvBvI"
     },
     {
       "termino": "geraldo perdomo",
@@ -57,9 +64,9 @@
     {
       "termino": "rockets - bucks",
       "trafico": "100+",
-      "noticia": "597d54f9199773758a75f30ba883597ba004cda7dc77e39f3b1182246f0474da",
-      "enlace": "https://medicinehatnews.com/sports/national-sports/2026/12/16/rockets-beat-bucks-122-111-to-bounce-back-after-losing-2-straight-games/attachment/597d54f9199773758a75f30ba883597ba004cda7dc77e39f3b1182246f0474da/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnKItyrSvNkPLfQ-hWw7bMOtIuaPMU3is4duwMmBec8rrow7SJtF2pLp3bw_Y"
+      "noticia": "Game Recap: Rockets 122, Bucks 111 (Dec. 16)",
+      "enlace": "https://www.nba.com/watch/video/game-recap-rockets-122-bucks-111-dec-16",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQU0eISThKyAgU-flGcinptyeXWJyFw-tJuyAMh2FCqo30l1ClX6vqQpbAb3I"
     },
     {
       "termino": "pelicans - knicks",
@@ -67,13 +74,6 @@
       "noticia": "NO.pelicansknicks.121726.1273-2.JPG",
       "enlace": "https://www.nola.com/no-pelicansknicks-121726-1273-2-jpg/image_2f70d87a-4090-5a8a-b2b3-6de0adcfeafc.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6trQDuyKGFHXcjNsoompJkjIKFOcsLv_mBGvXq0_ZueJtumjpXwZgGLpeaYg"
-    },
-    {
-      "termino": "raptors - spurs",
-      "trafico": "200+",
-      "noticia": "San Antonio Spurs vs. Toronto Raptors Live Score and Stats - December 16, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_SA@TOR/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWSYsT2AloWsxSVLIaC9Ex-YFRf3wblKewsNgtzG85OVH5-uWBb3DqffVV43Q"
     }
   ]
 }
