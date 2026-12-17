@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-17T18:03:56.419078-04:00",
-  "hora": "18:03",
+  "updated": "2026-12-17T18:14:20.859503-04:00",
+  "hora": "18:14",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real madrid vs",
+      "trafico": "500+",
+      "noticia": "¿Quién es más favorito para la Champions, Madrid o Barça?",
+      "enlace": "https://as.com/futbol/champions/quien-es-mas-favorito-para-la-champions-madrid-o-barca-f202612-n/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUX80YYcvXA6Esw-X8ZmmWS8abgGF-hmBjkrGTiAKtFpDwUh4ZGnxuKouv-xQ"
+    },
     {
       "termino": "real madrid",
       "trafico": "2000+",
@@ -15,16 +22,16 @@
     {
       "termino": "granada - athletic",
       "trafico": "200+",
-      "noticia": "Granada vs Athletic Club: Copa del Rey stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/cm2kl77j12e3t",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "real ávila - real madrid",
-      "trafico": "5000+",
-      "noticia": "Ávila-Real Madrid: Copa del Rey begins",
-      "enlace": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS17GtR_Q84_EZJFmxEb-soyj44NzsLYouvgJWdgNege6RRjjxAju_k1SlqS3Q"
+      "trafico": "10000+",
+      "noticia": "Real Ávila vs Real Madrid: Copa del Rey stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/cqr7gkkr9j8jt",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM0NKo_65Pk-Q-RuHkqXyCAJSnk5xVvzgObxNE6Cd7GPtlaHmGIhZf2RmjI7k"
     },
     {
       "termino": "lotería real",
@@ -36,9 +43,9 @@
     {
       "termino": "liga de béisbol profesional de la república dominicana",
       "trafico": "500+",
-      "noticia": "Juan Francisco: el día que se convirtió en el rey de jonrones de Lidom",
-      "enlace": "https://momentodeportivord.com/juan-francisco-el-dia-que-se-convirtio-en-el-rey-de-jonrones-de-lidom/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJDGfkbxlSDmrk9nfqQ2ENKhVRdBif3-2dtMAznWntv_H6dSydf9TeTi1Ns-c"
+      "noticia": "Licey empata con Leones en 2do; Gigantes del Cibao y Aguilas igualados en 4to",
+      "enlace": "https://hoy.com.do/deportes/beisbol/licey-empata-leones-2do-gigantes-cibao-aguilas-igualados-4to_1112138.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpY2xsfaszkKlhFFnDWowmTH8nGisyV_p1VYsW31HziYBoGeyvsKZ6Jz65he8"
     },
     {
       "termino": "luka doncic",
@@ -67,13 +74,6 @@
       "noticia": "Cavan Biggio firma con las Águilas Cibaeñas en Dominicana",
       "enlace": "https://www.mlb.com/es/news/cavan-biggio-firma-con-las-aguilas-cibaenas-en-dominicana",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6qZ9PhPousEZEjgZLHUdHHa8S10Ovb-Rqae1UN8njBbKqu3NTSBOfjpyzgdY"
-    },
-    {
-      "termino": "vladimir guerrero jr",
-      "trafico": "100+",
-      "noticia": "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
-      "enlace": "https://www.espn.com.do/beisbol/beisbolinvernal/nota/_/id/17644961/lidom-licey-aguilas-perdomo-guerrero-jr-cerca-de-debut",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDqSR0gNxd46RX5hw8LMSiefwaxLMzY5G_3x8k-OtKG1GE3N3_7atglYZ-Cw"
     }
   ]
 }
