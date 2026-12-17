@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-17T13:31:37.601815-04:00",
-  "hora": "13:31",
+  "updated": "2026-12-17T13:42:04.451199-04:00",
+  "hora": "13:42",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "real de hoy",
+      "trafico": "1000+",
+      "noticia": "Mou da la alegría de su vida a Naasei, el niño que descargaba camiones",
+      "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/17/mou-da-alegria-vida-naasei-nino-descargaba-camiones.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX1-RyE6DxT9nbk-9-PSnOS8VnOihZKd415EFoZjkPwKxEUzeYEReqyNDCsjE"
+    },
+    {
       "termino": "liga de béisbol profesional de la república dominicana",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "LIVE: Toros del Este @ Tigres del Licey | 16/12/2026",
       "enlace": "https://www.mlb.com/es/video/lidom-live-toros-vs-licey-251715",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_hJEwaYz4uOlsVpaVpXzPhr18X_FM3BsdtMp6XKMMrJwIIxKv-v-09ycOPlQ"
@@ -67,13 +74,6 @@
       "noticia": "San Antonio Spurs vs. Toronto Raptors Live Score and Stats - December 16, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_SA@TOR/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWSYsT2AloWsxSVLIaC9Ex-YFRf3wblKewsNgtzG85OVH5-uWBb3DqffVV43Q"
-    },
-    {
-      "termino": "lotería leidsa",
-      "trafico": "2000+",
-      "noticia": "Resultados Leidsa: Números ganadores 15 de diciembre 2026",
-      "enlace": "https://cdn.com.do/evergreen/resultados-leidsa-numeros-ganadores-15-de-diciembre-2026/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVwDMEW5xqhyuyhwnzAYSuMFKVoz91NgPc43X3c0Iu-FsD11kFCnYc0NzmHu4"
     }
   ]
 }
