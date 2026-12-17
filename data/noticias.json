@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-17T07:55:07.289644-04:00",
-  "hora": "07:55",
+  "updated": "2026-12-17T08:05:41.159139-04:00",
+  "hora": "08:05",
   "fecha": "17/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "Jefe policial de Puerto Rico matiza sus declaraciones sobre RD y el narcotráfico - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcnVUUkVjdUVGZC1Jd2pIUXIweXdJcVVQZ2pZM3Q1QWxUU05obEpuSjFKRWQ3QUl2V3FnQzdXOTMycFF2dlh3M3dLSENtWmNmc2tPNHk0VkFYb0huZFA3T0R4RVpMcG13dUh6RVIwbklZdElnWXpzM1FlNnVsSjBiMUpSNzYydmc5MmhmODF4cUl2TTVYZ2hNcWE0WUJkaXFYYmVhNjVIcmNoRjZQMEpxOC1SV3pGTGl2eDl0VHFtQU1WZ9IBxwFBVV95cUxNbVBibXotLUtCYmloc0xKNUZHdWluR0p3bHA1a05zMllsV0lza0l3UkkwUXZPZFcxQk5ZaTNNc3hWYUczN05jTVRZY1hvNU1JRWM3NU1HaW5uM3UtRnV1RmhfdGcyRkNUWHhISEpnRVd3U0phMC1zcnh5d0xUeV9hc1d5Uy0xT3dfemJBT2RYQW1fczc1ZU9kajhyblFnWWZZS2xxYTlyM3pNTFFCR2Eya3FiTm14aHNHRnR5VkRJS0w0VmFsSnI4?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 02:29:00 GMT",
-      "imagen": "https://resources.diariolibre.com/images/2026/12/15/joseph-gonzalez-falcon-x-230b7d21-focus-0-0-1200-675_wam.jpg"
-    },
     {
       "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
       "fuente": "El Nacional — La voz de todos",
@@ -19,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
       "imagen": ""
+    },
+    {
+      "titulo": "Jefe policial de Puerto Rico matiza sus declaraciones sobre RD y el narcotráfico - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcnVUUkVjdUVGZC1Jd2pIUXIweXdJcVVQZ2pZM3Q1QWxUU05obEpuSjFKRWQ3QUl2V3FnQzdXOTMycFF2dlh3M3dLSENtWmNmc2tPNHk0VkFYb0huZFA3T0R4RVpMcG13dUh6RVIwbklZdElnWXpzM1FlNnVsSjBiMUpSNzYydmc5MmhmODF4cUl2TTVYZ2hNcWE0WUJkaXFYYmVhNjVIcmNoRjZQMEpxOC1SV3pGTGl2eDl0VHFtQU1WZ9IBxwFBVV95cUxNbVBibXotLUtCYmloc0xKNUZHdWluR0p3bHA1a05zMllsV0lza0l3UkkwUXZPZFcxQk5ZaTNNc3hWYUczN05jTVRZY1hvNU1JRWM3NU1HaW5uM3UtRnV1RmhfdGcyRkNUWHhISEpnRVd3U0phMC1zcnh5d0xUeV9hc1d5Uy0xT3dfemJBT2RYQW1fczc1ZU9kajhyblFnWWZZS2xxYTlyM3pNTFFCR2Eya3FiTm14aHNHRnR5VkRJS0w0VmFsSnI4?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 02:29:00 GMT",
+      "imagen": "https://resources.diariolibre.com/images/2026/12/15/joseph-gonzalez-falcon-x-230b7d21-focus-0-0-1200-675_wam.jpg"
     },
     {
       "titulo": "Superintendente de la Policía aclara expresiones sobre República Dominicana y el narcotráfico - NotiCel",
@@ -45,14 +45,6 @@
       "imagen": "https://almomento.net/wp-content/uploads/2026/12/esgrima.jpeg"
     },
     {
-      "titulo": "Dólar hoy en República Dominicana: precio y cotización de la divisa este jueves 17 de diciembre de 2026 - Clarin.com",
-      "fuente": "Clarin.com",
-      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd3BtZmNJeXdPa244SG96bGd6WUlaS0FuMmVpeUg1QW03T2ozbjVIOXdRM0dnbzJkeldYQXFtZ3dOQWtjZEVMbVJsaVRLNF9aYWxUV3NkaDQ5VzQzeVlTMXFrWERiREwtMXo3MFlDZHd4S2h1M0FpcHlJRXg2dHMzeVJjLXUzXzdoV09QTWZlQ0FzdlVMR2wtYTJwZFpRbGdPSXQ2SEhKLUlTVG5sZm5mLUloMDlsWl9FU25TX0ZONGZlR1BIWko0YV81Q181OEZfS0x6N0lvS0c0WURfVTFpMmpBdDN1OG_SAewBQVVfeXFMTlM2aDNObG8yR2lrZHBaVzBJVmRWZS1yWGVIOUVLSERjYkljUGI3WnpvY0lKZjNHSjF0VTJKZWxFVjJMYzRoZmxwQ1l2VjBwbFRyZkpwWGRJVkhIS3U4Sl9TU2N5OEZJajlhQ0Z6TnBIVkUzOTBiam1ObmVFeEV1cTRRUmsxWGZlTEpnMWxmRkh2SHc4OG1fdU00UG9FTHNGRmNfVGlLdXFjU2MzUERzQTZBMHBrSUtqQlV3YkRIMFQwampEQzZMd04wYTNfcUl4Vk5HMUxPUDI3c0h2MEN2Y3V1N3hJb0FaMkFSUjk?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 17 Dec 2026 10:40:07 GMT",
-      "imagen": "https://www.clarin.com/img/2019/11/29/W92lPof3_1256x620__1.jpg"
-    },
-    {
       "titulo": "República Dominicana lanza un plan para sus adultos mayores: pensiones, cuidados y un país que envejece más rápido de lo previsto - Infobae",
       "fuente": "Infobae",
       "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUy1KcjdFcDNiTWJCakduc1ZuMExKSmxuOVRUcGpRVU5vWWtlNEhvMU1nUTVzeUZ6X3E4NThVOWN6bC16MTZRNFBxbUJ5Szk4dWhEVU01RTN6ZXFBOHRWOUtSU0lfRjNOWG5jQWJ5V3JIMi1CejR6QTczSDl5T2pINDlzLW9YakJtNHplUGhCZkNqTHBSNkp3R3A5OW5FWHA0TFk0c1I0M25ITFBtbWZJbXRqUWJ2WERSWDdvVlNqNHhUSXRoMi1FTTgzX2F4YzBkRFNZUjdSQXhvTlpSQVhsbDE5YmFCWE03Wk5tRG9KaDNueXhsS0huLWxvVG8zdFFmcXo3aFVmY0Z4TjVZekJUS2Z30gGsAkFVX3lxTE1ra3pEczJHdTYyc3k5VXd0QjRzM1dqdGl5V1BFYUxhTnN2d0N2cWV6ZEVONlZhNW54bTVRQXBGNkhFRndQVkwzNU03Y0g2VzVCVDdCajZMdVBkaUhkUXFMOFJqWlJKRG5pVm1NQ2VGTzlpbTM4bHcyMGJ2UnBZajlsZFl3MURXbzRLTm9tcU00aFBrLUxHVTl1NUxZZThoMm9TSWR6dXA2c2tzYm5tN1JndlB2VlNtT09HVFp6OEVGbjBkNllITjJDaHpUN3VUcDlOZGV0Z3dVdG5Ua2RKR0JTaERZemZWbTlSeEE2dEU1MjZ4cVpCVTRSMDF3SzRNbDFlNG1HbF83NGdSd0xGUEEydUIxZ0luVHZ6Y2l0Rzc3SmVaWDNEVFpndWhzTw?oc=5",
@@ -61,12 +53,12 @@
       "imagen": ""
     },
     {
-      "titulo": "República Dominicana avanza a semifinal del Campeonato Panamericano U10 en Panamá - El Nuevo Diario",
-      "fuente": "El Nuevo Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFlhQ3NDdXhsRExsSk1yN2FjYTZha255UEFvdW02dEpYNHJhaWExYzFXR09VWi11NmFzMDMwVnYwRUpZM0YybWgyQXYxUHRacmY1WDJOT09TdjRMNnk5c0lOVkYxdThBM0FzNVJwcUYwNDU1ZF9jZnB6Q1ZVekIyaS1zZks5WDdIOWNUZkFNMkJ1VWlLNEoxV1VMSm11bFo0TnVXRVRxUEJDU2FlS0RxWg?oc=5",
+      "titulo": "Dólar hoy en República Dominicana: precio y cotización de la divisa este jueves 17 de diciembre de 2026 - Clarin.com",
+      "fuente": "Clarin.com",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd3BtZmNJeXdPa244SG96bGd6WUlaS0FuMmVpeUg1QW03T2ozbjVIOXdRM0dnbzJkeldYQXFtZ3dOQWtjZEVMbVJsaVRLNF9aYWxUV3NkaDQ5VzQzeVlTMXFrWERiREwtMXo3MFlDZHd4S2h1M0FpcHlJRXg2dHMzeVJjLXUzXzdoV09QTWZlQ0FzdlVMR2wtYTJwZFpRbGdPSXQ2SEhKLUlTVG5sZm5mLUloMDlsWl9FU25TX0ZONGZlR1BIWko0YV81Q181OEZfS0x6N0lvS0c0WURfVTFpMmpBdDN1OG_SAewBQVVfeXFMTlM2aDNObG8yR2lrZHBaVzBJVmRWZS1yWGVIOUVLSERjYkljUGI3WnpvY0lKZjNHSjF0VTJKZWxFVjJMYzRoZmxwQ1l2VjBwbFRyZkpwWGRJVkhIS3U4Sl9TU2N5OEZJajlhQ0Z6TnBIVkUzOTBiam1ObmVFeEV1cTRRUmsxWGZlTEpnMWxmRkh2SHc4OG1fdU00UG9FTHNGRmNfVGlLdXFjU2MzUERzQTZBMHBrSUtqQlV3YkRIMFQwampEQzZMd04wYTNfcUl4Vk5HMUxPUDI3c0h2MEN2Y3V1N3hJb0FaMkFSUjk?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Thu, 17 Dec 2026 00:04:43 GMT",
-      "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/CEB06B88-F8BE-4E30-8757-B23C958CD126.jpeg?resize=1170%2C732&quality=100&ssl=1"
+      "fecha": "Thu, 17 Dec 2026 10:40:07 GMT",
+      "imagen": "https://www.clarin.com/img/2019/11/29/W92lPof3_1256x620__1.jpg"
     },
     {
       "titulo": "República Dominicana frente a Estados Unidos: ¿estamos viendo el escenario completo? - Diario Libre",
@@ -77,12 +69,12 @@
       "imagen": "https://resources.diariolibre.com/images/2021/12/16/26-d1faf40e-focus-0-0-240-240.jpg"
     },
     {
-      "titulo": "El extraño caso de gemelas panameñas declaradas de forma fraudulenta en República Dominicana - Listín Diario",
-      "fuente": "Listín Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZVMxWjFrMEpZUkNLVzRJbm1IUG5WdjltSVJTOHlPY2ZLc3pkcGNmRXF3bXRUclg2MFNBeUFxNVBkTWlsZGtDUXBLQ2lfeHdOSDVQSTlyTXcxZWtiMzkxZVhJNkNvWTJxOVdRR3JpVlBVeXAxUGxmTVpuWmg0b1Z0eVpoakhBdGthYVJRN2FvNkt0SHF2QlZHVVhJWEdYeHY4VmdMcFN6eFRhZ2lYci15U2Y0Umdxa2N3SXF6V0FCMF9jc1dUNTNEa3JuV0hvUnlnTGtnTkNWTGU1TFHSAeABQVVfeXFMT2ZHYkxBblFaM0dfSXg3YVc0OWRxUnNWd0xCMkUtSHJlcFFUV3JXTGxLWjQ3cjNhVDhpY2hnT1NsVmNGaFpPalNyNDg5MlhJVDlHTV82M0FkLXFmcThuU29XN1JIWjBSSGdrdVRLVDI1THhrT0ttNFZWOWpOOHpqTlkxaTl5Vi1vRDJKaERGX3Y3MHVtaUxLX1RiLTdhZlpHbTdPTWZlcDlLT0FIUkZCNFhyYVh6N2lCVnpGVkV3VmF3UkNnOGVsN1FrdU54cy16YUY4XzQxYUZJX2Vad3UteWk?oc=5",
+      "titulo": "República Dominicana avanza a semifinal del Campeonato Panamericano U10 en Panamá - El Nuevo Diario",
+      "fuente": "El Nuevo Diario",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFlhQ3NDdXhsRExsSk1yN2FjYTZha255UEFvdW02dEpYNHJhaWExYzFXR09VWi11NmFzMDMwVnYwRUpZM0YybWgyQXYxUHRacmY1WDJOT09TdjRMNnk5c0lOVkYxdThBM0FzNVJwcUYwNDU1ZF9jZnB6Q1ZVekIyaS1zZks5WDdIOWNUZkFNMkJ1VWlLNEoxV1VMSm11bFo0TnVXRVRxUEJDU2FlS0RxWg?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Tue, 15 Dec 2026 14:43:19 GMT",
-      "imagen": ""
+      "fecha": "Thu, 17 Dec 2026 00:04:43 GMT",
+      "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/CEB06B88-F8BE-4E30-8757-B23C958CD126.jpeg?resize=1170%2C732&quality=100&ssl=1"
     },
     {
       "titulo": "‘¡Aaachú!’ - Remolacha",
@@ -90,6 +82,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IZG5XWlJNalR1SmdvQ1VGYUlZd3NJc1p3SXNJVUd0aEtvZ2poUzQxRDdLUm9YQk9yV2NHaWRiY0Z1WFo4M2lmdnIzUGhRQdIBU0FVX3lxTE1uRXdQb2tmcExpYUhybjZpN0poUXVTWTR4M3A5c1RQdktUVUpiVFdVdlVvMDAzaVdiVHdSQm5GdGpGcDlyM3R0RUp4ZlViRFFJZDY0?oc=5",
       "dominio": "news.google.com",
       "fecha": "Thu, 17 Dec 2026 10:52:33 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "El extraño caso de gemelas panameñas declaradas de forma fraudulenta en República Dominicana - Listín Diario",
+      "fuente": "Listín Diario",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZVMxWjFrMEpZUkNLVzRJbm1IUG5WdjltSVJTOHlPY2ZLc3pkcGNmRXF3bXRUclg2MFNBeUFxNVBkTWlsZGtDUXBLQ2lfeHdOSDVQSTlyTXcxZWtiMzkxZVhJNkNvWTJxOVdRR3JpVlBVeXAxUGxmTVpuWmg0b1Z0eVpoakhBdGthYVJRN2FvNkt0SHF2QlZHVVhJWEdYeHY4VmdMcFN6eFRhZ2lYci15U2Y0Umdxa2N3SXF6V0FCMF9jc1dUNTNEa3JuV0hvUnlnTGtnTkNWTGU1TFHSAeABQVVfeXFMT2ZHYkxBblFaM0dfSXg3YVc0OWRxUnNWd0xCMkUtSHJlcFFUV3JXTGxLWjQ3cjNhVDhpY2hnT1NsVmNGaFpPalNyNDg5MlhJVDlHTV82M0FkLXFmcThuU29XN1JIWjBSSGdrdVRLVDI1THhrT0ttNFZWOWpOOHpqTlkxaTl5Vi1vRDJKaERGX3Y3MHVtaUxLX1RiLTdhZlpHbTdPTWZlcDlLT0FIUkZCNFhyYVh6N2lCVnpGVkV3VmF3UkNnOGVsN1FrdU54cy16YUY4XzQxYUZJX2Vad3UteWk?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 15 Dec 2026 14:43:19 GMT",
       "imagen": ""
     },
     {
