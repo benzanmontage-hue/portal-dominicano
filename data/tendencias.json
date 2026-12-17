@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T22:04:37.616744-04:00",
-  "hora": "22:04",
+  "updated": "2026-12-16T22:14:57.745045-04:00",
+  "hora": "22:14",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -20,18 +20,11 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDli6uszQ_lrkElBD1qT3vVoTuFTjgGV00V__w4Lkndu5dcdZoLFFnxikJUvU"
     },
     {
-      "termino": "warriors - pacers",
-      "trafico": "100+",
+      "termino": "pacers - warriors",
+      "trafico": "1000+",
       "noticia": "What We Know About Tyrese Haliburton’s Status Ahead of Matchup with Steph Curry, Warriors",
       "enlace": "https://www.si.com/nba/pacers/onsi/what-we-know-about-tyrese-haliburton-s-status-ahead-of-matchup-with-steph-curry-warriors-01m9zbphg2pj",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSsrkO87hzmBE_-sQc9WbwajAggIcTpX29dUu3e5sJH3g0f2Izc_5l17JOfJ8"
-    },
-    {
-      "termino": "pacers - warriors",
-      "trafico": "1000+",
-      "noticia": "Red-hot Stephen Curry leads Warriors into matchup with Pacers",
-      "enlace": "https://www.cbssports.com/nba/news/red-hot-stephen-curry-leads-warriors-into-matchup-with-pacers/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFT_Dkj0oKHIoplmc2s61XhlWhN0uLi0GYqSS-V2bMDoKf2_xzaz8fzESz6k"
     },
     {
       "termino": "liga de béisbol profesional de la república dominicana, inc. (lidom)",
@@ -70,10 +63,17 @@
     },
     {
       "termino": "carolina mejía",
+      "trafico": "1000+",
+      "noticia": "Envían a prisión a dos hombres por sustituir a Carolina Mejía por el Chey en foto de Luis Abinader",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/16/prision-preventiva-por-manipular-foto-de-abinader-y-carolina-mejia/3751477",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXsu3uegcd4ThwyTxympARyYRInoUUJPmMPWvxLN4z0vqNanvykN_sueECn-4"
+    },
+    {
+      "termino": "ropa",
       "trafico": "500+",
-      "noticia": "Prisión preventiva para dos hombres investigados por generar y publicar imagen alterada del presidente de la República",
-      "enlace": "https://pgr.gob.do/prision-preventiva-para-dos-hombres-investigados-por-generar-y-publicar-imagen-alterada-del-presidente-de-la-republica/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5CtaWXN68mL8dGczJeyh9oHU_L1-PELXsWKA4ntsYKgZZxJSomnbZbXxAg-o"
+      "noticia": "Incautan 50 paquetes de presunta marihuana procedentes de Nueva York en el puerto de Haina",
+      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/16/incautan-paquetes-de-presunta-marihuana-en-el-puerto-de-haina/3751241",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX-oNBCxLGPkPAKuLYv91OAvPPUvpbb83APQbKqxvIvnKpWk4iiI_NaqdGlmE"
     }
   ]
 }
