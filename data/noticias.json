@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-17T10:32:54.072611-04:00",
-  "hora": "10:32",
+  "updated": "2026-12-17T10:43:33.745517-04:00",
+  "hora": "10:43",
   "fecha": "17/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
-      "fuente": "El Nacional — La voz de todos",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
-      "imagen": ""
-    },
     {
       "titulo": "Jefe policial de Puerto Rico matiza sus declaraciones sobre RD y el narcotráfico - Diario Libre",
       "fuente": "Diario Libre",
@@ -21,12 +13,20 @@
       "imagen": "https://resources.diariolibre.com/images/2026/12/15/joseph-gonzalez-falcon-x-230b7d21-focus-0-0-1200-675_wam.jpg"
     },
     {
-      "titulo": "Superintendente de la Policía aclara sus expresiones sobre República Dominicana y el narcotráfico - El Vocero de Puerto Rico",
-      "fuente": "El Vocero de Puerto Rico",
-      "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMkpYUDhPa3A4eEZmelNldU1TLXNZWjhBSFRNQ255aTh3b3QyZDNHQTMtTmdvNFJ6YXQ4Z2FXVHNQaDJneUotN0RqaFhvUlZDMWhLNlFxTlduZUlwZ2FMb1BWSEVhRHAtUTY2a2ZMNlhXdnphWXpkU05TVV9zR05yNUJQd0tBVzVfUVBCUThoY25oZXdhdjJIbmZqZS1MaE9PVFUwTzBhOTl2SXhSYmNuVzg4ZUQtM2o3WVhPMXlOUF9CbzBFQ3ZuYVgxQllndlQ2cEtrcjhUdVUtc3pmcnYyMlRIQkplXzhzMkVBTlM4SkE4cnU3X0tVWjFYX1pMU01XSndDVkp2MNIBjAJBVV95cUxNdjNmVkV1dFN5U1Y0aFJpMVRQZ1dKS2xJSk1kN2IyU0h4cTBuU1lyV2dMbUZNczlaSzlrZHpWNHdKalg5bm9UUlJ4QkVkMzZSVDRDa2Z5eFFoR0NfWG1GRFVzNXd2NnQ5RVRFdHVXZXNxNUc0UDdHWGFicnMtTEgyenZqNmdvRkVMZnVFLVdHSUtyTFcyc1FySVBtZ0owNlRDeDhaLWM4SWxfMVV6T1l0dlRJVTNSRER3NnFkOFFab2RsZFJ6am96MGJ5TDdNRXctSW1EenlkcDlGc0RiYmpqanVCbTZIVWlHNFJhV0dlS3A1U1ZVOS1jTXRhdGdPZjVha0l2MFVRYmhKRnRv?oc=5",
+      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
+      "fuente": "El Nacional — La voz de todos",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Tue, 15 Dec 2026 22:38:00 GMT",
-      "imagen": "https://bloximages.newyork1.vip.townnews.com/elvocero.com/content/tncms/assets/v3/editorial/6/f6/6f6a7c6b-7a35-468f-97e8-db7b5bab77ac/6ada807f83aad.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
+      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Joseph González aclara expresiones sobre República Dominicana - Metro Puerto Rico",
+      "fuente": "Metro Puerto Rico",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSG5nMktBVjlmMjZOUGphRGxmXzhfMDBSVUxUS214VG1FbnVuckJsNXN6UGxPUnBYMHhSeEdPaVpkUFlYYS1sa21YX2k2a1hhWXFUaWhRYm1VOFk3eWZHam5nVkVaZm90Vkt5QWhXWHJmYmpLWFY4S1lGbWZTLVFwcXhEcnNTZ29EMVQtdF9HZmc2dldDUWliNHlvd2EwMlVzWVNhSWhn?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 00:58:04 GMT",
+      "imagen": "https://www.metro.pr/api/image/NJNH4DX72JGEDEW7HMF4YHYLOE.jpg?w=1200&h=630"
     },
     {
       "titulo": "Yaxel Lendeborg reafirma su compromiso con República Dominicana - ESPN Deportes",
@@ -34,14 +34,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOODdRaC10MlgyZElYXzZRajU2NW1KRE40dU81YW41MGRoVGJtbXRMdm5VUzA3dkxkaGxJV21EVDY3MkttbVNlTDAwRHJidWxzOGp6R3pCOXJjeHBodURXMTAyM0EtdXFXSkpkblBTcHNXSWM1aGdPcnROUlhaV2NuOGxxbW16Z3JmaEQ0aE03ZjRZM29Vd2lrWlJJaWsxbDRpQkNvSnJfR3k5WGRiOHd5Vy0zdFRKMnE3YkdKdQ?oc=5",
       "dominio": "news.google.com",
       "fecha": "Wed, 16 Dec 2026 18:36:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Ministra Faride Raful encabeza juramentación de 168 nuevos dominicanos procedentes de 26 países - Presidencia de la República Dominicana",
-      "fuente": "Presidencia de la República Dominicana",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMzJXeGlEWW5iVWJud3pLVDBVZTVOVlFwLTNKbTBxWFNtUnBzdzBtaEo2MnVxS2dHN1ZxUmUyRXM2T1ZOYVhUc25OZTRiRWRUTVZQbmdVamlPeE9sNEo1UTd4THNBaUZUcG1HWUFJMHpfRXhjQkJKMlBDUDVJNDRUSmV4VDlHX3N0a0s3bmJPWlA4SENDZ2pQa1k0bXRac3NNODlaa2R4TGFuWDA3azBYNHFScHNhNEc2WDNWYUdFOUlWQQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 17 Dec 2026 12:50:10 GMT",
       "imagen": ""
     },
     {
@@ -114,7 +106,7 @@
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZVMxWjFrMEpZUkNLVzRJbm1IUG5WdjltSVJTOHlPY2ZLc3pkcGNmRXF3bXRUclg2MFNBeUFxNVBkTWlsZGtDUXBLQ2lfeHdOSDVQSTlyTXcxZWtiMzkxZVhJNkNvWTJxOVdRR3JpVlBVeXAxUGxmTVpuWmg0b1Z0eVpoakhBdGthYVJRN2FvNkt0SHF2QlZHVVhJWEdYeHY4VmdMcFN6eFRhZ2lYci15U2Y0Umdxa2N3SXF6V0FCMF9jc1dUNTNEa3JuV0hvUnlnTGtnTkNWTGU1TFHSAeABQVVfeXFMT2ZHYkxBblFaM0dfSXg3YVc0OWRxUnNWd0xCMkUtSHJlcFFUV3JXTGxLWjQ3cjNhVDhpY2hnT1NsVmNGaFpPalNyNDg5MlhJVDlHTV82M0FkLXFmcThuU29XN1JIWjBSSGdrdVRLVDI1THhrT0ttNFZWOWpOOHpqTlkxaTl5Vi1vRDJKaERGX3Y3MHVtaUxLX1RiLTdhZlpHbTdPTWZlcDlLT0FIUkZCNFhyYVh6N2lCVnpGVkV3VmF3UkNnOGVsN1FrdU54cy16YUY4XzQxYUZJX2Vad3UteWk?oc=5",
       "dominio": "news.google.com",
       "fecha": "Tue, 15 Dec 2026 14:43:19 GMT",
-      "imagen": ""
+      "imagen": "https://listindiario.com/files/main_image/uploads/2026/07/13/6a558c8d5e9f6.jpeg"
     },
     {
       "titulo": "Una falsa maternidad convirtió a gemelas panameñas en \"dominicanas\" - El Nacional — La voz de todos",
@@ -122,6 +114,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkR3SmU3cl9hLWI3RUJKbU83RzVzbVo4U3MyblNtU1cydE5RVnZkdVhBUGY3NmdXU1hlUzNUeUJEOFoxZ1RDblQzWklEUFRzcXVTRmtOZ01mcFRSV3JFSTl3d2tYSTFlV0g0NW84ODBZdS1GbWJrZXo0am1ncXhkZWVxcnl4Rl9SVjBwdk53OGQtZ3F4OUlUek51bUc5VWppRkhaTEdYZEJRSkl5VElyVkVVWGFLdVhhR2fSAb8BQVVfeXFMTjZzekFITWFEc3lGbTV1cmdHRUdhZnFUSzUxMGVwQktsa0xIV0RmaWQ1bDR1YzQ5V1VnWDVtSmhwdnpxcTdzb0tOTXhaQlNtTldVbmJvSW1wRHdBZzdvNkt5TzkyUWhIQUc0MG9kaF9RVVU4MDdHaDh3aWVkUGJTa01ydVE4bDlyMFpUUk1Ra1hkOW10c3hyTzVkYnBfLWxEU3lfeUtwc3hSRXYyUk9IRTRNWWc1cllrbEI0RmstbGc?oc=5",
       "dominio": "news.google.com",
       "fecha": "Mon, 14 Dec 2026 19:40:21 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Hondureña destaca entre graduados de policía en República Dominicana - Diario La Tribuna",
+      "fuente": "Diario La Tribuna",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWExqdXJzMVYtZG1xdS1NYzFEdUxvY2tWQzBKdmxnYnlNT1NZXzAyNk42WUJQZmpEV1FneURLbzZ5VGpPQUpUQkxaSzJic1pvWUx5UjFtemVGYWF1OXpudU9NQ1A3czRPbDdia3JVWGtqSE9neTkxMG90ZGhhQTE3QnkyT3pkbnl4MF84V25VWklKdzVyQjRiUldYZWl6UUJpR1FsbE1peHY?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 15 Dec 2026 09:01:57 GMT",
       "imagen": ""
     }
   ]

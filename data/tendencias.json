@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T10:32:48.600040-04:00",
-  "hora": "10:32",
+  "updated": "2026-12-17T10:43:26.647089-04:00",
+  "hora": "10:43",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -14,7 +14,14 @@
     },
     {
       "termino": "geraldo perdomo",
-      "trafico": "200+",
+      "trafico": "100+",
+      "noticia": "Cavan Biggio firma con las Águilas Cibaeñas en Dominicana",
+      "enlace": "https://www.mlb.com/es/news/cavan-biggio-firma-con-las-aguilas-cibaenas-en-dominicana",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6qZ9PhPousEZEjgZLHUdHHa8S10Ovb-Rqae1UN8njBbKqu3NTSBOfjpyzgdY"
+    },
+    {
+      "termino": "vladimir guerrero jr",
+      "trafico": "100+",
       "noticia": "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
       "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17644961/lidom-licey-aguilas-perdomo-guerrero-jr-cerca-de-debut",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDqSR0gNxd46RX5hw8LMSiefwaxLMzY5G_3x8k-OtKG1GE3N3_7atglYZ-Cw"
@@ -43,9 +50,9 @@
     {
       "termino": "pelicans - knicks",
       "trafico": "200+",
-      "noticia": "NO.pelicansknicks.121726.1273-2.JPG",
-      "enlace": "https://www.nola.com/no-pelicansknicks-121726-1273-2-jpg/image_2f70d87a-4090-5a8a-b2b3-6de0adcfeafc.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6trQDuyKGFHXcjNsoompJkjIKFOcsLv_mBGvXq0_ZueJtumjpXwZgGLpeaYg"
+      "noticia": "NO.pelicansknicks.121726.3828.JPG",
+      "enlace": "https://www.theadvocate.com/no-pelicansknicks-121726-3828-jpg/image_02336f1f-7c37-5fd4-b2e7-6343bee14f19.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjO2y4YXbfStG4Vx_yrqHzqk75Cuhsts_8LILN55K4izanSjBbSJqwfAlMo_M"
     },
     {
       "termino": "raptors - spurs",
@@ -64,16 +71,9 @@
     {
       "termino": "tiempo de mañana",
       "trafico": "20000+",
-      "noticia": "Miércoles con lluvias aisladas en algunas provincias y advertencia por oleaje peligroso",
-      "enlace": "https://listindiario.com/la-republica/20261216/miercoles-aguaceros-tarde-provincias-advertencia-oleaje-peligroso_933985.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Hcgx0EJjynMCq4kXCUde3g8EC8X8yWhWEKnPTRJdzAbEdwcTXfaSJeXA19U"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "500+",
-      "noticia": "Weather Tomorrow USA, Friday, December 18, 2026 – Heavy Rain, Mountain Snow and Colder Temperatures",
-      "enlace": "https://aktualita.co/en/weather/weather-tomorrow-usa-december-18-2026",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC35NoxwJWVk2vmszzW3GPsoaXZ69f901wHIdZkbXSnVyI359Mtck4r_yk2mY"
+      "noticia": "Lluvias pasajeras en sectores de Santo Domingo y zona del Cibao con temperaturas agradables",
+      "enlace": "https://elnacional.com.do/nacionales/lluvias-pasajeras-sectores-santo-domingo-zona-cibao-temperaturas-agradables_589036.html",
+      "imagen": ""
     }
   ]
 }
