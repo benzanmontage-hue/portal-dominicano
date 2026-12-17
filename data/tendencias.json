@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-17T08:05:31.859745-04:00",
-  "hora": "08:05",
+  "updated": "2026-12-17T08:16:03.490160-04:00",
+  "hora": "08:16",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "tiempo",
-      "trafico": "20000+",
-      "noticia": "Miércoles con lluvias aisladas en algunas provincias y advertencia por oleaje peligroso",
-      "enlace": "https://listindiario.com/la-republica/20261216/miercoles-aguaceros-tarde-provincias-advertencia-oleaje-peligroso_933985.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Hcgx0EJjynMCq4kXCUde3g8EC8X8yWhWEKnPTRJdzAbEdwcTXfaSJeXA19U"
-    },
     {
       "termino": "clima de hoy",
       "trafico": "100+",
@@ -21,24 +14,17 @@
     },
     {
       "termino": "loto leidsa",
-      "trafico": "1000+",
-      "noticia": "Joven que ganó RD$40 millones en la lotería quiere abrirse camino en la cosmetología",
-      "enlace": "https://elnacional.com.do/nacionales/joven-gano-rd-40-millones-quiere-abrirse-camino-cosmetologia_588993.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe5JboqF7ssKZYb3L7PSmsURqaZyhl2RKEyhe6nY3t4dMcZpfyaxehEb14tk4"
-    },
-    {
-      "termino": "geraldo perdomo",
-      "trafico": "100+",
-      "noticia": "Cavan Biggio firma con las Águilas Cibaeñas en Dominicana",
-      "enlace": "https://www.mlb.com/es/news/cavan-biggio-firma-con-las-aguilas-cibaenas-en-dominicana",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6qZ9PhPousEZEjgZLHUdHHa8S10Ovb-Rqae1UN8njBbKqu3NTSBOfjpyzgdY"
-    },
-    {
-      "termino": "loteria de hoy",
       "trafico": "2000+",
       "noticia": "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
       "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-14-12-2026-pegaste_1111798.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+    },
+    {
+      "termino": "geraldo perdomo",
+      "trafico": "100+",
+      "noticia": "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
+      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17644961/lidom-licey-aguilas-perdomo-guerrero-jr-cerca-de-debut",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDqSR0gNxd46RX5hw8LMSiefwaxLMzY5G_3x8k-OtKG1GE3N3_7atglYZ-Cw"
     },
     {
       "termino": "facebook",
@@ -64,16 +50,30 @@
     {
       "termino": "pelicans - knicks",
       "trafico": "200+",
-      "noticia": "NO.pelicansknicks.121726.1273-2.JPG",
-      "enlace": "https://www.theadvocate.com/no-pelicansknicks-121726-1273-2-jpg/image_fa5661ff-08e2-56a4-bad5-e048d28ad876.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuTv4cjUX56jMtn2RDhYX-TRGJdA0DvQlkSHlmRsIFtFKmuTNRFyRKMfNAuYs"
+      "noticia": "NO.pelicansknicks.121726.3828.JPG",
+      "enlace": "https://www.theadvocate.com/no-pelicansknicks-121726-3828-jpg/image_02336f1f-7c37-5fd4-b2e7-6343bee14f19.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjO2y4YXbfStG4Vx_yrqHzqk75Cuhsts_8LILN55K4izanSjBbSJqwfAlMo_M"
     },
     {
       "termino": "raptors - spurs",
       "trafico": "200+",
-      "noticia": "Victor Wembanyama: “Nobody knows what it feels like to have a body like mine”",
-      "enlace": "https://www.talkbasket.net/234673-victor-wembanyama-nobody-knows-what-it-feels-like-to-have-a-body-like-mine",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVIxSbPw7F8fLCigwDcoxw2hY3ug-mAx-L7yIOk-DaSgjiNMGQswRA3Bk8RsY"
+      "noticia": "‘Nobody knows what it feels like to have a body like mine’: Wembanyama on evolving his game as Spurs beat Raptors",
+      "enlace": "https://www.arabnews.com/sport/nobody-knows-what-it-feels-like-to-have-a-body-like-mine-wembanyama-on-evolving-his-game-as-spurs-beat-raptors-3016808",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhOsn9F_2Jel4xuPjG9NjdodZpVQ-zv_K6G_DDXrIhuXwSGmuZhQgugPowSLQ"
+    },
+    {
+      "termino": "celtics - wizards",
+      "trafico": "100+",
+      "noticia": "Washington Wizards vs. Boston Celtics Live Score and Stats - December 16, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_WAS@BOS/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnK4TKo522_JDqIBMwKzxZkvvXoDyGcCPtvq1A5NRk2kdIjW3E0LzToQcksIE"
+    },
+    {
+      "termino": "weather tomorrow",
+      "trafico": "500+",
+      "noticia": "Loves Park, IDOT prepare plows ahead of first expected snowfall",
+      "enlace": "https://www.rockfordnewsfirst.com/2026/12/17/loves-park-idot-prepare-plows-ahead-first-expected-snowfall/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTGt8x9j8mDSwVZE5oGH3YHi_Gb_NITroES8rM4F9M5L1b9z2Gif_N_1DeNh0"
     }
   ]
 }
