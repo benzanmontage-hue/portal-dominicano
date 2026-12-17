@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T08:36:52.650776-04:00",
-  "hora": "08:36",
+  "updated": "2026-12-17T08:47:18.396276-04:00",
+  "hora": "08:47",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -28,10 +28,17 @@
     },
     {
       "termino": "geraldo perdomo",
-      "trafico": "200+",
+      "trafico": "100+",
       "noticia": "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
       "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17644961/lidom-licey-aguilas-perdomo-guerrero-jr-cerca-de-debut",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDqSR0gNxd46RX5hw8LMSiefwaxLMzY5G_3x8k-OtKG1GE3N3_7atglYZ-Cw"
+    },
+    {
+      "termino": "vladimir guerrero jr",
+      "trafico": "100+",
+      "noticia": "MLB Players Union Sends Message Ahead of Vladimir Guerrero Jr. Move",
+      "enlace": "https://athlonsports.com/mlb/toronto-blue-jays/mlb-players-association-winter-ball-contracts-vladimir-guerrero-jr-licey-lockout",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVL76E1LWR8og9DtW5v1ENbb43eTYvgek2nTOU6wdB755o6VW78SW5FEC25C0"
     },
     {
       "termino": "facebook",
@@ -49,7 +56,7 @@
     },
     {
       "termino": "timberwolves - lakers",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "31 points in a single quarter, Luka Doncic breaks Kobe Bryant’s record",
       "enlace": "https://www.dukagjini.com/en/2026/12/31-single-quarter-luka-doncic-breaks-kobe-bryants-record/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2nP7sMmC__TZx2CNfE87m13q7dIQWWjjyGlwm4izt4ay9SI5fBOBTLcNEPAQ"
@@ -64,16 +71,9 @@
     {
       "termino": "raptors - spurs",
       "trafico": "200+",
-      "noticia": "Victor Wembanyama: “Nobody knows what it feels like to have a body like mine”",
-      "enlace": "https://www.talkbasket.net/234673-victor-wembanyama-nobody-knows-what-it-feels-like-to-have-a-body-like-mine",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVIxSbPw7F8fLCigwDcoxw2hY3ug-mAx-L7yIOk-DaSgjiNMGQswRA3Bk8RsY"
-    },
-    {
-      "termino": "celtics - wizards",
-      "trafico": "100+",
-      "noticia": "Washington Wizards vs. Boston Celtics Live Score and Stats - December 16, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_WAS@BOS/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnK4TKo522_JDqIBMwKzxZkvvXoDyGcCPtvq1A5NRk2kdIjW3E0LzToQcksIE"
+      "noticia": "Wembanyama left stunned by gruesome Scottie Barnes injury",
+      "enlace": "https://basketnews.com/news-261421-victor-wembanyama-reacts-to-gruesome-scottie-barnes-injury.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-MC2dnxwPv6JmtE5rEowAXJ9c7O5KzS0mK-LuxMVd3AnTfihNdo4ZnXMQ2GA"
     }
   ]
 }
