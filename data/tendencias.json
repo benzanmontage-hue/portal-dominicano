@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-17T11:56:52.994952-04:00",
-  "hora": "11:56",
+  "updated": "2026-12-17T12:07:17.806670-04:00",
+  "hora": "12:07",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "luka doncic",
+      "trafico": "2000+",
+      "noticia": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday s action",
+      "enlace": "https://www.nba.com/news/starting-5-december-17-2026",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoPQIZtTEN6T6yuiAAojyf_r14YBRSNtzKKG89-Kg9weM_A5wBKFrYzw7IK-o"
+    },
+    {
+      "termino": "campocorto",
+      "trafico": "100+",
+      "noticia": "El Licey entrega el campocorto a Ángel Feliz, una joya de 19 años",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/el-licey-usa-en-el-campocorto-a-angel-feliz-una-joya-de-19-anos-/3751811",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtLMYtKNyZPdGMB1Av6kclDxA4fN6NgnYyTXvdVEgaTQNzlPXlyeuVFxsvBvI"
+    },
     {
       "termino": "geraldo perdomo",
       "trafico": "200+",
@@ -25,13 +39,6 @@
       "noticia": "597d54f9199773758a75f30ba883597ba004cda7dc77e39f3b1182246f0474da",
       "enlace": "https://medicinehatnews.com/sports/national-sports/2026/12/16/rockets-beat-bucks-122-111-to-bounce-back-after-losing-2-straight-games/attachment/597d54f9199773758a75f30ba883597ba004cda7dc77e39f3b1182246f0474da/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnKItyrSvNkPLfQ-hWw7bMOtIuaPMU3is4duwMmBec8rrow7SJtF2pLp3bw_Y"
-    },
-    {
-      "termino": "timberwolves - lakers",
-      "trafico": "2000+",
-      "noticia": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday s action",
-      "enlace": "https://www.nba.com/news/starting-5-december-17-2026",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoPQIZtTEN6T6yuiAAojyf_r14YBRSNtzKKG89-Kg9weM_A5wBKFrYzw7IK-o"
     },
     {
       "termino": "pelicans - knicks",
@@ -64,16 +71,9 @@
     {
       "termino": "tiempo de mañana",
       "trafico": "20000+",
-      "noticia": "Jueves con algunos chubascos por débil vaguada y fuerte oleaje",
-      "enlace": "https://listindiario.com/la-republica/20261217/jueves-chubascos-debil-vaguada-fuerte-oleaje_934103.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiZ_NIC2ZyxtRoe4_ePvzSP0535hd8pj91pNjDLT7p_5mmKauqQsnWMGeA8HA"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "500+",
-      "noticia": "Weather Tomorrow USA, Friday, December 18, 2026 – Heavy Rain, Mountain Snow and Colder Temperatures",
-      "enlace": "https://aktualita.co/en/weather/weather-tomorrow-usa-december-18-2026",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC35NoxwJWVk2vmszzW3GPsoaXZ69f901wHIdZkbXSnVyI359Mtck4r_yk2mY"
+      "noticia": "Lluvias pasajeras en sectores de Santo Domingo y zona del Cibao con temperaturas agradables",
+      "enlace": "https://elnacional.com.do/nacionales/lluvias-pasajeras-sectores-santo-domingo-zona-cibao-temperaturas-agradables_589036.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXkFKjhLqNO6HQwHqJMgAx4reOHTw493J90bK5O_gfyfXePyWNaEa8gRsCXSQ"
     }
   ]
 }
