@@ -1,37 +1,72 @@
 {
-  "updated": "2026-12-17T00:50:38.077747-04:00",
-  "hora": "00:50",
+  "updated": "2026-12-17T07:02:29.836227-04:00",
+  "hora": "07:02",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "loto leidsa",
+      "trafico": "1000+",
+      "noticia": "Joven que ganó RD$40 millones en la lotería quiere abrirse camino en la cosmetología",
+      "enlace": "https://elnacional.com.do/nacionales/joven-gano-rd-40-millones-quiere-abrirse-camino-cosmetologia_588993.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe5JboqF7ssKZYb3L7PSmsURqaZyhl2RKEyhe6nY3t4dMcZpfyaxehEb14tk4"
+    },
+    {
+      "termino": "geraldo perdomo",
+      "trafico": "100+",
+      "noticia": "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
+      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17644961/lidom-licey-aguilas-perdomo-guerrero-jr-cerca-de-debut",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDqSR0gNxd46RX5hw8LMSiefwaxLMzY5G_3x8k-OtKG1GE3N3_7atglYZ-Cw"
+    },
+    {
+      "termino": "loteria de hoy",
+      "trafico": "2000+",
+      "noticia": "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
+      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-domingo-14-12-2026-pegaste_1111798.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
+    },
+    {
+      "termino": "facebook",
+      "trafico": "100+",
+      "noticia": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+      "enlace": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTw3UdGdY4V5GLr3QWkNIfTf6qPH0m80G-TTGrNy8FBOFZTpDqEKYWp7wllG0w"
+    },
+    {
+      "termino": "rockets - bucks",
+      "trafico": "100+",
+      "noticia": "597d54f9199773758a75f30ba883597ba004cda7dc77e39f3b1182246f0474da",
+      "enlace": "https://medicinehatnews.com/sports/national-sports/2026/12/16/rockets-beat-bucks-122-111-to-bounce-back-after-losing-2-straight-games/attachment/597d54f9199773758a75f30ba883597ba004cda7dc77e39f3b1182246f0474da/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnKItyrSvNkPLfQ-hWw7bMOtIuaPMU3is4duwMmBec8rrow7SJtF2pLp3bw_Y"
+    },
+    {
       "termino": "timberwolves - lakers",
       "trafico": "1000+",
-      "noticia": "Gobert Welcomes Lakers Challenge as Timberwolves Target West",
-      "enlace": "https://cwibc.co.id/en/gobert-timberwolves-lakers-showdown",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTkr7yAD0emSAKPr_6mDr2hDm9xm7O1cNR9OV6hgrL-1Rim7xFe6MCHgc0ivY"
+      "noticia": "Los Angeles Lakers vs. Minnesota Timberwolves Live Score and Stats - December 16, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_LAL@MIN/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDEYHzB5dEtoOjtxozgjM2KDZeCUPyJIv4baUnYHFzaiKxZclRO5Z86Fjs-Os"
     },
     {
       "termino": "pelicans - knicks",
       "trafico": "200+",
-      "noticia": "NO.pelicansknicks.121726.1257.JPG",
-      "enlace": "https://www.theadvocate.com/no-pelicansknicks-121726-1257-jpg/image_f03ae7e4-0330-5541-91dd-130fc980331f.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSufs2Pl2uWXRK8O-oDGLot9G2kzl2GZRAPPdAFFRO1cYQmeg8Ag8ff1ol-Dwo"
+      "noticia": "NO.pelicansknicks.121726.1273-2.JPG",
+      "enlace": "https://www.theadvocate.com/no-pelicansknicks-121726-1273-2-jpg/image_fa5661ff-08e2-56a4-bad5-e048d28ad876.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuTv4cjUX56jMtn2RDhYX-TRGJdA0DvQlkSHlmRsIFtFKmuTNRFyRKMfNAuYs"
     },
     {
       "termino": "raptors - spurs",
       "trafico": "200+",
-      "noticia": "Victor Wembanyama, red-hot Spurs visit Raptors on 5-game streak",
-      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-red-hot-spurs-visit-raptors-on-5-game-streak/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSsNjSfBMGFTNZn4impyBWrKoB4MvvwsVT4hpmWHXF_NQF17bQwhQP_STfi48"
+      "noticia": "Licensable picture: EU prosecutors raid Spain s far-right Vox party headquarters over possible fraud, in Madrid",
+      "enlace": "https://www.reutersconnect.com/item/eu-prosecutors-raid-spains-far-right-vox-party-headquarters-over-possible-fraud-in-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk05UEFDSVI2Sw",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhsQy8_jj7uZILAqly7qUEpef7dpB7bZQ1H4AfmVMvjTvPVt3n0DseKf_p08I"
     },
     {
       "termino": "celtics - wizards",
       "trafico": "100+",
-      "noticia": "Jayson Tatum set to return as rolling Celtics host Wizards",
-      "enlace": "https://www.cbssports.com/nba/news/jayson-tatum-set-to-return-as-rolling-celtics-host-wizards/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFT_Dkj0oKHIoplmc2s61XhlWhN0uLi0GYqSS-V2bMDoKf2_xzaz8fzESz6k"
+      "noticia": "Washington Wizards vs. Boston Celtics Live Score and Stats - December 16, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_WAS@BOS/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnK4TKo522_JDqIBMwKzxZkvvXoDyGcCPtvq1A5NRk2kdIjW3E0LzToQcksIE"
     },
     {
       "termino": "tiempo de mañana",
@@ -39,41 +74,6 @@
       "noticia": "Miércoles con lluvias aisladas en algunas provincias y advertencia por oleaje peligroso",
       "enlace": "https://listindiario.com/la-republica/20261216/miercoles-aguaceros-tarde-provincias-advertencia-oleaje-peligroso_933985.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Hcgx0EJjynMCq4kXCUde3g8EC8X8yWhWEKnPTRJdzAbEdwcTXfaSJeXA19U"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "500+",
-      "noticia": "Loves Park, IDOT prepare plows ahead of first expected snowfall",
-      "enlace": "https://www.rockfordnewsfirst.com/2026/12/17/loves-park-idot-prepare-plows-ahead-first-expected-snowfall/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTGt8x9j8mDSwVZE5oGH3YHi_Gb_NITroES8rM4F9M5L1b9z2Gif_N_1DeNh0"
-    },
-    {
-      "termino": "pacers - warriors",
-      "trafico": "2000+",
-      "noticia": "Kelly Oubre Jr. scores 33 as Pacers blow out Warriors 129-106",
-      "enlace": "https://www.cbssports.com/nba/news/kelly-oubre-jr-scores-33-as-pacers-blow-out-warriors-129-106/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSsNjSfBMGFTNZn4impyBWrKoB4MvvwsVT4hpmWHXF_NQF17bQwhQP_STfi48"
-    },
-    {
-      "termino": "liga de béisbol profesional de la república dominicana, inc. (lidom)",
-      "trafico": "100+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
-    },
-    {
-      "termino": "haivanjoe ng cortiñas",
-      "trafico": "200+",
-      "noticia": "Fallece Haivanjoe Ng Cortiñas, economista y dirigente de la Fuerza del Pueblo",
-      "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/16/fallece-el-economista-haivanjoe-ng-cortinas/3751596",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHV8eRkZvtVhTcLkO5UaPkC5QOOzKvhLkY6R1dyQ0hikaa3EYg_A9MeJDCGs"
-    },
-    {
-      "termino": "aeropuerto internacional john f. kennedy",
-      "trafico": "200+",
-      "noticia": "Choque entre dos aviones en el aeropuerto JFK de Nueva York deja tres heridos",
-      "enlace": "https://listindiario.com/las-mundiales/20261215/choque-aviones-pista-aeropuerto-jfk-nueva-york-deja-tres-heridos_933838.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3uElBTTY_1BrZNPBF93xIb60mSKTreMVzkIzqn7TB4P_BkbpwYZQkG1Cxyjk"
     }
   ]
 }
