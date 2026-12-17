@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-17T18:45:24.760417-04:00",
-  "hora": "18:45",
+  "updated": "2026-12-17T18:55:43.137397-04:00",
+  "hora": "18:55",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "nicolás maduro",
+      "trafico": "100+",
+      "noticia": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
+      "enlace": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9k1v8ARwx4Pyeokxu14jqN9PUgzNY66eWWkex3R3YfmkW14sSDuoiSOxgLms"
+    },
+    {
+      "termino": "ley mirabal",
+      "trafico": "100+",
+      "noticia": "Evangélicos cuestionan Ley Mirabal y piden revisarla en el Congreso Nacional",
+      "enlace": "https://elnacional.com.do/nacionales/evangelicos-cuestionan-proyecto-ley-mirabal-piden-revisarlo-congreso-nacional_589077.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKiKeTe1RS0f4WCoPwI50Y5MFLXwUfc3j5hHQtmioTOrknCP_721VkTglGijI"
+    },
+    {
       "termino": "ajax - getafe",
       "trafico": "100+",
-      "noticia": "Licensable picture: Milano,Italy ROAD SHOW DEL GIRO D ITALIA presentazione evento istituzionale",
-      "enlace": "https://www.reutersconnect.com/item/milanoitaly-road-show-del-giro-ditalia-presentazione-evento-istituzionale/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWUxCMUs",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtaZdl7zHSxSh_9k2Ki0vkLFvwUKyvCChtDtXr8-eXb3x3ExKAhJrW4fUdin4"
+      "noticia": "Licensable picture: Real Madrid v Valencia Basket - Euroleague in Madrid, Spain.",
+      "enlace": "https://www.reutersconnect.com/item/real-madrid-v-valencia-basket-euroleague-in-madrid-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjE4V0I",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEPlhfj-gWd-8gSu2BrHIhgpC-Z2PEZk6tMipIJkN6In2zreHmWG1MLNUadxk"
     },
     {
       "termino": "granada - athletic",
@@ -60,20 +74,6 @@
       "noticia": "El Licey entrega el campocorto a Ángel Feliz, una joya de 19 años",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/el-licey-usa-en-el-campocorto-a-angel-feliz-una-joya-de-19-anos-/3751811",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtLMYtKNyZPdGMB1Av6kclDxA4fN6NgnYyTXvdVEgaTQNzlPXlyeuVFxsvBvI"
-    },
-    {
-      "termino": "geraldo perdomo",
-      "trafico": "100+",
-      "noticia": "Cavan Biggio firma con las Águilas Cibaeñas en Dominicana",
-      "enlace": "https://www.mlb.com/es/news/cavan-biggio-firma-con-las-aguilas-cibaenas-en-dominicana",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6qZ9PhPousEZEjgZLHUdHHa8S10Ovb-Rqae1UN8njBbKqu3NTSBOfjpyzgdY"
-    },
-    {
-      "termino": "vladimir guerrero jr",
-      "trafico": "100+",
-      "noticia": "MLB Players Union Sends Message Ahead of Vladimir Guerrero Jr. Move",
-      "enlace": "https://athlonsports.com/mlb/toronto-blue-jays/mlb-players-association-winter-ball-contracts-vladimir-guerrero-jr-licey-lockout",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVL76E1LWR8og9DtW5v1ENbb43eTYvgek2nTOU6wdB755o6VW78SW5FEC25C0"
     }
   ]
 }
