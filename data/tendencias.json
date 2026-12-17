@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T23:58:36.721442-04:00",
-  "hora": "23:58",
-  "fecha": "16/12/2026",
+  "updated": "2026-12-17T00:09:00.760579-04:00",
+  "hora": "00:09",
+  "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
@@ -34,11 +34,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFT_Dkj0oKHIoplmc2s61XhlWhN0uLi0GYqSS-V2bMDoKf2_xzaz8fzESz6k"
     },
     {
+      "termino": "tiempo de mañana",
+      "trafico": "20000+",
+      "noticia": "Miércoles con lluvias aisladas en algunas provincias y advertencia por oleaje peligroso",
+      "enlace": "https://listindiario.com/la-republica/20261216/miercoles-aguaceros-tarde-provincias-advertencia-oleaje-peligroso_933985.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Hcgx0EJjynMCq4kXCUde3g8EC8X8yWhWEKnPTRJdzAbEdwcTXfaSJeXA19U"
+    },
+    {
       "termino": "weather tomorrow",
       "trafico": "500+",
-      "noticia": "First measureable snow of the year in the Chippewa Valley, what drivers need to know.",
-      "enlace": "https://www.weau.com/2026/12/16/first-measureable-snow-year-chippewa-valley-what-drivers-need-know/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDli6uszQ_lrkElBD1qT3vVoTuFTjgGV00V__w4Lkndu5dcdZoLFFnxikJUvU"
+      "noticia": "Loves Park, IDOT prepare plows ahead of first expected snowfall",
+      "enlace": "https://www.rockfordnewsfirst.com/2026/12/17/loves-park-idot-prepare-plows-ahead-first-expected-snowfall/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTGt8x9j8mDSwVZE5oGH3YHi_Gb_NITroES8rM4F9M5L1b9z2Gif_N_1DeNh0"
     },
     {
       "termino": "pacers - warriors",
@@ -64,16 +71,9 @@
     {
       "termino": "aeropuerto internacional john f. kennedy",
       "trafico": "200+",
-      "noticia": "Choque entre dos aviones en el aeropuerto JFK de Nueva York deja tres heridos",
-      "enlace": "https://listindiario.com/las-mundiales/20261215/choque-aviones-pista-aeropuerto-jfk-nueva-york-deja-tres-heridos_933838.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3uElBTTY_1BrZNPBF93xIb60mSKTreMVzkIzqn7TB4P_BkbpwYZQkG1Cxyjk"
-    },
-    {
-      "termino": "napoli - fiorentina",
-      "trafico": "100+",
-      "noticia": "Napoli, notte fonda! La Fiorentina vince ai rigori e vola ai quarti, Allegri ora rischia grosso",
-      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8UDgkhgsLbylpRmYKlLBayz2WX-GeqCY_o610ko_gkQBfsbBrOuRaeTrwqxE"
+      "noticia": "Colas de dos aviones chocan en pista del aeropuerto JFK; tres personas resultan heridas",
+      "enlace": "https://www.telemundo47.com/noticias/local/colas-aviones-chocan-aeropuerto-jfk-nueva-york-heridos/2672040/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDsXGKKGMgcD7cZFNiQ3ljXgNJehILxuHz6uRU1V28giOqvoH8SoA-mc58deg"
     }
   ]
 }

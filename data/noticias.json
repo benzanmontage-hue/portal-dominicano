@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-16T23:58:39.745888-04:00",
-  "hora": "23:58",
-  "fecha": "16/12/2026",
+  "updated": "2026-12-17T00:09:02.404090-04:00",
+  "hora": "00:09",
+  "fecha": "17/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "Jefe policial de Puerto Rico matiza sus declaraciones sobre RD y el narcotráfico - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcnVUUkVjdUVGZC1Jd2pIUXIweXdJcVVQZ2pZM3Q1QWxUU05obEpuSjFKRWQ3QUl2V3FnQzdXOTMycFF2dlh3M3dLSENtWmNmc2tPNHk0VkFYb0huZFA3T0R4RVpMcG13dUh6RVIwbklZdElnWXpzM1FlNnVsSjBiMUpSNzYydmc5MmhmODF4cUl2TTVYZ2hNcWE0WUJkaXFYYmVhNjVIcmNoRjZQMEpxOC1SV3pGTGl2eDl0VHFtQU1WZ9IBxwFBVV95cUxNbVBibXotLUtCYmloc0xKNUZHdWluR0p3bHA1a05zMllsV0lza0l3UkkwUXZPZFcxQk5ZaTNNc3hWYUczN05jTVRZY1hvNU1JRWM3NU1HaW5uM3UtRnV1RmhfdGcyRkNUWHhISEpnRVd3U0phMC1zcnh5d0xUeV9hc1d5Uy0xT3dfemJBT2RYQW1fczc1ZU9kajhyblFnWWZZS2xxYTlyM3pNTFFCR2Eya3FiTm14aHNHRnR5VkRJS0w0VmFsSnI4?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 02:29:00 GMT",
-      "imagen": "https://resources.diariolibre.com/images/2026/12/15/joseph-gonzalez-falcon-x-230b7d21-focus-0-0-1200-675_wam.jpg"
-    },
     {
       "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
       "fuente": "El Nacional — La voz de todos",
@@ -19,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
       "imagen": ""
+    },
+    {
+      "titulo": "Jefe policial de Puerto Rico matiza sus declaraciones sobre RD y el narcotráfico - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcnVUUkVjdUVGZC1Jd2pIUXIweXdJcVVQZ2pZM3Q1QWxUU05obEpuSjFKRWQ3QUl2V3FnQzdXOTMycFF2dlh3M3dLSENtWmNmc2tPNHk0VkFYb0huZFA3T0R4RVpMcG13dUh6RVIwbklZdElnWXpzM1FlNnVsSjBiMUpSNzYydmc5MmhmODF4cUl2TTVYZ2hNcWE0WUJkaXFYYmVhNjVIcmNoRjZQMEpxOC1SV3pGTGl2eDl0VHFtQU1WZ9IBxwFBVV95cUxNbVBibXotLUtCYmloc0xKNUZHdWluR0p3bHA1a05zMllsV0lza0l3UkkwUXZPZFcxQk5ZaTNNc3hWYUczN05jTVRZY1hvNU1JRWM3NU1HaW5uM3UtRnV1RmhfdGcyRkNUWHhISEpnRVd3U0phMC1zcnh5d0xUeV9hc1d5Uy0xT3dfemJBT2RYQW1fczc1ZU9kajhyblFnWWZZS2xxYTlyM3pNTFFCR2Eya3FiTm14aHNHRnR5VkRJS0w0VmFsSnI4?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 02:29:00 GMT",
+      "imagen": "https://resources.diariolibre.com/images/2026/12/15/joseph-gonzalez-falcon-x-230b7d21-focus-0-0-1200-675_wam.jpg"
     },
     {
       "titulo": "Joseph González aclara expresiones sobre República Dominicana - Metro Puerto Rico",
@@ -37,12 +37,12 @@
       "imagen": ""
     },
     {
-      "titulo": "República Dominicana frente a Estados Unidos: ¿estamos viendo el escenario completo? - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0U0a3d0VTJmNFp4RHZ0cTFSUDctYjVMeWpTeC0wSDJGdnByT2UwYlptMEQwWXlldWV6eGc0SnR2VW0tS0lmeHprc0pGQjk1S0xJZlFZOHo4SHpkN1d5VFNqOGc1QjBlaWhKaEctMTFrUXZuTGZPSlBCT2F6QXRrT3F5bmpwamt2WWo4dXFjdnRMWE1ROENCRjVaM0ZHQ1lLY0tmcWJsYzNFNmw1bmNB0gG0AUFVX3lxTE45Rl9SSnpISHY1REpSd3p3SGlRdVRuek1KOExOUWpMbU9mVm50SHppQS0wRnN4UDdWc1V0Rlpidk42S2RfR0pqRDREVXUxWnBIY0JlQnRwYUVWQ3ZWVTVqSXhOY0hLZnN4d3lMRURYVXZFZHhrVy1TUnN4RVByNG55bnFaUWl6WHJCaFhmczE0MWU5UERjalpRNm1TbGhUd0liV1FHbFpEVEV0a3BxNHg1elliVw?oc=5",
+      "titulo": "República Dominicana lidera el medallero del Championship Open Season 2026-2027 de esgrima - Listín Diario",
+      "fuente": "Listín Diario",
+      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdTNpempJRWtDMkJlZXR3akkwS2wtTy1MYUl4WFpuZXJlbTVFc01rOUZnWlhYWG9QYVZwYTJKUkRGbkJTaXNrZlgxUktwUFVUNXpHcUp5bEZvaHEzQ0g4b3BhMVpsbGJaSmpQQ0VTQ25TREFQNHZxenYwMmRxQmhHb3ppNWtyMkphSXVBSEJXQ3RYWFNUc2tQOUJHQVZURGdsRC1wcy1XNTh2Vi1XVVVacmg1NG1PclFJNVZidzFlUWR3aWFESXB5MmxGZnFrQzktLUE40gHYAUFVX3lxTE83ZHg2cUNSanJYY084Zm9taFhPVTBfUUtoaUNDbjJ2Xy1hOEhoSG9MOGFSbmFsekpSdFJ5RVJyY2loZ1ZPMWZvWTBNYi11SnY1THNtQmRIZG1faVhwdmJ1azllZWZaWnBYZUtTU2tqbXJrR2lCTGlzWUtqc2tJSUtheEdNVnlEbmMzSzBjSFlSbUVkV2JRbWhadWlxR3NvOTVmS0lJaldNTEhMVktOd3ZkV2FvYTZjOV9wMEhvWjBRelFkenRwM2ZCWVdoTkhMX1NtalVCZVNETQ?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 03:00:00 GMT",
-      "imagen": "https://resources.diariolibre.com/images/2021/12/16/26-d1faf40e-focus-0-0-240-240.jpg"
+      "fecha": "Thu, 17 Dec 2026 02:29:55 GMT",
+      "imagen": ""
     },
     {
       "titulo": "DOM: Epidemia - 12-2026 - República Dominicana: Alerta Inminente de Brote de Dengue (DENV-2) - diciembre 2026 (2026-12-16) - ReliefWeb",
@@ -61,11 +61,19 @@
       "imagen": ""
     },
     {
-      "titulo": "República Dominicana lidera el medallero del Championship Open Season 2026-2027 de esgrima - Listín Diario",
-      "fuente": "Listín Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdTNpempJRWtDMkJlZXR3akkwS2wtTy1MYUl4WFpuZXJlbTVFc01rOUZnWlhYWG9QYVZwYTJKUkRGbkJTaXNrZlgxUktwUFVUNXpHcUp5bEZvaHEzQ0g4b3BhMVpsbGJaSmpQQ0VTQ25TREFQNHZxenYwMmRxQmhHb3ppNWtyMkphSXVBSEJXQ3RYWFNUc2tQOUJHQVZURGdsRC1wcy1XNTh2Vi1XVVVacmg1NG1PclFJNVZidzFlUWR3aWFESXB5MmxGZnFrQzktLUE40gHYAUFVX3lxTE83ZHg2cUNSanJYY084Zm9taFhPVTBfUUtoaUNDbjJ2Xy1hOEhoSG9MOGFSbmFsekpSdFJ5RVJyY2loZ1ZPMWZvWTBNYi11SnY1THNtQmRIZG1faVhwdmJ1azllZWZaWnBYZUtTU2tqbXJrR2lCTGlzWUtqc2tJSUtheEdNVnlEbmMzSzBjSFlSbUVkV2JRbWhadWlxR3NvOTVmS0lJaldNTEhMVktOd3ZkV2FvYTZjOV9wMEhvWjBRelFkenRwM2ZCWVdoTkhMX1NtalVCZVNETQ?oc=5",
+      "titulo": "República Dominicana frente a Estados Unidos: ¿estamos viendo el escenario completo? - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0U0a3d0VTJmNFp4RHZ0cTFSUDctYjVMeWpTeC0wSDJGdnByT2UwYlptMEQwWXlldWV6eGc0SnR2VW0tS0lmeHprc0pGQjk1S0xJZlFZOHo4SHpkN1d5VFNqOGc1QjBlaWhKaEctMTFrUXZuTGZPSlBCT2F6QXRrT3F5bmpwamt2WWo4dXFjdnRMWE1ROENCRjVaM0ZHQ1lLY0tmcWJsYzNFNmw1bmNB0gG0AUFVX3lxTE45Rl9SSnpISHY1REpSd3p3SGlRdVRuek1KOExOUWpMbU9mVm50SHppQS0wRnN4UDdWc1V0Rlpidk42S2RfR0pqRDREVXUxWnBIY0JlQnRwYUVWQ3ZWVTVqSXhOY0hLZnN4d3lMRURYVXZFZHhrVy1TUnN4RVByNG55bnFaUWl6WHJCaFhmczE0MWU5UERjalpRNm1TbGhUd0liV1FHbFpEVEV0a3BxNHg1elliVw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Thu, 17 Dec 2026 02:29:55 GMT",
+      "fecha": "Wed, 16 Dec 2026 03:00:00 GMT",
+      "imagen": "https://resources.diariolibre.com/images/2021/12/16/26-d1faf40e-focus-0-0-240-240.jpg"
+    },
+    {
+      "titulo": "Dólar en República Dominicana: tasas de compra y venta para este 16 de diciembre - Hoy Digital",
+      "fuente": "Hoy Digital",
+      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkZjNjBJOXhVRFl4M0Q5NGtCLTlYQi1nSDNONGZicE1qMXBJVVI3M0haNUp1bTk1ajU5bGtUclEzSDhvcUcwT2hEMkhhZkdhelZlSGtRcVZqeHlIYV9FRWlVdXYycUh2UnZXb0VYSWRGRE9lUVN4YVBDRFI4enpCdGMzcTk5eTJOTENORk1Wb05nQTl3ZDFJak9DVkdyd3FI0gGmAUFVX3lxTE1kck1TSG9HaEF0UU5oSU56VFJKMnJ1b1V1elNpOVlLUE45NTMtMi1MSGFuZUZJSjIwTmppUmtuVFNhZHo3amVGa01xRmRJQWxiM0FTWWx2S3FHRklTWUFIYmlsS1hGZjFvVWF1VS1RcjVOVEZVZkUzeENVUkFmWE1GQ1Y5VndnckxEdEZhdDFmOEFJOGc1Nl9wM1JFYUhoTzUzT3R0NEE?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 13:37:18 GMT",
       "imagen": ""
     },
     {
@@ -77,11 +85,11 @@
       "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/CEB06B88-F8BE-4E30-8757-B23C958CD126.jpeg?resize=1170%2C732&quality=100&ssl=1"
     },
     {
-      "titulo": "Dólar en República Dominicana: tasas de compra y venta para este 16 de diciembre - Hoy Digital",
-      "fuente": "Hoy Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkZjNjBJOXhVRFl4M0Q5NGtCLTlYQi1nSDNONGZicE1qMXBJVVI3M0haNUp1bTk1ajU5bGtUclEzSDhvcUcwT2hEMkhhZkdhelZlSGtRcVZqeHlIYV9FRWlVdXYycUh2UnZXb0VYSWRGRE9lUVN4YVBDRFI4enpCdGMzcTk5eTJOTENORk1Wb05nQTl3ZDFJak9DVkdyd3FI0gGmAUFVX3lxTE1kck1TSG9HaEF0UU5oSU56VFJKMnJ1b1V1elNpOVlLUE45NTMtMi1MSGFuZUZJSjIwTmppUmtuVFNhZHo3amVGa01xRmRJQWxiM0FTWWx2S3FHRklTWUFIYmlsS1hGZjFvVWF1VS1RcjVOVEZVZkUzeENVUkFmWE1GQ1Y5VndnckxEdEZhdDFmOEFJOGc1Nl9wM1JFYUhoTzUzT3R0NEE?oc=5",
+      "titulo": "Registro de agresores sexuales comenzaría en enero - Remolacha",
+      "fuente": "Remolacha",
+      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JV2NEREdkWFUxck9lSnBKWGt4elJxTk44NXhEQndCV3FjLWQzUzdNLTVTOWhqMzRPWm16dTMtd0JXT0U0LW94a3Y4REwyZDUyeDcwVTlUbVFhMnZ5MTkyT1NRbXFFQ2x3UlVuQmVB0gFzQVVfeXFMT3cwSDVOVDVnU013cE5aWjFvTU52bkFjamttVVc2M0F3SmFqS0pRXzA4MGhWUGFuOUp0T0RUd0xZSkpGdFJvMmZYcVpFcmw1SkxhcE1ORDhFZF84OFVQb2J0akRMOFJBenJIamNVXzU1RFVTcw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 13:37:18 GMT",
+      "fecha": "Wed, 16 Dec 2026 23:14:50 GMT",
       "imagen": ""
     },
     {
@@ -90,14 +98,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQanV1c3ZEOEVPVVdOOXJBemVlN2FncXFIVDVLbjBUb2hqMHVaU0VSdFZzT2JHNGc2a2tpRjloOGhWeDBzV0NFNEx2SnNTekFXb01xLXg5alpKUE01YVlDLVM2ZHVFSzlTZzJYU2VkTG13RkVmS2JUQ3pCOHlaWmpLaFVxcTJrTjZiVFE?oc=5",
       "dominio": "news.google.com",
       "fecha": "Wed, 16 Dec 2026 20:13:04 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Los datos inexplicables de caso de Francheska (video) - Remolacha",
-      "fuente": "Remolacha",
-      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NQlpPX2F0cEx0VmNwdkltZnhaRFY1aDRVVEtlQlRiUDhMMjlFSlgycnZHZ0NvanZ2VXhLMW1tbk5aLUlKY3VaRW85X3RVRzhfVGp1TmlOU1ZHS09pcUFvem1B0gFnQVVfeXFMTkRieFMyNzE3bUlBZFQ3ZXl6NUdVS0VhazJIZTBnRGVsUkRhYnhhd19pR1VTRktPZnhEOURBV2R5RG50d3huQzZtay1sTTZhVTdESFlpa19nS2xLUThlcl9qVTJTSnpFYw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 15 Dec 2026 11:50:38 GMT",
       "imagen": ""
     },
     {
