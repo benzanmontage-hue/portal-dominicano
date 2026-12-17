@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-17T08:47:20.238236-04:00",
-  "hora": "08:47",
+  "updated": "2026-12-17T08:57:44.297821-04:00",
+  "hora": "08:57",
   "fecha": "17/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
-      "fuente": "El Nacional — La voz de todos",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
-      "imagen": ""
-    },
     {
       "titulo": "Jefe policial de Puerto Rico matiza sus declaraciones sobre RD y el narcotráfico - Diario Libre",
       "fuente": "Diario Libre",
@@ -19,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Wed, 16 Dec 2026 02:29:00 GMT",
       "imagen": "https://resources.diariolibre.com/images/2026/12/15/joseph-gonzalez-falcon-x-230b7d21-focus-0-0-1200-675_wam.jpg"
+    },
+    {
+      "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como aliada contra el narcotráfico - El Nacional — La voz de todos",
+      "fuente": "El Nacional — La voz de todos",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzQyMWZwck1mMDM0MElmZE1VeUFtRWFzcjBwdlZzVW1aNVMtOVFud0JWQ3g0Uml6T0U2SDh6OUlmYzBXc2FHOTFoLUs0Tzc4WDRNUWNESDE2QWxlaUZUb1BuVUU2WHBtR0k3RVo4Qi1UeF9OVGtRZ05xUzkyODBka19lWWNZTm5Kc2p0NXU5RmQ5UHNOaFhMMFpmSjU4aDFHX0dXNFZ0MmdQZGh6Nk4wVDZKc3E0OHdudkd2eDNhb0pVV3JmRjF1YnE3cmo3a0R6UjI1VjlJc2VIdzRB0gHiAUFVX3lxTE4zcUJTSU5aLWhxanZnQTdIcWJGVG40SFp2WENuVGtpR0dUUXZJT0c0dUVHdkUtTlh1WGRLaVZZMnlpdVpqNWRZMWRBdG9rUnVJMEtwczVQWEdkTW9qYmFVc1RERnFTeGZKY1p2OV95c1NWbUItYmhRZVJwSjVvdDZQSUdsaG9YaDBUSkIwTUhjaE1jZ0g5UlJfVUtUUkVicTlVWElOTWJOdTByYXdWRXZIdUE5dmpoSTRsMzNxUm1qN2dXOWNJSGw3RlJUR21LRTVQN29Rd1NhRm5VMDFhX2swa2c?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 10:30:00 GMT",
+      "imagen": ""
     },
     {
       "titulo": "Superintendente de la Policía aclara expresiones sobre República Dominicana y el narcotráfico - NotiCel",
@@ -37,20 +37,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Deportan a 143 dominicanos acusados de violación y abuso sexual en menos de dos años - Listín Diario",
-      "fuente": "Listín Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3BLckVMcW4tWkNhZjZlNUdQMno5c2pCY1NNeVZRd1d2dnZ1WG00Z2NiYTRhZ3JtaDRrX001X2w0akNkRlR1Ui1uS3JlYW1Bc3ZvaUpIaDdXV0RoZTc2RVo0RHJJTm5VUmdJV1JUVEtoWTdSeHVvMThZM0JPdjRDZnBsdzF1WG9fZ3p2eUQ4S0dlV0RBNlpVTE81T3J6ZmxxV1d0a1dOOTZFLVNhRS0xWlpRN08xY2tTXzhRaF9YOXFRQzFCcDZjd19sWThfMkXSAdQBQVVfeXFMUGlGdjZ0Nzl3ZWFJMHA2Qm8zNGp3czJ5Yk1JM191RFhQTHZZRWRELWtfMjJzOWMxVjFDb2lBakxzcVZ5T3BmT2thdGhZeDlxYVc2VTNkd2VYa3hQdlZWVnpNZEtBQm4wVUtad3ZvTGJmWXFWSUJyeHdrclBZQ2REWUFVYjN4UVdkMHhIbUE4MFlPQkVUQWRabUs3TGdLdWViQUR5a0NRQjRkLU5FdFEwSm45VmJ0NVJnS1NURkF5aEYwRS14TERlY3BCckkzcThOX1BhdEk?oc=5",
+      "titulo": "República Dominicana domina Championship Open de Esgrima - AlMomento.net",
+      "fuente": "AlMomento.net",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGIwN0owbV9mbjlnRGoxa1NOelF0YkVwRmt4b1hIVjU0THNtcFhYTXFObEZDVFFCeVFGSkdyd2JCSDZpc0UzLVFLcDE0UGdJV3JVclIzNV9ITEJBaWNyQUJGWXRmX21ablhyeUsxWHhZa2xRVXlIYWUyc1RtMHA4c1FpSmllQQ?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Thu, 17 Dec 2026 04:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana lanza un plan para sus adultos mayores: pensiones, cuidados y un país que envejece más rápido de lo previsto - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUy1KcjdFcDNiTWJCakduc1ZuMExKSmxuOVRUcGpRVU5vWWtlNEhvMU1nUTVzeUZ6X3E4NThVOWN6bC16MTZRNFBxbUJ5Szk4dWhEVU01RTN6ZXFBOHRWOUtSU0lfRjNOWG5jQWJ5V3JIMi1CejR6QTczSDl5T2pINDlzLW9YakJtNHplUGhCZkNqTHBSNkp3R3A5OW5FWHA0TFk0c1I0M25ITFBtbWZJbXRqUWJ2WERSWDdvVlNqNHhUSXRoMi1FTTgzX2F4YzBkRFNZUjdSQXhvTlpSQVhsbDE5YmFCWE03Wk5tRG9KaDNueXhsS0huLWxvVG8zdFFmcXo3aFVmY0Z4TjVZekJUS2Z30gGsAkFVX3lxTE1ra3pEczJHdTYyc3k5VXd0QjRzM1dqdGl5V1BFYUxhTnN2d0N2cWV6ZEVONlZhNW54bTVRQXBGNkhFRndQVkwzNU03Y0g2VzVCVDdCajZMdVBkaUhkUXFMOFJqWlJKRG5pVm1NQ2VGTzlpbTM4bHcyMGJ2UnBZajlsZFl3MURXbzRLTm9tcU00aFBrLUxHVTl1NUxZZThoMm9TSWR6dXA2c2tzYm5tN1JndlB2VlNtT09HVFp6OEVGbjBkNllITjJDaHpUN3VUcDlOZGV0Z3dVdG5Ua2RKR0JTaERZemZWbTlSeEE2dEU1MjZ4cVpCVTRSMDF3SzRNbDFlNG1HbF83NGdSd0xGUEEydUIxZ0luVHZ6Y2l0Rzc3SmVaWDNEVFpndWhzTw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 15 Dec 2026 21:31:00 GMT",
-      "imagen": ""
+      "fecha": "Thu, 17 Dec 2026 05:03:15 GMT",
+      "imagen": "https://almomento.net/wp-content/uploads/2026/12/esgrima.jpeg"
     },
     {
       "titulo": "Dólar hoy en República Dominicana: precio y cotización de la divisa este jueves 17 de diciembre de 2026 - Clarin.com",
@@ -61,20 +53,12 @@
       "imagen": "https://www.clarin.com/img/2019/11/29/W92lPof3_1256x620__1.jpg"
     },
     {
-      "titulo": "Las implicaciones legales de manipular imágenes con inteligencia artificial en RD - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaE9XbmVLOVo4TzYyQk1Oc0Z0TUpGRkpKME00cUctODZ3OUZ4X0FBNzlfU3dKN2NHbmgzVklDYTd0cGs1MU5WeWcyckpzR2pLbUx6aW9kdDNXREc5QXY2NUtGTlNITkx1UnpQdTRIeElrTkxDQ2I1OFB0VF9hQ2NYYVE1ZWN5U3dYV2NnTjBSb3Nkb0VrWmpwa3hoY0FaSkEtZEpZWUNDdnc4QzQydERjM2RxSVgxUW8xWkZQMlZFa9IBxAFBVV95cUxObGtra2d6cnhiQjVMQ0dxTkhkaWpnUTRwNTJmZTlhVzdtNXhRcTZqZFZObk9TMlk5ampkYTgzV2ZQTU1lVnRPOUFDWjViVWw2ZjFmREJxVkpZQmlBZmt2Q0pSeVVsSjNrV2FTd2U4ZlZoWTM4MHRqcU9peHBOU3VjVjd2OTA3WllWNGtOVmF2R2h1bmphejRBYVJqT24xM1YyR2IwSFg0NzRiMFlEUFhfczVmTlRidVlFSm8wQ0NnTW9CVjNC?oc=5",
+      "titulo": "República Dominicana lanza un plan para sus adultos mayores: pensiones, cuidados y un país que envejece más rápido de lo previsto - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUy1KcjdFcDNiTWJCakduc1ZuMExKSmxuOVRUcGpRVU5vWWtlNEhvMU1nUTVzeUZ6X3E4NThVOWN6bC16MTZRNFBxbUJ5Szk4dWhEVU01RTN6ZXFBOHRWOUtSU0lfRjNOWG5jQWJ5V3JIMi1CejR6QTczSDl5T2pINDlzLW9YakJtNHplUGhCZkNqTHBSNkp3R3A5OW5FWHA0TFk0c1I0M25ITFBtbWZJbXRqUWJ2WERSWDdvVlNqNHhUSXRoMi1FTTgzX2F4YzBkRFNZUjdSQXhvTlpSQVhsbDE5YmFCWE03Wk5tRG9KaDNueXhsS0huLWxvVG8zdFFmcXo3aFVmY0Z4TjVZekJUS2Z30gGsAkFVX3lxTE1ra3pEczJHdTYyc3k5VXd0QjRzM1dqdGl5V1BFYUxhTnN2d0N2cWV6ZEVONlZhNW54bTVRQXBGNkhFRndQVkwzNU03Y0g2VzVCVDdCajZMdVBkaUhkUXFMOFJqWlJKRG5pVm1NQ2VGTzlpbTM4bHcyMGJ2UnBZajlsZFl3MURXbzRLTm9tcU00aFBrLUxHVTl1NUxZZThoMm9TSWR6dXA2c2tzYm5tN1JndlB2VlNtT09HVFp6OEVGbjBkNllITjJDaHpUN3VUcDlOZGV0Z3dVdG5Ua2RKR0JTaERZemZWbTlSeEE2dEU1MjZ4cVpCVTRSMDF3SzRNbDFlNG1HbF83NGdSd0xGUEEydUIxZ0luVHZ6Y2l0Rzc3SmVaWDNEVFpndWhzTw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Thu, 17 Dec 2026 00:11:00 GMT",
+      "fecha": "Tue, 15 Dec 2026 21:31:00 GMT",
       "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana domina Championship Open de Esgrima - AlMomento.net",
-      "fuente": "AlMomento.net",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGIwN0owbV9mbjlnRGoxa1NOelF0YkVwRmt4b1hIVjU0THNtcFhYTXFObEZDVFFCeVFGSkdyd2JCSDZpc0UzLVFLcDE0UGdJV3JVclIzNV9ITEJBaWNyQUJGWXRmX21ablhyeUsxWHhZa2xRVXlIYWUyc1RtMHA4c1FpSmllQQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Thu, 17 Dec 2026 05:03:15 GMT",
-      "imagen": "https://almomento.net/wp-content/uploads/2026/12/esgrima.jpeg"
     },
     {
       "titulo": "República Dominicana avanza a semifinal del Campeonato Panamericano U10 en Panamá - El Nuevo Diario",
@@ -85,6 +69,22 @@
       "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/CEB06B88-F8BE-4E30-8757-B23C958CD126.jpeg?resize=1170%2C732&quality=100&ssl=1"
     },
     {
+      "titulo": "República Dominicana frente a Estados Unidos: ¿estamos viendo el escenario completo? - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0U0a3d0VTJmNFp4RHZ0cTFSUDctYjVMeWpTeC0wSDJGdnByT2UwYlptMEQwWXlldWV6eGc0SnR2VW0tS0lmeHprc0pGQjk1S0xJZlFZOHo4SHpkN1d5VFNqOGc1QjBlaWhKaEctMTFrUXZuTGZPSlBCT2F6QXRrT3F5bmpwamt2WWo4dXFjdnRMWE1ROENCRjVaM0ZHQ1lLY0tmcWJsYzNFNmw1bmNB0gG0AUFVX3lxTE45Rl9SSnpISHY1REpSd3p3SGlRdVRuek1KOExOUWpMbU9mVm50SHppQS0wRnN4UDdWc1V0Rlpidk42S2RfR0pqRDREVXUxWnBIY0JlQnRwYUVWQ3ZWVTVqSXhOY0hLZnN4d3lMRURYVXZFZHhrVy1TUnN4RVByNG55bnFaUWl6WHJCaFhmczE0MWU5UERjalpRNm1TbGhUd0liV1FHbFpEVEV0a3BxNHg1elliVw?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Wed, 16 Dec 2026 03:00:00 GMT",
+      "imagen": "https://resources.diariolibre.com/images/2021/12/16/26-d1faf40e-focus-0-0-240-240.jpg"
+    },
+    {
+      "titulo": "Deportan a 143 dominicanos acusados de violación y abuso sexual en menos de dos años - Listín Diario",
+      "fuente": "Listín Diario",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3BLckVMcW4tWkNhZjZlNUdQMno5c2pCY1NNeVZRd1d2dnZ1WG00Z2NiYTRhZ3JtaDRrX001X2w0akNkRlR1Ui1uS3JlYW1Bc3ZvaUpIaDdXV0RoZTc2RVo0RHJJTm5VUmdJV1JUVEtoWTdSeHVvMThZM0JPdjRDZnBsdzF1WG9fZ3p2eUQ4S0dlV0RBNlpVTE81T3J6ZmxxV1d0a1dOOTZFLVNhRS0xWlpRN08xY2tTXzhRaF9YOXFRQzFCcDZjd19sWThfMkXSAdQBQVVfeXFMUGlGdjZ0Nzl3ZWFJMHA2Qm8zNGp3czJ5Yk1JM191RFhQTHZZRWRELWtfMjJzOWMxVjFDb2lBakxzcVZ5T3BmT2thdGhZeDlxYVc2VTNkd2VYa3hQdlZWVnpNZEtBQm4wVUtad3ZvTGJmWXFWSUJyeHdrclBZQ2REWUFVYjN4UVdkMHhIbUE4MFlPQkVUQWRabUs3TGdLdWViQUR5a0NRQjRkLU5FdFEwSm45VmJ0NVJnS1NURkF5aEYwRS14TERlY3BCckkzcThOX1BhdEk?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Thu, 17 Dec 2026 04:00:00 GMT",
+      "imagen": ""
+    },
+    {
       "titulo": "‘¡Aaachú!’ - Remolacha",
       "fuente": "Remolacha",
       "enlace": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IZG5XWlJNalR1SmdvQ1VGYUlZd3NJc1p3SXNJVUd0aEtvZ2poUzQxRDdLUm9YQk9yV2NHaWRiY0Z1WFo4M2lmdnIzUGhRQdIBU0FVX3lxTE1uRXdQb2tmcExpYUhybjZpN0poUXVTWTR4M3A5c1RQdktUVUpiVFdVdlVvMDAzaVdiVHdSQm5GdGpGcDlyM3R0RUp4ZlViRFFJZDY0?oc=5",
@@ -93,11 +93,11 @@
       "imagen": ""
     },
     {
-      "titulo": "Dólar en República Dominicana: tasas de compra y venta para este 16 de diciembre - Hoy Digital",
-      "fuente": "Hoy Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkZjNjBJOXhVRFl4M0Q5NGtCLTlYQi1nSDNONGZicE1qMXBJVVI3M0haNUp1bTk1ajU5bGtUclEzSDhvcUcwT2hEMkhhZkdhelZlSGtRcVZqeHlIYV9FRWlVdXYycUh2UnZXb0VYSWRGRE9lUVN4YVBDRFI4enpCdGMzcTk5eTJOTENORk1Wb05nQTl3ZDFJak9DVkdyd3FI0gGmAUFVX3lxTE1kck1TSG9HaEF0UU5oSU56VFJKMnJ1b1V1elNpOVlLUE45NTMtMi1MSGFuZUZJSjIwTmppUmtuVFNhZHo3amVGa01xRmRJQWxiM0FTWWx2S3FHRklTWUFIYmlsS1hGZjFvVWF1VS1RcjVOVEZVZkUzeENVUkFmWE1GQ1Y5VndnckxEdEZhdDFmOEFJOGc1Nl9wM1JFYUhoTzUzT3R0NEE?oc=5",
+      "titulo": "Hondureña destaca entre graduados de policía en República Dominicana - Diario La Tribuna",
+      "fuente": "Diario La Tribuna",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWExqdXJzMVYtZG1xdS1NYzFEdUxvY2tWQzBKdmxnYnlNT1NZXzAyNk42WUJQZmpEV1FneURLbzZ5VGpPQUpUQkxaSzJic1pvWUx5UjFtemVGYWF1OXpudU9NQ1A3czRPbDdia3JVWGtqSE9neTkxMG90ZGhhQTE3QnkyT3pkbnl4MF84V25VWklKdzVyQjRiUldYZWl6UUJpR1FsbE1peHY?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 13:37:18 GMT",
+      "fecha": "Tue, 15 Dec 2026 09:01:57 GMT",
       "imagen": ""
     },
     {
