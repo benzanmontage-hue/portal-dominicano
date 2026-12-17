@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-17T19:47:27.542025-04:00",
-  "hora": "19:47",
+  "updated": "2026-12-17T19:57:45.923987-04:00",
+  "hora": "19:57",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "policía nacional",
+      "trafico": "100+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
     {
       "termino": "nicolás maduro",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday s action",
       "enlace": "https://www.nba.com/news/starting-5-december-17-2026",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoPQIZtTEN6T6yuiAAojyf_r14YBRSNtzKKG89-Kg9weM_A5wBKFrYzw7IK-o"
-    },
-    {
-      "termino": "campocorto",
-      "trafico": "200+",
-      "noticia": "El Licey entrega el campocorto a Ángel Feliz, una joya de 19 años",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/el-licey-usa-en-el-campocorto-a-angel-feliz-una-joya-de-19-anos-/3751811",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtLMYtKNyZPdGMB1Av6kclDxA4fN6NgnYyTXvdVEgaTQNzlPXlyeuVFxsvBvI"
     }
   ]
 }
