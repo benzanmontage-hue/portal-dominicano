@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-16T20:41:28.460677-04:00",
-  "hora": "20:41",
+  "updated": "2026-12-16T20:52:00.421876-04:00",
+  "hora": "20:52",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "tiempo de mañana",
+      "trafico": "5000+",
+      "noticia": "Miércoles con lluvias aisladas en algunas provincias y advertencia por oleaje peligroso",
+      "enlace": "https://listindiario.com/la-republica/20261216/miercoles-aguaceros-tarde-provincias-advertencia-oleaje-peligroso_933985.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Hcgx0EJjynMCq4kXCUde3g8EC8X8yWhWEKnPTRJdzAbEdwcTXfaSJeXA19U"
+    },
+    {
+      "termino": "weather tomorrow",
+      "trafico": "200+",
+      "noticia": "The First Snowfall of the Season Arrives Tonight",
+      "enlace": "https://www.wmtv15news.com/2026/12/16/first-snowfall-season-arrives-tonight/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT59ju_l2quR3AaRYaDOsFlVNad6xH8dD1P6sZTZexPxsLpGBgHFzug-LerwYY"
+    },
+    {
       "termino": "pacers - warriors",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Red-hot Stephen Curry leads Warriors into matchup with Pacers",
       "enlace": "https://www.cbssports.com/nba/news/red-hot-stephen-curry-leads-warriors-into-matchup-with-pacers/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFT_Dkj0oKHIoplmc2s61XhlWhN0uLi0GYqSS-V2bMDoKf2_xzaz8fzESz6k"
@@ -22,9 +36,9 @@
     {
       "termino": "haivanjoe ng cortiñas",
       "trafico": "200+",
-      "noticia": "Fallece Haivanjoe Ng Cortiñas, economista y dirigente de la Fuerza del Pueblo",
-      "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/16/fallece-el-economista-haivanjoe-ng-cortinas/3751596",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHV8eRkZvtVhTcLkO5UaPkC5QOOzKvhLkY6R1dyQ0hikaa3EYg_A9MeJDCGs"
+      "noticia": "Las principales posiciones económicas que defendió Ng Cortiñas",
+      "enlace": "https://hoy.com.do/el-pais/principales-posiciones-economicas-defendio-ng-cortinas_1112101.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBEzoLWMGOlOp8_z7-9Pj4yWMOHyn6sGxUC1vpE5Lp6Hihr9ohkWuIZ0u3jc4"
     },
     {
       "termino": "aeropuerto internacional john f. kennedy",
@@ -60,20 +74,6 @@
       "noticia": "Incautan 50 paquetes de presunta marihuana procedentes de Nueva York en el puerto de Haina",
       "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/16/incautan-paquetes-de-presunta-marihuana-en-el-puerto-de-haina/3751241",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX-oNBCxLGPkPAKuLYv91OAvPPUvpbb83APQbKqxvIvnKpWk4iiI_NaqdGlmE"
-    },
-    {
-      "termino": "el salvador",
-      "trafico": "200+",
-      "noticia": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-      "enlace": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2jwsMv-M47zSpwWma2p1w0p-czKHCa96S7WTrpzGTLangK3BOWOE2F4_IpAw"
-    },
-    {
-      "termino": "rayo majadahonda - osasuna",
-      "trafico": "100+",
-      "noticia": "Osasuna, nueva víctima de Primera en la Copa",
-      "enlace": "https://www.abc.es/deportes/futbol/real-inicia-exito-defensa-titulo-20261216205858-nt.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2uiR_LPpdA8Y9LcgJfmODy_6vr7NKcQDW_hG649QeXXjH5KPe0O-8jfwBfOc"
     }
   ]
 }
