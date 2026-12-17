@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-17T07:34:16.589204-04:00",
-  "hora": "07:34",
+  "updated": "2026-12-17T07:44:42.180336-04:00",
+  "hora": "07:44",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "clima",
-      "trafico": "5000+",
-      "noticia": "Emitieron alerta naranja por precipitaciones en Comodoro Rivadavia y la región",
-      "enlace": "https://www.diariocronica.com.ar/noticias/2026/12/12/182950-emitieron-alerta-naranja-por-precipitaciones-en-comodoro-rivadavia-y-la-region/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMkDpanK6ErbmSIWkVemPrb1aoR5vqbmvBl5ZmbxpMghSj5cQxgYCiOu_ycDQ"
-    },
     {
       "termino": "loto leidsa",
       "trafico": "1000+",
@@ -64,9 +57,9 @@
     {
       "termino": "raptors - spurs",
       "trafico": "200+",
-      "noticia": "‘Nobody knows what it feels like to have a body like mine’: Wembanyama on evolving his game as Spurs beat Raptors",
-      "enlace": "https://www.arabnews.com/sport/nobody-knows-what-it-feels-like-to-have-a-body-like-mine-wembanyama-on-evolving-his-game-as-spurs-beat-raptors-3016808",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhOsn9F_2Jel4xuPjG9NjdodZpVQ-zv_K6G_DDXrIhuXwSGmuZhQgugPowSLQ"
+      "noticia": "Victor Wembanyama: “Nobody knows what it feels like to have a body like mine”",
+      "enlace": "https://www.talkbasket.net/234673-victor-wembanyama-nobody-knows-what-it-feels-like-to-have-a-body-like-mine",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVIxSbPw7F8fLCigwDcoxw2hY3ug-mAx-L7yIOk-DaSgjiNMGQswRA3Bk8RsY"
     },
     {
       "termino": "celtics - wizards",
@@ -74,6 +67,13 @@
       "noticia": "Washington Wizards vs. Boston Celtics Live Score and Stats - December 16, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_WAS@BOS/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnK4TKo522_JDqIBMwKzxZkvvXoDyGcCPtvq1A5NRk2kdIjW3E0LzToQcksIE"
+    },
+    {
+      "termino": "weather tomorrow",
+      "trafico": "500+",
+      "noticia": "Loves Park, IDOT prepare plows ahead of first expected snowfall",
+      "enlace": "https://www.rockfordnewsfirst.com/2026/12/17/loves-park-idot-prepare-plows-ahead-first-expected-snowfall/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTGt8x9j8mDSwVZE5oGH3YHi_Gb_NITroES8rM4F9M5L1b9z2Gif_N_1DeNh0"
     }
   ]
 }
