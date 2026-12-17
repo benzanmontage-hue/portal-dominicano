@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-17T16:20:04.730938-04:00",
-  "hora": "16:20",
+  "updated": "2026-12-17T16:30:29.380823-04:00",
+  "hora": "16:30",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "copa del rey",
-      "trafico": "1000+",
+      "termino": "real ávila vs real madrid",
+      "trafico": "2000+",
       "noticia": "Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
       "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-deja-casa-guardia-pretoriana-mbappe-courtois-konate-cucurella-valverde-bellingham.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzjS2mNvjdFKfpzFML3rGIztuJXf6et1U5D8Df-rsBb7BNa1sr9p9sLCkg9pw"
+    },
+    {
+      "termino": "granada - athletic",
+      "trafico": "200+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "real ávila - real madrid",
@@ -18,13 +25,6 @@
       "noticia": "CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey",
       "enlace": "https://www.managingmadrid.com/116830/avila-vs-real-madrid-2026-copa-del-rey-live-online-stream",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqH4coJDz7w3FB6wUOvBR5cqW6d4iy-GdlchOpBRv1si7TDiMzMrJks3Y3V_w"
-    },
-    {
-      "termino": "lotería real",
-      "trafico": "2000+",
-      "noticia": "Lotería Nacional hoy, en directo: comprobar resultados, números, décimo ganador y premios del sorteo del ju...",
-      "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-jueves-20261217155839-di.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ChPc-JEHR2Capq8U1fhUjEb2Bxr6AKHSpCG_pOmkFOOv2upFMjYqKH995jU"
     },
     {
       "termino": "liga de béisbol profesional de la república dominicana",
@@ -48,13 +48,6 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtLMYtKNyZPdGMB1Av6kclDxA4fN6NgnYyTXvdVEgaTQNzlPXlyeuVFxsvBvI"
     },
     {
-      "termino": "clima de hoy",
-      "trafico": "100+",
-      "noticia": "Clima en Santo Domingo, República Dominicana: ¿Cómo estará el pronóstico del tiempo mañana, viernes 18 de diciembre de 2026?",
-      "enlace": "https://acento.com.do/ecologia/clima-en-santo-domingo-republica-dominicana-como-estara-el-pronostico-del-tiempo-manana-viernes-18-de-diciembre-de-2026-9809798.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT02Nj7lgH_HnqKfRi1HSwOP1fHSWNFQRDJlxFjD8_FIfteaJzliH8drauCkwk"
-    },
-    {
       "termino": "geraldo perdomo",
       "trafico": "100+",
       "noticia": "Cavan Biggio firma con las Águilas Cibaeñas en Dominicana",
@@ -74,6 +67,13 @@
       "noticia": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
       "enlace": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6rWGcnGUg4tKoTbgQfLUUYbwaXeVtut2xppupwc0v-u3qfTqyNf4f9RHYgMQ"
+    },
+    {
+      "termino": "rockets - bucks",
+      "trafico": "100+",
+      "noticia": "Game Recap: Rockets 122, Bucks 111 (Dec. 16)",
+      "enlace": "https://www.nba.com/watch/video/game-recap-rockets-122-bucks-111-dec-16",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQU0eISThKyAgU-flGcinptyeXWJyFw-tJuyAMh2FCqo30l1ClX6vqQpbAb3I"
     }
   ]
 }
