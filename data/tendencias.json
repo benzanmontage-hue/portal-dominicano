@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T12:38:49.041752-04:00",
-  "hora": "12:38",
+  "updated": "2026-12-17T12:49:16.478510-04:00",
+  "hora": "12:49",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -22,13 +22,20 @@
     {
       "termino": "campocorto",
       "trafico": "100+",
-      "noticia": "Ángel Feliz emerge como pieza clave en el campocorto del Licey",
-      "enlace": "https://www.superregional.com/noticias/angel-feliz-emerge-como-pieza-clave-en-el-campocorto-del-licey",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1TZNet7wf8awFPOfG70RdLMt6nKhrZbTeKYjqzklc4lWaLbXqTzzgC50x_j4"
+      "noticia": "Fernando Tatis Jr. brilla a la defensiva",
+      "enlace": "https://www.mlb.com/es/video/fernando-tatis-jr-brilla-a-la-defensiva",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQK2mftWqJ5VPNdvDS9ljna8wLomN3RvaQR_bFJKW4u-OwxcFz0-ILrpajkGrA"
     },
     {
       "termino": "geraldo perdomo",
-      "trafico": "200+",
+      "trafico": "100+",
+      "noticia": "Cavan Biggio firma con las Águilas Cibaeñas en Dominicana",
+      "enlace": "https://www.mlb.com/es/news/cavan-biggio-firma-con-las-aguilas-cibaenas-en-dominicana",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6qZ9PhPousEZEjgZLHUdHHa8S10Ovb-Rqae1UN8njBbKqu3NTSBOfjpyzgdY"
+    },
+    {
+      "termino": "vladimir guerrero jr",
+      "trafico": "100+",
       "noticia": "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
       "enlace": "https://www.espn.com.do/beisbol/beisbolinvernal/nota/_/id/17644961/lidom-licey-aguilas-perdomo-guerrero-jr-cerca-de-debut",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDqSR0gNxd46RX5hw8LMSiefwaxLMzY5G_3x8k-OtKG1GE3N3_7atglYZ-Cw"
@@ -67,13 +74,6 @@
       "noticia": "Resultados Leidsa: Números ganadores 15 de diciembre 2026",
       "enlace": "https://cdn.com.do/evergreen/resultados-leidsa-numeros-ganadores-15-de-diciembre-2026/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVwDMEW5xqhyuyhwnzAYSuMFKVoz91NgPc43X3c0Iu-FsD11kFCnYc0NzmHu4"
-    },
-    {
-      "termino": "celtics - wizards",
-      "trafico": "100+",
-      "noticia": "Washington Wizards vs. Boston Celtics Live Score and Stats - December 16, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261216_WAS@BOS/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnK4TKo522_JDqIBMwKzxZkvvXoDyGcCPtvq1A5NRk2kdIjW3E0LzToQcksIE"
     }
   ]
 }
