@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-16T22:46:05.591833-04:00",
-  "hora": "22:46",
+  "updated": "2026-12-16T22:56:28.350282-04:00",
+  "hora": "22:56",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "kelly oubre",
-      "trafico": "200+",
-      "noticia": "Lakers-Pacers trade idea would bolster LA in multiple ways",
-      "enlace": "https://lakeshowlife.com/lakers-pacers-trade-idea-would-bolster-la-multiple-ways",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUgvwgoOlAXvhfMpGWhC-RNbI7tH5mgOl9yLiZdMa-9DeupgIuYBq1Ta_BZEI"
-    },
     {
       "termino": "timberwolves - lakers",
       "trafico": "200+",
@@ -27,11 +20,18 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE1tBEtyldQf4UPbZKMGDMqtIxhQp-6fzXSQQ4GnBv7wAbk7XVUIM35JnFHM4"
     },
     {
+      "termino": "celtics - wizards",
+      "trafico": "100+",
+      "noticia": "Jayson Tatum set to return as rolling Celtics host Wizards",
+      "enlace": "https://www.cbssports.com/nba/news/jayson-tatum-set-to-return-as-rolling-celtics-host-wizards/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFT_Dkj0oKHIoplmc2s61XhlWhN0uLi0GYqSS-V2bMDoKf2_xzaz8fzESz6k"
+    },
+    {
       "termino": "weather tomorrow",
       "trafico": "500+",
-      "noticia": "First measureable snow of the year in the Chippewa Valley, what drivers need to know.",
-      "enlace": "https://www.weau.com/2026/12/16/first-measureable-snow-year-chippewa-valley-what-drivers-need-know/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDli6uszQ_lrkElBD1qT3vVoTuFTjgGV00V__w4Lkndu5dcdZoLFFnxikJUvU"
+      "noticia": "Weather today, December 17: Heavy rain likely in Tamil Nadu, dense fog warning in Delhi, UP, Bihar and Pun",
+      "enlace": "https://m.economictimes.com/news/new-updates/weather-today-december-17-heavy-rain-likely-in-tamil-nadu-dense-fog-warning-in-delhi-up-bihar-and-punjab-cold-wave-in-rajasthan-check-state-wise-forecast/articleshow/136806724.cms",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQODAPN_PA-Q-3IAwkvbVe5-StbyTY8e484n1O6GrHOba0wqqQad-w67KjYE9g"
     },
     {
       "termino": "pacers - warriors",
@@ -50,9 +50,9 @@
     {
       "termino": "haivanjoe ng cortiñas",
       "trafico": "200+",
-      "noticia": "Muere el economista y dirigente político Haivanjoe NG Cortiñas",
-      "enlace": "https://elnacional.com.do/politica/muere-economista-dirigente-politico-haivanjoe-ng-cortinas_589008.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRraSD3A06ar-XMrTALINhDetgiPUUEh2E-vSbN5TGz596dxgazsdTY64fjXg"
+      "noticia": "Fallece economista Haivanjoe NG Cortiñas tras complicaciones de salud",
+      "enlace": "https://listindiario.com/economia/20261216/fallece-economista-ng-cortinas-complicaciones-salud_934036.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmfi3sd3ZkipUERSdyjNca4UGfMVSm9BplsmQ8jI_kNNXoJs4kEKa516at1Pc"
     },
     {
       "termino": "aeropuerto internacional john f. kennedy",
