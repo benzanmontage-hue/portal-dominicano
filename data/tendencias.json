@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-16T21:54:15.443086-04:00",
-  "hora": "21:54",
+  "updated": "2026-12-16T22:04:37.616744-04:00",
+  "hora": "22:04",
   "fecha": "16/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tiempo de mañana",
+      "trafico": "10000+",
+      "noticia": "Miércoles con lluvias aisladas en algunas provincias y advertencia por oleaje peligroso",
+      "enlace": "https://listindiario.com/la-republica/20261216/miercoles-aguaceros-tarde-provincias-advertencia-oleaje-peligroso_933985.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Hcgx0EJjynMCq4kXCUde3g8EC8X8yWhWEKnPTRJdzAbEdwcTXfaSJeXA19U"
+    },
     {
       "termino": "weather tomorrow",
       "trafico": "500+",
@@ -36,9 +43,9 @@
     {
       "termino": "haivanjoe ng cortiñas",
       "trafico": "200+",
-      "noticia": "Muere el economista y dirigente político Haivanjoe NG Cortiñas",
-      "enlace": "https://elnacional.com.do/politica/muere-economista-dirigente-politico-haivanjoe-ng-cortinas_589008.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRraSD3A06ar-XMrTALINhDetgiPUUEh2E-vSbN5TGz596dxgazsdTY64fjXg"
+      "noticia": "Fallece economista Haivanjoe NG Cortiñas tras complicaciones de salud",
+      "enlace": "https://listindiario.com/economia/20261216/fallece-economista-ng-cortinas-complicaciones-salud_934036.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmfi3sd3ZkipUERSdyjNca4UGfMVSm9BplsmQ8jI_kNNXoJs4kEKa516at1Pc"
     },
     {
       "termino": "aeropuerto internacional john f. kennedy",
@@ -67,13 +74,6 @@
       "noticia": "Prisión preventiva para dos hombres investigados por generar y publicar imagen alterada del presidente de la República",
       "enlace": "https://pgr.gob.do/prision-preventiva-para-dos-hombres-investigados-por-generar-y-publicar-imagen-alterada-del-presidente-de-la-republica/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5CtaWXN68mL8dGczJeyh9oHU_L1-PELXsWKA4ntsYKgZZxJSomnbZbXxAg-o"
-    },
-    {
-      "termino": "ropa",
-      "trafico": "500+",
-      "noticia": "Incautan 50 paquetes de presunta marihuana procedentes de Nueva York en el puerto de Haina",
-      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/16/incautan-paquetes-de-presunta-marihuana-en-el-puerto-de-haina/3751241",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX-oNBCxLGPkPAKuLYv91OAvPPUvpbb83APQbKqxvIvnKpWk4iiI_NaqdGlmE"
     }
   ]
 }
