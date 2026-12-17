@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-17T16:09:40.520871-04:00",
-  "hora": "16:09",
+  "updated": "2026-12-17T16:20:04.730938-04:00",
+  "hora": "16:20",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "copa del rey",
+      "trafico": "1000+",
+      "noticia": "Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
+      "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-deja-casa-guardia-pretoriana-mbappe-courtois-konate-cucurella-valverde-bellingham.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzjS2mNvjdFKfpzFML3rGIztuJXf6et1U5D8Df-rsBb7BNa1sr9p9sLCkg9pw"
+    },
     {
       "termino": "real ávila - real madrid",
       "trafico": "2000+",
@@ -22,9 +29,9 @@
     {
       "termino": "liga de béisbol profesional de la república dominicana",
       "trafico": "500+",
-      "noticia": "Juan Francisco: el día que se convirtió en el rey de jonrones de Lidom",
-      "enlace": "https://momentodeportivord.com/juan-francisco-el-dia-que-se-convirtio-en-el-rey-de-jonrones-de-lidom/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJDGfkbxlSDmrk9nfqQ2ENKhVRdBif3-2dtMAznWntv_H6dSydf9TeTi1Ns-c"
+      "noticia": "Licey empata con Leones en 2do; Gigantes del Cibao y Aguilas igualados en 4to",
+      "enlace": "https://hoy.com.do/deportes/beisbol/licey-empata-leones-2do-gigantes-cibao-aguilas-igualados-4to_1112138.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpY2xsfaszkKlhFFnDWowmTH8nGisyV_p1VYsW31HziYBoGeyvsKZ6Jz65he8"
     },
     {
       "termino": "luka doncic",
@@ -39,6 +46,13 @@
       "noticia": "El Licey entrega el campocorto a Ángel Feliz, una joya de 19 años",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/el-licey-usa-en-el-campocorto-a-angel-feliz-una-joya-de-19-anos-/3751811",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtLMYtKNyZPdGMB1Av6kclDxA4fN6NgnYyTXvdVEgaTQNzlPXlyeuVFxsvBvI"
+    },
+    {
+      "termino": "clima de hoy",
+      "trafico": "100+",
+      "noticia": "Clima en Santo Domingo, República Dominicana: ¿Cómo estará el pronóstico del tiempo mañana, viernes 18 de diciembre de 2026?",
+      "enlace": "https://acento.com.do/ecologia/clima-en-santo-domingo-republica-dominicana-como-estara-el-pronostico-del-tiempo-manana-viernes-18-de-diciembre-de-2026-9809798.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT02Nj7lgH_HnqKfRi1HSwOP1fHSWNFQRDJlxFjD8_FIfteaJzliH8drauCkwk"
     },
     {
       "termino": "geraldo perdomo",
@@ -60,20 +74,6 @@
       "noticia": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
       "enlace": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6rWGcnGUg4tKoTbgQfLUUYbwaXeVtut2xppupwc0v-u3qfTqyNf4f9RHYgMQ"
-    },
-    {
-      "termino": "rockets - bucks",
-      "trafico": "100+",
-      "noticia": "Game Recap: Rockets 122, Bucks 111 (Dec. 16)",
-      "enlace": "https://www.nba.com/watch/video/game-recap-rockets-122-bucks-111-dec-16",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQU0eISThKyAgU-flGcinptyeXWJyFw-tJuyAMh2FCqo30l1ClX6vqQpbAb3I"
-    },
-    {
-      "termino": "pelicans - knicks",
-      "trafico": "200+",
-      "noticia": "NO.pelicansknicks.121726.1273-2.JPG",
-      "enlace": "https://www.nola.com/no-pelicansknicks-121726-1273-2-jpg/image_2f70d87a-4090-5a8a-b2b3-6de0adcfeafc.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6trQDuyKGFHXcjNsoompJkjIKFOcsLv_mBGvXq0_ZueJtumjpXwZgGLpeaYg"
     }
   ]
 }
