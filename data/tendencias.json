@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-17T20:40:44.515153-04:00",
-  "hora": "20:40",
+  "updated": "2026-12-17T20:51:06.234982-04:00",
+  "hora": "20:51",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "pacers - trail blazers",
+      "trafico": "100+",
+      "noticia": "Surging Pacers host Trail Blazers without Tyrese Haliburton",
+      "enlace": "https://www.cbssports.com/nba/news/surging-pacers-host-trail-blazers-without-tyrese-haliburton/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNhu6QOLRt6BuoAlAIkRa1iYLK_5bXSIZeoVWHNndbqAxeu2JuvRiWUHgPzeE"
+    },
+    {
+      "termino": "el salvador",
+      "trafico": "100+",
+      "noticia": "El Salvador ayudará a formar anualmente a 600 militares haitianos para seguridad nacional",
+      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/17/el-salvador-propone-cooperacion-militar-a-haiti/3752828",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCnL92T0VItZycUJV51WzpnIYuxiAk1bd7qFb-7crAKdgAS8Y7z8e-VnAsa-4"
+    },
+    {
       "termino": "76ers - mavericks",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Slumping 76ers host Cooper Flagg, surging Mavericks",
       "enlace": "https://www.cbssports.com/nba/news/slumping-76ers-host-cooper-flagg-surging-mavericks/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNhu6QOLRt6BuoAlAIkRa1iYLK_5bXSIZeoVWHNndbqAxeu2JuvRiWUHgPzeE"
@@ -60,20 +74,6 @@
       "noticia": "Claves del triunfo de Real Madrid vs Ávila en Copa del Rey",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17652356/real-madrid-vs-avila-copa-del-rey-claves-del-triunfo",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVbyI0AIe3W1Y4R5PoB5ATjPXpNNuvGc7UNCNIpqvBd74-BPMh4g2Nhojw750"
-    },
-    {
-      "termino": "lotería real",
-      "trafico": "2000+",
-      "noticia": "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
-      "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-jueves-20261217155839-di.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ChPc-JEHR2Capq8U1fhUjEb2Bxr6AKHSpCG_pOmkFOOv2upFMjYqKH995jU"
-    },
-    {
-      "termino": "liga de béisbol profesional de la república dominicana",
-      "trafico": "1000+",
-      "noticia": "Licey empata con Leones en 2do; Gigantes del Cibao y Aguilas igualados en 4to",
-      "enlace": "https://hoy.com.do/deportes/beisbol/licey-empata-leones-2do-gigantes-cibao-aguilas-igualados-4to_1112138.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpY2xsfaszkKlhFFnDWowmTH8nGisyV_p1VYsW31HziYBoGeyvsKZ6Jz65he8"
     }
   ]
 }
