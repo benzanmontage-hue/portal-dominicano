@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-18T16:21:27.963843-04:00",
-  "hora": "16:21",
+  "updated": "2026-12-18T16:31:52.318361-04:00",
+  "hora": "16:31",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "lecce - inter",
+      "trafico": "100+",
+      "noticia": "Lecce-Inter: Formazioni ufficiali e Cronaca in diretta",
+      "enlace": "https://www.virgilio.it/sport/dirette/live/serie-a/18-12-2026/lecce-inter/2638276/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThgAaEDceVqrp463AN38iNVPgfqjROdYLoLGMile4gWgQoRj-eWaMamoxaImw"
+    },
+    {
       "termino": "bayern - werder bremen",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "FC Bayern: Verletzungs-Seuche immer schlimmer – Aleksandar Pavlovic fällt gegen Bremen aus!",
       "enlace": "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtSDDZvORsOeAfmT39HdDCFNYEy-eVRTaKPdA-av5cx1i_xIrC3ntjzGf-FH4"
@@ -67,13 +74,6 @@
       "noticia": "High-level military planning is underway for a potential US operation in Cuba, sources say",
       "enlace": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsDXppUWEXpGy2tXBcBGccBS8L_I5eEyfIg6qUrUgNjkHwsEasdHRWIG6E0SU"
-    },
-    {
-      "termino": "michael durrell",
-      "trafico": "100+",
-      "noticia": "Beverly Hills, 90210  Star Michael Durrell Dead at 87",
-      "enlace": "https://www.tmz.com/2026/12/17/michael-durrell-dead/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScd-IohhX9_1viQaXJMhrSOYOY7qJxDMTDIXqZAWfROucDxkNealq6EdINqIM"
     }
   ]
 }
