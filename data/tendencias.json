@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T09:52:38.193086-04:00",
-  "hora": "09:52",
+  "updated": "2026-12-18T10:03:04.973509-04:00",
+  "hora": "10:03",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "accidente en jamaica",
+      "trafico": "100+",
+      "noticia": "Tres dominicanos mueren en accidente de tránsito múltiple en Jamaica",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/17/tres-dominicanos-fallecen-en-accidente-transito-en-jamaica/3752735",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTJeqYocrNHEKLT-ny1NyoaEzA6uimAyqzclGEFbXNASQYqJZgp635iiimVh8"
+    },
     {
       "termino": "control de alcoholemia",
       "trafico": "200+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "ciclismo",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Detienen a exciclista español Óscar Freire por una agresión en casa de su exmujer",
       "enlace": "https://listindiario.com/el-deporte/olimpismo/20261217/detienen-exciclista-espanol-oscar-freire-agresion-casa-exmujer_934126.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3gktBhqsYwc8Xqj0MA7h2Wu1wPajVi53HoKETFCctZVwp4vA9Tsh-zLNa3hU"
@@ -25,13 +32,6 @@
       "noticia": "Gutiérrez pide disculpas a Urueta y a la fanaticada tras su reacción al ser removido ante los Toros",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido/3752731",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvCuz2Pa81YgMmBtunU1tSmbVpE00trN_4DgWJ2CuLKgkpRpv1Q_cFLR2IBtk"
-    },
-    {
-      "termino": "listin diario",
-      "trafico": "100+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     },
     {
       "termino": "oswaldo guillén",
@@ -64,16 +64,16 @@
     {
       "termino": "nuggets - hawks",
       "trafico": "500+",
-      "noticia": "Jamal Murray News: Double-doubles in loss Thursday",
-      "enlace": "https://www.rotowire.com/basketball/headlines/jamal-murray-news-double-doubles-in-loss-thursday-544248",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR41gCNbtZ-fRUOFqeAVF7Cn13i-GlPF_lhLvKhnCz71Qk_37P-b3oJmlnpf1s"
+      "noticia": "Nikola Jokic News: Ties career high in turnovers",
+      "enlace": "https://www.rotowire.com/basketball/headlines/nikola-jokic-news-ties-career-high-in-turnovers-544243",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8pKHbEVQGfDsAK7nVll7n3LPaAq_lfyvD6nmGuB4Wj8cLTqqT4smUjXYijbI"
     },
     {
       "termino": "el niño",
       "trafico": "500+",
-      "noticia": "Súper Niño en Argentina, EN VIVO: cuándo vuelven las tormentas a Buenos Aires y cómo estará el tiempo el fin de semana",
-      "enlace": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-vuelven-tormentas-buenos-aires-tiempo-fin-semana_0_g0Wx2H6dFw.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOuxEemQwE-iG-hTBZ1DHKIvKLWNrwIj7N1dCqIcctxB10D5wa7EmztPmKlbA"
+      "noticia": "La educación y el fenómeno de El Niño",
+      "enlace": "https://www.eluniverso.com/opinion/cartas-al-director/la-educacion-y-el-fenomeno-de-el-nino-nota/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh0BkJ31rquBfGX8tkOWX439LVt3SlkUTTUTNjPkChysuRSObaQDd8Bw50JKI"
     }
   ]
 }
