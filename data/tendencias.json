@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T13:34:19.753055-04:00",
-  "hora": "13:34",
+  "updated": "2026-12-18T13:44:45.513113-04:00",
+  "hora": "13:44",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la real",
+      "trafico": "200+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
@@ -29,9 +36,9 @@
     {
       "termino": "ciclismo",
       "trafico": "1000+",
-      "noticia": "Prisión para Óscar Freire tras ser detenido por agredir a su ex mujer y a la actual pareja de ésta",
-      "enlace": "https://www.marca.com/juegos-olimpicos/ciclismo/2026/12/18/prision-oscar-freire-detenido-agredir-ex-mujer-actual-pareja.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXJaNMx_RDR8B0efa4pkziYbywgeTl__vMrqf2KrRs80uzOcMg5qQhhbPYGWQ"
+      "noticia": "Isaac del Toro correrá el Giro de Italia como líder del UAE Team",
+      "enlace": "https://espndeportes.espn.com/ciclismo/nota/_/id/17654028/isaac-del-toro-giro-de-italia-uae-team-lider-revancha",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2KOyyszQEVrBScBM6ve10jjZDI4jzM64nCQqzka83r07Lik17ylVLI0xwbCI"
     },
     {
       "termino": "vladimir gutiérrez",
@@ -64,16 +71,9 @@
     {
       "termino": "luka dončić",
       "trafico": "100+",
-      "noticia": "Luka Doncic admits desire to win MVP race, names main competition",
-      "enlace": "https://basketnews.com/news-261515-luka-doncic-admits-desire-to-win-mvp-race-names-main-competition.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_Rzsgl4Ll8Xu5kSNVb5O56dz3QyxdqwUBJowRvzwoyOJUo2LKJzB1UWhRAwk"
-    },
-    {
-      "termino": "nuggets - hawks",
-      "trafico": "500+",
-      "noticia": "Nikola Jokic extends NBA record no player wants to hold",
-      "enlace": "https://basketnews.com/news-261499-nikola-jokic-extends-unwanted-nba-turnover-record-nuggets.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf2Q31JlBHeRyvdFmHmQYLquagllHAXjW8mrGXF_y-TL04fVu99TQGSQdN1qc"
+      "noticia": "Kia MVP Ladder: Victor Wembanyama, Luka Dončić hold strong at top",
+      "enlace": "https://www.nba.com/news/kia-mvp-ladder-dec-18-2026",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnJyKgeZnMhB-t2tcMw_xPDk_8U5lc5w3ZtA4JvLH1RsHOEWU14NQO-HhMseM"
     }
   ]
 }
