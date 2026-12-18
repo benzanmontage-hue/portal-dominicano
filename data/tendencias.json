@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-18T00:42:19.609367-04:00",
-  "hora": "00:42",
+  "updated": "2026-12-18T00:52:50.339911-04:00",
+  "hora": "00:52",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "luka dončić",
+      "trafico": "500+",
+      "noticia": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday s action",
+      "enlace": "https://www.nba.com/news/starting-5-december-17-2026",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoPQIZtTEN6T6yuiAAojyf_r14YBRSNtzKKG89-Kg9weM_A5wBKFrYzw7IK-o"
+    },
+    {
       "termino": "nuggets - hawks",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Nuggets seek third straight win as injured Hawks visit",
       "enlace": "https://www.cbssports.com/nba/news/nuggets-seek-third-straight-win-as-injured-hawks-visit/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDEYHzB5dEtoOjtxozgjM2KDZeCUPyJIv4baUnYHFzaiKxZclRO5Z86Fjs-Os"
@@ -48,6 +55,13 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSURBMEHY3COYP2-MAaARqw69MsRamFP5RNrLKobJl4mkrF9alWiXiLfOqXL-8"
     },
     {
+      "termino": "pacers - trail blazers",
+      "trafico": "200+",
+      "noticia": "Rick Carlisle, Pascal Siakam and Aaron Nesmith On Game Against the Trail Blazers | Media Availability",
+      "enlace": "https://www.nba.com/pacers/videos/rick-carlisle-pascal-siakam-and-aaron-nesmith-on-game-against-the-trail-blazers-media-availability",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSywkEthIxfLtRznPR4Z2RbXCuun60LUbk5jHdslE6SNerZfdW7j7UF6f4nIqk"
+    },
+    {
       "termino": "el salvador",
       "trafico": "200+",
       "noticia": "El Salvador ayudará a formar anualmente a 600 militares haitianos para seguridad nacional",
@@ -55,25 +69,11 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCnL92T0VItZycUJV51WzpnIYuxiAk1bd7qFb-7crAKdgAS8Y7z8e-VnAsa-4"
     },
     {
-      "termino": "pacers - trail blazers",
-      "trafico": "200+",
-      "noticia": "Trail Blazers snap 4-game skid with 108-100 win over Pacers",
-      "enlace": "https://www.cbssports.com/nba/news/trail-blazers-snap-4-game-skid-with-108-100-win-over-pacers/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1sMOgJDWfuFriIMRBBWc9iOvFPOtHmt4mlu1kcB58QiK6q8tB3jCVynvHNcw"
-    },
-    {
       "termino": "servicio público",
       "trafico": "500+",
       "noticia": "Proponen marco legal que regularía la IA en servicio público y cambiarían nombre del MAP",
       "enlace": "https://listindiario.com/la-republica/20261217/proponen-marco-legal-regularia-ia-servicio-publico-responsabiliza-instituciones-mal_934141.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3-cmoEdSpZBFmOUtw4nMR7NW1QQcRWB6i5qXbxNTz2kQZQhTikvraP1bGvuQ"
-    },
-    {
-      "termino": "76ers - mavericks",
-      "trafico": "2000+",
-      "noticia": "76ers snap losing streak, spoil Cooper Flagg s triple-double",
-      "enlace": "https://www.cbssports.com/nba/news/76ers-snap-losing-streak-spoil-cooper-flaggs-triple-double/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1sMOgJDWfuFriIMRBBWc9iOvFPOtHmt4mlu1kcB58QiK6q8tB3jCVynvHNcw"
     }
   ]
 }
