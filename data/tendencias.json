@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-17T22:36:17.571019-04:00",
-  "hora": "22:36",
+  "updated": "2026-12-17T22:46:39.108518-04:00",
+  "hora": "22:46",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "el niño",
+      "termino": "nuggets - hawks",
       "trafico": "100+",
+      "noticia": "Nuggets seek third straight win as injured Hawks visit",
+      "enlace": "https://www.cbssports.com/nba/news/nuggets-seek-third-straight-win-as-injured-hawks-visit/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDEYHzB5dEtoOjtxozgjM2KDZeCUPyJIv4baUnYHFzaiKxZclRO5Z86Fjs-Os"
+    },
+    {
+      "termino": "el niño",
+      "trafico": "200+",
       "noticia": "Paraguay: al menos 30.000 personas desplazadas por el fenómeno el Niño",
       "enlace": "https://acento.com.do/rfi/paraguay-al-menos-30-000-personas-desplazadas-por-el-fenomeno-el-nino-9809630.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmPa1s_oO_Ze7agZpAnNCIrlscB2GNDWZPOlkc-zlM2g9SNzkQgSuA52oxqA"
@@ -22,9 +29,9 @@
     {
       "termino": "boda",
       "trafico": "200+",
-      "noticia": "La inesperada decisión que habrían tomado los padres de Tini Stoessel antes de la boda con Rodrigo De Paul",
-      "enlace": "https://www.ambito.com/espectaculos/la-inesperada-decision-que-habrian-tomado-los-padres-tini-stoessel-antes-la-boda-rodrigo-paul-n6356931",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5_ClJw2_CXmAVH0fYnUwEAj219kPQylFKF8Xmjw3F5baIVXNw6-7Xajgt4dk"
+      "noticia": "La drástica decisión de los padres y el hermano de Tini Stoessel a días de su boda con Rodrigo De Paul",
+      "enlace": "https://www.a24.com/primiciasya/la-drastica-decision-los-padres-y-el-hermano-tini-stoessel-dias-su-boda-rodrigo-paul-n1626298",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUoNN4RjZmNCw8sW76hh6kuRGOEBmxiF3eFQfH71n_aqKUo_tYuu4pvJWNRpA"
     },
     {
       "termino": "seguridad social",
@@ -67,13 +74,6 @@
       "noticia": "PN despliega más de 23 mil agentes para reforzar seguridad durante Navidad",
       "enlace": "https://elnuevodiario.com.do/pn-despliega-mas-de-23-mil-agentes-para-reforzar-seguridad-durante-navidad/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrn0nJbk8jYbxStKzO8VyOIFu_DwkFDQf_XvAC5FmD_AFDexcKrzaqgKNM2r0"
-    },
-    {
-      "termino": "nicolás maduro",
-      "trafico": "100+",
-      "noticia": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
-      "enlace": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9k1v8ARwx4Pyeokxu14jqN9PUgzNY66eWWkex3R3YfmkW14sSDuoiSOxgLms"
     }
   ]
 }
