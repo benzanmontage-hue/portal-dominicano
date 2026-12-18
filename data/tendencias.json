@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-18T07:04:26.129713-04:00",
-  "hora": "07:04",
+  "updated": "2026-12-18T07:15:07.311296-04:00",
+  "hora": "07:15",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "listin diario",
+      "trafico": "100+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
     {
       "termino": "cuba",
       "trafico": "100+",
       "noticia": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
       "enlace": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtklAlVh6GqC_9yHjQEuBNj2CllYKh2boXu5NcMUbg_Mk4rcZMoP-uXTtAig"
+    },
+    {
+      "termino": "luka dončić",
+      "trafico": "1000+",
+      "noticia": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday s action",
+      "enlace": "https://www.nba.com/news/starting-5-december-17-2026",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoPQIZtTEN6T6yuiAAojyf_r14YBRSNtzKKG89-Kg9weM_A5wBKFrYzw7IK-o"
     },
     {
       "termino": "nuggets - hawks",
@@ -60,20 +74,6 @@
       "noticia": "Portland Trail Blazers vs. Indiana Pacers Live Score and Stats - December 17, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261217_POR@IND/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMaEL3CmnDZwQu1irr1q-SwrqO0TpuU9svuzxBKWHpkkMoKEsRwE_NaR9EYh4"
-    },
-    {
-      "termino": "servicio público",
-      "trafico": "1000+",
-      "noticia": "Proponen marco legal que regularía la IA en servicio público y cambiarían nombre del MAP",
-      "enlace": "https://listindiario.com/la-republica/20261217/proponen-marco-legal-regularia-ia-servicio-publico-responsabiliza-instituciones-mal_934141.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3-cmoEdSpZBFmOUtw4nMR7NW1QQcRWB6i5qXbxNTz2kQZQhTikvraP1bGvuQ"
-    },
-    {
-      "termino": "76ers - mavericks",
-      "trafico": "2000+",
-      "noticia": "Stats Rundown: 4 numbers to know from the Mavericks’ 111-108 loss at the Philadelphia 76ers",
-      "enlace": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64636/stats-box-score-mavericks-76ers-111-108-mavericks-loss",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJez1lhtDZKSzVBcHryXiactK7d27Ne20VYlC7c3FYxNxMVuMMYggVDK1gHqk"
     }
   ]
 }
