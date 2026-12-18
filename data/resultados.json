@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T19:58:46.783426-04:00",
+  "updated": "2026-12-17T20:09:18.495031-04:00",
   "fecha": "17/12/2026",
-  "hora": "19:58",
+  "hora": "20:09",
   "total_juegos": 53,
   "juegos": [
     {
@@ -67,11 +67,11 @@
       "compania": "Loteria Real",
       "juego": "Lotería Real Noche",
       "numeros": [
-        "69",
-        "90",
-        "94"
+        "94",
+        "14",
+        "55"
       ],
-      "fecha": "2026-12-16T04:00:00.000Z",
+      "fecha": "2026-12-17T04:00:00.000Z",
       "game_id": "6a97691c445bdb3562dc7f17"
     },
     {
@@ -90,12 +90,12 @@
       "compania": "Loteria Real",
       "juego": "Loto Pool Noche",
       "numeros": [
-        "25",
+        "10",
         "20",
-        "89",
-        "54"
+        "05",
+        "61"
       ],
-      "fecha": "2026-12-16T04:00:00.000Z",
+      "fecha": "2026-12-17T04:00:00.000Z",
       "game_id": "69fd98465e76585b602695cc"
     },
     {
@@ -310,11 +310,11 @@
       "compania": "Anguila",
       "juego": "Anguila 8:00 PM",
       "numeros": [
-        "20",
-        "52",
-        "23"
+        "19",
+        "84",
+        "95"
       ],
-      "fecha": "2026-12-16T04:00:00.000Z",
+      "fecha": "2026-12-17T04:00:00.000Z",
       "game_id": "6a511ab407d516b9c510788d"
     },
     {
@@ -391,38 +391,38 @@
       "compania": "Loteka",
       "juego": "MC Repartidera",
       "numeros": [
-        "75"
+        "88"
       ],
-      "fecha": "2026-12-16T04:00:00.000Z",
+      "fecha": "2026-12-17T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4ec"
     },
     {
       "compania": "Loteka",
       "juego": "Mega Chances",
       "numeros": [
-        "89",
-        "08",
-        "07",
-        "21",
-        "69"
+        "87",
+        "44",
+        "61",
+        "32",
+        "94"
       ],
-      "fecha": "2026-12-16T04:00:00.000Z",
+      "fecha": "2026-12-17T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4dd"
     },
     {
       "compania": "Loteka",
       "juego": "MegaLotto",
       "numeros": [
-        "12",
-        "37",
+        "36",
         "24",
-        "23",
-        "28",
-        "19",
         "02",
-        "03"
+        "12",
+        "08",
+        "38",
+        "02",
+        "08"
       ],
-      "fecha": "2026-12-14T04:00:00.000Z",
+      "fecha": "2026-12-17T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4e6"
     },
     {
@@ -440,11 +440,11 @@
       "compania": "Loteka",
       "juego": "Quiniela Loteka Noche",
       "numeros": [
-        "98",
-        "61",
-        "68"
+        "65",
+        "34",
+        "88"
       ],
-      "fecha": "2026-12-16T04:00:00.000Z",
+      "fecha": "2026-12-17T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4d7"
     },
     {
@@ -639,11 +639,11 @@
       "compania": "Loteria Real",
       "juego": "Lotería Real Noche",
       "numeros": [
-        "69",
-        "90",
-        "94"
+        "94",
+        "14",
+        "55"
       ],
-      "fecha": "2026-12-16"
+      "fecha": "2026-12-17"
     },
     {
       "compania": "La Primera",
