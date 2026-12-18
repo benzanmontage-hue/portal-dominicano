@@ -1,34 +1,55 @@
 {
-  "updated": "2026-12-17T21:44:16.531308-04:00",
-  "hora": "21:44",
+  "updated": "2026-12-17T21:54:41.309686-04:00",
+  "hora": "21:54",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "seguridad social",
+      "termino": "el niño",
       "trafico": "100+",
+      "noticia": "¿Arruinará El Niño tu Navidad nevada en EE.UU.? Una tormenta en la semana de las fiestas complica la respuesta",
+      "enlace": "https://cnnespanol.cnn.com/2026/12/17/clima-y-tiempo/arruinara-nino-navidad-blanca-fiestas-trax",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzCQJyjg6qJ8XsOeu8k9MOja395okgnIjRfPKUEVpHfI5VgLOGTZB3us3JCx0"
+    },
+    {
+      "termino": "resultados loteria",
+      "trafico": "500+",
+      "noticia": "Loterías realizan sus sorteos de este jueves 17 de diciembre",
+      "enlace": "https://hoy.com.do/vivir/loterias/loterias-realizan-sorteos-jueves-17-diciembre_1112230.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHGKdyoEZVWukpFyJemFIF1HZqvQtZQYUOh0o9yeKMsztPvZny873KNKxHlt0"
+    },
+    {
+      "termino": "loteria",
+      "trafico": "2000+",
+      "noticia": "Lotería de Navidad de España 2026: a qué hora es el Gordo en RD y cuánto cobra quien vive fuera",
+      "enlace": "https://revistamercado.do/money-invest/daily-news/loteria-de-navidad-espana-2026-hora-rd-cuanto-cobra-el-gordo-quien-vive-fuera/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZJ8496yNCVAWVomokBok1TlMGKBTbFba8x39rHUtkwAMSC1kWhWdCujAd7EA"
+    },
+    {
+      "termino": "seguridad social",
+      "trafico": "200+",
       "noticia": "TSS proyecta recaudar RD$254,991 millones al cierre de 2026",
       "enlace": "https://z101digital.com/tss-proyecta-recaudar-rd254991-millones-al-cierre-de-2026/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn5r44KSOIuTE-Da6IzhCMC-yBd8SDfzluBiolvmVQPn_wbZGp-q2nqVxeIrs"
     },
     {
       "termino": "loteria nacional",
-      "trafico": "5000+",
+      "trafico": "10000+",
       "noticia": "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
       "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-jueves-20261217155839-di.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ChPc-JEHR2Capq8U1fhUjEb2Bxr6AKHSpCG_pOmkFOOv2upFMjYqKH995jU"
     },
     {
       "termino": "pacers - trail blazers",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Surging Pacers host Trail Blazers without Tyrese Haliburton",
       "enlace": "https://www.cbssports.com/nba/news/surging-pacers-host-trail-blazers-without-tyrese-haliburton/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNhu6QOLRt6BuoAlAIkRa1iYLK_5bXSIZeoVWHNndbqAxeu2JuvRiWUHgPzeE"
     },
     {
       "termino": "el salvador",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "El Salvador ayudará a formar anualmente a 600 militares haitianos para seguridad nacional",
       "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/17/el-salvador-propone-cooperacion-militar-a-haiti/3752828",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCnL92T0VItZycUJV51WzpnIYuxiAk1bd7qFb-7crAKdgAS8Y7z8e-VnAsa-4"
@@ -53,27 +74,6 @@
       "noticia": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
       "enlace": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9k1v8ARwx4Pyeokxu14jqN9PUgzNY66eWWkex3R3YfmkW14sSDuoiSOxgLms"
-    },
-    {
-      "termino": "ley mirabal",
-      "trafico": "100+",
-      "noticia": "Evangélicos cuestionan Ley Mirabal y piden revisarla en el Congreso Nacional",
-      "enlace": "https://elnacional.com.do/nacionales/evangelicos-cuestionan-proyecto-ley-mirabal-piden-revisarlo-congreso-nacional_589077.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKiKeTe1RS0f4WCoPwI50Y5MFLXwUfc3j5hHQtmioTOrknCP_721VkTglGijI"
-    },
-    {
-      "termino": "ajax - getafe",
-      "trafico": "100+",
-      "noticia": "Licensable picture: Real Madrid v Valencia Basket - Euroleague in Madrid, Spain.",
-      "enlace": "https://www.reutersconnect.com/item/real-madrid-v-valencia-basket-euroleague-in-madrid-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjE4Vko",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVLZ0DtRUuDO9p1s3cBxrLHCbWgb-di16dSm7bVtU6z3sKHgyWo574pJkcgKQ"
-    },
-    {
-      "termino": "granada - athletic",
-      "trafico": "500+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
