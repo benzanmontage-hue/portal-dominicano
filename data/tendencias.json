@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18T08:27:43.297010-04:00",
-  "hora": "08:27",
+  "updated": "2026-12-18T08:38:05.332367-04:00",
+  "hora": "08:38",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "ciclismo",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Todo listo para la Vuelta al Táchira",
       "enlace": "https://mindeporte.gob.ve/prensa/todo-listo-para-la-vuelta-al-tachira",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqV25NPWgk9RJz_Fe8sg9yT1CeBMi8ds6eoTiAa8_6jty4pXGzCymcTZC3suA"
@@ -55,6 +55,13 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU2SlZRSYvR16hKfA2LNdK97qmBERF5svFy4lY6DON54Or8A2YOhfCQSKFfsY"
     },
     {
+      "termino": "resultados loteria",
+      "trafico": "500+",
+      "noticia": "Quiniela y Quinigol del domingo 13 de diciembre 2026.",
+      "enlace": "https://www.rtve.es/rtve/20261214/quiniela-quinigol-del-domingo-13-diciembre/17356006.shtml",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHsYQeS9-rVpsar6eVw2mMNuHqwgnjpLAypPvMpKjbR48z-F6MPuY260Aasrc"
+    },
+    {
       "termino": "boda",
       "trafico": "1000+",
       "noticia": "Tini Stoessel mostró cómo vive los días previos a su boda con Rodrigo De Paul",
@@ -64,16 +71,9 @@
     {
       "termino": "seguridad social",
       "trafico": "500+",
-      "noticia": "Fermín Cacho, exatleta (57 años), sobre su pensión:  Amateur, no tenías derecho a la Seguridad Social, pero sí obligación de pagar impuestos",
-      "enlace": "https://www.elconfidencial.com/deportes/atletismo/2026-12-16/fermin-cacho-pension-deportistas-decreto_4485313/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyaooGX8VK0mUr6FBinDiVGVWLnsuxn7Esf7AIcX7TUpTdNIxRSTA7VeGBi4I"
-    },
-    {
-      "termino": "loteria",
-      "trafico": "2000+",
-      "noticia": "Lotería de Navidad de España 2026: a qué hora es el Gordo en RD y cuánto cobra quien vive fuera",
-      "enlace": "https://revistamercado.do/actualidad/loteria-de-navidad-espana-2026-hora-rd-cuanto-cobra-el-gordo-quien-vive-fuera/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZJ8496yNCVAWVomokBok1TlMGKBTbFba8x39rHUtkwAMSC1kWhWdCujAd7EA"
+      "noticia": "Seguridad Social confirma que desde el 25 de diciembre contará como cotizados los años que miles de ciudadanos trabajaron antes del INSS",
+      "enlace": "https://www.businessinsider.es/economia/seguridad-social-diciembre-cotizados-anos-miles-ciudadanos-trabajar-antes-inss_7050943_0.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOMi94b0JoPadA0cp-UdAIrtGRUXUqNmZihs-TFr2tqMdKYNfMiqbXxo0Eqpo"
     }
   ]
 }
