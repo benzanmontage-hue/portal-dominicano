@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T08:49:59.094318-04:00",
-  "hora": "08:49",
+  "updated": "2026-12-18T09:00:29.418873-04:00",
+  "hora": "09:00",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "control de alcoholemia",
+      "trafico": "100+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
     {
       "termino": "ciclismo",
       "trafico": "200+",
@@ -64,16 +71,9 @@
     {
       "termino": "boda",
       "trafico": "1000+",
-      "noticia": "Tini Stoessel mostró cómo vive los días previos a su boda con Rodrigo De Paul",
-      "enlace": "https://www.ambito.com/espectaculos/tini-stoessel-mostro-como-vive-los-dias-previos-su-boda-rodrigo-paul-n6356946",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv5Qqp68TYswA_d3dfqfLiBuoG4tyzLp61RedIM9c8SbknPPP6CoHGxCHi7DE"
-    },
-    {
-      "termino": "seguridad social",
-      "trafico": "500+",
-      "noticia": "Seguridad Social confirma que desde el 25 de diciembre contará como cotizados los años que miles de ciudadanos trabajaron antes del INSS",
-      "enlace": "https://www.businessinsider.es/economia/seguridad-social-diciembre-cotizados-anos-miles-ciudadanos-trabajar-antes-inss_7050943_0.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOMi94b0JoPadA0cp-UdAIrtGRUXUqNmZihs-TFr2tqMdKYNfMiqbXxo0Eqpo"
+      "noticia": "Se casan Tini Stoessel y Rodrigo De Paul: una historia de amor con escándalos, separación, reencuentro y planes de una familia",
+      "enlace": "https://www.clarin.com/fama/casan-tini-stoessel-rodrigo-paul-historia-amor-escandalos-separacion-reencuentro-planes-familia_0_6q1y3hko9n.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRGAw1P5oHFItzdrwh-J0gkcHQ6haWwjTHhilFZ7ysyb2bKM-3EeRlJw6bdbM"
     }
   ]
 }
