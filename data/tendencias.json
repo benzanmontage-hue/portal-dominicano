@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-18T18:38:08.519989-04:00",
-  "hora": "18:38",
+  "updated": "2026-12-18T18:48:31.727881-04:00",
+  "hora": "18:48",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "posiciones de bayern contra werder bremen",
+      "trafico": "200+",
+      "noticia": "Bayern Munich 2-0 Werder Bremen: Luis Diaz among goalscorers as Bayern end 2026 with victory",
+      "enlace": "https://www.bbc.com/sport/football/live/c6vg2y8v72vyt",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRzvGIlpOC1nnwSdk3BOFlUdXswOcatBs0Z8e1kIeb01TcN3dkZZgOmIMluD0"
+    },
+    {
       "termino": "lecce - inter",
       "trafico": "500+",
       "noticia": "L Inter risponde alla Lazio e cala la manita: 5 gol al Lecce, Barella ne fa 2",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/18-12-2026/lecce-inter-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7KnCg-lLMBrgupuznJDA5DNEbJXdgUDwZdS9rjUkOBqE8zrmtHurAXoBY-Ls"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbqDXRtpjyF3UkD-HArymQovcvFzvvTbDjjJBaNzbKg3ob408YsA7Fpm0QFaE"
     },
     {
       "termino": "bayern - werder bremen",
@@ -50,9 +57,9 @@
     {
       "termino": "ciclismo",
       "trafico": "1000+",
-      "noticia": "Pogacar: “Si Seixas va a ser un buen chico, es bienvenido en el UAE”",
-      "enlace": "https://as.com/ciclismo/pogacar-si-seixas-va-a-ser-un-buen-chico-es-bienvenido-en-el-uae-f202612-n/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSw2MX-vkHOr03qECVbYHTdgxEiOuOOjnoIyriw0JkfgiSoXW2itBLaSr9pgX0"
+      "noticia": "Isaac del Toro: El equipo quiere verme como líder en el Giro",
+      "enlace": "https://espndeportes.espn.com/ciclismo/nota/_/id/17655841/isaac-del-toro-giro-de-italia-uae-team-lider-entrevista",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt2WR3VPE0iuvpy1bnN1b5HSBbV_bQM7O4CWMRctSn2WhR8_xszmLjHEE3_8U"
     },
     {
       "termino": "vladimir gutiérrez",
@@ -67,13 +74,6 @@
       "noticia": "Ozzie Guillén revela por qué rechazó al Licey y elogia a la LIDOM",
       "enlace": "https://hoy.com.do/deportes/ozzie-guillen-revela-rechazo-licey-elogia-lidom_1112193.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXyiG2gYQ0ZjonH1b3JaKo4igssJMpQC-9gZwTNYwhF7MR9tY3sAdhozwX_HU"
-    },
-    {
-      "termino": "cuba",
-      "trafico": "200+",
-      "noticia": "High-level military planning is underway for a potential US operation in Cuba, sources say",
-      "enlace": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsDXppUWEXpGy2tXBcBGccBS8L_I5eEyfIg6qUrUgNjkHwsEasdHRWIG6E0SU"
     }
   ]
 }
