@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-17T21:23:32.354181-04:00",
-  "hora": "21:23",
+  "updated": "2026-12-17T21:33:54.041449-04:00",
+  "hora": "21:33",
   "fecha": "17/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "seguridad social",
+      "trafico": "100+",
+      "noticia": "Movimiento médico denuncia baja inversión en salud y aumento de muertes infantiles en 2026",
+      "enlace": "https://www.diariolibre.com/actualidad/salud/2026/12/17/muertes-infantiles-en-republica-dominicana-por-baja-inversion-en-salud/3752418",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSURBMEHY3COYP2-MAaARqw69MsRamFP5RNrLKobJl4mkrF9alWiXiLfOqXL-8"
+    },
     {
       "termino": "pacers - trail blazers",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Mourinho: “I approach the Copa with seriousness because these matches are never easy”",
       "enlace": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-16-12-2026",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiSRVwyvVJvKQL0UNb98-ADB76tDz1U5m70bqgnzPNkPRVj71f0LQpexfVU9s"
-    },
-    {
-      "termino": "real ávila - real madrid",
-      "trafico": "10000+",
-      "noticia": "Real Ávila - Real Madrid: resumen, resultado y goles | Última hora de Copa del Rey en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/copa-del-rey/real-avila-r-madrid/2026/12/17/01_0105_20261217_7101_186-directo.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvkkDzmD67JPTMeRZjqNBeTarKRQwEems5YbzPrx3JjyHv-AYtE3UiqWXpAyg"
     }
   ]
 }
