@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T12:40:09.131173-04:00",
-  "hora": "12:40",
+  "updated": "2026-12-18T12:50:40.922131-04:00",
+  "hora": "12:50",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Abinader inaugura estancia infantil en Barahona con inversión superior a RD$50 millones",
+      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/16/abinader-inaugura-una-estancia-infantil-en-barahona/3751455",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh-A5JG8VoIlb03iWUAa0Uqpx1nDKUaHUMzR9WkebbAtH37I9nyum6wlf7hYE"
+    },
     {
       "termino": "accidente en jamaica",
       "trafico": "200+",
@@ -57,9 +64,9 @@
     {
       "termino": "luka dončić",
       "trafico": "100+",
-      "noticia": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday s action",
-      "enlace": "https://www.nba.com/news/starting-5-december-17-2026",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoPQIZtTEN6T6yuiAAojyf_r14YBRSNtzKKG89-Kg9weM_A5wBKFrYzw7IK-o"
+      "noticia": "Luka Doncic scores 42, sets Lakers record in win over Timberwolves",
+      "enlace": "https://www.cbssports.com/nba/news/luka-doncic-scores-42-sets-lakers-record-in-win-over-timberwolves/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDEYHzB5dEtoOjtxozgjM2KDZeCUPyJIv4baUnYHFzaiKxZclRO5Z86Fjs-Os"
     },
     {
       "termino": "nuggets - hawks",
@@ -67,13 +74,6 @@
       "noticia": "Nikola Jokic extends NBA record no player wants to hold",
       "enlace": "https://basketnews.com/news-261499-nikola-jokic-extends-unwanted-nba-turnover-record-nuggets.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf2Q31JlBHeRyvdFmHmQYLquagllHAXjW8mrGXF_y-TL04fVu99TQGSQdN1qc"
-    },
-    {
-      "termino": "el niño",
-      "trafico": "500+",
-      "noticia": "Ecuador declara la emergencia nacional por los impactos del fenómeno climático de El Niño",
-      "enlace": "https://efe.com/mundo/2026-12-14/ecuador-declara-emergencia-nacional-impactos-fenomeno-climatico-el-nino/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1tdUNeN-5S2MajYsYsgMyr9xUgmUW_Z7eAlZYF42jg7zcEEBs5lHkV_ZrG8c"
     }
   ]
 }
