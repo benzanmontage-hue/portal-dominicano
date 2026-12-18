@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T15:18:36.187319-04:00",
-  "hora": "15:18",
+  "updated": "2026-12-18T15:29:00.348503-04:00",
+  "hora": "15:29",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bayern - werder bremen",
+      "trafico": "200+",
+      "noticia": "FC Bayern: Verletzungs-Seuche immer schlimmer – Aleksandar Pavlovic fällt gegen Bremen aus!",
+      "enlace": "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtSDDZvORsOeAfmT39HdDCFNYEy-eVRTaKPdA-av5cx1i_xIrC3ntjzGf-FH4"
+    },
     {
       "termino": "la real",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Beverly Hills, 90210  Star Michael Durrell Dead at 87",
       "enlace": "https://www.tmz.com/2026/12/17/michael-durrell-dead/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScd-IohhX9_1viQaXJMhrSOYOY7qJxDMTDIXqZAWfROucDxkNealq6EdINqIM"
-    },
-    {
-      "termino": "luka dončić",
-      "trafico": "100+",
-      "noticia": "Jaden McDaniels’ Timberwolves Struggles Stem From 2 Issues",
-      "enlace": "https://www.si.com/nba/timberwolves/onsi/jaden-mcdaniels-timberwolves-struggles-stem-from-2-issues-01m9kzafkfc9",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvlXx7VONa41XSyt9UrbPrcvT9dh_Lk9H5N4Y6ejt097tJGlAIayiKujdg2w4"
     }
   ]
 }
