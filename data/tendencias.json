@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T22:17:36.344626-04:00",
-  "hora": "22:17",
+  "updated": "2026-12-18T22:27:58.559236-04:00",
+  "hora": "22:27",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "spurs - bulls",
+      "trafico": "100+",
+      "noticia": "Victor Wembanyama, NBA-best Spurs host surging Bulls",
+      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-nba-best-spurs-host-surging-bulls/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq3YW3B2PmjER2cc3zS6TGCGm9c0pPR8fuSUI4W-nZM7wTWKFh74Jr_EvpHps"
+    },
     {
       "termino": "lidom hoy",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "timberwolves - lakers",
       "trafico": "200+",
-      "noticia": "Timberwolves aim to slow Luka Doncic in rematch with Lakers",
-      "enlace": "https://www.cbssports.com/nba/news/timberwolves-aim-to-slow-luka-doncic-in-rematch-with-lakers/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfEvJss3uVJTr_7WvTW-A3dAMM6tFPCg5Ek4XK6pNO6TCYyu6dryDEySOEsJc"
+      "noticia": "Los Angeles Lakers vs Minnesota Timberwolves Dec 16, 2026 Box Scores",
+      "enlace": "https://www.nba.com/game/lal-vs-min-0022600380/box-score",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3WAxVnO_xgm-9Xo1lFoS2ujOqZgZFFeAPwzxf91tT0XfM7UfNdKGq-pPEa58"
     },
     {
       "termino": "loteria nacional",
@@ -67,13 +74,6 @@
       "noticia": "Defensa Pública y Poder Judicial buscan agilizar procesos y reducir la prisión preventiva",
       "enlace": "https://cdn.com.do/nacionales/defensa-publica-y-poder-judicial-buscan-agilizar-procesos-en-carceles/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTeulGTpmyFyt7aw4u-PdoYFzcpGf8dJMRa7SKh5x7aa9kUQHivtZzebbJgEE"
-    },
-    {
-      "termino": "salario",
-      "trafico": "500+",
-      "noticia": "Brasil subirá el salario mínimo el 7,5 % en 2027 hasta los trescientos dólares",
-      "enlace": "https://www.elcaribe.com.do/panorama/internacionales/brasil-subira-el-salario-minimo-el-75-en-2027-hasta-los-trescientos-dolares/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBJZCY-RHq2SqWjz7dK0ijEkaNtugTx69RZju_to6DsIXS0d59-rvp64bpvd4"
     }
   ]
 }
