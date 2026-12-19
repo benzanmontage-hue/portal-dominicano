@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-19T12:51:53.168692-04:00",
-  "hora": "12:51",
+  "updated": "2026-12-19T13:02:23.335190-04:00",
+  "hora": "13:02",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lotería primera",
+      "trafico": "200+",
+      "noticia": "Cómo se elige a los niños de San Ildefonso que cantan la Lotería de Navidad cada 22 de diciembre: los requisitos que deben cumplir y cómo se preparan para el sorteo",
+      "enlace": "https://www.cope.es/actualidad/vivir/loteria-de-navidad/noticias/elige-ninos-san-ildefonso-cantan-loteria-navidad-22-diciembre-requisitos-deben-cumplir-preparan-sorteo-20261218_3495569.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQeJC3wuIhyNeR1f91DtCA3l6YjxfhSrAGB-G1DY4PqvnmPgG_jP3lDASnfVo"
+    },
     {
       "termino": "valencia c. f. - rcd espanyol",
       "trafico": "100+",
@@ -15,13 +22,13 @@
     {
       "termino": "manchester city - hull city",
       "trafico": "1000+",
-      "noticia": "Premier League: Haaland doubles Man City lead, Bournemouth and Leeds ahead",
-      "enlace": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLSLhS1LbQe1pxA4fsKmMWTE-wsPS4jtcDpt_cfgemGZSd0AeEVOKr4Lum-uk"
+      "noticia": "Manchester City vs Hull City: Premier League preview, team news, stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRb_c3BuLC1LsfHXb3cnnTvF8NNq1uJ2SEpp_sHVx-O6pt7Dz30upnQnB3MLYE"
     },
     {
       "termino": "rubby pérez",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Ana Beatriz debuta en el merengue con un homenaje a su padre, Rubby Pérez",
       "enlace": "https://www.diariolibre.com/revista/musica/2026/12/18/ana-beatriz-debuta-en-el-merengue-con-homenaje-a-rubby-perez/3753591",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJqWaypSSFs8f6AzljiUUkdYLPIviA91IRLzQbJMeGTKKJ03K1TBnBRzY9eWs"
@@ -67,13 +74,6 @@
       "noticia": "MLB Gameday: Tigres vs. Aguilas, lanzadores probables, alineaciones, y más",
       "enlace": "https://www.mlb.com/es/gameday/tigres-vs-aguilas/2026/12/18/851534/live",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUEjqMRggJgNnI4wErSj3WzI1UAJkDkysWlZazJpi_eD03gZeY_Uo-IPnXEaM"
-    },
-    {
-      "termino": "aguilas cibaeñas",
-      "trafico": "100+",
-      "noticia": "Águilas vuelven a domar al Licey y escalan al cuarto lugar",
-      "enlace": "https://www.mlb.com/es/news/aguilas-vuelven-a-domar-al-licey-y-escalan-al-cuarto-lugar",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3AISj5J0CLFZPqYb3WlJ6a5MKROKjMHVJQGy2staO3B3yaawwZfp_lVvcVx4"
     }
   ]
 }
