@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-19T13:44:00.876459-04:00",
-  "hora": "13:44",
+  "updated": "2026-12-19T13:54:25.543780-04:00",
+  "hora": "13:54",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "milan - como",
+      "trafico": "100+",
+      "noticia": "Milan vs. Como, EN VIVO, por la Serie A de Italia: ¡Pulisic adelantó a los locales! :: Olé - ole.com.ar",
+      "enlace": "https://www.ole.com.ar/futbol-internacional/italia/milan-vs-vivo-minuto-dia-hora-juegan-transmision-tv-nico-paz-maximo-perrone-serie-italia_0_yhJSmWR7Gh.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJrJ4ib06hnLgIQ3FuaxYJfohrXJYQC03Vsf37D58MFLNOCg8MtuME5HAqZBA"
+    },
+    {
+      "termino": "condenado",
+      "trafico": "200+",
+      "noticia": "Condenan a 35 años de prisión a Luigi Mangione",
+      "enlace": "https://listindiario.com/las-mundiales/20261218/condenan-35-anos-prision-luigi-mangione_934308.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHUtMYLwAY0kyyXINmURB2S4aTsCTQICxSe5-Bbk1vseSABNZVFh5EL7Eb2M"
+    },
     {
       "termino": "la real",
       "trafico": "200+",
@@ -34,6 +48,13 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFIuQVLUW2OZVyL9ZWsFVQUN4u-lzYTIqrNwslveFIyxIlbel9DC2HGBsZ44o"
     },
     {
+      "termino": "magglio ordóñez",
+      "trafico": "100+",
+      "noticia": "Pujols, Yadi, Magglio, Encarnación, Baerga inducted into Latin Baseball HOF",
+      "enlace": "https://www.mlb.com/news/latin-baseball-hall-of-fame-inducts-five-new-members",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeUpY9EQq4-bx7Z9JtpGllA2zGjKD8o52y6ghYzq44DvtRjZdU44nN6TBnoaw"
+    },
+    {
       "termino": "lotería primera",
       "trafico": "200+",
       "noticia": "Cómo se elige a los niños de San Ildefonso que cantan la Lotería de Navidad cada 22 de diciembre: los requisitos que deben cumplir y cómo se preparan para el sorteo",
@@ -53,27 +74,6 @@
       "noticia": "Manchester City vs Hull City: Premier League preview, team news, stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXCiQcLyC5DMCOB6Dv5s9acFvzfZ8h47kVv-MSRQMdQgs9bmUFKX4SEHog5bs"
-    },
-    {
-      "termino": "rubby pérez",
-      "trafico": "500+",
-      "noticia": "Ana Beatriz debuta en el merengue con un homenaje a su padre, Rubby Pérez",
-      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/18/ana-beatriz-debuta-en-el-merengue-con-homenaje-a-rubby-perez/3753591",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJqWaypSSFs8f6AzljiUUkdYLPIviA91IRLzQbJMeGTKKJ03K1TBnBRzY9eWs"
-    },
-    {
-      "termino": "omar fernández",
-      "trafico": "200+",
-      "noticia": "Omar Fernández, embajador Chino resaltan legado del economista Haivanjoe Ng Cortiñas",
-      "enlace": "https://listindiario.com/la-republica/20261218/omar-fernandez-embajador-chino-resaltan-legado-economista-haivanjoe-ng-cortinas_934254.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKAbSnuko_Rvbxts8CI9Fin15cfigD6p7GexaRtDYSly8G-oHIniHpdYn_r5c"
-    },
-    {
-      "termino": "brentford - newcastle",
-      "trafico": "100+",
-      "noticia": "Brentford 1 Newcastle United 4: Newcastle score four against 10-man Brentford",
-      "enlace": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx6dhF95Vzntsp7OMGxPNypHMVtSfKIUkrI0HiPQvC65bXozK4Xhzss2s3eS4"
     }
   ]
 }
