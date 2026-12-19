@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-18T21:56:53.618330-04:00",
-  "hora": "21:56",
+  "updated": "2026-12-18T22:07:16.061205-04:00",
+  "hora": "22:07",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "lidom",
+      "trafico": "1000+",
+      "noticia": "EN VIVO: Estrellas Orientales vs. Leones del Escogido",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-escogido-251769",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsWrjA0sf6RYqem-_brHtVoVwJ6Ao3CRd4UBdZ8-ZrfivlqQs-lsw-ky0JLPw"
+    },
+    {
       "termino": "timberwolves - lakers",
       "trafico": "200+",
-      "noticia": "Lakers Injury Report: Luka Dončić returns for Lakers vs. Wolves",
-      "enlace": "https://www.silverscreenandroll.com/lakers-injury-report/130278/lakers-injury-report-luka-doncic-calf-contusion-wolves-status-update",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScSNPIN-NnPvRsRMvnTJ7X7He1xciKaQU-BsGtQXsV1CS0kqY86R59J0HT1Ks"
+      "noticia": "Timberwolves aim to slow Luka Doncic in rematch with Lakers",
+      "enlace": "https://www.cbssports.com/nba/news/timberwolves-aim-to-slow-luka-doncic-in-rematch-with-lakers/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfEvJss3uVJTr_7WvTW-A3dAMM6tFPCg5Ek4XK6pNO6TCYyu6dryDEySOEsJc"
     },
     {
       "termino": "loteria nacional",
@@ -39,13 +46,6 @@
       "noticia": "Knicks vs. Wizards prediction, props: Anthony Davis crashes the glass Friday",
       "enlace": "https://nypost.com/2026/12/18/betting/knicks-vs-wizards-prediction-nba-odds-picks-props-friday/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrNvBuSwzb9UZws4rV8Z9FxY8vRFgyrUKV83aVCqhxNdmq7Fy5fx5WaXZb13Q"
-    },
-    {
-      "termino": "juego de hoy lidom",
-      "trafico": "200+",
-      "noticia": "EN VIVO: Estrellas Orientales vs. Leones del Escogido",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-escogido-251769",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsWrjA0sf6RYqem-_brHtVoVwJ6Ao3CRd4UBdZ8-ZrfivlqQs-lsw-ky0JLPw"
     },
     {
       "termino": "raptors - warriors",
