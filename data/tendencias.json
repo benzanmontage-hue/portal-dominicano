@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-18T23:11:04.470649-04:00",
-  "hora": "23:11",
+  "updated": "2026-12-18T23:21:28.448257-04:00",
+  "hora": "23:21",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "resultados lidom",
+      "trafico": "200+",
+      "noticia": "LIVE: Águilas Cibaenas @ Estrellas Orientales | 16/12/2026",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-estrellas-251722",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTI-8TUjGbaGkVAxg5Wi02lT5Yj4v39g8QfTUthsbtJE7Tgbke0_1RbsohmbQ"
+    },
+    {
+      "termino": "aguilas cibaeñas",
+      "trafico": "100+",
+      "noticia": "Águilas Cibaeñas inmortalizan el número 6 de Tony Batista",
+      "enlace": "https://www.mlb.com/es/news/aguilas-cibaenas-inmortalizan-el-numero-6-de-tony-batista",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa63GG6ubSr4C_Z6FotdAEVcKrJ16u-Ysv7A_AbfGqDv2oqPIVPKMf3NiduFI"
+    },
+    {
       "termino": "celtics - jazz",
       "trafico": "100+",
-      "noticia": "Celtics aim to extend win streak against shorthanded Jazz",
-      "enlace": "https://www.cbssports.com/nba/news/celtics-aim-to-extend-win-streak-against-shorthanded-jazz/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq3YW3B2PmjER2cc3zS6TGCGm9c0pPR8fuSUI4W-nZM7wTWKFh74Jr_EvpHps"
+      "noticia": "Celtics sink 28 3-pointers, rout Jazz for eighth straight win",
+      "enlace": "https://www.cbssports.com/nba/news/celtics-sink-28-3-pointers-rout-jazz-for-eighth-straight-win/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfEvJss3uVJTr_7WvTW-A3dAMM6tFPCg5Ek4XK6pNO6TCYyu6dryDEySOEsJc"
     },
     {
       "termino": "spurs - bulls",
@@ -60,20 +74,6 @@
       "noticia": "Ni IA ni fotos de menores sin permiso en la Semana Santa de Peñaranda",
       "enlace": "https://www.lagacetadesalamanca.es/provincia/ia-fotos-menores-permiso-semana-santa-penaranda-20261218204641-nt.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsCV3fPOOZEp8zlBze7oq6_IzCstEQVUxEBBXsko71zDHw-FFUCl9xpjeENPM"
-    },
-    {
-      "termino": "wizards - knicks",
-      "trafico": "200+",
-      "noticia": "Wizards hold off Knicks 108-105 without Anthony Davis",
-      "enlace": "https://www.cbssports.com/nba/news/wizards-hold-off-knicks-108-105-without-anthony-davis/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfEvJss3uVJTr_7WvTW-A3dAMM6tFPCg5Ek4XK6pNO6TCYyu6dryDEySOEsJc"
-    },
-    {
-      "termino": "raptors - warriors",
-      "trafico": "2000+",
-      "noticia": "Yahoo Perfect 5: Injury pivots Immanuel Quickley, RJ Barrett and Gui Santos lead my Warriors-Raptors lineup",
-      "enlace": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-injury-pivots-immanuel-quickley-rj-barrett-and-gui-santos-lead-my-warriors-raptors-lineup-184156874.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE9qrHI9ok5Jj1HJPZ0rw26QsvCg6ajVYZs1FxaQl7ghXKDMMDUr2mcYLrGdM"
     }
   ]
 }
