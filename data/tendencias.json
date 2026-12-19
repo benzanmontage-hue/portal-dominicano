@@ -1,10 +1,31 @@
 {
-  "updated": "2026-12-19T13:23:17.702797-04:00",
-  "hora": "13:23",
+  "updated": "2026-12-19T13:33:39.025765-04:00",
+  "hora": "13:33",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real de hoy",
+      "trafico": "500+",
+      "noticia": "Barcelona: posible alineación y probabilidades vs Real Sociedad",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17655944/barcelona-vs-real-sociedad-laliga-alienacion-j17",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKXnLOQejXrRCwXCqD_KWy3lAu5D4COHy4GwalizGjQCWUMjjElz_QI6RhTaM"
+    },
+    {
+      "termino": "real",
+      "trafico": "500+",
+      "noticia": "José Mourinho: Door  even more firmly shut  to Endrick exiting Real Madrid",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT-W1LvUI3NGrpp8IbBqvnvu__IPZMfdrgA69e640jVhWYqUoy3ybqp7zriP0"
+    },
+    {
+      "termino": "lotería real de hoy",
+      "trafico": "500+",
+      "noticia": "¿Por qué no hay sorteo de Lotería Nacional hoy, sábado 19 de diciembre, y cuándo es el siguiente?",
+      "enlace": "https://as.com/actualidad/sorteos/por-que-no-hay-sorteo-de-loteria-nacional-hoy-sabado-19-de-diciembre-y-cuando-es-el-siguiente-f202612-n/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFIuQVLUW2OZVyL9ZWsFVQUN4u-lzYTIqrNwslveFIyxIlbel9DC2HGBsZ44o"
+    },
     {
       "termino": "lotería primera",
       "trafico": "200+",
@@ -53,27 +74,6 @@
       "noticia": "Goleada del Sevilla con Gabriel Suazo como titular",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17657564/goleada-del-sevilla-con-gabriel-suazo-como-titular-en-la-liga",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIb5ZqWdWNvr0cqZcG_muXASneF92F4_lxcaX2khKejmrsmqmhJEJ9f7m4GjU"
-    },
-    {
-      "termino": "cuba",
-      "trafico": "500+",
-      "noticia": "High-level military planning is underway for a potential US operation in Cuba, sources say",
-      "enlace": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsDXppUWEXpGy2tXBcBGccBS8L_I5eEyfIg6qUrUgNjkHwsEasdHRWIG6E0SU"
-    },
-    {
-      "termino": "marc anthony",
-      "trafico": "200+",
-      "noticia": "La hija mayor de Marc Anthony se casa y el cantante no la acompaña al altar",
-      "enlace": "https://listindiario.com/entretenimiento/farandula/20261218/hija-mayor-marc-anthony-casa-cantante-acompana-altar_934230.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIARdtWKe6ErJz1pN2hF6KyFrGK-4mKAW9xjNovyyX-RFrY0KxlJPnCG7r8MU"
-    },
-    {
-      "termino": "resultados lidom",
-      "trafico": "500+",
-      "noticia": "MLB Gameday: Tigres vs. Aguilas, lanzadores probables, alineaciones, y más",
-      "enlace": "https://www.mlb.com/es/gameday/tigres-vs-aguilas/2026/12/18/851534/live",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUEjqMRggJgNnI4wErSj3WzI1UAJkDkysWlZazJpi_eD03gZeY_Uo-IPnXEaM"
     }
   ]
 }
