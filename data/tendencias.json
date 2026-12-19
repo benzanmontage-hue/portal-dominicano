@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-19T18:26:14.021170-04:00",
-  "hora": "18:26",
+  "updated": "2026-12-19T18:36:35.078132-04:00",
+  "hora": "18:36",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "barca",
+      "termino": "posiciones de fc barcelona contra real sociedad",
+      "trafico": "1000+",
+      "noticia": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+      "enlace": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTawlUNPIptvKTPG0TuqmeMn_9BxnWF37-WfcQszLGBVpkFwMNrIODH7zN7s3o"
+    },
+    {
+      "termino": "classement fc barcelone – real sociedad",
+      "trafico": "500+",
+      "noticia": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+      "enlace": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrzJicbKTiQGNXkFwQG_f9s-nBc-HDsow7XFJY06Lko9DY7KrzXluCY6uoUbk"
+    },
+    {
+      "termino": "nfl",
       "trafico": "100+",
-      "noticia": "Raphinha s 2nd goal extends Barcelona s lead",
-      "enlace": "https://www.espn.com/video/clip/_/id/50830324/raphinha-2nd-goal-extends-barcelona-lead",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnywEfHazQcCbwirDoLqtxht5cRtkTABb3kv0B3vHQEO5TfuDp3be7jh1t2p0"
+      "noticia": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "enlace": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0gh8PQdHlYEXH3PuW_xJaTF5UqW5ErwO-B-1sEsBn49QJsvw1Px9HIp_pyaY"
     },
     {
       "termino": "saint-pierre milizac – paris-sg",
       "trafico": "200+",
-      "noticia": "Milizac 0-6 PSG, Coupe de France : Paris respecte Milizac et rejoint les 16es",
-      "enlace": "https://www.lequipe.fr/Football/match-direct/coupe-de-france/2026-2027/milizac-psg-live/706157",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo3NUui1NJTuEAEG6bhQuXM-WvXFZ6z4BPih3yAEaw5VVALRaQv5P83L5ipCU"
+      "noticia": "Hakimi, Marquinhos, Pacho, Vitinha et Dembélé absents avec le PSG contre Milizac en Coupe de France",
+      "enlace": "https://www.lequipe.fr/Football/Actualites/Hakimi-marquinhos-pacho-vitinha-et-dembele-absents-avec-le-psg-contre-milizac-en-coupe-de-france/1752041",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYxyZmsJ1l5j2gyB0-MLHEwlwKc3nAo2MANSDJLLMjkHu4WCuDFqEvYUioA74"
     },
     {
       "termino": "trevor bauer",
@@ -60,20 +74,6 @@
       "noticia": "Gakpo double helps Liverpool beat Spurs",
       "enlace": "https://www.bbc.com/sport/football/live/c6174j4jk17xt",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKf8wr_4hHRg30NN1NzkztDfcmc3dX2pyqv2A4jVSFvFty8tVMSoXyok3PZeo"
-    },
-    {
-      "termino": "osasuna - villarreal",
-      "trafico": "500+",
-      "noticia": "Osasuna y Villarreal salen con todo",
-      "enlace": "https://www.infobae.com/espana/agencias/2026/12/19/osasuna-y-villarreal-salen-con-todo/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
-    },
-    {
-      "termino": "milan - como",
-      "trafico": "200+",
-      "noticia": "Jugador del AC Milan, con aparatosa lesión",
-      "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17658923/ac-milan-mario-gila-lesion-rodilla-como-serie-a",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzMufZ-gboxS9yuW8uBQNWr3LoevDJ7p5M11n-uHFv0UatM4FaRwKrfV1SMso"
     }
   ]
 }
