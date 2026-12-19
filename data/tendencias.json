@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-19T19:07:39.166925-04:00",
-  "hora": "19:07",
+  "updated": "2026-12-19T19:18:00.516930-04:00",
+  "hora": "19:18",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "camión",
+      "trafico": "100+",
+      "noticia": "Choque múltiple entre minibuses en la carretera Sánchez deja al menos seis personas heridas",
+      "enlace": "https://elnuevodiario.com.do/choque-multiple-entre-minibuses-en-la-carretera-sanchez-deja-al-menos-seis-personas-heridas/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAjV4g27MSni-gPM8CG4mKx9luNmc62fuq1lHidaISG2FaVRwZC-RMxobelCo"
+    },
+    {
       "termino": "classement fc barcelone – real sociedad",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "FC Barcelone-Real Sociedad : les compositions officielles",
       "enlace": "https://www.footmercato.net/a838408396841431131-fc-barcelone-real-sociedad-les-compositions-officielles",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWHKjw8c2jWb3VKjPjqG__sEDNqTb88nWYTYvPQKxrpy95yI__QDX6CmZ-X_0"
@@ -15,9 +22,9 @@
     {
       "termino": "nfl",
       "trafico": "100+",
-      "noticia": "Polymarket promo code NYPMAX1: Deposit $10, get $25 for Bears vs. Bills",
-      "enlace": "https://nypost.com/2026/12/19/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-bears-vs-bills/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzGWJ1ghvsy4XzMTvznpMwzqEBBTl34c-f-N8rgP6NFta9iMo5SIHXz8hqgQY"
+      "noticia": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "enlace": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0gh8PQdHlYEXH3PuW_xJaTF5UqW5ErwO-B-1sEsBn49QJsvw1Px9HIp_pyaY"
     },
     {
       "termino": "raphinha",
@@ -59,7 +66,7 @@
       "trafico": "10000+",
       "noticia": "Barcelona 3-0 Real Sociedad: resumen, goles y resultado",
       "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxTqxPr655Ft-YHqYgt4NukRVyvXgh-L7IQpNi6etgnpBSls_bNGN0EmZJNPU"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSieIuRRg5ZJRcxZ-pmbX9XEa1PvgxXoiB4OC5l1Xd9wEtzBSvVOgeeIvrYFek"
     },
     {
       "termino": "terremoto japon",
@@ -67,13 +74,6 @@
       "noticia": "Terremoto de magnitud 7,2 sacude el norte de Japón",
       "enlace": "https://acento.com.do/internacional/terremoto-de-magnitud-72-sacude-el-norte-de-japon-9810298.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS05E7dNWFImWlFrFwEAg7xrHdS3BE1gV5Zbd-EHVYnZYm8MS0Db4_0cUG8xgI"
-    },
-    {
-      "termino": "liverpool - tottenham",
-      "trafico": "200+",
-      "noticia": "Gakpo double helps Liverpool beat Spurs",
-      "enlace": "https://www.bbc.com/sport/football/live/c6174j4jk17xt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKf8wr_4hHRg30NN1NzkztDfcmc3dX2pyqv2A4jVSFvFty8tVMSoXyok3PZeo"
     }
   ]
 }
