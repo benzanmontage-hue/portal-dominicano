@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T23:52:40.466249-04:00",
-  "hora": "23:52",
-  "fecha": "18/12/2026",
+  "updated": "2026-12-19T00:03:04.229411-04:00",
+  "hora": "00:03",
+  "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "grizzlies - rockets",
+      "trafico": "100+",
+      "noticia": "Rockets dominate Grizzlies in wire-to-wire 131-104 blowout",
+      "enlace": "https://www.cbssports.com/nba/news/rockets-dominate-grizzlies-in-wire-to-wire-131-104-blowout/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfEvJss3uVJTr_7WvTW-A3dAMM6tFPCg5Ek4XK6pNO6TCYyu6dryDEySOEsJc"
+    },
     {
       "termino": "resultados lidom",
       "trafico": "200+",
@@ -41,11 +48,18 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq3YW3B2PmjER2cc3zS6TGCGm9c0pPR8fuSUI4W-nZM7wTWKFh74Jr_EvpHps"
     },
     {
+      "termino": "lidom hoy",
+      "trafico": "500+",
+      "noticia": "EN VIVO: Tigres del Licey vs. Águilas Cibaeñas",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-aguilas-251770",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIFTU9m47Z8idJAr-NSL72cIPFvHIoUGSWqimRy6VIpVd6csP0ofT-ZOA48L4"
+    },
+    {
       "termino": "lidom",
-      "trafico": "5000+",
-      "noticia": "¿Quién tiene la ventaja?",
-      "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ9mFRQn7zqKdytmj_H_xE993XwAFJmFVVCZRFNu8DyT2GWyRNRUgpbOXWJxg"
+      "trafico": "2000+",
+      "noticia": "EN VIVO: Estrellas Orientales vs. Leones del Escogido",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-escogido-251769",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsWrjA0sf6RYqem-_brHtVoVwJ6Ao3CRd4UBdZ8-ZrfivlqQs-lsw-ky0JLPw"
     },
     {
       "termino": "timberwolves - lakers",
@@ -60,20 +74,6 @@
       "noticia": "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
       "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-jueves-20261217155839-di.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ChPc-JEHR2Capq8U1fhUjEb2Bxr6AKHSpCG_pOmkFOOv2upFMjYqKH995jU"
-    },
-    {
-      "termino": "resultados loteria",
-      "trafico": "500+",
-      "noticia": "¿Jugaste este viernes? Estos son los resultados de las principales loterías en República Dominicana",
-      "enlace": "https://hoy.com.do/vivir/loterias/jugaste-viernes-son-resultados-principales-loterias-republica-dominicana_1112358.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAZQwVv_ZWxPugq1ZLhsfyxGv7mZCS6b1TdnqUbkD8oEJVfynPDTL5UtPE4eg"
-    },
-    {
-      "termino": "semana santa 2027",
-      "trafico": "100+",
-      "noticia": "Ni IA ni fotos de menores sin permiso en la Semana Santa de Peñaranda",
-      "enlace": "https://www.lagacetadesalamanca.es/provincia/ia-fotos-menores-permiso-semana-santa-penaranda-20261218204641-nt.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsCV3fPOOZEp8zlBze7oq6_IzCstEQVUxEBBXsko71zDHw-FFUCl9xpjeENPM"
     }
   ]
 }
