@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T22:07:16.061205-04:00",
-  "hora": "22:07",
+  "updated": "2026-12-18T22:17:36.344626-04:00",
+  "hora": "22:17",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lidom hoy",
+      "trafico": "200+",
+      "noticia": "Gigantes le propinan paliza a Leones detrás de 2 HR de Ozuna",
+      "enlace": "https://www.mlb.com/es/news/gigantes-aplastan-a-leones-detras-de-2-hr-de-ozuna",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeUZo7j6_sCk3KC--AzKpnp1CBQwZccKe-By24USLmEYcbLChAlgd7334KsPM"
+    },
     {
       "termino": "lidom",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "Brasil subirá el salario mínimo el 7,5 % en 2027 hasta los trescientos dólares",
       "enlace": "https://www.elcaribe.com.do/panorama/internacionales/brasil-subira-el-salario-minimo-el-75-en-2027-hasta-los-trescientos-dolares/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBJZCY-RHq2SqWjz7dK0ijEkaNtugTx69RZju_to6DsIXS0d59-rvp64bpvd4"
-    },
-    {
-      "termino": "floyd mayweather jr",
-      "trafico": "200+",
-      "noticia": "GET IN THE GAME: Floyd vs. Floyd: One ring, two big names",
-      "enlace": "https://www.nbcmiami.com/video/entertainment/south-florida-live/get-in-the-game-floyd-vs-floyd-one-ring-two-big-names/3901004/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNaXwSLXZXP4BQ-s9t4Bv8_qUg6Pc1tYXdg57KBKZLfB9I-7TN2lm98G9FRNU"
     }
   ]
 }
