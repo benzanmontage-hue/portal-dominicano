@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T00:23:51.804588-04:00",
-  "hora": "00:23",
+  "updated": "2026-12-19T00:34:14.417555-04:00",
+  "hora": "00:34",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -22,6 +22,13 @@
     {
       "termino": "resultados lidom",
       "trafico": "500+",
+      "noticia": "MLB Gameday: Tigres vs. Aguilas, lanzadores probables, alineaciones, y más",
+      "enlace": "https://www.mlb.com/es/gameday/tigres-vs-aguilas/2026/12/18/851534/live",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUEjqMRggJgNnI4wErSj3WzI1UAJkDkysWlZazJpi_eD03gZeY_Uo-IPnXEaM"
+    },
+    {
+      "termino": "aguilas cibaeñas",
+      "trafico": "100+",
       "noticia": "Águilas despluman al Licey y se adueñan del cuarto lugar",
       "enlace": "https://www.mlb.com/es/news/aguilas-despluman-al-licey-y-se-aduenan-del-cuarto-lugar",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgJF0oQH9Mh1O_N60djikhcwmFfvMJw2iXsmUa_36YLQqsQBXIk-6AUgubU5Q"
@@ -67,13 +74,6 @@
       "noticia": "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
       "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-jueves-20261217155839-di.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ChPc-JEHR2Capq8U1fhUjEb2Bxr6AKHSpCG_pOmkFOOv2upFMjYqKH995jU"
-    },
-    {
-      "termino": "resultados loteria",
-      "trafico": "500+",
-      "noticia": "Resultados Leidsa: Números ganadores 17 de diciembre 2026",
-      "enlace": "https://cdn.com.do/evergreen/resultados-leidsa-numeros-ganadores-17-de-diciembre-2026/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkZ61T2PXAPtg6K0T7pkV6d4OGN3BY8SuO72-vVSaN4Nf_HQ2M_Y54GmEfK9o"
     }
   ]
 }
