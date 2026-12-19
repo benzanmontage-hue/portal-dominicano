@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-19T14:15:16.574381-04:00",
-  "hora": "14:15",
+  "updated": "2026-12-19T14:25:39.814855-04:00",
+  "hora": "14:25",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "liverpool - tottenham",
+      "trafico": "100+",
+      "noticia": "Liverpool v Tottenham LIVE: Match stats, score updates   live text commentary from the Premier League",
+      "enlace": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLWzNzH06vnTgrZIQ8ywoNTQ93I28Y8pJS72w_4qtkKFH26qI5qfO291pWcj0"
+    },
+    {
       "termino": "osasuna - villarreal",
       "trafico": "200+",
-      "noticia": "La llamada a filas de Iñigo Pérez a la plantilla y su antídoto para el Villarreal:  Debemos tener más...",
-      "enlace": "https://www.elperiodicomediterraneo.com/villarreal-cf/2026/12/18/llamada-filas-inigo-perez-plantilla-villarreal-mejorar-agresividad-osasuna-sadar-137639956.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdudQjKt9PwsAPbJM9GXss02QSR--DS83al8EWCZj4SlHNHmVDH3QfuGNYqx4"
+      "noticia": "Osasuna - Villareal, en directo hoy: estadísticas previas y alineaciones probables",
+      "enlace": "https://www.europapress.es/deportes/partidos-en-directo/noticia-osasuna-villareal-directo-hoy-estadisticas-previas-alineaciones-probables-20261219133029.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2kaR9ybziT_9ei_s1HUr5101ZkbmiAx1s9oU_4fHDKqHGTznL4_F1tgtLPbs"
     },
     {
       "termino": "milan - como",
@@ -25,13 +32,6 @@
       "noticia": "Condenan a 35 años de prisión a Luigi Mangione",
       "enlace": "https://listindiario.com/las-mundiales/20261218/condenan-35-anos-prision-luigi-mangione_934308.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHUtMYLwAY0kyyXINmURB2S4aTsCTQICxSe5-Bbk1vseSABNZVFh5EL7Eb2M"
-    },
-    {
-      "termino": "la real",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     },
     {
       "termino": "real de hoy",
@@ -50,9 +50,9 @@
     {
       "termino": "magglio ordóñez",
       "trafico": "100+",
-      "noticia": "Pujols, Yadi, Magglio, Encarnación, Baerga inducted into Latin Baseball HOF",
-      "enlace": "https://www.mlb.com/news/latin-baseball-hall-of-fame-inducts-five-new-members",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeUpY9EQq4-bx7Z9JtpGllA2zGjKD8o52y6ghYzq44DvtRjZdU44nN6TBnoaw"
+      "noticia": "Pujols, Encarnación, Magglio, Yadi y Baerga exaltados al Salón de la Fama del Béisbol Latino",
+      "enlace": "https://www.mlb.com/es/news/los-exaltados-al-salon-de-la-fama-del-beisbol-latino",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXLdtOvPqBDACuNVBmubw37AP-Famka2Ob7Vaz1Vtp7VX9GAVBEsq5qiaDKDQ"
     },
     {
       "termino": "lotería primera",
