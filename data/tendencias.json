@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-19T12:08:54.198461-04:00",
-  "hora": "12:08",
+  "updated": "2026-12-19T12:19:16.803457-04:00",
+  "hora": "12:19",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "valencia c. f. - rcd espanyol",
+      "trafico": "100+",
+      "noticia": "Alineación posible del Espanyol ante el Valencia en LaLiga EA Sports",
+      "enlace": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-valencia-en-laliga-ea-sports-f202612-n/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRQZSTJ7OtQZO-U8-Gq6F1uxaUg6prgDjiNBxoApUvVvyG6CK3Nm_u0OBLPio"
+    },
     {
       "termino": "manchester city - hull city",
       "trafico": "500+",
@@ -31,7 +38,7 @@
       "trafico": "100+",
       "noticia": "Brentford 1 Newcastle United 4: Newcastle score four against 10-man Brentford",
       "enlace": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2BNZrtGGeIxKc7-3PMTitBrq3Xg0HI_KmpXUEvxeklXnC9Sx4WeC71HYOqe4"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx6dhF95Vzntsp7OMGxPNypHMVtSfKIUkrI0HiPQvC65bXozK4Xhzss2s3eS4"
     },
     {
       "termino": "sevilla - racing de santander",
@@ -67,13 +74,6 @@
       "noticia": "Águilas vuelven a domar al Licey y escalan al cuarto lugar",
       "enlace": "https://www.mlb.com/es/news/aguilas-vuelven-a-domar-al-licey-y-escalan-al-cuarto-lugar",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3AISj5J0CLFZPqYb3WlJ6a5MKROKjMHVJQGy2staO3B3yaawwZfp_lVvcVx4"
-    },
-    {
-      "termino": "tony batista",
-      "trafico": "200+",
-      "noticia": "Águilas Cibaeñas inmortalizan el número 6 de Tony Batista",
-      "enlace": "https://www.mlb.com/es/news/aguilas-cibaenas-inmortalizan-el-numero-6-de-tony-batista",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa63GG6ubSr4C_Z6FotdAEVcKrJ16u-Ysv7A_AbfGqDv2oqPIVPKMf3NiduFI"
     }
   ]
 }
