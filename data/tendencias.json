@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-19T10:25:09.674557-04:00",
-  "hora": "10:25",
+  "updated": "2026-12-19T10:35:33.960214-04:00",
+  "hora": "10:35",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "brentford - newcastle",
+      "trafico": "100+",
+      "noticia": "Premier League: Newcastle hit four to win at Brentford after Kelleher dismissed",
+      "enlace": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZkX5qyxUYInm4bojOh9zXIgNcWhFkkbGJsq7SLmKlWrylLvQW8DBtYyXckKE"
+    },
+    {
       "termino": "sevilla - racing de santander",
       "trafico": "100+",
       "noticia": "Sevilla - Racing de Santander, en directo | Última hora de LaLiga EA Sports hoy en vivo",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/sevilla-racing-santander/2026/12/19/01_0101_20261219_179_189-directo.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSANAgOS9HyJQ3dBEbmmW4kb9gp3hQW1gYxAulMSEVo4oeSawvviTCmJbQEMMI"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR70su8UOGX7gsLqtgqcu5JhmBUA8y8fHNsuoXGcmxhzSev_i5Nq_grTx92Mh0"
     },
     {
       "termino": "cuba",
@@ -25,13 +32,6 @@
       "noticia": "La hija mayor de Marc Anthony se casa y el cantante no la acompaña al altar",
       "enlace": "https://listindiario.com/entretenimiento/farandula/20261218/hija-mayor-marc-anthony-casa-cantante-acompana-altar_934230.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIARdtWKe6ErJz1pN2hF6KyFrGK-4mKAW9xjNovyyX-RFrY0KxlJPnCG7r8MU"
-    },
-    {
-      "termino": "posiciones lidom",
-      "trafico": "5000+",
-      "noticia": "¿Quién tiene la ventaja?",
-      "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ9mFRQn7zqKdytmj_H_xE993XwAFJmFVVCZRFNu8DyT2GWyRNRUgpbOXWJxg"
     },
     {
       "termino": "resultados lidom",
