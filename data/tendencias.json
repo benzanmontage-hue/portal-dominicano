@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-19T10:04:20.671993-04:00",
-  "hora": "10:04",
+  "updated": "2026-12-19T10:14:44.217531-04:00",
+  "hora": "10:14",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "sevilla - racing de santander",
+      "trafico": "100+",
+      "noticia": "Sevilla FC - Racing: A despedir el 2026 con una necesaria sonrisa de alivio",
+      "enlace": "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/sevilla-racing-despedir-2026-necesaria-sonrisa-alivio-20261219073223-nts.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlDKdGr8GmIRniaOwpKKzrAWFs8-RD65Huctz-j-VLrBS2OJ_0bdWML-mq1SU"
+    },
     {
       "termino": "cuba",
       "trafico": "500+",
@@ -67,13 +74,6 @@
       "noticia": "Gigantes le propinan paliza a Leones detrás de 2 HR de Ozuna",
       "enlace": "https://www.mlb.com/es/news/gigantes-aplastan-a-leones-detras-de-2-hr-de-ozuna",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeUZo7j6_sCk3KC--AzKpnp1CBQwZccKe-By24USLmEYcbLChAlgd7334KsPM"
-    },
-    {
-      "termino": "timberwolves - lakers",
-      "trafico": "500+",
-      "noticia": "Chris Finch: ‘We lost our discipline and composure on defense’",
-      "enlace": "https://www.talkbasket.net/235143-chris-finch-we-lost-our-discipline-and-composure-on-defense",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxTQgmdHy0iCqGld3bVMRtz-F-th00pGlBrY1jXU5ieyWtfUDA2dUQ3LaPKqU"
     }
   ]
 }
