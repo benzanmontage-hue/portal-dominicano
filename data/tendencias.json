@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-19T17:11:53.819950-04:00",
-  "hora": "17:11",
+  "updated": "2026-12-19T17:22:16.790765-04:00",
+  "hora": "17:22",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "trevor bauer",
+      "trafico": "100+",
+      "noticia": "Red Sox Get Unexpected Offer From Ex-Cy Young Trevor Bauer",
+      "enlace": "https://heavy.com/sports/mlb/boston-red-sox/red-sox-receive-pitch-from-cy-young/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBHXaU9gL8_aFhb5i-49oWsmoUr97sXJbF9AZZj2Snt3u57cJXw6GUUyM4epc"
+    },
+    {
       "termino": "roma - juventus",
       "trafico": "100+",
-      "noticia": "LIVE Roma-Juve 0-2: reti di Kolo Muani e Woltemade (su rigore). Cambiaso rischia l autogol",
+      "noticia": "LIVE Roma-Juve 0-2: reti di Kolo Muani e Woltemade. Cambiaso rischia l autogol. Vicario fa miracoli",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juventus-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN-XkcTsyrtCTmm6hx3OFM7JzEGrTpM_uvDmL4o4ETlfWbvynM_frqtYREO_E"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDhLrjTW4K14_Aj7th9-0fhFxwNoNcpkyTGZmJuy56j5jLOHxZc_MaKaq3LrM"
     },
     {
       "termino": "emilio bonifacio",
@@ -50,9 +57,9 @@
     {
       "termino": "milan - como",
       "trafico": "200+",
-      "noticia": "Nico Paz silencia San Siro y preocupa Mario Gila",
-      "enlace": "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoYIR7nYcJ47Tt-ybY__aKDqN539X3hMPz86M8flMnhWHLEBH75nm4nNXCdtE"
+      "noticia": "Estremecedora imagen del ex madridista Mario Gila: así quedó su rodilla tras una lesión gravísima",
+      "enlace": "https://okdiario.com/deportes/estremecedora-imagen-del-ex-madridista-mario-gila-asi-quedo-rodilla-lesion-gravisima-21435966",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2unN_cMZivyvbkQq4oAF58MymwWubGzysdvG7YWQTker8XcViJRiqiDfVsmk"
     },
     {
       "termino": "condenado",
@@ -67,13 +74,6 @@
       "noticia": "¿Por qué no hay sorteo de Lotería Nacional hoy, sábado 19 de diciembre, y cuándo es el siguiente?",
       "enlace": "https://as.com/actualidad/sorteos/por-que-no-hay-sorteo-de-loteria-nacional-hoy-sabado-19-de-diciembre-y-cuando-es-el-siguiente-f202612-n/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFIuQVLUW2OZVyL9ZWsFVQUN4u-lzYTIqrNwslveFIyxIlbel9DC2HGBsZ44o"
-    },
-    {
-      "termino": "magglio ordóñez",
-      "trafico": "200+",
-      "noticia": "Pujols, Encarnación, Magglio, Yadi y Baerga exaltados al Salón de la Fama del Béisbol Latino",
-      "enlace": "https://www.mlb.com/es/news/los-exaltados-al-salon-de-la-fama-del-beisbol-latino",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXLdtOvPqBDACuNVBmubw37AP-Famka2Ob7Vaz1Vtp7VX9GAVBEsq5qiaDKDQ"
     }
   ]
 }
