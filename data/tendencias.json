@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-19T13:54:25.543780-04:00",
-  "hora": "13:54",
+  "updated": "2026-12-19T14:04:49.539729-04:00",
+  "hora": "14:04",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "osasuna - villarreal",
+      "trafico": "200+",
+      "noticia": "La llamada a filas de Iñigo Pérez a la plantilla y su antídoto para el Villarreal:  Debemos tener más...",
+      "enlace": "https://www.elperiodicomediterraneo.com/villarreal-cf/2026/12/18/llamada-filas-inigo-perez-plantilla-villarreal-mejorar-agresividad-osasuna-sadar-137639956.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdudQjKt9PwsAPbJM9GXss02QSR--DS83al8EWCZj4SlHNHmVDH3QfuGNYqx4"
+    },
     {
       "termino": "milan - como",
       "trafico": "100+",
@@ -29,9 +36,9 @@
     {
       "termino": "real de hoy",
       "trafico": "1000+",
-      "noticia": "El Sanse quiere volver a ganar en el rebautizado Estadio Javier Expósito",
-      "enlace": "https://www.diariovasco.com/real-sociedad/sanse-quiere-volver-ganar-rebautizado-estadio-javier-20261219074702-nt.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuemu9_p8eC4PJMepEK2AyC4C1OtUx3cC1gmqQPt9LVD1YRdxGY8RbpgRI7Sg"
+      "noticia": "El probable once del Barça ante la Real Sociedad",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264732/probable-once-barca-real-sociedad.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfbTgi8gVRYu2cP7Tj2O-kFTCXlr4zC0IcXnA-L_ryrymKZ-7zdPhKBsY0zs4"
     },
     {
       "termino": "real",
@@ -64,16 +71,9 @@
     {
       "termino": "valencia c. f. - rcd espanyol",
       "trafico": "200+",
-      "noticia": "Valencia - Espanyol en directo | Última hora de LALIGA EA Sports en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/valencia-espanyol/2026/12/19/01_0101_20261219_191_177-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF2U50pzBRU5kBSRa_cSw4C8TZDXFfCjCvk1f5MrZwbNavUCrzs3mwjCTEyR4"
-    },
-    {
-      "termino": "manchester city - hull city",
-      "trafico": "1000+",
-      "noticia": "Manchester City vs Hull City: Premier League preview, team news, stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXCiQcLyC5DMCOB6Dv5s9acFvzfZ8h47kVv-MSRQMdQgs9bmUFKX4SEHog5bs"
+      "noticia": "Javier Aguirre perdió racha de siete juegos invicto con Valencia",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17658036/javier-aguirre-pierde-racha-siete-juegos-invicto-valencia",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg5HOPV1RWPP455i_uLyLiYeY1ewoiEgOnKQ6ajIq3JfrBmVNoN_bd2pHI7VQ"
     }
   ]
 }
