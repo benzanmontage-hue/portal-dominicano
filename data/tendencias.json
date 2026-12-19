@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-19T13:33:39.025765-04:00",
-  "hora": "13:33",
+  "updated": "2026-12-19T13:44:00.876459-04:00",
+  "hora": "13:44",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "la real",
+      "trafico": "200+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
+    {
       "termino": "real de hoy",
-      "trafico": "500+",
-      "noticia": "Barcelona: posible alineación y probabilidades vs Real Sociedad",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17655944/barcelona-vs-real-sociedad-laliga-alienacion-j17",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKXnLOQejXrRCwXCqD_KWy3lAu5D4COHy4GwalizGjQCWUMjjElz_QI6RhTaM"
+      "trafico": "1000+",
+      "noticia": "El Sanse quiere volver a ganar en el rebautizado Estadio Javier Expósito",
+      "enlace": "https://www.diariovasco.com/real-sociedad/sanse-quiere-volver-ganar-rebautizado-estadio-javier-20261219074702-nt.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuemu9_p8eC4PJMepEK2AyC4C1OtUx3cC1gmqQPt9LVD1YRdxGY8RbpgRI7Sg"
     },
     {
       "termino": "real",
@@ -67,13 +74,6 @@
       "noticia": "Brentford 1 Newcastle United 4: Newcastle score four against 10-man Brentford",
       "enlace": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx6dhF95Vzntsp7OMGxPNypHMVtSfKIUkrI0HiPQvC65bXozK4Xhzss2s3eS4"
-    },
-    {
-      "termino": "sevilla - racing de santander",
-      "trafico": "200+",
-      "noticia": "Goleada del Sevilla con Gabriel Suazo como titular",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17657564/goleada-del-sevilla-con-gabriel-suazo-como-titular-en-la-liga",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIb5ZqWdWNvr0cqZcG_muXASneF92F4_lxcaX2khKejmrsmqmhJEJ9f7m4GjU"
     }
   ]
 }
