@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T20:22:07.903903-04:00",
-  "hora": "20:22",
+  "updated": "2026-12-18T20:32:28.379031-04:00",
+  "hora": "20:32",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "juego de hoy lidom",
+      "trafico": "100+",
+      "noticia": "El canje de José Bautista: Una transacción discreta que creó una estrella en Toronto",
+      "enlace": "https://www.mlb.com/es/news/el-impacto-del-cambio-de-jose-bautista-a-los-azulejos",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVJlNDLq_G93uHrBj3HSrp9M4AbKAiH0CynnAKvIGPgJuGrHKvU12DntF-a00"
+    },
     {
       "termino": "raptors - warriors",
       "trafico": "500+",
@@ -14,10 +21,10 @@
     },
     {
       "termino": "poder judicial",
-      "trafico": "100+",
-      "noticia": "Poder Judicial y Hotel Cervantes: la Cámara de Cuentas halla indicios penales y administrativos por obras pagadas sin ejecutarse en un proyecto de RD$ 525 millones",
-      "enlace": "https://acento.com.do/actualidad/poder-judicial-y-hotel-cervantes-la-camara-de-cuentas-halla-indicios-penales-y-administrativos-por-obras-pagadas-sin-ejecutarse-en-un-proyecto-de-rd-525-millones-9809421.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-TR3C4oIxHGLavkXiOhJMxvnDg1ULPksVxNiU3ItsfTN5mElxdM4V6de-wB0"
+      "trafico": "200+",
+      "noticia": "Defensa Pública y Poder Judicial buscan agilizar procesos y reducir la prisión preventiva",
+      "enlace": "https://cdn.com.do/nacionales/defensa-publica-y-poder-judicial-buscan-agilizar-procesos-en-carceles/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTeulGTpmyFyt7aw4u-PdoYFzcpGf8dJMRa7SKh5x7aa9kUQHivtZzebbJgEE"
     },
     {
       "termino": "salario",
@@ -67,13 +74,6 @@
       "noticia": "Dominicana es la primera mujer en dirigir Colegio de Ingenieros Técnicos de Obras Públicas de Madrid",
       "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/18/ince-distingue-a-maribel-santos-perez-primer-decana-citop/3753394",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzLzP9bOuNMkaaVeQOW_8rENTHn-nA3BOskN5-oA1sAzpHpoQRxgPoZLPjDxs"
-    },
-    {
-      "termino": "accidente en jamaica",
-      "trafico": "200+",
-      "noticia": "Ricardo Reyes se fue a Jamaica a trabajar para su familia y murió junto a otros 2 dominicanos",
-      "enlace": "https://listindiario.com/la-republica/20261218/familia-dominicano-fallecido-jamaica-pide-ayuda-gobierno-repatriar-restos_934251.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqyhimSQrCQqhPsPd1EQm5Bm1S_WEDbaII8JkKcOscKVxlYKKer5Kn0UyjFTc"
     }
   ]
 }
