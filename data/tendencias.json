@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-19T17:33:59.156374-04:00",
-  "hora": "17:33",
+  "updated": "2026-12-19T17:44:31.394140-04:00",
+  "hora": "17:44",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "barca",
+      "trafico": "1000+",
+      "noticia": "Why Barcelona inviting Catalonia’s separatist ex-president is a big deal in Spain - The Athletic",
+      "enlace": "https://www.nytimes.com/athletic/7872619/2026/12/19/barcelona-puigdemont-invite-catalonia-independence/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThgf5GEKvuk0FbRgtpyA26VKNV8QijRVy4lOTmLURIZZDK-toqaTWjqLO8uwc"
+    },
+    {
       "termino": "saint-pierre milizac – paris-sg",
       "trafico": "100+",
-      "noticia": "Hakimi, Marquinhos, Pacho, Vitinha et Dembélé absents avec le PSG contre Milizac en Coupe de France",
-      "enlace": "https://www.lequipe.fr/Football/Actualites/Hakimi-marquinhos-pacho-vitinha-et-dembele-absents-avec-le-psg-contre-milizac-en-coupe-de-france/1752041",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYxyZmsJ1l5j2gyB0-MLHEwlwKc3nAo2MANSDJLLMjkHu4WCuDFqEvYUioA74"
+      "noticia": "DIRECT. Milizac - PSG, Coupe de France : Guéguen sort le grand jeu",
+      "enlace": "https://www.lequipe.fr/Football/match-direct/coupe-de-france/2026-2027/milizac-psg-live/706157",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo3NUui1NJTuEAEG6bhQuXM-WvXFZ6z4BPih3yAEaw5VVALRaQv5P83L5ipCU"
     },
     {
       "termino": "trevor bauer",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Red Sox Get Unexpected Offer From Ex-Cy Young Trevor Bauer",
       "enlace": "https://heavy.com/sports/mlb/boston-red-sox/red-sox-receive-pitch-from-cy-young/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBHXaU9gL8_aFhb5i-49oWsmoUr97sXJbF9AZZj2Snt3u57cJXw6GUUyM4epc"
@@ -57,9 +64,9 @@
     {
       "termino": "osasuna - villarreal",
       "trafico": "500+",
-      "noticia": "Osasuna - Villarreal: resumen, resultado y goles del partido de LALIGA EA Sports",
-      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/osasuna-villarreal/2026/12/19/01_0101_20261219_450_449-directo.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSbgrYilDYzRph4G1c6cGp8wORSbIFjL5TpCTEMOiedn4DtsUu2iyUPuz6Vaw"
+      "noticia": "Osasuna y Villarreal salen con todo",
+      "enlace": "https://www.infobae.com/espana/agencias/2026/12/19/osasuna-y-villarreal-salen-con-todo/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
     },
     {
       "termino": "milan - como",
@@ -67,13 +74,6 @@
       "noticia": "Jugador del AC Milan, con aparatosa lesión",
       "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17658923/ac-milan-mario-gila-lesion-rodilla-como-serie-a",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzMufZ-gboxS9yuW8uBQNWr3LoevDJ7p5M11n-uHFv0UatM4FaRwKrfV1SMso"
-    },
-    {
-      "termino": "condenado",
-      "trafico": "1000+",
-      "noticia": "Condenan a 35 años de prisión a Luigi Mangione",
-      "enlace": "https://listindiario.com/las-mundiales/20261218/condenan-35-anos-prision-luigi-mangione_934308.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHUtMYLwAY0kyyXINmURB2S4aTsCTQICxSe5-Bbk1vseSABNZVFh5EL7Eb2M"
     }
   ]
 }
