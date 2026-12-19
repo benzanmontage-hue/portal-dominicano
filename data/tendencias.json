@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T20:53:08.593608-04:00",
-  "hora": "20:53",
+  "updated": "2026-12-18T21:05:05.026683-04:00",
+  "hora": "21:05",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "semana santa 2027",
+      "trafico": "100+",
+      "noticia": "Ni IA ni fotos de menores sin permiso en la Semana Santa de Peñaranda",
+      "enlace": "https://www.lagacetadesalamanca.es/provincia/ia-fotos-menores-permiso-semana-santa-penaranda-20261218204641-nt.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsCV3fPOOZEp8zlBze7oq6_IzCstEQVUxEBBXsko71zDHw-FFUCl9xpjeENPM"
+    },
     {
       "termino": "wizards - knicks",
       "trafico": "100+",
@@ -42,7 +49,7 @@
     },
     {
       "termino": "floyd mayweather jr",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Floyd Mayweather Sues 50 Cent After Rapper Trolls Him Over Money Troubles",
       "enlace": "https://www.tmz.com/2026/12/16/floyd-mayweather-sues-50-cent-invasion-of-privacy/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs-9w8CYE2rJ3A9PwGLuAHEhVuQUU4mmrHCw8hd9dy59eqLSfp5vXcglhADws"
@@ -67,13 +74,6 @@
       "noticia": "Bundesliga: Bayern feiern, Frust bei Füllkrug! Hoeneß wieder da ++ Neuer verpasst Tor",
       "enlace": "https://www.bild.de/sport/fussball/bundesliga-bayern-feiern-frust-bei-fuellkrug-hoeness-wieder-da-neuer-verpasst-tor-6b25885627544939c2f0ecfc",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV0-oOTS_bLMVN5jfSPve1tS9iI65XGRkEVtOPfY9jO6lDs2eR_ebNK9BsXVA"
-    },
-    {
-      "termino": "la real",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
