@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-18T22:49:48.702743-04:00",
-  "hora": "22:49",
+  "updated": "2026-12-18T23:00:29.458473-04:00",
+  "hora": "23:00",
   "fecha": "18/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "celtics - jazz",
+      "trafico": "100+",
+      "noticia": "Celtics aim to extend win streak against shorthanded Jazz",
+      "enlace": "https://www.cbssports.com/nba/news/celtics-aim-to-extend-win-streak-against-shorthanded-jazz/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq3YW3B2PmjER2cc3zS6TGCGm9c0pPR8fuSUI4W-nZM7wTWKFh74Jr_EvpHps"
+    },
     {
       "termino": "spurs - bulls",
       "trafico": "100+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "lidom",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "EN VIVO: Estrellas Orientales vs. Leones del Escogido",
       "enlace": "https://www.mlb.com/es/video/lidom-live-estrellas-vs-escogido-251769",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsWrjA0sf6RYqem-_brHtVoVwJ6Ao3CRd4UBdZ8-ZrfivlqQs-lsw-ky0JLPw"
@@ -67,13 +74,6 @@
       "noticia": "Yahoo Perfect 5: Injury pivots Immanuel Quickley, RJ Barrett and Gui Santos lead my Warriors-Raptors lineup",
       "enlace": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-injury-pivots-immanuel-quickley-rj-barrett-and-gui-santos-lead-my-warriors-raptors-lineup-184156874.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE9qrHI9ok5Jj1HJPZ0rw26QsvCg6ajVYZs1FxaQl7ghXKDMMDUr2mcYLrGdM"
-    },
-    {
-      "termino": "poder judicial",
-      "trafico": "500+",
-      "noticia": "Defensa Pública y Poder Judicial buscan agilizar procesos y reducir la prisión preventiva",
-      "enlace": "https://cdn.com.do/nacionales/defensa-publica-y-poder-judicial-buscan-agilizar-procesos-en-carceles/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTeulGTpmyFyt7aw4u-PdoYFzcpGf8dJMRa7SKh5x7aa9kUQHivtZzebbJgEE"
     }
   ]
 }
