@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T09:02:04.025103-04:00",
-  "hora": "09:02",
+  "updated": "2026-12-19T09:12:25.993060-04:00",
+  "hora": "09:12",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -21,10 +21,17 @@
     },
     {
       "termino": "posiciones lidom",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "¿Quién tiene la ventaja?",
       "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ9mFRQn7zqKdytmj_H_xE993XwAFJmFVVCZRFNu8DyT2GWyRNRUgpbOXWJxg"
+    },
+    {
+      "termino": "tabla de posiciones",
+      "trafico": "2000+",
+      "noticia": "Pelota Invernal: Tabla de posiciones",
+      "enlace": "https://remolacha.net/2026/12/pelota-invernal-tabla-de-posiciones-216/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwnDED6fFTevB_oby5jTakp-wSVxRfowcm-RylWvlUG_imxc7Qg2imOEZwREM"
     },
     {
       "termino": "resultados lidom",
@@ -34,15 +41,8 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUEjqMRggJgNnI4wErSj3WzI1UAJkDkysWlZazJpi_eD03gZeY_Uo-IPnXEaM"
     },
     {
-      "termino": "aguilas cibaeñas",
-      "trafico": "100+",
-      "noticia": "Águilas despluman al Licey y se adueñan del cuarto lugar",
-      "enlace": "https://www.mlb.com/es/news/aguilas-despluman-al-licey-y-se-aduenan-del-cuarto-lugar",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgJF0oQH9Mh1O_N60djikhcwmFfvMJw2iXsmUa_36YLQqsQBXIk-6AUgubU5Q"
-    },
-    {
       "termino": "tony batista",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Águilas Cibaeñas inmortalizan el número 6 de Tony Batista",
       "enlace": "https://www.mlb.com/es/news/aguilas-cibaenas-inmortalizan-el-numero-6-de-tony-batista",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa63GG6ubSr4C_Z6FotdAEVcKrJ16u-Ysv7A_AbfGqDv2oqPIVPKMf3NiduFI"
@@ -69,11 +69,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeUZo7j6_sCk3KC--AzKpnp1CBQwZccKe-By24USLmEYcbLChAlgd7334KsPM"
     },
     {
-      "termino": "lidom",
-      "trafico": "5000+",
-      "noticia": "Pelota Invernal: Tabla de posiciones",
-      "enlace": "https://remolacha.net/2026/12/pelota-invernal-tabla-de-posiciones-216/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwnDED6fFTevB_oby5jTakp-wSVxRfowcm-RylWvlUG_imxc7Qg2imOEZwREM"
+      "termino": "timberwolves - lakers",
+      "trafico": "500+",
+      "noticia": "They combined for 77 points (Doncic with 42, Reaves with 35) in their 131-116 win over the Timberwolves on Friday",
+      "enlace": "https://uk.sports.yahoo.com/news/combined-77-points-doncic-42-075507011.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrSRuvpzKL3oWw9p3ieuyHj5X2UBFXHx2uV6oF8MrzNCu7VxO6l2_XW_b2V9Y"
     }
   ]
 }
