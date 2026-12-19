@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T08:41:19.478726-04:00",
-  "hora": "08:41",
+  "updated": "2026-12-19T08:51:41.199733-04:00",
+  "hora": "08:51",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -21,17 +21,10 @@
     },
     {
       "termino": "posiciones lidom",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "¿Quién tiene la ventaja?",
       "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ9mFRQn7zqKdytmj_H_xE993XwAFJmFVVCZRFNu8DyT2GWyRNRUgpbOXWJxg"
-    },
-    {
-      "termino": "tabla de posiciones",
-      "trafico": "5000+",
-      "noticia": "Pelota Invernal: Tabla de posiciones",
-      "enlace": "https://remolacha.net/2026/12/pelota-invernal-tabla-de-posiciones-216/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwnDED6fFTevB_oby5jTakp-wSVxRfowcm-RylWvlUG_imxc7Qg2imOEZwREM"
     },
     {
       "termino": "resultados lidom",
@@ -74,6 +67,13 @@
       "noticia": "Gigantes le propinan paliza a Leones detrás de 2 HR de Ozuna",
       "enlace": "https://www.mlb.com/es/news/gigantes-aplastan-a-leones-detras-de-2-hr-de-ozuna",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeUZo7j6_sCk3KC--AzKpnp1CBQwZccKe-By24USLmEYcbLChAlgd7334KsPM"
+    },
+    {
+      "termino": "lidom",
+      "trafico": "5000+",
+      "noticia": "Pelota Invernal: Tabla de posiciones",
+      "enlace": "https://remolacha.net/2026/12/pelota-invernal-tabla-de-posiciones-216/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwnDED6fFTevB_oby5jTakp-wSVxRfowcm-RylWvlUG_imxc7Qg2imOEZwREM"
     }
   ]
 }
