@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-19T15:59:15.414351-04:00",
-  "hora": "15:59",
+  "updated": "2026-12-19T16:09:36.139859-04:00",
+  "hora": "16:09",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "emilio bonifacio",
+      "trafico": "100+",
+      "noticia": "Estamos muy cómodos: Bonifacio llama al Licey a dejar distracciones tras caer ante las Águilas",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/19/el-reclamo-de-bonifacio-a-jugadores-de-tigres-del-licey/3754217",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShChcYbPsCGnVINlT4wl38cLGQTMNZW0gjJPK0J5fTItX5WrPEcpU75MDwJ5g"
+    },
     {
       "termino": "barcelona - real sociedad",
       "trafico": "2000+",
@@ -15,9 +22,16 @@
     {
       "termino": "liverpool - tottenham",
       "trafico": "200+",
-      "noticia": "Gakpo double helps Liverpool beat Spurs",
-      "enlace": "https://www.bbc.com/sport/football/live/c6174j4jk17xt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNkY1pmFYmKUCeIg3Jl1hli_gA1V_OIEQUuTyuV4ZAdPORx3NUd6aVAb8JJps"
+      "noticia": "Liverpool 2-1 Tottenham LIVE: Reaction as Cody Gakpo double helps Liverpool beat Tottenham",
+      "enlace": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg0N6BsBPYZBMgVaPJDYfyJqThwYf90p5OR8rs7M6hF2Ddhvmf1-MGrUb5F0Y"
+    },
+    {
+      "termino": "osasuna - villarreal",
+      "trafico": "500+",
+      "noticia": "Osasuna - Villarreal: resumen, resultado y goles del partido de LALIGA EA Sports",
+      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/osasuna-villarreal/2026/12/19/01_0101_20261219_450_449-directo.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSbgrYilDYzRph4G1c6cGp8wORSbIFjL5TpCTEMOiedn4DtsUu2iyUPuz6Vaw"
     },
     {
       "termino": "milan - como",
@@ -25,13 +39,6 @@
       "noticia": "VIDEO: resumen de Milan vs. Como en la Serie A",
       "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17658501/video-resumen-milan-vs-como-serie-a-italia",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn1QN41h6pK18EcBGtLioKMuiPDJL8PxIQknhpDZjBoJOBpYlZQiLWBoGruJs"
-    },
-    {
-      "termino": "osasuna - villarreal",
-      "trafico": "500+",
-      "noticia": "Osasuna - Villarreal: resumen, resultado y goles del partido de LALIGA EA Sports",
-      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/osasuna-villarreal/2026/12/19/01_0101_20261219_450_449-directo.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDaesyIunYqm4xtwA9Ob0T4GOZkkch4O3KmqtoMRkzxfLqCcFvV-CM4qVxPd4"
     },
     {
       "termino": "condenado",
@@ -67,13 +74,6 @@
       "noticia": "Javier Aguirre perdió racha de siete juegos invicto con Valencia",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17658036/javier-aguirre-pierde-racha-siete-juegos-invicto-valencia",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg5HOPV1RWPP455i_uLyLiYeY1ewoiEgOnKQ6ajIq3JfrBmVNoN_bd2pHI7VQ"
-    },
-    {
-      "termino": "rubby pérez",
-      "trafico": "1000+",
-      "noticia": "Ana Beatriz debuta en el merengue con un homenaje a su padre, Rubby Pérez",
-      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/18/ana-beatriz-debuta-en-el-merengue-con-homenaje-a-rubby-perez/3753591",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJqWaypSSFs8f6AzljiUUkdYLPIviA91IRLzQbJMeGTKKJ03K1TBnBRzY9eWs"
     }
   ]
 }
