@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:10:17+00:00",
+ "actualizado": "2026-12-20T23:14:12+00:00",
  "total": 40,
  "emisoras": [
   {
@@ -12,7 +12,7 @@
     "news",
     "talk"
    ],
-   "clics": 10
+   "clics": 9
   },
   {
    "nombre": "Disco 106.1",
@@ -86,7 +86,7 @@
     "beisbol",
     "deportes"
    ],
-   "clics": 11
+   "clics": 14
   },
   {
    "nombre": "Top Bachata Radio",
@@ -109,18 +109,6 @@
    "clics": 18
   },
   {
-   "nombre": "De la Cintura pa Abajo Bachata Clasica",
-   "url": "https://stream.zeno.fm/6rytek21fkhvv",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://radio.lien.tv/LogosRadios/bachata-3.jpg",
-   "tags": [
-    "bachata",
-    "bachata clásica"
-   ],
-   "clics": 7
-  },
-  {
    "nombre": "El Bachatazo Radio Show",
    "url": "https://stream.zenolive.com/wzdgb910t9duv",
    "codec": "MP3",
@@ -131,7 +119,19 @@
     "do",
     "dominican-republic"
    ],
-   "clics": 6
+   "clics": 5
+  },
+  {
+   "nombre": "De la Cintura pa Abajo Bachata Clasica",
+   "url": "https://stream.zeno.fm/6rytek21fkhvv",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "https://radio.lien.tv/LogosRadios/bachata-3.jpg",
+   "tags": [
+    "bachata",
+    "bachata clásica"
+   ],
+   "clics": 4
   },
   {
    "nombre": "Criolla 106.1 FM",
@@ -144,7 +144,7 @@
     "entretenimiento",
     "merengue"
    ],
-   "clics": 6
+   "clics": 5
   },
   {
    "nombre": "Estelar 106",
@@ -153,7 +153,7 @@
    "bitrate": 112,
    "favicon": "https://admin.nexotuner.net/nexopro/nexo/public/images/favicons/16/favicon.png",
    "tags": [],
-   "clics": 9
+   "clics": 6
   },
   {
    "nombre": "Top Merengue Radio",
@@ -164,18 +164,7 @@
    "tags": [
     "merengue"
    ],
-   "clics": 37
-  },
-  {
-   "nombre": "Tropical 100 Salsa",
-   "url": "https://stream-107.zeno.fm/cjgfujr8yhbvv?zs=VsqKiPTASc-XIz7P9HnYjQ",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://cdn-profiles.tunein.com/s102276/images/logod.png?t=637903326480000000",
-   "tags": [
-    "salsa"
-   ],
-   "clics": 33
+   "clics": 43
   },
   {
    "nombre": "Fuego 90.1",
@@ -187,7 +176,29 @@
     "latin music",
     "salsa"
    ],
-   "clics": 32
+   "clics": 38
+  },
+  {
+   "nombre": "Tropical 100 Salsa",
+   "url": "https://stream-107.zeno.fm/cjgfujr8yhbvv?zs=VsqKiPTASc-XIz7P9HnYjQ",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "https://cdn-profiles.tunein.com/s102276/images/logod.png?t=637903326480000000",
+   "tags": [
+    "salsa"
+   ],
+   "clics": 38
+  },
+  {
+   "nombre": "Top Salsa Radio",
+   "url": "https://radio.dominiserver.com/proxy/topsalsaradio?mp=/stream",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "https://latina104.net/wp-content/uploads/2021/06/cropped-latina-104-500x500-1-180x180.jpg",
+   "tags": [
+    "salsa"
+   ],
+   "clics": 38
   },
   {
    "nombre": "Top Urbano",
@@ -200,31 +211,7 @@
     "latino urbano",
     "pop urbano"
    ],
-   "clics": 29
-  },
-  {
-   "nombre": "Top Salsa Radio",
-   "url": "https://radio.dominiserver.com/proxy/topsalsaradio?mp=/stream",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://latina104.net/wp-content/uploads/2021/06/cropped-latina-104-500x500-1-180x180.jpg",
-   "tags": [
-    "salsa"
-   ],
-   "clics": 25
-  },
-  {
-   "nombre": "Monumental 100.3 FM",
-   "url": "https://radio2.grupointernet.com/8103/stream",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "",
-   "tags": [
-    "dominican republic",
-    "republica dominicana",
-    "santiago"
-   ],
-   "clics": 24
+   "clics": 28
   },
   {
    "nombre": "Latina 104",
@@ -258,7 +245,7 @@
     "news",
     "noticias"
    ],
-   "clics": 20
+   "clics": 22
   },
   {
    "nombre": "FieraMix",
@@ -271,7 +258,31 @@
     "merengue",
     "musica latina"
    ],
-   "clics": 19
+   "clics": 20
+  },
+  {
+   "nombre": "Monumental 100.3 FM",
+   "url": "https://radio2.grupointernet.com/8103/stream",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "",
+   "tags": [
+    "dominican republic",
+    "republica dominicana",
+    "santiago"
+   ],
+   "clics": 20
+  },
+  {
+   "nombre": "Reggaeton 92.3 FM",
+   "url": "https://streampanel.online/8495/stream",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "",
+   "tags": [
+    "soft reggaeton"
+   ],
+   "clics": 18
   },
   {
    "nombre": "Top Balada Radio",
@@ -286,23 +297,12 @@
    "clics": 18
   },
   {
-   "nombre": "Super K FM",
-   "url": "https://grupomedrano.stream-audio.com:8856/SuperK",
-   "codec": "MP3",
-   "bitrate": 128,
+   "nombre": "Salsa 92.7 FM",
+   "url": "https://stream.zeno.fm/h7lnwv51bh5uv",
+   "codec": "AAC",
+   "bitrate": 96,
    "favicon": "",
    "tags": [],
-   "clics": 16
-  },
-  {
-   "nombre": "710 AM Radio Nacional Cristiana (RD)",
-   "url": "https://node-09.zeno.fm/03yn1w98swzuv",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://i.imgur.com/0nMbJ4M.png",
-   "tags": [
-    "cristiana"
-   ],
    "clics": 16
   },
   {
@@ -316,39 +316,27 @@
     "latin",
     "merengue"
    ],
+   "clics": 16
+  },
+  {
+   "nombre": "710 AM Radio Nacional Cristiana (RD)",
+   "url": "https://node-09.zeno.fm/03yn1w98swzuv",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "https://i.imgur.com/0nMbJ4M.png",
+   "tags": [
+    "cristiana"
+   ],
    "clics": 15
   },
   {
-   "nombre": "Reggaeton 92.3 FM",
-   "url": "https://streampanel.online/8495/stream",
+   "nombre": "Super K FM",
+   "url": "https://grupomedrano.stream-audio.com:8856/SuperK",
    "codec": "MP3",
    "bitrate": 128,
    "favicon": "",
-   "tags": [
-    "soft reggaeton"
-   ],
-   "clics": 14
-  },
-  {
-   "nombre": "Ritmo 96",
-   "url": "https://stream.zenolive.com/y0br5ck4ququv",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "http://ritmo96.com/wp-content/uploads/2024/04/ritmo96.png",
    "tags": [],
-   "clics": 11
-  },
-  {
-   "nombre": "Radio Amanecer",
-   "url": "https://sp.sintonizapp.com:7003/;type=mp3",
-   "codec": "AAC+",
-   "bitrate": 128,
-   "favicon": "https://radioamanecer.org.do/img/logoGrande.png",
-   "tags": [
-    "christian",
-    "christian music"
-   ],
-   "clics": 11
+   "clics": 13
   },
   {
    "nombre": "ANAM Haiti",
@@ -361,15 +349,41 @@
     "do",
     "dominican-republic"
    ],
+   "clics": 13
+  },
+  {
+   "nombre": "Ritmo 96.5 FM",
+   "url": "https://stream-49.zeno.fm/y0br5ck4ququv?zs=2R5Njz6XShSzNF_ProbdIA",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "",
+   "tags": [
+    "pop latino",
+    "pop music",
+    "top 40"
+   ],
+   "clics": 12
+  },
+  {
+   "nombre": "Ritmo 96",
+   "url": "https://stream.zenolive.com/y0br5ck4ququv",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "http://ritmo96.com/wp-content/uploads/2024/04/ritmo96.png",
+   "tags": [],
    "clics": 11
   },
   {
-   "nombre": "Salsa 92.7 FM",
-   "url": "https://stream.zeno.fm/h7lnwv51bh5uv",
-   "codec": "AAC",
-   "bitrate": 96,
-   "favicon": "",
-   "tags": [],
+   "nombre": "Alofoke FM 99.3 (antes Sonido Suave)",
+   "url": "https://radiordomi.com:8566/stream",
+   "codec": "MP3",
+   "bitrate": 192,
+   "favicon": "https://cdn.onlineradiobox.com/img/fblogo/7/126797.v4.png",
+   "tags": [
+    "reggaeton",
+    "talk",
+    "urban"
+   ],
    "clics": 10
   },
   {
@@ -386,6 +400,27 @@
    "clics": 10
   },
   {
+   "nombre": "Radio Amanecer",
+   "url": "https://sp.sintonizapp.com:7003/;type=mp3",
+   "codec": "AAC+",
+   "bitrate": 128,
+   "favicon": "https://radioamanecer.org.do/img/logoGrande.png",
+   "tags": [
+    "christian",
+    "christian music"
+   ],
+   "clics": 10
+  },
+  {
+   "nombre": "Suave 107.3 FM",
+   "url": "https://stream.zeno.fm/cta80ru8na0uv",
+   "codec": "MP3",
+   "bitrate": 128,
+   "favicon": "http://suave107.com/wp-content/uploads/2015/04/logo-suave.png",
+   "tags": [],
+   "clics": 9
+  },
+  {
    "nombre": "LA DURA MUSICAL",
    "url": "https://isrd.internetsolutionsrd.com:8006/stream",
    "codec": "MP3",
@@ -396,31 +431,20 @@
     "dominican",
     "latin"
    ],
-   "clics": 10
-  },
-  {
-   "nombre": "Ritmo 96.5 FM",
-   "url": "https://stream-49.zeno.fm/y0br5ck4ququv?zs=2R5Njz6XShSzNF_ProbdIA",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "",
-   "tags": [
-    "pop latino",
-    "pop music",
-    "top 40"
-   ],
    "clics": 9
   },
   {
-   "nombre": "570 AM Radio Crystal",
-   "url": "https://stream.zeno.fm/fu9hfhw8na0uv",
+   "nombre": "Palma 90.7 FM",
+   "url": "https://radiordomi.com/8030/stream",
    "codec": "MP3",
    "bitrate": 128,
-   "favicon": "https://i.imgur.com/XMkAxbX.png",
+   "favicon": "https://empresasradiofonicas.com.do/wp-content/uploads/2016/02/palma-1.png",
    "tags": [
-    "religious"
+    "merengue 80s 90s",
+    "salsa 80s 90s",
+    "tropical"
    ],
-   "clics": 9
+   "clics": 8
   },
   {
    "nombre": "La Voz del Pacoredo",
@@ -431,37 +455,19 @@
    "tags": [
     "news"
    ],
-   "clics": 8
+   "clics": 7
   },
   {
-   "nombre": "Suave 107.3 FM",
-   "url": "https://stream.zeno.fm/cta80ru8na0uv",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "http://suave107.com/wp-content/uploads/2015/04/logo-suave.png",
-   "tags": [],
-   "clics": 8
-  },
-  {
-   "nombre": "Alofoke FM 99.3 (antes Sonido Suave)",
-   "url": "https://radiordomi.com:8566/stream",
-   "codec": "MP3",
-   "bitrate": 192,
-   "favicon": "https://cdn.onlineradiobox.com/img/fblogo/7/126797.v4.png",
+   "nombre": "Estrella 92.3 FM",
+   "url": "https://c13.radioboss.fm:18187/stream",
+   "codec": "AAC",
+   "bitrate": 64,
+   "favicon": "https://www.ccvdigital.com/assets/01_la_estrella.png",
    "tags": [
-    "reggaeton",
-    "talk",
-    "urban"
+    "bachata",
+    "entretenimiento",
+    "latino"
    ],
-   "clics": 8
-  },
-  {
-   "nombre": "Tropical 100 Bolero",
-   "url": "https://stream.zeno.fm/b34hotasejstv",
-   "codec": "MP3",
-   "bitrate": 128,
-   "favicon": "https://cdn-profiles.tunein.com/s102276/images/logod.png?t=637903326480000000",
-   "tags": [],
    "clics": 7
   }
  ]
