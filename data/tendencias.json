@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-19T19:59:38.983020-04:00",
-  "hora": "19:59",
+  "updated": "2026-12-19T20:10:03.428701-04:00",
+  "hora": "20:10",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "luis landriscina",
+      "trafico": "100+",
+      "noticia": "Muere a los 91 años el humorista y narrador oral argentino Luis Landriscina",
+      "enlace": "https://eldia.com.do/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFZYf3gbssWn7xo5IH2v047rxM-CpNt-N2epEAoUIiwoJoyR42FeVmx4vyj9k"
+    },
+    {
+      "termino": "blindaje",
+      "trafico": "100+",
+      "noticia": "República Dominicana prueba la nueva versión de su vehículo blindado Furia BVD-2",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/19/prueban-la-nueva-version-de-su-vehiculo-blindado-furia-bvd-2-/3754244",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1K27P3SRCHYn4qWKsmAau3TqzHuZ9Y5H9vvXjb3JKNp2cuGpcVjccxES9xI8"
+    },
     {
       "termino": "hornets - trail blazers",
       "trafico": "200+",
@@ -60,20 +74,6 @@
       "noticia": "La Roma sprofonda, la Juve rinasce: tris all Olimpico, Spalletti respira, Gasp saluta lo scudetto?",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juventus-live-risultato-e-gol-in-diretta-serie-a.shtml",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQv3xMWqhyZt1sKn1nIHC4hoIeGaS84gisArpajMYfXUg4L11sX9GUQldtXZBM"
-    },
-    {
-      "termino": "emilio bonifacio",
-      "trafico": "500+",
-      "noticia": "Estamos muy cómodos: Bonifacio llama al Licey a dejar distracciones tras caer ante las Águilas",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/19/el-reclamo-de-bonifacio-a-jugadores-de-tigres-del-licey/3754217",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShChcYbPsCGnVINlT4wl38cLGQTMNZW0gjJPK0J5fTItX5WrPEcpU75MDwJ5g"
-    },
-    {
-      "termino": "barcelona - real sociedad",
-      "trafico": "10000+",
-      "noticia": "Raphinha marca a los 34 segundos y otro de tiro libre al minuto cinco para Barcelona",
-      "enlace": "https://listindiario.com/el-deporte/futbol/20261219/raphinha-marca-34-segundos-tiro-libre-minuto-cinco-barcelona_934372.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6LH1a23Lpqlzx_DOAjhnwLCIfmnBw0kTtOdkXz-nbBmnqIS4uEve_nugVUkE"
     }
   ]
 }
