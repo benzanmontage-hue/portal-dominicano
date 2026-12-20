@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T13:31:00.296479-04:00",
-  "hora": "13:31",
+  "updated": "2026-12-20T13:41:20.014456-04:00",
+  "hora": "13:41",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "embajador",
+      "trafico": "100+",
+      "noticia": "Omar Fernández, embajador Chino resaltan legado del economista Haivanjoe Ng Cortiñas",
+      "enlace": "https://listindiario.com/la-republica/20261218/omar-fernandez-embajador-chino-resaltan-legado-economista-haivanjoe-ng-cortinas_934254.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKAbSnuko_Rvbxts8CI9Fin15cfigD6p7GexaRtDYSly8G-oHIniHpdYn_r5c"
+    },
     {
       "termino": "real de hoy",
       "trafico": "1000+",
@@ -15,9 +22,9 @@
     {
       "termino": "real",
       "trafico": "500+",
-      "noticia": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
-      "enlace": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZsga6WLD88wRfs3HZDP4laI3Zcc0upzZnG1ZUKD0TML7hQqs_40Gi_d5t9Y0"
+      "noticia": "Transfer rumors, news: Real Madrid eye Liverpool s Szoboszlai",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMeg3fpqhv4li1_ChxsXJSCy6x7l3aRweicM7yV65MpOvHeURMbTgU_XsMlpI"
     },
     {
       "termino": "numero de loteria",
@@ -52,7 +59,7 @@
       "trafico": "1000+",
       "noticia": "Arsenal vs Manchester United: Premier League preview, team news, stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMt4pzTJRdICqbObpm-tbBLCIM0Ct9wQPJecrT2yBxFlABtgWnkeokKuBVj3E"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST15SPhuSOAF9iqgOuPw7xxFvaNr3rx38FJ7Vpz21Km34xFZzu4Yz5D0Fyl1c"
     },
     {
       "termino": "ikea",
@@ -67,13 +74,6 @@
       "noticia": "Julio Iglesias reaparece en Punta Cana: al volante de un carrito de golf y junto a un viejo amigo",
       "enlace": "https://www.abc.es/gente/julio-iglesias-reaparece-punta-cana-volante-carrito-20261220104843-nt.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTslO6SoUkx7MnhRStVo8T22jS7MzgUF9CfKMa9Y-1Wz9fY7rHOcSizKddigAg"
-    },
-    {
-      "termino": "erik gonzález",
-      "trafico": "200+",
-      "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido | 19/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251785",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRtOxiIdzc-V2N5-94eT-nvHbKt5fz8D1WkFcj4_I1Sf4Q5x1HBN8_yqQoCqc"
     }
   ]
 }
