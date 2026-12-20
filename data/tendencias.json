@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T23:18:40.115672-04:00",
-  "hora": "23:18",
+  "updated": "2026-12-19T23:29:01.549437-04:00",
+  "hora": "23:29",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -13,13 +13,6 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7z3lm-VuLL1SuYuBHyhvDvnOZS60hUgxwOJPrsU0cx9wJPTTgfXxXHz8vESs"
     },
     {
-      "termino": "aguilas vs gigantes",
-      "trafico": "100+",
-      "noticia": "Águilas Cibaeñas inmortalizan el número 6 de Tony Batista",
-      "enlace": "https://www.mlb.com/es/news/aguilas-cibaenas-inmortalizan-el-numero-6-de-tony-batista",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa63GG6ubSr4C_Z6FotdAEVcKrJ16u-Ysv7A_AbfGqDv2oqPIVPKMf3NiduFI"
-    },
-    {
       "termino": "juegos de hoy lidom",
       "trafico": "100+",
       "noticia": "Gigantes le propinan paliza a Leones detrás de 2 HR de Ozuna",
@@ -27,11 +20,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeUZo7j6_sCk3KC--AzKpnp1CBQwZccKe-By24USLmEYcbLChAlgd7334KsPM"
     },
     {
+      "termino": "aguilas vs gigantes",
+      "trafico": "100+",
+      "noticia": "Águilas Cibaeñas inmortalizan el número 6 de Tony Batista",
+      "enlace": "https://www.mlb.com/es/news/aguilas-cibaenas-inmortalizan-el-numero-6-de-tony-batista",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa63GG6ubSr4C_Z6FotdAEVcKrJ16u-Ysv7A_AbfGqDv2oqPIVPKMf3NiduFI"
+    },
+    {
       "termino": "bears vs bills",
       "trafico": "100+",
-      "noticia": "Bears Prepare for Bills Clash as Soldier Field Posts Record Revenue",
-      "enlace": "https://cwibc.co.id/en/bears-bills-soldier-field-revenue",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThjPe9sdJJ0usSm6DFPRX5AvhHCotmovQVeszh4fRZ0N-iS4YOly8BbXMYS2E"
+      "noticia": "Bears CB Kyler Gordon scratched after injuring hamstring in pregame warmups",
+      "enlace": "https://www.espn.com/nfl/story/_/id/50833526/bears-kyler-gordon-late-scratch-vs-bills-hamstring-injury",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV619Dy_K1bxGzyf8DpyhshXM-hAEwaHc6OykPlpk9XRNJSNB0jbhRn07733E"
     },
     {
       "termino": "nuggets - lakers",
@@ -71,9 +71,9 @@
     {
       "termino": "hornets - trail blazers",
       "trafico": "500+",
-      "noticia": "Ja Morant News: Drops 31 points in overtime win",
-      "enlace": "https://www.rotowire.com/basketball/headlines/ja-morant-news-drops-31-points-in-overtime-win-544575",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNpQmQ5GcG0snyREmfKwlZst7XQNm-gOxQfYjZhb5kO1PeD7_iUgB7PlY5eQY"
+      "noticia": "Toumani Camara s eight points in OT help Trail Blazers end Hornets  4-game win streak, 119-108",
+      "enlace": "https://abcnews.com/Sports/wireStory/toumani-camaras-points-ot-trail-blazers-end-hornets-139067929",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTChaxH7PaiK5lz0m0sEqo2r1vfqljt63n-DX71CZe5fd5rti3WGn8cIPGO31M"
     }
   ]
 }
