@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-19T21:54:01.302962-04:00",
-  "hora": "21:54",
+  "updated": "2026-12-19T22:04:25.882685-04:00",
+  "hora": "22:04",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nuggets - lakers",
+      "trafico": "200+",
+      "noticia": "Denver Nuggets vs Los Angeles Lakers: preview, prediction and stats",
+      "enlace": "https://www.nbamaniacs.com/en/denver-nuggets-vs-los-angeles-lakers-preview-prediction-stats/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgDzko5Z7KoqdjKgePojRlp0vmXVHLow6jQKkS60pZSOBP2chra-e7a_HRp4Y"
+    },
     {
       "termino": "mavericks - bulls",
       "trafico": "100+",
@@ -66,14 +73,7 @@
       "trafico": "1000+",
       "noticia": "Raphinha now one behind Neymar in all-time Barcelona scoring chart after amazing free kick",
       "enlace": "https://www.planetfootball.com/barcelona/raphinha-barcelona-scoring-chart-amazing-free-kick",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp8SlZ6j_VdmoDwBjOOWWiqrDkwrwBn5AfCO3VKKMoiaXqpu3SvOzZO1Ix1nE"
-    },
-    {
-      "termino": "saint-pierre milizac – paris-sg",
-      "trafico": "200+",
-      "noticia": "Milizac 0-6 PSG, Coupe de France : Paris respecte Milizac et rejoint les 16es",
-      "enlace": "https://www.lequipe.fr/Football/match-direct/coupe-de-france/2026-2027/milizac-psg-live/706157",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo3NUui1NJTuEAEG6bhQuXM-WvXFZ6z4BPih3yAEaw5VVALRaQv5P83L5ipCU"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx2oi622qdSsajUCn-AQqvZ1XOkug4qx-aqdGhKEfzRlgLxdqDo_c8bqBl41k"
     }
   ]
 }
