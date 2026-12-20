@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T11:25:00.704589-04:00",
-  "hora": "11:25",
+  "updated": "2026-12-20T11:35:23.897151-04:00",
+  "hora": "11:35",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "ikea",
+      "trafico": "100+",
+      "noticia": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo",
+      "enlace": "https://www.bloomberg.com/news/articles/2026-12-19/australian-discounter-kmart-joins-hacked-brands-blaming-yotpo",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfMiSeEwhpc1_5KEBEs22goRDm-sE-9V0MOeWLwAPKDE7uRPCgtp1RNb-TMf8"
+    },
     {
       "termino": "erik gonzález",
       "trafico": "500+",
@@ -15,9 +22,9 @@
     {
       "termino": "julio iglesias",
       "trafico": "100+",
-      "noticia": "Julio Iglesias reaparece en Punta Cana: al volante de un carrito de golf y junto a un viejo amigo",
-      "enlace": "https://www.abc.es/gente/julio-iglesias-reaparece-punta-cana-volante-carrito-20261220104843-nt.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTslO6SoUkx7MnhRStVo8T22jS7MzgUF9CfKMa9Y-1Wz9fY7rHOcSizKddigAg"
+      "noticia": "Julio Iglesias reaparece en Punta Cana junto al expresidente dominicano Hipólito Mejía, al que le une una buena amistad",
+      "enlace": "https://www.hola.com/actualidad/20261220942058/julio-iglesias-reaparece-punta-cana-expresidente-dominicano-hipolito-mejia/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6UTg0QDgW3p5fx3pPyBzEsBwUBE_k0raXZpBKWTV1beTr64sqvbZkaiaV98Y"
     },
     {
       "termino": "sunderland afc - crystal palace",
@@ -36,16 +43,16 @@
     {
       "termino": "rayo vallecano - málaga",
       "trafico": "200+",
-      "noticia": "Rayo y Málaga, dos aficiones sacudidas por el desencanto institucional",
-      "enlace": "https://as.com/futbol/rayo-y-malaga-dos-aficiones-sacudidas-por-el-desencanto-institucional-f202612-n/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdMzjyJzjINbq5iFkIBXRQ0NliHtEjeQKdJqxHEngJsdlK2sRheyLpMQqiFdE"
+      "noticia": "EN VIVO: Hay empate en el Estadio de Vallecas por gol en contra de Málaga",
+      "enlace": "https://www.directvsports.com/futbol/en-vivo-hay-empate-en-el-estadio-de-vallecas-por-gol-en-contra-de-malaga-20261217-0010.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_kdrXSKNRKN34GO1kcmRPC7on8swkzrtWPL4AinPN3dXbpWYB9WnIllpTdt0"
     },
     {
       "termino": "ulises rodríguez",
       "trafico": "200+",
       "noticia": "Alcaldía de Santiago prevé regular parqueos en el entorno del Monumento tras denuncias de cobros",
       "enlace": "https://www.diariolibre.com/actualidad/ciudad/2026/12/20/regulacion-estacionamientos-cerca-monumento-a-los-heroes-santiago/3754535",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSty4cInMC43Ba2WnYwAwXVSBzaSac9PmUlr63Hr-zR6nlRVy3sKHmPvYGrG8M"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr13f2biRsnpQAeUHZ6HFq56TY4CnDrJduuXd8689rCjTYUWeBoWvK0zY3-Ec"
     },
     {
       "termino": "ecuador",
@@ -67,13 +74,6 @@
       "noticia": "Águilas vencen a Gigantes y acarician los playoffs en la LIDOM",
       "enlace": "https://www.mlb.com/es/news/aguilas-vencen-a-gigantes-y-acarician-los-playoffs-en-la-lidom",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT15Wdid6FHMLVFz__IHNeEVuiU3xRdYHVb1wn_VB7uivEQRX6eSsxV_3reTdw"
-    },
-    {
-      "termino": "pelota invernal",
-      "trafico": "2000+",
-      "noticia": "Cervelli devuelve la fuerza a las Águilas, mientras Urueta enfrenta presión en el Licey",
-      "enlace": "https://eldia.com.do/cervelli-devuelve-la-fuerza-a-las-aguilas-mientras-urueta-enfrenta-presion-en-el-licey/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThfO1OwRv2Ny9lBNQG_ZFGp1cG_7U1JRfxMltJcXCO__vdC-pWQSuPyPIoqWw"
     }
   ]
 }
