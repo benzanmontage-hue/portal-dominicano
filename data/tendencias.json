@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-19T21:02:09.487552-04:00",
-  "hora": "21:02",
+  "updated": "2026-12-19T21:12:34.260337-04:00",
+  "hora": "21:12",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "luis landriscina",
+      "termino": "muere salsero dominicano",
       "trafico": "100+",
+      "noticia": "Johny García y una carrera musical marcada por la salsa, la fe y un regreso",
+      "enlace": "https://acento.com.do/actualidad/johny-garcia-y-una-carrera-musical-marcada-por-la-salsa-la-fe-y-un-regreso-9810616.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfE8U7vTgFqMSxCknGB9E4TcpJ3wewRSCQbcdVfC_V5GR2QtSOCdMMf3rig6M"
+    },
+    {
+      "termino": "luis landriscina",
+      "trafico": "200+",
       "noticia": "Muere a los 91 años el humorista y narrador oral argentino Luis Landriscina",
       "enlace": "https://eldia.com.do/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFZYf3gbssWn7xo5IH2v047rxM-CpNt-N2epEAoUIiwoJoyR42FeVmx4vyj9k"
     },
     {
       "termino": "blindaje",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "República Dominicana prueba la nueva versión de su vehículo blindado Furia BVD-2",
       "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/19/prueban-la-nueva-version-de-su-vehiculo-blindado-furia-bvd-2-/3754244",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1K27P3SRCHYn4qWKsmAau3TqzHuZ9Y5H9vvXjb3JKNp2cuGpcVjccxES9xI8"
@@ -43,9 +50,9 @@
     {
       "termino": "nfl",
       "trafico": "200+",
-      "noticia": "Trevor Lawrence will miss Week 15, which could help the Bills clinch the 1 seed soon",
-      "enlace": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148002/bills-playoff-scenarios-trevor-lawrence-injury-could-help-buffalo-clinch-1-seed-on-christmas",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0MUlhf4WYoOm0GT1x9QcDi0Mco5IRpNg7uoEJqCuQXFKd4vZ6mEaWv5GI8sA"
+      "noticia": "Preview: Seahawks Aim to Inch Closer to Playoff Spot vs. Struggling Eagles in Philly",
+      "enlace": "https://www.emeraldcityspectrum.com/preview-seattle-seahawks-aim-inch-closer-playoff-spot-vs-struggling-eagles-philly/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8ILDSv5Fkp4GNpiPitw5Gjfmnv9-smgpU7gIRnuQtCNC6RvSNoujZc84TCEw"
     },
     {
       "termino": "barca",
@@ -67,13 +74,6 @@
       "noticia": "LIDOM: Dugout Drama! Video Shows Heated Argument Between Raimel Tapia and Trevor Bauer Before Ejection",
       "enlace": "https://en.albat.com/thedugout/lidom-dugout-drama-video-shows-heated-argument-between-raimel-tapia-and-trevor-bauer-before-ejection-20261219-0021.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcqAqmFa6x5Uzg_58oQS9r4b8-NqO-W7gr3jgiTOk7k_jQWSNtuDEVpHfRQpE"
-    },
-    {
-      "termino": "roma - juventus",
-      "trafico": "200+",
-      "noticia": "La Roma sprofonda, la Juve rinasce: tris all Olimpico, Spalletti respira, Gasp saluta lo scudetto?",
-      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juventus-live-risultato-e-gol-in-diretta-serie-a.shtml",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQv3xMWqhyZt1sKn1nIHC4hoIeGaS84gisArpajMYfXUg4L11sX9GUQldtXZBM"
     }
   ]
 }
