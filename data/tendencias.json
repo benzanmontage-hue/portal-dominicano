@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T17:19:54.506943-04:00",
-  "hora": "17:19",
+  "updated": "2026-12-20T17:30:21.681413-04:00",
+  "hora": "17:30",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "raptors - rockets",
+      "trafico": "100+",
+      "noticia": "Short-handed Raptors host surging Rockets",
+      "enlace": "https://www.cbssports.com/nba/news/short-handed-raptors-host-surging-rockets/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
+    },
     {
       "termino": "escogido",
       "trafico": "500+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "deportivo - real madrid",
-      "trafico": "5000+",
+      "trafico": "10000+",
       "noticia": "Deportivo - Real Madrid, en directo | Última hora de LALIGA EA Sports en vivo hoy",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPr3E-Mmmc1e3HdD0VO7Io6jkbq6zLepvhLyZ2dqPc_jCgPhPbV6NyjmV4zo0"
@@ -25,6 +32,13 @@
       "noticia": "Toni Martínez y Lucas Boyé son un regalo",
       "enlace": "https://www.mundodeportivo.com/futbol/alaves/20261220/1004265374/toni-martinez-lucas-boye-son-regalo.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ8qDvwbWSZLnQogp_HuGHH9zaaLTdPpD470M6w8wqAldVnYlYnhg3mcndgps"
+    },
+    {
+      "termino": "al nassr",
+      "trafico": "100+",
+      "noticia": "Licensable picture: Al Kholood v Al Nassr - Saudi Super Cup",
+      "enlace": "https://www.reutersconnect.com/item/al-kholood-v-al-nassr-saudi-super-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVjNP",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD8BE-gVeozHUqKdVR0mmiGXu1-QGaObsFR1_CB3sPrb1cVBEJ4Kmy5ECJkno"
     },
     {
       "termino": "número ganadores de hoy",
@@ -60,20 +74,6 @@
       "noticia": "Loteka hoy domingo 20 de diciembre: la quiniela de la tarde dio 81-78-93",
       "enlace": "https://revistamercado.do/actualidad/loteka-hoy-domingo-20-de-diciembre-de-2026-resultados/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1HYnlb6g2vQq0swf419MLt-Kh0Odxf6PYpM9kPX0fJY9IsoT145geV0sFCM0"
-    },
-    {
-      "termino": "la suerte",
-      "trafico": "500+",
-      "noticia": "Marcos Bernabéu, lotero que ha vendido el 02080, la matrícula del AVE accidentado en Urda:  A veces se ofrecen 50 euros por un décimo con un número así",
-      "enlace": "https://www.huffingtonpost.es/virales/marcos-bernabe-dueno-administracion-valencia-vendido02080-matricula-ave-accidentado-urda-a-veces-ofrecen-50-o-60-euros-decimo-numero-asi-f202612.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0sW9l4yX3ms163e2Np29ZeOFBGiJRrAPK4-Chzldzks5mNK4Gz9UNFe5kYkk"
-    },
-    {
-      "termino": "la primera",
-      "trafico": "1000+",
-      "noticia": "Primera dama invita a buscar ayuda a quienes se sientan tristes en Navidad",
-      "enlace": "https://www.elcaribe.com.do/panorama/pais/primera-dama-invita-a-buscar-ayuda-a-quienes-se-sientan-tristes-en-navidad/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjaVR30gRTRPCywkAqY2quCTQdi6L_7OvL24yFIESzwkP8rOSRtZOYSggEuWc"
     }
   ]
 }
