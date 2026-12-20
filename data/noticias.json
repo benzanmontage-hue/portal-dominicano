@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T17:40:46.972009-04:00",
-  "hora": "17:40",
+  "updated": "2026-12-20T17:51:11.014315-04:00",
+  "hora": "17:51",
   "fecha": "20/12/2026",
   "total": 15,
   "noticias": [
@@ -11,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Sat, 19 Dec 2026 01:24:50 GMT",
       "imagen": "https://www.univision.com/api/image/og/us/local/miami-wltv/guardia-costera-miami-busca-dos-hombres-bote-desaparecidos-republica-dominicana"
+    },
+    {
+      "titulo": "República Dominicana pone metas a sus embajadores para 2027 - El Nacional — La voz de todos",
+      "fuente": "El Nacional — La voz de todos",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLTBSZHBMeXlwdXJYRUE5emU0Y3RSMjFXU2ZrYldncG9nT3FkVnV2WnRMVFFtVjhrN0ZsQjdpVlBvT3Q0Ukd3UWI2dkZKNFBoU1FzV1pvQjBDcEh0X3dGc2RaVkJhYVNWaC1ieHZfdzd6NXQ4SW05b0s2NS1IQW1yLTFOQXdKVnh2Y0p3VVpWd3lVLXpKaFdFQVVKaHh2Z9IBowFBVV95cUxNOTJOZlNnaUNRb3dob2EtTFh4RDdTR1c1by1IaVo1MzhwTHFzenp2WEFZVF9sWFNLbEY3WW1XNG94U0Q4OFdCaTNqZGdzTW5nQ3g0VTh0MGUzNnlwdmxBQVlBZ0h0ckt3UDhZM3huTGhOY1U0SmdGbWxOT2ZBbGhvR2k2a2llbkU1OFU2NVN6R0tnT0VyangzTUE4MWI4dVQtX1FN?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 20 Dec 2026 16:10:44 GMT",
+      "imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/20/6b27fbeb403f5.r_d.1023-682-5862.jpeg"
     },
     {
       "titulo": "Seis medallas para República Dominicana en el Mundial de Robótica - Listín Diario",
@@ -35,14 +43,6 @@
       "dominio": "news.google.com",
       "fecha": "Sun, 20 Dec 2026 13:30:00 GMT",
       "imagen": "https://remolacha.net/wp-content/uploads/2026/12/estudiantes-dominicanos-que-enaltecieron-al-pais-en-2026.jpg"
-    },
-    {
-      "titulo": "República Dominicana pone metas a sus embajadores para 2027 - El Nacional — La voz de todos",
-      "fuente": "El Nacional — La voz de todos",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLTBSZHBMeXlwdXJYRUE5emU0Y3RSMjFXU2ZrYldncG9nT3FkVnV2WnRMVFFtVjhrN0ZsQjdpVlBvT3Q0Ukd3UWI2dkZKNFBoU1FzV1pvQjBDcEh0X3dGc2RaVkJhYVNWaC1ieHZfdzd6NXQ4SW05b0s2NS1IQW1yLTFOQXdKVnh2Y0p3VVpWd3lVLXpKaFdFQVVKaHh2Z9IBowFBVV95cUxNOTJOZlNnaUNRb3dob2EtTFh4RDdTR1c1by1IaVo1MzhwTHFzenp2WEFZVF9sWFNLbEY3WW1XNG94U0Q4OFdCaTNqZGdzTW5nQ3g0VTh0MGUzNnlwdmxBQVlBZ0h0ckt3UDhZM3huTGhOY1U0SmdGbWxOT2ZBbGhvR2k2a2llbkU1OFU2NVN6R0tnT0VyangzTUE4MWI4dVQtX1FN?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 20 Dec 2026 16:10:44 GMT",
-      "imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/20/6b27fbeb403f5.r_d.1023-682-5862.jpeg"
     },
     {
       "titulo": "¿Por qué “veintinueve” fue elegida palabra del año 2026 en República Dominicana? - Infobae",
@@ -77,20 +77,20 @@
       "imagen": ""
     },
     {
+      "titulo": "República Dominicana prueba la nueva versión de su vehículo blindado Furia BVD-2 - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSFp6QUhjSHRPNVUwY25MM09DNFhDVWtEcFdTTDlvZG5kVDVqdFNvR1pVQUpzRVNVUzM0c1FWSDZ2N1lQMzdjbFRjdzBmQWdfM1k4M2FqdWp5UHNYS19rWXk4ZWQ0RDk2aktNZ0k5eW5MTVNHa0tycmRCRVZKcXB0djBDYms0SjN2T1pFQWZqTEhwQWxhdG40M29iaDR3VVVXb1RvMFBZQUU1dGhBbzY5TnhfQjhlcnFWQ2s3cFVscUdTMWk0T3A00gHMAUFVX3lxTE9reEFQNHFTTmZvM3d2eHhjQ1o3SzVrc1BaZ0p0OGF6WW9FZ1ZTWTdpREFqblB3TWx3RUQ4eWhoejByclIxVFU0Y2VSc3lkVkw3NFpRZnlfU1lQckhjeFo0UGFfdjhxRzNiclhFRE1Dc2JrUWxDX2k2NWF6NHZKOUFEMDhFbUQ0dEZyTDM5c1JPTDl1UjdjVExaTkx0REtCeFJxSWhoZGpWR1RMNUhhbHlJUzBrVkhOdDVIWmFScVZUcUNJQS15QndmWDlULQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 19 Dec 2026 18:18:00 GMT",
+      "imagen": ""
+    },
+    {
       "titulo": "República Dominicana vence a Brasil en Panam Béisbol Sub-10 - AlMomento.net",
       "fuente": "AlMomento.net",
       "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb1drNTlGeVM4V1VHZTVVTTlmY1d5S1NVb1Vrd0RYX1VXVXJJNDJHNW41Zks5WVJUSFMtbGJrbE9oNi1aUlBPRklKQ2RRT2lfeDByM0MwVjNadTdMWXpxM3dtR0ptZ1Nscnd4TFlSdVZjTVJtcDVSelhOUFBjRk0xb1BkajFJT0pVYmc?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sun, 20 Dec 2026 05:00:02 GMT",
       "imagen": "https://almomento.net/wp-content/uploads/2026/12/CEB06B88-F8BE-4E30-8757-B23C958CD126.jpeg"
-    },
-    {
-      "titulo": "República Dominicana prueba la nueva versión de su vehículo blindado Furia BVD-2 - Diario Libre",
-      "fuente": "Diario Libre",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSFp6QUhjSHRPNVUwY25MM09DNFhDVWtEcFdTTDlvZG5kVDVqdFNvR1pVQUpzRVNVUzM0c1FWSDZ2N1lQMzdjbFRjdzBmQWdfM1k4M2FqdWp5UHNYS19rWXk4ZWQ0RDk2aktNZ0k5eW5MTVNHa0tycmRCRVZKcXB0djBDYms0SjN2T1pFQWZqTEhwQWxhdG40M29iaDR3VVVXb1RvMFBZQUU1dGhBbzY5TnhfQjhlcnFWQ2s3cFVscUdTMWk0T3A00gHMAUFVX3lxTE9reEFQNHFTTmZvM3d2eHhjQ1o3SzVrc1BaZ0p0OGF6WW9FZ1ZTWTdpREFqblB3TWx3RUQ4eWhoejByclIxVFU0Y2VSc3lkVkw3NFpRZnlfU1lQckhjeFo0UGFfdjhxRzNiclhFRE1Dc2JrUWxDX2k2NWF6NHZKOUFEMDhFbUQ0dEZyTDM5c1JPTDl1UjdjVExaTkx0REtCeFJxSWhoZGpWR1RMNUhhbHlJUzBrVkhOdDVIWmFScVZUcUNJQS15QndmWDlULQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sat, 19 Dec 2026 18:18:00 GMT",
-      "imagen": "https://resources.diariolibre.com/images/2026/12/19/whatsapp-image-2026-12-19-at-124339-pm-db53ffac-focus-0-0-1200-675.jpg"
     },
     {
       "titulo": "Día Internacional de la Solidaridad - Remolacha",
