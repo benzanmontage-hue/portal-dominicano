@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-20T16:26:36.518186-04:00",
-  "hora": "16:26",
+  "updated": "2026-12-20T16:36:54.359888-04:00",
+  "hora": "16:36",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "escogido",
+      "trafico": "500+",
+      "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido | 19/12/2026",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251785",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRtOxiIdzc-V2N5-94eT-nvHbKt5fz8D1WkFcj4_I1Sf4Q5x1HBN8_yqQoCqc"
+    },
+    {
       "termino": "deportivo - real madrid",
       "trafico": "5000+",
       "noticia": "Deportivo - Real Madrid, en directo | Última hora de LALIGA EA Sports en vivo hoy",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPr3E-Mmmc1e3HdD0VO7Io6jkbq6zLepvhLyZ2dqPc_jCgPhPbV6NyjmV4zo0"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIWNEyXoE65HdHg5CjSLkl4hDQzTfLA-x0TSZa-dHir99ANfi97ZsjAf4aW60"
     },
     {
       "termino": "posiciones de arsenal contra manchester united",
       "trafico": "2000+",
-      "noticia": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxWWSeBpYMVNCeTgQpMg8_jRy7KvJTVvym_WgqWif9BfRF5DIKBI8V9LrV4Xs"
+      "noticia": "Bruno Fernandes: Relegation  won t happen  to Man United",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbVpfVWeeSmnFhbqUUUOSTmOmqVXrBk-JC7l0bwQTrnbsoloBsUhh-FMk0e1Y"
     },
     {
       "termino": "alavés - elche c. f.",
@@ -67,13 +74,6 @@
       "noticia": "Loteka hoy domingo 20 de diciembre: la quiniela de la tarde dio 81-78-93",
       "enlace": "https://revistamercado.do/actualidad/loteka-hoy-domingo-20-de-diciembre-de-2026-resultados/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1HYnlb6g2vQq0swf419MLt-Kh0Odxf6PYpM9kPX0fJY9IsoT145geV0sFCM0"
-    },
-    {
-      "termino": "la suerte",
-      "trafico": "500+",
-      "noticia": "¿Qué probabilidades tienes de ganar el Gordo de la Lotería de Navidad? De sufrir un ataque de un tiburón... a que te caiga un rayo",
-      "enlace": "https://www.20minutos.es/nacional/que-probabilidades-tienes-ganar-gordo-loteria-navidad-sufrir-un-ataque-un-tiburon-que-te-caiga-un-rayo_7075141_0.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDw27itKMAJLr3-WKpF0ogGHd3PZJTFtDEUqQ_je3Qagqqk4pA7y673u9aEoU"
     }
   ]
 }
