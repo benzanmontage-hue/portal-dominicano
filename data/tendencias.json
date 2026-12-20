@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-20T11:14:36.778655-04:00",
-  "hora": "11:14",
+  "updated": "2026-12-20T11:25:00.704589-04:00",
+  "hora": "11:25",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "erik gonzález",
+      "trafico": "500+",
+      "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido | 19/12/2026",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251785",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRtOxiIdzc-V2N5-94eT-nvHbKt5fz8D1WkFcj4_I1Sf4Q5x1HBN8_yqQoCqc"
+    },
+    {
+      "termino": "julio iglesias",
+      "trafico": "100+",
+      "noticia": "Julio Iglesias reaparece en Punta Cana: al volante de un carrito de golf y junto a un viejo amigo",
+      "enlace": "https://www.abc.es/gente/julio-iglesias-reaparece-punta-cana-volante-carrito-20261220104843-nt.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTslO6SoUkx7MnhRStVo8T22jS7MzgUF9CfKMa9Y-1Wz9fY7rHOcSizKddigAg"
+    },
     {
       "termino": "sunderland afc - crystal palace",
       "trafico": "100+",
@@ -14,7 +28,7 @@
     },
     {
       "termino": "celta de vigo - atlético madrid",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "¡EN VIVO! Atlético de Madrid visita a Celta, en busca de cortar la racha en LaLiga",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17651496/celta-vs-atletico-de-madrid-en-vivo-laliga",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE1I64FcThSNGTwnzzyMXtmx_Kd5GIsfC_ZLPAg4SzipzetD_0dXHm-dqmY5Q"
@@ -55,25 +69,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT15Wdid6FHMLVFz__IHNeEVuiU3xRdYHVb1wn_VB7uivEQRX6eSsxV_3reTdw"
     },
     {
-      "termino": "lidom posiciones",
-      "trafico": "100+",
-      "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido | 19/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251785",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRtOxiIdzc-V2N5-94eT-nvHbKt5fz8D1WkFcj4_I1Sf4Q5x1HBN8_yqQoCqc"
-    },
-    {
       "termino": "pelota invernal",
       "trafico": "2000+",
       "noticia": "Cervelli devuelve la fuerza a las Águilas, mientras Urueta enfrenta presión en el Licey",
       "enlace": "https://eldia.com.do/cervelli-devuelve-la-fuerza-a-las-aguilas-mientras-urueta-enfrenta-presion-en-el-licey/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThfO1OwRv2Ny9lBNQG_ZFGp1cG_7U1JRfxMltJcXCO__vdC-pWQSuPyPIoqWw"
-    },
-    {
-      "termino": "tabla de posiciones de lidom",
-      "trafico": "1000+",
-      "noticia": "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
-      "enlace": "https://acento.com.do/deportes/lidom-hoy-juegos-de-este-viernes-18-de-diciembre-horarios-y-tabla-de-posiciones-9810672.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7z3lm-VuLL1SuYuBHyhvDvnOZS60hUgxwOJPrsU0cx9wJPTTgfXxXHz8vESs"
     }
   ]
 }
