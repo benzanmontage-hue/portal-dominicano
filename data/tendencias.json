@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T11:57:34.968604-04:00",
-  "hora": "11:57",
+  "updated": "2026-12-20T12:08:09.293604-04:00",
+  "hora": "12:08",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "arsenal - manchester united",
+      "trafico": "200+",
+      "noticia": "Gunners trio wary of United threat despite gap between sides",
+      "enlace": "https://arseblog.news/2026/12/gunners-trio-wary-of-united-threat-despite-gap-between-sides/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6fGsRs2xJDnQkZPXujVTtjJKGM_u7ZZ5Ef3q1LKm9mwj9Tldn3u_x9ZdaHt4"
+    },
     {
       "termino": "ikea",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "julio iglesias",
       "trafico": "100+",
-      "noticia": "Julio Iglesias reaparece en Punta Cana junto al expresidente dominicano Hipólito Mejía, al que le une una buena amistad",
-      "enlace": "https://www.hola.com/actualidad/20261220942058/julio-iglesias-reaparece-punta-cana-expresidente-dominicano-hipolito-mejia/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6UTg0QDgW3p5fx3pPyBzEsBwUBE_k0raXZpBKWTV1beTr64sqvbZkaiaV98Y"
+      "noticia": "Julio Iglesias reaparece en Punta Cana: al volante de un carrito de golf y junto a un viejo amigo",
+      "enlace": "https://www.abc.es/gente/julio-iglesias-reaparece-punta-cana-volante-carrito-20261220104843-nt.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTslO6SoUkx7MnhRStVo8T22jS7MzgUF9CfKMa9Y-1Wz9fY7rHOcSizKddigAg"
     },
     {
       "termino": "erik gonzález",
@@ -29,9 +36,9 @@
     {
       "termino": "sunderland afc - crystal palace",
       "trafico": "200+",
-      "noticia": "Sunderland vs Palace: kickoff time, TV channel and confirmed lineups",
-      "enlace": "https://www.mltzm.com/en/26488",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuayM5BTL2WpACGQa6f1gcHWk7EWCqYijtI5urdN5aF7JH50GRcXGIpC6odLg"
+      "noticia": "Premier League: Sunderland snatch late draw against Palace, wins for Brighton and Forest",
+      "enlace": "https://www.bbc.com/sport/football/live/cvy0exr9wpj7t",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5CkWCGfPxb9lISjxKrap5RchGpLJMXLkrBu3T-AJ_Qm6B_bTlG3M2XPWc16Q"
     },
     {
       "termino": "celta de vigo - atlético madrid",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "gigantes del cibao",
-      "trafico": "200+",
-      "noticia": "Águilas vencen a Gigantes y acarician los playoffs en la LIDOM",
-      "enlace": "https://www.mlb.com/es/news/aguilas-vencen-a-gigantes-y-acarician-los-playoffs-en-la-lidom",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT15Wdid6FHMLVFz__IHNeEVuiU3xRdYHVb1wn_VB7uivEQRX6eSsxV_3reTdw"
     }
   ]
 }
