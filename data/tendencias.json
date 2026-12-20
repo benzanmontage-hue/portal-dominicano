@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T18:11:54.738534-04:00",
-  "hora": "18:11",
+  "updated": "2026-12-20T18:22:17.180544-04:00",
+  "hora": "18:22",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "kylian mbappé",
+      "trafico": "100+",
+      "noticia": "7 football legends Kylian Mbappe has already outscored at the age of 28: Neymar, Cruyff…",
+      "enlace": "https://www.planetfootball.com/lists-and-rankings/kylian-mbappe-outscored-football-legends-aged-28-neymar-cruyff",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-CV2y2EULasckVGcEcsz6PXLPUoyL6LXeD5q8W02Ysyy7HjFniodbxQ1TESg"
+    },
     {
       "termino": "grizzlies - suns",
       "trafico": "100+",
@@ -29,9 +36,9 @@
     {
       "termino": "deportivo - real madrid",
       "trafico": "10000+",
-      "noticia": "Deportivo - Real Madrid, hoy en directo | Última hora de LALIGA EA Sports en vivo",
+      "noticia": "Deportivo - Real Madrid: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo",
       "enlace": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaVJsOM4vmKAuWDbFT9ludHHlaWKdG4hBimspiVrEQs9AHI4jyCCO2SioP-M4"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6WgUx_xzHJnhQZscXwkV-vgtrHb1VDPc-KeF0FGnVvHqcxcmhYPzssDqmnK8"
     },
     {
       "termino": "alavés - elche c. f.",
@@ -67,13 +74,6 @@
       "noticia": "Fallece el cantante ecuatoriano Daniel Betancourth",
       "enlace": "https://listindiario.com/entretenimiento/20261220/fallece-cantante-ecuatoriano-daniel-betancourth_934414.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjnYdSu533YtwW2AZjtx0rPmCkODCvxjJ3j7wkxE7n3e45NfZoDpsibEBaxUo"
-    },
-    {
-      "termino": "embajador",
-      "trafico": "100+",
-      "noticia": "Senado de Estados Unidos confirma a Mark Abreu como nuevo embajador en El Salvador",
-      "enlace": "https://www.laprensagrafica.com/elsalvador/senado-de-estados-unidos-confirma-a-mark-abreu-como-nuevo-embajador-en-el-salvador-20261220-0007.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-q4GivK988Eq_0K6S-ZjHio1VH0VmmFpMUt9ZJ2hSWryDcRgXcE_uyYoUHuI"
     }
   ]
 }
