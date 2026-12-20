@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T17:51:09.206179-04:00",
-  "hora": "17:51",
+  "updated": "2026-12-20T18:01:30.490579-04:00",
+  "hora": "18:01",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "grizzlies - suns",
+      "trafico": "100+",
+      "noticia": "Suns seek fourth straight win in visit to Grizzlies",
+      "enlace": "https://www.cbssports.com/nba/news/suns-seek-fourth-straight-win-in-visit-to-grizzlies/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
+    },
     {
       "termino": "raptors - rockets",
       "trafico": "100+",
@@ -29,7 +36,7 @@
     {
       "termino": "alavés - elche c. f.",
       "trafico": "100+",
-      "noticia": "El Chacho Coudet se estrena con derrota en Vitoria",
+      "noticia": "Lucas Boyé se venga de sus amigos ilicitanos",
       "enlace": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-lucas-boye-ahonda-aun-mas-en-la-crisis-de-su-exequipo-2-0/r7E9iPf4/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS43bNNcz7EzjJ9KyS3Q0G_LlS3jlNzlqHLdZb4A6KVz0gk_0K7VjerUmttXKo"
     },
@@ -67,13 +74,6 @@
       "noticia": "Senado de Estados Unidos confirma a Mark Abreu como nuevo embajador en El Salvador",
       "enlace": "https://www.laprensagrafica.com/elsalvador/senado-de-estados-unidos-confirma-a-mark-abreu-como-nuevo-embajador-en-el-salvador-20261220-0007.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-q4GivK988Eq_0K6S-ZjHio1VH0VmmFpMUt9ZJ2hSWryDcRgXcE_uyYoUHuI"
-    },
-    {
-      "termino": "numero de loteria",
-      "trafico": "100+",
-      "noticia": "Loteka hoy domingo 20 de diciembre: la quiniela de la tarde dio 81-78-93",
-      "enlace": "https://revistamercado.do/actualidad/loteka-hoy-domingo-20-de-diciembre-de-2026-resultados/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1HYnlb6g2vQq0swf419MLt-Kh0Odxf6PYpM9kPX0fJY9IsoT145geV0sFCM0"
     }
   ]
 }
