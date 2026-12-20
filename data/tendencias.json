@@ -1,10 +1,38 @@
 {
-  "updated": "2026-12-19T22:26:54.735215-04:00",
-  "hora": "22:26",
+  "updated": "2026-12-19T22:37:18.097416-04:00",
+  "hora": "22:37",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "beisbol invernal",
+      "trafico": "2000+",
+      "noticia": "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
+      "enlace": "https://acento.com.do/deportes/lidom-hoy-juegos-de-este-viernes-18-de-diciembre-horarios-y-tabla-de-posiciones-9810672.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7z3lm-VuLL1SuYuBHyhvDvnOZS60hUgxwOJPrsU0cx9wJPTTgfXxXHz8vESs"
+    },
+    {
+      "termino": "aguilas vs gigantes",
+      "trafico": "500+",
+      "noticia": "Águilas Cibaeñas inmortalizan el número 6 de Tony Batista",
+      "enlace": "https://www.mlb.com/es/news/aguilas-cibaenas-inmortalizan-el-numero-6-de-tony-batista",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa63GG6ubSr4C_Z6FotdAEVcKrJ16u-Ysv7A_AbfGqDv2oqPIVPKMf3NiduFI"
+    },
+    {
+      "termino": "bears vs bills",
+      "trafico": "100+",
+      "noticia": "Bears Chase Ninth Straight Win and Playoff Berth Against Bills",
+      "enlace": "https://cwibc.co.id/en/bears-ninth-straight-win-playoff-berth",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJijyUz1iaXTTnAz2NlPxjuQW0zC_B2jCu76Y_BYIRFmBQc27xxJ7lUK7aa_U"
+    },
+    {
+      "termino": "juegos de hoy lidom",
+      "trafico": "100+",
+      "noticia": "Gigantes le propinan paliza a Leones detrás de 2 HR de Ozuna",
+      "enlace": "https://www.mlb.com/es/news/gigantes-aplastan-a-leones-detras-de-2-hr-de-ozuna",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeUZo7j6_sCk3KC--AzKpnp1CBQwZccKe-By24USLmEYcbLChAlgd7334KsPM"
+    },
     {
       "termino": "nuggets - lakers",
       "trafico": "200+",
@@ -27,13 +55,6 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFtmo6Ab-3qrXF2rdhxHVdmaohFTs00AmP3vFU4Yqma4672NZr9UNvI_oESP8"
     },
     {
-      "termino": "luis landriscina",
-      "trafico": "200+",
-      "noticia": "Muere a los 91 años el humorista y narrador oral argentino Luis Landriscina",
-      "enlace": "https://eldia.com.do/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFZYf3gbssWn7xo5IH2v047rxM-CpNt-N2epEAoUIiwoJoyR42FeVmx4vyj9k"
-    },
-    {
       "termino": "blindaje",
       "trafico": "200+",
       "noticia": "República Dominicana prueba la nueva versión de su vehículo blindado Furia BVD-2",
@@ -41,39 +62,18 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1K27P3SRCHYn4qWKsmAau3TqzHuZ9Y5H9vvXjb3JKNp2cuGpcVjccxES9xI8"
     },
     {
+      "termino": "luis landriscina",
+      "trafico": "200+",
+      "noticia": "Muere a los 91 años el humorista y narrador oral argentino Luis Landriscina",
+      "enlace": "https://eldia.com.do/muere-a-los-91-anos-el-humorista-y-narrador-oral-argentino-luis-landriscina/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFZYf3gbssWn7xo5IH2v047rxM-CpNt-N2epEAoUIiwoJoyR42FeVmx4vyj9k"
+    },
+    {
       "termino": "hornets - trail blazers",
-      "trafico": "200+",
-      "noticia": "Ja Morant scores 31 as Blazers beat Hornets in OT",
-      "enlace": "https://www.sofascore.com/news/ja-morant-scores-31-as-trail-blazers-beat-hornets-in-overtime",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe0stRUF2q_3ztbA9PNoYQcR4fFs1iBjPVvrImYJ5IN2Tz1zrdgsAIFyYJUPI"
-    },
-    {
-      "termino": "camión",
-      "trafico": "200+",
-      "noticia": "Accidente entre minibuses en la carretera Sánchez deja al menos seis heridos",
-      "enlace": "https://acento.com.do/actualidad/accidente-entre-minibuses-en-la-carretera-sanchez-deja-al-menos-seis-heridos-9811114.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm8MD1LulgWPNtFyo-vND3Xi7taAtOA9-iZfAl2OlCY0JP2Yl-RAEPg1QsnRg"
-    },
-    {
-      "termino": "nfl",
       "trafico": "500+",
-      "noticia": "Seahawks escape Eagles with comeback win. Where do they stand in NFC playoff race?",
-      "enlace": "https://www.nytimes.com/athletic/7875693/2026/12/19/seahawks-eagles-nfl-2026-score-result-takeaways/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSs9-MPQ-01wrcNZM_OusZZ9DnOgofbiXMXDM7bGyd5BR8sfMOUZWeiE2wX9O0"
-    },
-    {
-      "termino": "classement fc barcelone – real sociedad",
-      "trafico": "500+",
-      "noticia": "FC Barcelone-Real Sociedad : les compositions officielles",
-      "enlace": "https://www.footmercato.net/a838408396841431131-fc-barcelone-real-sociedad-les-compositions-officielles",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWHKjw8c2jWb3VKjPjqG__sEDNqTb88nWYTYvPQKxrpy95yI__QDX6CmZ-X_0"
-    },
-    {
-      "termino": "barca",
-      "trafico": "1000+",
-      "noticia": "Raphinha now one behind Neymar in all-time Barcelona scoring chart after amazing free kick",
-      "enlace": "https://www.planetfootball.com/barcelona/raphinha-barcelona-scoring-chart-amazing-free-kick",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx2oi622qdSsajUCn-AQqvZ1XOkug4qx-aqdGhKEfzRlgLxdqDo_c8bqBl41k"
+      "noticia": "Trail Blazers vs. Hornets NBA Discussion Here!",
+      "enlace": "https://www.blazersedge.com/gameday-coverage/120005/trail-blazers-vs-hornets-nba-discussion-here",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRM5zkxHp6k6rW-iQdF3Yw9q39aWYRDKedLZM2AegIlA2u7cqlj7c6IYZmmgZQ"
     }
   ]
 }
