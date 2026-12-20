@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-20T10:02:06.925013-04:00",
-  "hora": "10:02",
+  "updated": "2026-12-20T10:12:28.023513-04:00",
+  "hora": "10:12",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rayo vallecano - málaga",
+      "trafico": "100+",
+      "noticia": "Rayo y Málaga, dos aficiones sacudidas por el desencanto institucional",
+      "enlace": "https://as.com/futbol/rayo-y-malaga-dos-aficiones-sacudidas-por-el-desencanto-institucional-f202612-n/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdMzjyJzjINbq5iFkIBXRQ0NliHtEjeQKdJqxHEngJsdlK2sRheyLpMQqiFdE"
+    },
+    {
+      "termino": "ulises rodríguez",
+      "trafico": "200+",
+      "noticia": "Tras denuncias de cobros por parqueos en el Monumento de Santiago, alcalde anuncia medidas de control",
+      "enlace": "https://cdn.com.do/en-desarrollo/alcalde-promete-controlar-cobros-de-parqueo-en-el-monumento-de-santiago/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkfFNYu7xOR9ETNCfNlQcuUsjoYlNwIlLcHrBQchNoEmYIFLj8bAbWtbYgEAs"
+    },
     {
       "termino": "ecuador",
       "trafico": "100+",
@@ -28,10 +42,10 @@
     },
     {
       "termino": "lidom posiciones",
-      "trafico": "1000+",
-      "noticia": "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
-      "enlace": "https://acento.com.do/deportes/lidom-hoy-juegos-de-este-viernes-18-de-diciembre-horarios-y-tabla-de-posiciones-9810672.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7z3lm-VuLL1SuYuBHyhvDvnOZS60hUgxwOJPrsU0cx9wJPTTgfXxXHz8vESs"
+      "trafico": "500+",
+      "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido | 19/12/2026",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251785",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRtOxiIdzc-V2N5-94eT-nvHbKt5fz8D1WkFcj4_I1Sf4Q5x1HBN8_yqQoCqc"
     },
     {
       "termino": "pelota invernal",
@@ -39,6 +53,13 @@
       "noticia": "Cervelli devuelve la fuerza a las Águilas, mientras Urueta enfrenta presión en el Licey",
       "enlace": "https://eldia.com.do/cervelli-devuelve-la-fuerza-a-las-aguilas-mientras-urueta-enfrenta-presion-en-el-licey/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThfO1OwRv2Ny9lBNQG_ZFGp1cG_7U1JRfxMltJcXCO__vdC-pWQSuPyPIoqWw"
+    },
+    {
+      "termino": "tabla de posiciones de lidom",
+      "trafico": "500+",
+      "noticia": "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
+      "enlace": "https://acento.com.do/deportes/lidom-hoy-juegos-de-este-viernes-18-de-diciembre-horarios-y-tabla-de-posiciones-9810672.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7z3lm-VuLL1SuYuBHyhvDvnOZS60hUgxwOJPrsU0cx9wJPTTgfXxXHz8vESs"
     },
     {
       "termino": "aguilas vs gigantes",
@@ -50,30 +71,9 @@
     {
       "termino": "bears vs bills",
       "trafico": "100+",
-      "noticia": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
-      "enlace": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSSXSrs0VAG2AWorjSRQ8O5oUmiHYJ1ZsOdPoFSuoxtN6Z9VbZ4B4W7gWElNE"
-    },
-    {
-      "termino": "nuggets - lakers",
-      "trafico": "2000+",
-      "noticia": "Nuggets  newcomers to debut vs. Lakers; Doncic ruled out",
-      "enlace": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUQu701oKxylrjTC8u-kPtpnsNHGe_VYXVqnOE9DBdBewwG8Dp65tlqopYSNk"
-    },
-    {
-      "termino": "mavericks - bulls",
-      "trafico": "200+",
-      "noticia": "The Cooper Flagg phenomenon in the NBA: He s already surpassed LeBron James",
-      "enlace": "https://www.fanatik.com.tr/en/the-cooper-flagg-phenomenon-in-the-nba-hes-already-surpassed-lebron-james-2648846",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO3f3jHRaUFyejddK8lSfvmsVyF9n104Y3j35d-xIkCsJsp57BpjrQIEYPcpM"
-    },
-    {
-      "termino": "muere salsero dominicano",
-      "trafico": "100+",
-      "noticia": "Fallece el salsero Johny García en accidente de tránsito en la autopista Las Américas",
-      "enlace": "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/fallece-salsero-johny-garcia-accidente-transito-autopista-americas_589150.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFtmo6Ab-3qrXF2rdhxHVdmaohFTs00AmP3vFU4Yqma4672NZr9UNvI_oESP8"
+      "noticia": "Chicago Bears playoff tracker: How their Week 15 loss affects the NFC North race",
+      "enlace": "https://www.chicagotribune.com/2026/12/20/chicago-bears-nfl-playoffs-nfc-north/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWjxkL7ne22DYqoRQFkZ2i_sPF1eMI7JNEFmcuMvvzTX0XZYfDJhwZzfEVwTc"
     }
   ]
 }
