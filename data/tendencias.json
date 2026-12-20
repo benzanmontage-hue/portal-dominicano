@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-19T21:33:17.087249-04:00",
-  "hora": "21:33",
+  "updated": "2026-12-19T21:43:38.025578-04:00",
+  "hora": "21:43",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "mavericks - bulls",
+      "trafico": "100+",
+      "noticia": "Cooper Flagg leads Mavericks into matchup with surging Bulls",
+      "enlace": "https://www.cbssports.com/nba/news/cooper-flagg-leads-mavericks-into-matchup-with-surging-bulls/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnAWhXf7CH3CCbyO-sDPYe--dX7mN2xHnGYWiunTWN6IFUwhW_0taBeo5A_pM"
+    },
     {
       "termino": "muere salsero dominicano",
       "trafico": "100+",
@@ -41,18 +48,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPnmZnnAxWUGUrgYJOZZq4PX1xaaYQqHmJA4yx-yprv103vtyjdYIcHuv3gXI"
     },
     {
+      "termino": "nfl",
+      "trafico": "500+",
+      "noticia": "Seahawks Recall Smith-Njigba and Love s Breakout Against Eagles",
+      "enlace": "https://cwibc.co.id/en/seahawks-eagles-breakout-stars",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfJnd-GQW56HZhK4CiFfR6Bq6jYYp72M2RHAG0VsoiZgWqLaLBuRh4u0EZXDs"
+    },
+    {
       "termino": "classement fc barcelone – real sociedad",
       "trafico": "500+",
       "noticia": "FC Barcelone-Real Sociedad : les compositions officielles",
       "enlace": "https://www.footmercato.net/a838408396841431131-fc-barcelone-real-sociedad-les-compositions-officielles",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWHKjw8c2jWb3VKjPjqG__sEDNqTb88nWYTYvPQKxrpy95yI__QDX6CmZ-X_0"
-    },
-    {
-      "termino": "nfl",
-      "trafico": "200+",
-      "noticia": "Seahawks Recall Smith-Njigba and Love s Breakout Against Eagles",
-      "enlace": "https://cwibc.co.id/en/seahawks-eagles-breakout-stars",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfJnd-GQW56HZhK4CiFfR6Bq6jYYp72M2RHAG0VsoiZgWqLaLBuRh4u0EZXDs"
     },
     {
       "termino": "barca",
@@ -67,13 +74,6 @@
       "noticia": "Milizac 0-6 PSG, Coupe de France : Paris respecte Milizac et rejoint les 16es",
       "enlace": "https://www.lequipe.fr/Football/match-direct/coupe-de-france/2026-2027/milizac-psg-live/706157",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo3NUui1NJTuEAEG6bhQuXM-WvXFZ6z4BPih3yAEaw5VVALRaQv5P83L5ipCU"
-    },
-    {
-      "termino": "trevor bauer",
-      "trafico": "1000+",
-      "noticia": "LIDOM: Dugout Drama! Video Shows Heated Argument Between Raimel Tapia and Trevor Bauer Before Ejection",
-      "enlace": "https://en.albat.com/thedugout/lidom-dugout-drama-video-shows-heated-argument-between-raimel-tapia-and-trevor-bauer-before-ejection-20261219-0021.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcqAqmFa6x5Uzg_58oQS9r4b8-NqO-W7gr3jgiTOk7k_jQWSNtuDEVpHfRQpE"
     }
   ]
 }
