@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19T22:37:18.097416-04:00",
-  "hora": "22:37",
+  "updated": "2026-12-19T22:47:39.892630-04:00",
+  "hora": "22:47",
   "fecha": "19/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "beisbol invernal",
-      "trafico": "2000+",
+      "termino": "pelota invernal",
+      "trafico": "5000+",
       "noticia": "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
       "enlace": "https://acento.com.do/deportes/lidom-hoy-juegos-de-este-viernes-18-de-diciembre-horarios-y-tabla-de-posiciones-9810672.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7z3lm-VuLL1SuYuBHyhvDvnOZS60hUgxwOJPrsU0cx9wJPTTgfXxXHz8vESs"
@@ -20,13 +20,6 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa63GG6ubSr4C_Z6FotdAEVcKrJ16u-Ysv7A_AbfGqDv2oqPIVPKMf3NiduFI"
     },
     {
-      "termino": "bears vs bills",
-      "trafico": "100+",
-      "noticia": "Bears Chase Ninth Straight Win and Playoff Berth Against Bills",
-      "enlace": "https://cwibc.co.id/en/bears-ninth-straight-win-playoff-berth",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJijyUz1iaXTTnAz2NlPxjuQW0zC_B2jCu76Y_BYIRFmBQc27xxJ7lUK7aa_U"
-    },
-    {
       "termino": "juegos de hoy lidom",
       "trafico": "100+",
       "noticia": "Gigantes le propinan paliza a Leones detrás de 2 HR de Ozuna",
@@ -34,15 +27,22 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeUZo7j6_sCk3KC--AzKpnp1CBQwZccKe-By24USLmEYcbLChAlgd7334KsPM"
     },
     {
+      "termino": "bears vs bills",
+      "trafico": "100+",
+      "noticia": "Bears Chase Ninth Straight Win and Playoff Berth Against Bills",
+      "enlace": "https://cwibc.co.id/en/bears-ninth-straight-win-playoff-berth",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJijyUz1iaXTTnAz2NlPxjuQW0zC_B2jCu76Y_BYIRFmBQc27xxJ7lUK7aa_U"
+    },
+    {
       "termino": "nuggets - lakers",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Denver Nuggets vs Los Angeles Lakers: preview, prediction and stats",
       "enlace": "https://www.nbamaniacs.com/en/denver-nuggets-vs-los-angeles-lakers-preview-prediction-stats/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgDzko5Z7KoqdjKgePojRlp0vmXVHLow6jQKkS60pZSOBP2chra-e7a_HRp4Y"
     },
     {
       "termino": "mavericks - bulls",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Cooper Flagg leads Mavericks into matchup with surging Bulls",
       "enlace": "https://www.cbssports.com/nba/news/cooper-flagg-leads-mavericks-into-matchup-with-surging-bulls/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnAWhXf7CH3CCbyO-sDPYe--dX7mN2xHnGYWiunTWN6IFUwhW_0taBeo5A_pM"
@@ -71,9 +71,9 @@
     {
       "termino": "hornets - trail blazers",
       "trafico": "500+",
-      "noticia": "Trail Blazers vs. Hornets NBA Discussion Here!",
-      "enlace": "https://www.blazersedge.com/gameday-coverage/120005/trail-blazers-vs-hornets-nba-discussion-here",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRM5zkxHp6k6rW-iQdF3Yw9q39aWYRDKedLZM2AegIlA2u7cqlj7c6IYZmmgZQ"
+      "noticia": "Trail Blazers Eke Out Overtime Win vs. Hornets",
+      "enlace": "https://www.blazersedge.com/gameday-coverage/120009/portland-trail-blazers-charlotte-hornets-final-score-boxscore-stats",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHggMU6eLxXBizYCxeC-6rezl0V47LDU0UetS58JGq6seToawigDbRxeGKOKg"
     }
   ]
 }
