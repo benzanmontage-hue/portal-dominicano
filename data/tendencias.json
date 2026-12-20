@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T13:10:17.735926-04:00",
-  "hora": "13:10",
+  "updated": "2026-12-20T13:20:43.050789-04:00",
+  "hora": "13:20",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "real de hoy",
+      "trafico": "500+",
+      "noticia": "Real Madrid: posible alineación y qué saber vs Deportivo",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17661034/deportivo-vs-real-madrid-laliga-jornada-17-riazor",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYEZ9hUWmk8Wx_onxQJFP0NAcRlcH_j4IQCL8B_eei8Z-BW-39oIJxxCrRjDU"
+    },
     {
       "termino": "numero de loteria",
       "trafico": "100+",
@@ -28,7 +35,7 @@
     },
     {
       "termino": "al-nassr - al-kholood club",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates (2-0)",
       "enlace": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3Un2ot2_ksDmJ-n8ZIb8jiqahrn-s-JNpnsOvTDztoRLCcmmZS94RehASTt0"
@@ -67,13 +74,6 @@
       "noticia": "Sunderland 2-2 Crystal Palace: Late Kevin Danso equaliser for Black Cats in Premier League",
       "enlace": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG-2n06-wPtOM_R3VAb9L84F4biNNA1dXJe45YygssIOVJO3BVQpi-afiwKMk"
-    },
-    {
-      "termino": "celta de vigo - atlético madrid",
-      "trafico": "1000+",
-      "noticia": "Celta - Atlético en directo | Última hora de LALIGA EA Sports en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-directo.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-llQdQV5fQFtwXdHlscBa082UmnoFe94A60Puepg1UkX3-B200HWUJjC9pZI"
     }
   ]
 }
