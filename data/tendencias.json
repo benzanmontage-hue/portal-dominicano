@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T19:45:30.344213-04:00",
-  "hora": "19:45",
+  "updated": "2026-12-20T19:55:52.445887-04:00",
+  "hora": "19:55",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "cavaliers - jazz",
+      "trafico": "100+",
+      "noticia": "Cavaliers aim to snap five-game home skid against Jazz",
+      "enlace": "https://www.cbssports.com/nba/news/cavaliers-aim-to-snap-five-game-home-skid-against-jazz/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
+    },
     {
       "termino": "danilo medina",
       "trafico": "200+",
@@ -15,9 +22,9 @@
     {
       "termino": "classement deportivo – real madrid",
       "trafico": "500+",
-      "noticia": "Kylian Mbappé s offre un doublé pour son anniversaire",
-      "enlace": "https://www.sofoot.com/breves/la-liga-le-deportivo-la-corogne-sincline-face-au-real-madrid-kylian-mbappe-auteur-dun-double",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8M2Ucjk-rwpeyeRBsB349LAsNeNeWPLNPZpeKnt3xP3TQPik2oHu9OK9edk4"
+      "noticia": "Deportivo la Corogne-Real Madrid : les compositions officielles",
+      "enlace": "https://www.footmercato.net/a5565440006975286314-deportivo-la-corogne-real-madrid-les-compositions-officielles",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4c7WB7PKIX_S5UMg8nbsSnxIH1N7BAZQ5zaVpDgAF6jFk9sKMaqc_yE8rby8"
     },
     {
       "termino": "kylian mbappé",
@@ -36,8 +43,8 @@
     {
       "termino": "raptors - rockets",
       "trafico": "200+",
-      "noticia": "Short-handed Raptors host surging Rockets",
-      "enlace": "https://www.cbssports.com/nba/news/short-handed-raptors-host-surging-rockets/",
+      "noticia": "Collin Murray-Boyles lifts Raptors past Rockets after 16-point rally",
+      "enlace": "https://www.cbssports.com/nba/news/collin-murray-boyles-lifts-raptors-past-rockets-after-16-point-rally/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
     },
     {
@@ -66,14 +73,7 @@
       "trafico": "100+",
       "noticia": "Toni Martínez y Lucas Boyé son un regalo",
       "enlace": "https://www.mundodeportivo.com/futbol/alaves/20261220/1004265374/toni-martinez-lucas-boye-son-regalo.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI7utwJBoDUz-wWf26LMb7lxE4vbwE4eMtQjRBQ0vg5h0O_BZOszjMrZbls2I"
-    },
-    {
-      "termino": "al nassr",
-      "trafico": "100+",
-      "noticia": "Licensable picture: Al Kholood v Al Nassr - Saudi Super Cup",
-      "enlace": "https://www.reutersconnect.com/item/al-kholood-v-al-nassr-saudi-super-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVjNP",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD8BE-gVeozHUqKdVR0mmiGXu1-QGaObsFR1_CB3sPrb1cVBEJ4Kmy5ECJkno"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ8qDvwbWSZLnQogp_HuGHH9zaaLTdPpD470M6w8wqAldVnYlYnhg3mcndgps"
     }
   ]
 }
