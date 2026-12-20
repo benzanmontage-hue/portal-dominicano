@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-20T15:14:22.740666-04:00",
-  "hora": "15:14",
+  "updated": "2026-12-20T15:24:41.677791-04:00",
+  "hora": "15:24",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "deportivo - real madrid",
+      "trafico": "1000+",
+      "noticia": "Deportivo - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy",
+      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd4hjUWxbQXp0k2a42kP_n5NQFy8705ycdRvcvW-Z2EqFfcAIolcBMnpfB73o"
+    },
+    {
+      "termino": "posiciones de celta de vigo contra atlético de madrid",
+      "trafico": "2000+",
+      "noticia": "Así fue el minuto a minuto de Celta de Vigo vs. Atlético de Madrid en LaLiga",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17651496/celta-vs-atletico-de-madrid-en-vivo-laliga",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX-201c398TOoylH4PF63XFkpFZdynGv9wgAAN4L_yS4kvokMZ1fXOMDCPufk"
+    },
     {
       "termino": "número ganadores de hoy",
       "trafico": "100+",
@@ -15,9 +29,9 @@
     {
       "termino": "daniel betancourth",
       "trafico": "100+",
-      "noticia": "Fallece el cantante ecuatoriano Daniel Betancourth",
-      "enlace": "https://listindiario.com/entretenimiento/20261220/fallece-cantante-ecuatoriano-daniel-betancourth_934414.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjnYdSu533YtwW2AZjtx0rPmCkODCvxjJ3j7wkxE7n3e45NfZoDpsibEBaxUo"
+      "noticia": "What happened to Daniel Betancourth? What to know about the singer s reported cause of death",
+      "enlace": "https://m.economictimes.com/world/us/what-happened-to-daniel-betancourth-what-to-know-about-the-singers-reported-cause-of-death/articleshow/136889581.cms",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF_6EuwdmJOPxRq5mw-qo69q95wT9-rJ07YBWd7RCbxmNOuTT9LfyXL2B7NwU"
     },
     {
       "termino": "lotería dominicana",
@@ -60,20 +74,6 @@
       "noticia": "Marcos Bernabéu, lotero que ha vendido el 02080, la matrícula del AVE accidentado en Urda:  A veces se ofrecen 50 euros por un décimo con un número así",
       "enlace": "https://www.huffingtonpost.es/virales/marcos-bernabe-dueno-administracion-valencia-vendido02080-matricula-ave-accidentado-urda-a-veces-ofrecen-50-o-60-euros-decimo-numero-asi-f202612.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0sW9l4yX3ms163e2Np29ZeOFBGiJRrAPK4-Chzldzks5mNK4Gz9UNFe5kYkk"
-    },
-    {
-      "termino": "la primera",
-      "trafico": "1000+",
-      "noticia": "Primera dama invita a buscar ayuda a quienes se sientan tristes en Navidad",
-      "enlace": "https://www.elcaribe.com.do/panorama/pais/primera-dama-invita-a-buscar-ayuda-a-quienes-se-sientan-tristes-en-navidad/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjaVR30gRTRPCywkAqY2quCTQdi6L_7OvL24yFIESzwkP8rOSRtZOYSggEuWc"
-    },
-    {
-      "termino": "al-nassr - al-kholood club",
-      "trafico": "1000+",
-      "noticia": "How Mané and João Félix sparked Al-Nassr into the Saudi Super Cup final in Kuwait",
-      "enlace": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0_U5tzgiOotE36r90i6eeIswb81Trx4OI70V_iGcn41b3wHM0t1EYAibrbC8"
     }
   ]
 }
