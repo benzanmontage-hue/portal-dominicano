@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:28:58.803316-04:00",
+ "updated": "2026-12-19T23:39:20.736848-04:00",
  "juegos": [
   {
    "compania": "Americanas",
@@ -109,11 +109,11 @@
    "compania": "Americanas",
    "juego": "New York Noche",
    "numeros": [
-    "19",
-    "63",
-    "78"
+    "74",
+    "74",
+    "88"
    ],
-   "fecha": "2026-12-18T04:00:00.000Z",
+   "fecha": "2026-12-19T04:00:00.000Z",
    "game_id": "6966a6d2ea7015c3b8a3d50f"
   },
   {
@@ -620,11 +620,11 @@
    "compania": "Nueva York",
    "juego": "Numbers Noche",
    "numeros": [
-    "5",
-    "1",
-    "9"
+    "6",
+    "7",
+    "4"
    ],
-   "fecha": "2026-12-18T04:00:00.000Z",
+   "fecha": "2026-12-19T04:00:00.000Z",
    "game_id": "6966a6d2ea7015c3b8a3d544"
   },
   {
@@ -644,13 +644,13 @@
    "compania": "Nueva York",
    "juego": "Take 5 Noche",
    "numeros": [
-    "19",
-    "05",
-    "26",
-    "07",
-    "25"
+    "06",
+    "20",
+    "02",
+    "22",
+    "15"
    ],
-   "fecha": "2026-12-18T04:00:00.000Z",
+   "fecha": "2026-12-19T04:00:00.000Z",
    "game_id": "6966a6d2ea7015c3b8a3d54a"
   },
   {
@@ -669,12 +669,12 @@
    "compania": "Nueva York",
    "juego": "Win 4 Noche",
    "numeros": [
-    "6",
-    "3",
     "7",
+    "4",
+    "8",
     "8"
    ],
-   "fecha": "2026-12-18T04:00:00.000Z",
+   "fecha": "2026-12-19T04:00:00.000Z",
    "game_id": "6966a6d2ea7015c3b8a3d538"
   }
  ],
