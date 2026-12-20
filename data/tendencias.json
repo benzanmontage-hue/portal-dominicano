@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-20T13:20:43.050789-04:00",
-  "hora": "13:20",
+  "updated": "2026-12-20T13:31:00.296479-04:00",
+  "hora": "13:31",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "real de hoy",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Real Madrid: posible alineación y qué saber vs Deportivo",
       "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17661034/deportivo-vs-real-madrid-laliga-jornada-17-riazor",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYEZ9hUWmk8Wx_onxQJFP0NAcRlcH_j4IQCL8B_eei8Z-BW-39oIJxxCrRjDU"
+    },
+    {
+      "termino": "real",
+      "trafico": "500+",
+      "noticia": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
+      "enlace": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZsga6WLD88wRfs3HZDP4laI3Zcc0upzZnG1ZUKD0TML7hQqs_40Gi_d5t9Y0"
     },
     {
       "termino": "numero de loteria",
@@ -63,17 +70,10 @@
     },
     {
       "termino": "erik gonzález",
-      "trafico": "500+",
+      "trafico": "200+",
       "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido | 19/12/2026",
       "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251785",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRtOxiIdzc-V2N5-94eT-nvHbKt5fz8D1WkFcj4_I1Sf4Q5x1HBN8_yqQoCqc"
-    },
-    {
-      "termino": "sunderland afc - crystal palace",
-      "trafico": "200+",
-      "noticia": "Sunderland 2-2 Crystal Palace: Late Kevin Danso equaliser for Black Cats in Premier League",
-      "enlace": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG-2n06-wPtOM_R3VAb9L84F4biNNA1dXJe45YygssIOVJO3BVQpi-afiwKMk"
     }
   ]
 }
