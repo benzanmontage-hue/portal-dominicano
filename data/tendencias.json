@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-20T13:51:39.165772-04:00",
-  "hora": "13:51",
+  "updated": "2026-12-20T14:02:01.364361-04:00",
+  "hora": "14:02",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "resultado lotería nacional de hoy",
+      "trafico": "100+",
+      "noticia": "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
+      "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-jueves-20261217155839-di.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ChPc-JEHR2Capq8U1fhUjEb2Bxr6AKHSpCG_pOmkFOOv2upFMjYqKH995jU"
+    },
+    {
+      "termino": "número ganadores de hoy",
+      "trafico": "100+",
+      "noticia": "¿Jugaste? Caen en Puerto Rico premios de $100,000 y $50,000 en el Powerball",
+      "enlace": "https://www.elnuevodia.com/negocios/consumo/notas/jugaste-caen-en-puerto-rico-premios-de-100000-y-50000-en-el-powerball/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDbPWNc55DwyfYFtDXKqtw9daPEPEyD2pOlTrs_3gRHRS3bMx15ABQP_oET9k"
+    },
     {
       "termino": "lotería dominicana",
       "trafico": "200+",
@@ -60,20 +74,6 @@
       "noticia": "Marcos Bernabéu, lotero que ha vendido el 02080, la matrícula del AVE accidentado en Urda:  A veces se ofrecen 50 euros por un décimo con un número así",
       "enlace": "https://www.huffingtonpost.es/virales/marcos-bernabe-dueno-administracion-valencia-vendido02080-matricula-ave-accidentado-urda-a-veces-ofrecen-50-o-60-euros-decimo-numero-asi-f202612.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0sW9l4yX3ms163e2Np29ZeOFBGiJRrAPK4-Chzldzks5mNK4Gz9UNFe5kYkk"
-    },
-    {
-      "termino": "la primera",
-      "trafico": "1000+",
-      "noticia": "Primera dama invita a buscar ayuda a quienes se sientan tristes en Navidad",
-      "enlace": "https://www.elcaribe.com.do/panorama/pais/primera-dama-invita-a-buscar-ayuda-a-quienes-se-sientan-tristes-en-navidad/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjaVR30gRTRPCywkAqY2quCTQdi6L_7OvL24yFIESzwkP8rOSRtZOYSggEuWc"
-    },
-    {
-      "termino": "al-nassr - al-kholood club",
-      "trafico": "1000+",
-      "noticia": "Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates (2-0)",
-      "enlace": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3Un2ot2_ksDmJ-n8ZIb8jiqahrn-s-JNpnsOvTDztoRLCcmmZS94RehASTt0"
     }
   ]
 }
