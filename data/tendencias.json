@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-20T12:39:17.669454-04:00",
-  "hora": "12:39",
+  "updated": "2026-12-20T12:49:37.409122-04:00",
+  "hora": "12:49",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Primera dama invita a buscar ayuda a quienes se sientan tristes en Navidad",
+      "enlace": "https://www.elcaribe.com.do/panorama/pais/primera-dama-invita-a-buscar-ayuda-a-quienes-se-sientan-tristes-en-navidad/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjaVR30gRTRPCywkAqY2quCTQdi6L_7OvL24yFIESzwkP8rOSRtZOYSggEuWc"
+    },
+    {
       "termino": "al-nassr - al-kholood club",
       "trafico": "200+",
-      "noticia": "Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates (0-0)",
+      "noticia": "Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates (2-0)",
       "enlace": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3Un2ot2_ksDmJ-n8ZIb8jiqahrn-s-JNpnsOvTDztoRLCcmmZS94RehASTt0"
     },
     {
       "termino": "arsenal - manchester united",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Gunners trio wary of United threat despite gap between sides",
       "enlace": "https://arseblog.news/2026/12/gunners-trio-wary-of-united-threat-despite-gap-between-sides/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6fGsRs2xJDnQkZPXujVTtjJKGM_u7ZZ5Ef3q1LKm9mwj9Tldn3u_x9ZdaHt4"
@@ -57,9 +64,9 @@
     {
       "termino": "rayo vallecano - málaga",
       "trafico": "200+",
-      "noticia": "Regalo anticipado de Navidad al Rayo: el portero del Málaga protagoniza la cantada del año cuando iban ganando",
-      "enlace": "https://okdiario.com/deportes/regalo-anticipado-navidad-rayo-portero-del-malaga-protagoniza-cantada-del-ano-cuando-iban-ganando-21438374",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvAFV5rPrd9zZhtMd3AtcjncL5vLPIr6D27lx4BT2xkKjQuzBLKQ03aGpX1U"
+      "noticia": "EN VIVO: Rayo Vallecano logra el empate 1-1 frente a Málaga",
+      "enlace": "https://www.directvsports.com/futbol/en-vivo-rayo-vallecano-logra-el-empate-1-1-frente-a-malaga-20261217-0010.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_kdrXSKNRKN34GO1kcmRPC7on8swkzrtWPL4AinPN3dXbpWYB9WnIllpTdt0"
     },
     {
       "termino": "ulises rodríguez",
@@ -67,13 +74,6 @@
       "noticia": "Alcaldía de Santiago prevé regular parqueos en el entorno del Monumento tras denuncias de cobros",
       "enlace": "https://www.diariolibre.com/actualidad/ciudad/2026/12/20/regulacion-estacionamientos-cerca-monumento-a-los-heroes-santiago/3754535",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr13f2biRsnpQAeUHZ6HFq56TY4CnDrJduuXd8689rCjTYUWeBoWvK0zY3-Ec"
-    },
-    {
-      "termino": "ecuador",
-      "trafico": "100+",
-      "noticia": "Lluvias de El Niño dejan 75 muertos y más de 300 mil afectados en Ecuador",
-      "enlace": "https://hoy.com.do/el-mundo/lluvias-nino-dejan-75-muertos-300-mil-afectados-ecuador_1112402.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQlCfKZZgXqEgZcn-70lMXTeqtgWAfCW0UvnIYIJ8NKGFho_WbsHIHcZuyuD4"
     }
   ]
 }
