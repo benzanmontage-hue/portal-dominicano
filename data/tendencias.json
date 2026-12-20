@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T19:14:12.224815-04:00",
-  "hora": "19:14",
+  "updated": "2026-12-20T19:24:41.105236-04:00",
+  "hora": "19:24",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "danilo medina",
+      "trafico": "100+",
+      "noticia": "Abinader afirma que gobierno de Danilo superó al de Leonel en cuanto a indicadores sociales",
+      "enlace": "https://eldia.com.do/abinader-afirma-que-gobierno-de-danilo-supero-al-de-leonel-en-materia-economica-y-social/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ-Imz7jnD1N34zGp14g_Row_5ZloQeh9JrBtwfKzbbKDYuHpNLKvf0giT5R8"
+    },
     {
       "termino": "classement deportivo – real madrid",
       "trafico": "500+",
@@ -14,10 +21,10 @@
     },
     {
       "termino": "kylian mbappé",
-      "trafico": "1000+",
-      "noticia": "Mbappé scores from the spot to put Real Madrid ahead at Riazor",
-      "enlace": "https://www.tufutbolero.com/en/news/mbappe-scores-from-the-spot-to-put-real-madrid-ahead-at-20483d",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbaHKS9Cp2XijQrODZxOank_2dMdVSxTLC4GpjV9QQs_ke1YsQLBjAdI6qmR8"
+      "trafico": "100+",
+      "noticia": "Kylian Mbappe shines in Real Madrid Champions League win at Arsenal that is  classic Mourinho",
+      "enlace": "https://www.bbc.com/sport/football/articles/c6q8lp8yenj2o",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeZLd8j4e2cqiGIQ_cPO5bUmDN1UVW66b9XHv2Sl2hjVZX6jK1r-2uOFqY0NQ"
     },
     {
       "termino": "grizzlies - suns",
@@ -67,13 +74,6 @@
       "noticia": "Licensable picture: Al Kholood v Al Nassr - Saudi Super Cup",
       "enlace": "https://www.reutersconnect.com/item/al-kholood-v-al-nassr-saudi-super-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVjNP",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD8BE-gVeozHUqKdVR0mmiGXu1-QGaObsFR1_CB3sPrb1cVBEJ4Kmy5ECJkno"
-    },
-    {
-      "termino": "resultado lotería nacional de hoy",
-      "trafico": "5000+",
-      "noticia": "Resultados de la lotería, sábado de 19 diciembre 2026",
-      "enlace": "https://eldia.com.do/resultados-de-la-loteria-sabado-de-19-diciembre-2026/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv14E-QwJ42ge3Cz_cYtVCkNyIqdsBwlHVGX-cRYkQMMHfxf9uJaqRzYOKC_M"
     }
   ]
 }
