@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T22:43:25.769451-04:00",
-  "hora": "22:43",
+  "updated": "2026-12-20T22:53:45.877084-04:00",
+  "hora": "22:53",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "miguel tejada",
+      "trafico": "100+",
+      "noticia": "Miguel Tejada descarta buscar la dirección de las Águilas",
+      "enlace": "https://elnuevodiario.com.do/miguel-tejada-descarta-buscar-la-direccion-de-las-aguilas/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtNKKPioWhq4XM80ku-u8KYxe5daLV00l_hKcgjLHDzSaXsN4L4b9M6ws50F0"
+    },
     {
       "termino": "periodista",
       "trafico": "200+",
@@ -36,8 +43,8 @@
     {
       "termino": "vladimir guerrero jr.",
       "trafico": "200+",
-      "noticia": "Licey anuncia para este lunes el debut de Vladimir Guerrero Jr. frente a las Estrellas",
-      "enlace": "https://eldia.com.do/licey-anuncia-para-este-lunes-el-debut-de-vladimir-guerrero-jr-frente-a-las-estrellas/",
+      "noticia": "Licey anuncia para este lunes el debut de Vlad Guerrero Jr. frente a las Estrellas",
+      "enlace": "https://eldia.com.do/licey-anuncia-para-este-lunes-el-debut-de-vlad-guerrero-jr-frente-a-las-estrellas/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrlqwDmzWyfcrnyqkjdXZHcneMmlWMYkXVSlJOZNjNEm3Mj1jv7VaA_uM_i7o"
     },
     {
@@ -49,7 +56,7 @@
     },
     {
       "termino": "pelicans - spurs",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Pelicans look to snap skid against Victor Wembanyama, Spurs",
       "enlace": "https://www.cbssports.com/nba/news/pelicans-look-to-snap-skid-against-victor-wembanyama-spurs/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
@@ -67,13 +74,6 @@
       "noticia": "Cavaliers aim to snap five-game home skid against Jazz",
       "enlace": "https://www.cbssports.com/nba/news/cavaliers-aim-to-snap-five-game-home-skid-against-jazz/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
-    },
-    {
-      "termino": "danilo medina",
-      "trafico": "500+",
-      "noticia": "Abinader cambia de opinión: ahora dice que Danilo Medina tuvo buen manejo de la economía",
-      "enlace": "https://elnacional.com.do/economia/abinader-cambia-opinion-dice-danilo-medina-tuvo-buen-manejo-economia_589325.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZhyf41IfDIuQZE2Uk_ulh4uTaCH98UwP366I8TRMakNoHihhkVSqGcNMiaJc"
     }
   ]
 }
