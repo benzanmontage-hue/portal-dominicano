@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T09:47:28.133227-04:00",
-  "hora": "09:47",
+  "updated": "2026-12-21T09:58:26.855256-04:00",
+  "hora": "09:58",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -28,7 +28,7 @@
     },
     {
       "termino": "diario libre",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Los nueve artículos que convierten a la Ley Mirabal en un proyecto polémico y tensan su avance",
       "enlace": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/21/el-debate-sobre-la-ley-mirabal-y-los-derechos-de-las-mujeres/3753653",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSedfPmDvZApb4z_phYlXhNtDp6Cm2j-LF7G9IJm4MQ7T00WnjctaDo2I5IRSY"
@@ -43,9 +43,16 @@
     {
       "termino": "weather tomorrow",
       "trafico": "200+",
-      "noticia": "Snow strands passengers at Seattle’s airport as Christmas week storm begins cross-country trek",
-      "enlace": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTixvjWExGGBVpzs6CQoBo_VCETi85ujDLYPdIiISophA6YsqyQepp06ezcUTU"
+      "noticia": "Heavy snow alert: Satellite captures western disturbance shrouding North India",
+      "enlace": "https://www.indiatoday.in/science/story/heavy-snow-alert-satellite-captures-western-disturbance-shrouding-north-india-3065916-2026-12-21",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw6IlXQFru059iLynbStslso4RmNCKBYdqNfnJ2wx2I9AMxZBwbtPqXJ80qhQ"
+    },
+    {
+      "termino": "yaxel lendeborg",
+      "trafico": "100+",
+      "noticia": "Steve Kerr explains what changed for Yaxel Lendeborg",
+      "enlace": "https://www.talkbasket.net/235417-steve-kerr-explains-what-changed-for-yaxel-lendeborg",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3MtBaClZkikC1zI0CVvWbz20F5KcVsDUJk4zJR_ys-MFVNh3QE0hriva7F_c"
     },
     {
       "termino": "clippers - pacers",
@@ -67,13 +74,6 @@
       "noticia": "Sigue en estado delicado la periodista Anny Toribio tras sufrir un ACV",
       "enlace": "https://listindiario.com/la-republica/20261220/periodista-anny-toribio-permanece-delicado-sufrir-acv_934421.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_WUxUbHCBZarf6evr8trZ85N8gaZalIpBEkecTsQDhsM6oyPw3fUeu0SYKIY"
-    },
-    {
-      "termino": "celtics - pistons",
-      "trafico": "200+",
-      "noticia": "Raptors edge Rockets to drop Houston off NBA Spurs pace",
-      "enlace": "https://www.rfi.fr/en/sports/20261221-raptors-edge-rockets-to-drop-houston-off-nba-spurs-pace",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVyckIVXoTN3w8yEouTrqei3MExoFFVzAUpK6jKID91GunsReQ6cJBtKlR4_k"
     }
   ]
 }
