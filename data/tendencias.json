@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-21T17:09:28.847890-04:00",
-  "hora": "17:09",
+  "updated": "2026-12-21T17:19:55.285719-04:00",
+  "hora": "17:19",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "ath. bilbao – betis",
-      "trafico": "100+",
-      "noticia": "Una lesión muscular obliga a Galarreta a pedir el cambio",
-      "enlace": "https://www.elcorreo.com/athletic/lesion-muscular-obliga-galarreta-pedir-cambio-20261221214200-nt.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkyoSOT7IQhjQbsySY546OYLSPVM9Aj6eZbhyd_ALQ5dXZo2GrHkqqqD5lpq4"
-    },
     {
       "termino": "francisco cervelli",
       "trafico": "100+",
@@ -20,18 +13,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYfZ3CyxgairpRdPun1OgQdLb6-iJ3CmDQzHDqHAwZSOdWygqevn3cKMV-lXY"
     },
     {
-      "termino": "athletic - real betis",
-      "trafico": "500+",
-      "noticia": "Athletic - Betis en directo | Última hora de LALIGA EA Sports en vivo hoy",
-      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/athletic-betis/2026/12/21/01_0101_20261221_174_185-directo.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GW0zGorFNdUVdZgCrNQ8uXDymXcMS5LWAJbNA6XTgqlq-6WwkQsr_ni_d9U"
-    },
-    {
       "termino": "chelsea - aston villa",
       "trafico": "500+",
       "noticia": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats   head-to-head",
       "enlace": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY4Ykqb47sUmJGPt0eldGUnn_EXTXuZ4lI9jjSNp3ZI7o8eRp65_gptVFpsmg"
+    },
+    {
+      "termino": "athletic - real betis",
+      "trafico": "500+",
+      "noticia": "Athletic - Betis en directo | Última hora de LALIGA EA Sports en vivo hoy",
+      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/athletic-betis/2026/12/21/01_0101_20261221_174_185-directo.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GW0zGorFNdUVdZgCrNQ8uXDymXcMS5LWAJbNA6XTgqlq-6WwkQsr_ni_d9U"
     },
     {
       "termino": "miguel diaz canel",
@@ -74,6 +67,13 @@
       "noticia": "Un dominicano figura entre los 10 fugitivos más buscados por la Policía de España",
       "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/21/kevin-bryan-solano-cruz-entre-los-fugitivos-mas-buscados-en-espana/3755304",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMd1AToxjBRsGBej52U8nO8LelN8lIcdUGeUsMy8pu6bgP9O8PNT_LLZQSU5Q"
+    },
+    {
+      "termino": "weather",
+      "trafico": "500+",
+      "noticia": "US: Watch weather forecast in run-up to Christmas",
+      "enlace": "https://www.bbc.com/news/videos/c8zxx613qq41o",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5d5pdpy89VEIx4_NM3AX-h3inbcR2yYbBCuz5gNZ1p4AhSuZyBrumlfH8-SM"
     }
   ]
 }
