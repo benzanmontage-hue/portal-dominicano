@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-21T07:21:30.566044-04:00",
-  "hora": "07:21",
+  "updated": "2026-12-21T07:32:00.318922-04:00",
+  "hora": "07:32",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "daniel betancourth",
+      "trafico": "200+",
+      "noticia": "Fallece el cantante ecuatoriano Daniel Betancourth",
+      "enlace": "https://listindiario.com/entretenimiento/20261220/fallece-cantante-ecuatoriano-daniel-betancourth_934414.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjnYdSu533YtwW2AZjtx0rPmCkODCvxjJ3j7wkxE7n3e45NfZoDpsibEBaxUo"
+    },
+    {
+      "termino": "diario libre",
+      "trafico": "100+",
+      "noticia": "Casas y Gurriel lideran paliza del Licey sobre las Estrellas en la Lidom",
+      "enlace": "https://www.mlb.com/es/news/casas-y-gurriel-lideran-paliza-del-licey-sobre-las-estrellas",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXDm2Cmxg0jYfQd-S4SUUpGKOkOQJChB47dbI0OnbUJn_DvuuAejl5HdQb3mQ"
+    },
+    {
       "termino": "weather",
       "trafico": "200+",
-      "noticia": "Rainy Weather Midweek",
-      "enlace": "https://nrvnews.com/rainy-weather-midweek/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzU-gxnQYMekjInWiPIXuts2S_wRGkFjek1r2qehQipIdFIcp3jH1mVcUj7NQ"
+      "noticia": "It’ll feel like March in Houston on Tuesday. Then comes a storm threat",
+      "enlace": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/houston-winter-solstice-monday-weather-forecast-22590573.php",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8ZI7JNSRMiLcwjEM8jOyiIt8AF08ThOFAddgSdkepBUvMxJpr3jM-vhW5k94"
     },
     {
       "termino": "weather tomorrow",
       "trafico": "200+",
-      "noticia": "US: Watch weather forecast in run-up to Christmas",
-      "enlace": "https://www.bbc.com/news/videos/c8zxx613qq41o",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5d5pdpy89VEIx4_NM3AX-h3inbcR2yYbBCuz5gNZ1p4AhSuZyBrumlfH8-SM"
+      "noticia": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
+      "enlace": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTixvjWExGGBVpzs6CQoBo_VCETi85ujDLYPdIiISophA6YsqyQepp06ezcUTU"
     },
     {
       "termino": "clippers - pacers",
@@ -60,20 +74,6 @@
       "noticia": "Ryan Rollins explains how Stephen Curry changed the game",
       "enlace": "https://www.talkbasket.net/235425-ryan-rollins-explains-how-stephen-curry-changed-the-game",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0iJcq3vC8KolzuCsHXPHlBJbuL-IJ1X3mSEGZ6XEe3kWmXqKBWpqss1hsfN4"
-    },
-    {
-      "termino": "vladimir guerrero jr.",
-      "trafico": "200+",
-      "noticia": "Vladimir Guerrero Jr. debuta hoy con Licey ante EO en el estadio Quisqueya",
-      "enlace": "https://hoy.com.do/deportes/vladimir-guerrero-jr-debuta-hoy-licey-eo-estadio-quisqueya_1112413.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOKq2zyDTyiRfgIwKGFyD3_Q_JwVaJuriZktRxYrBzhI1KDOSrDey6c0kI50E"
-    },
-    {
-      "termino": "heat - kings",
-      "trafico": "100+",
-      "noticia": "Sacramento Kings vs. Miami Heat Live Score and Stats - December 20, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261220_SAC@MIA/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs6oIhugKKE3H2leqG0AMflgbQ6s5jXv76RkK1DjdDzBc4Plz2F4t-tCs_6Jk"
     }
   ]
 }
