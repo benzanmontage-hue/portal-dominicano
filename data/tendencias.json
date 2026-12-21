@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T20:26:59.955950-04:00",
-  "hora": "20:26",
+  "updated": "2026-12-20T20:37:21.662765-04:00",
+  "hora": "20:37",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pelicans - spurs",
+      "trafico": "100+",
+      "noticia": "Pelicans look to snap skid against Victor Wembanyama, Spurs",
+      "enlace": "https://www.cbssports.com/nba/news/pelicans-look-to-snap-skid-against-victor-wembanyama-spurs/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
+    },
     {
       "termino": "empresario",
       "trafico": "200+",
@@ -50,9 +57,9 @@
     {
       "termino": "raptors - rockets",
       "trafico": "500+",
-      "noticia": "Collin Murray-Boyles lifts Raptors past Rockets after 16-point rally",
-      "enlace": "https://www.cbssports.com/nba/news/collin-murray-boyles-lifts-raptors-past-rockets-after-16-point-rally/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
+      "noticia": "Ja’Kobe Walter chips in with 17 points vs. HOU",
+      "enlace": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/jakobe-walter-chips-in-with-17-points-vs-hou",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDHzTio-qq7ncgdjDCWk2zR0CKYFwpfmlRQtvlr3lDV5Q0KCDJMnf_zTL1-Fk"
     },
     {
       "termino": "nets - wizards",
@@ -67,13 +74,6 @@
       "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido | 19/12/2026",
       "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251785",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRtOxiIdzc-V2N5-94eT-nvHbKt5fz8D1WkFcj4_I1Sf4Q5x1HBN8_yqQoCqc"
-    },
-    {
-      "termino": "deportivo - real madrid",
-      "trafico": "10000+",
-      "noticia": "Uno a uno del Real Madrid contra el Deportivo: con Bernardo Silva el equipo fluye de otra manera",
-      "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdK6OfQhVa0JqOuIY-AL7m2pVKOXH-a9LAhYfUJCNrbq2j_6YLkoySI3FxRfE"
     }
   ]
 }
