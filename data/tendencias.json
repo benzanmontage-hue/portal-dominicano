@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T21:51:35.543670-04:00",
-  "hora": "21:51",
+  "updated": "2026-12-20T22:01:56.694916-04:00",
+  "hora": "22:01",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "celtics - pistons",
+      "trafico": "100+",
+      "noticia": "Celtics Can Extend Remarkable Run To 10 Games Against Pistons",
+      "enlace": "https://nesn.com/boston-celtics/news/celtics-can-extend-remarkable-run-10-games-against-pistons/ee94eb1a2c60d70e58d2ebc4",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9XEDxF5bbDPmkwq3f_Fk8Q65_OJjhMY41bhOAGqAMSdIZx6e23QN4_rWmChA"
+    },
     {
       "termino": "tormenta",
       "trafico": "200+",
@@ -14,14 +21,14 @@
     },
     {
       "termino": "bucks - warriors",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Bucks host Warriors as both teams try to snap losing streaks",
       "enlace": "https://www.cbssports.com/nba/news/bucks-host-warriors-as-both-teams-try-to-snap-losing-streaks/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
     },
     {
       "termino": "vladimir guerrero jr.",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Licey anuncia para este lunes el debut de Vladimir Guerrero Jr. frente a las Estrellas",
       "enlace": "https://eldia.com.do/licey-anuncia-para-este-lunes-el-debut-de-vladimir-guerrero-jr-frente-a-las-estrellas/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrlqwDmzWyfcrnyqkjdXZHcneMmlWMYkXVSlJOZNjNEm3Mj1jv7VaA_uM_i7o"
@@ -29,9 +36,9 @@
     {
       "termino": "heat - kings",
       "trafico": "100+",
-      "noticia": "Heat Host Kings as Davion Mitchell Returns in Miami",
-      "enlace": "https://www.suaralandak.co.id/en/heat-host-kings-miami-matchup",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4A9FEqHH_1cMJs71hLby-oxroL2dCD8K3_eQfFmZNGsnTQVZnM5OgWfpgyv8"
+      "noticia": "Giannis Antetokounmpo, Bam Adebayo power Heat past Kings 119-107",
+      "enlace": "https://www.cbssports.com/nba/news/giannis-antetokounmpo-bam-adebayo-power-heat-past-kings-119-107/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR33xFOqtKpMreinLxKOsWH8ENWhmVKJZIm1dBTTNn0e3cWEgkKCDqMwqvZs_c"
     },
     {
       "termino": "pelicans - spurs",
@@ -62,18 +69,11 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZhyf41IfDIuQZE2Uk_ulh4uTaCH98UwP366I8TRMakNoHihhkVSqGcNMiaJc"
     },
     {
-      "termino": "classement deportivo – real madrid",
-      "trafico": "500+",
-      "noticia": "Deportivo la Corogne-Real Madrid : les compositions officielles",
-      "enlace": "https://www.footmercato.net/a5565440006975286314-deportivo-la-corogne-real-madrid-les-compositions-officielles",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4c7WB7PKIX_S5UMg8nbsSnxIH1N7BAZQ5zaVpDgAF6jFk9sKMaqc_yE8rby8"
-    },
-    {
-      "termino": "kylian mbappé",
-      "trafico": "1000+",
-      "noticia": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
-      "enlace": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0wWQNT5txaXfRGj2WZ2d-sYpOeNnGmi0TrZwZcpATR3ffPfEZrXSGq8tF8gU"
+      "termino": "posiciones de deportivo la coruña contra real madrid",
+      "trafico": "10000+",
+      "noticia": "Con doblete de Mbappé, Real Madrid batalló y se quedó con el triunfo frente al Deportivo en LaLiga",
+      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17662842/video-gol-mbappe-resultado-final-deportivo-vs-real-madrid-laliga",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_PBSF5hpvOzlNFo8EH8uvmSSN49k1KJYlJRyTritIf6-k89LXU0H70cErTNk"
     }
   ]
 }
