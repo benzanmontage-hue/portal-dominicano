@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-21T11:34:38.240732-04:00",
-  "hora": "11:34",
+  "updated": "2026-12-21T12:06:01.490711-04:00",
+  "hora": "12:06",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "deportación",
+      "trafico": "100+",
+      "noticia": "Deportación a un tercer país: ICE reserva un vuelo de regreso desde Ghana para el 23 de diciembre",
+      "enlace": "https://immigration-analytics.com/es/deportacion-tercer-pais-ghana-regreso-23-diciembre/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjctMjRBT9_57oJPagHgU-om4yIhPIjy-p9Q8fGfiVHypNGAKz0SZ2Au0GSP0"
+    },
+    {
       "termino": "lance henriksen",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
-      "enlace": "https://www.cnn.com/2026/12/21/entertainment/actor-lance-henriksen-death-hnk",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtg7m_UFyzppy9gvv7HhRIuOBfzWh73mXfp6Kn-VrP8vYJJDHLOw39_Ro85FM"
+      "enlace": "https://apnews.com/article/obit-lance-henriksen-dead-terminator-aliens-96060ef51a419e57e4de773aa76499e0",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1NqyKdLtyWVPH8T3AyYr5xjzfHJ8qx0B9zVoj_8-OD2_MaIiKFbUQLOJgXcA"
     },
     {
       "termino": "águilas cibaeñas",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "¿Qué necesitan las Águilas para clasificarse y los Gigantes para sobrevivir?",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/aguilas-solo-necesitan-un-empujon-y-gigantes-rozan-el-precipicio/3754979",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz71qFEZt6BW4B5Zy3X_raH1en-u-_sW_VQ3Hz5kB3Te3GM0Fr4YpTkzD5GEo"
@@ -22,23 +29,23 @@
     {
       "termino": "daniel betancourth",
       "trafico": "1000+",
-      "noticia": "Fallece el cantante ecuatoriano Daniel Betancourth",
-      "enlace": "https://listindiario.com/entretenimiento/20261220/fallece-cantante-ecuatoriano-daniel-betancourth_934414.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjnYdSu533YtwW2AZjtx0rPmCkODCvxjJ3j7wkxE7n3e45NfZoDpsibEBaxUo"
+      "noticia": "Muere a los 46 años el cantante ecuatoriano Daniel Betancourth",
+      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/21/daniel-betancourth-fallecimiento-y-legado-en-la-musica-ecuatoriana/3755185",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkO6HrRbTZuBLB2fou49C3APAL4dJCZjNwg_tH4aK4O6Xs4CLF199Ikfmrt9Q"
     },
     {
       "termino": "diario libre",
       "trafico": "200+",
-      "noticia": "Los nueve artículos que convierten a la Ley Mirabal en un proyecto polémico y tensan su avance",
-      "enlace": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/21/el-debate-sobre-la-ley-mirabal-y-los-derechos-de-las-mujeres/3753653",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSedfPmDvZApb4z_phYlXhNtDp6Cm2j-LF7G9IJm4MQ7T00WnjctaDo2I5IRSY"
+      "noticia": "Dictan tres meses de prisión preventiva contra médico que irrumpió armado en una fiesta",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/21/prision-preventiva-para-medico-que-irrumpio-armado-en-fiesta/3755323",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjwVomdH6Y1DFZLLi9sNZlV7ENlhPT_6UCcaOA8zVJVhb_HK1HH0HcP2ekKfo"
     },
     {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "Arizona weather: wind, rain and snow ahead",
-      "enlace": "https://www.fox10phoenix.com/video/fmc-8a2046n04851mtaa",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVX9aF8XC2mD_IdwxuXFuTlNKOIIJMEu8xInrKzY8QWngv_LL4FjgmSSlmmf4"
+      "noticia": "Don t expect snow for Christmas in the Canton area weather forecast",
+      "enlace": "https://www.centredaily.com/news/nation-world/national/article318664438.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg5V6kDdkVjDUVVZSGyKXRRYxdSe53bhY1W4-ZuTi4Zk8OKmfjxu3jU5h0R0k"
     },
     {
       "termino": "weather tomorrow",
@@ -64,16 +71,9 @@
     {
       "termino": "periodista",
       "trafico": "1000+",
-      "noticia": "Fallece la periodista Germania Cuello",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/20/muere-la-periodista-germania-cuello/3754911",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNPL695GdiLFTmMe0O-UwMum0z7rSBKQW1mJWlXL9EGKcgNAwumRnDcjxRAB0"
-    },
-    {
-      "termino": "celtics - pistons",
-      "trafico": "200+",
-      "noticia": "Raptors edge Rockets to drop Houston off NBA Spurs pace",
-      "enlace": "https://www.rfi.fr/en/sports/20261221-raptors-edge-rockets-to-drop-houston-off-nba-spurs-pace",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVyckIVXoTN3w8yEouTrqei3MExoFFVzAUpK6jKID91GunsReQ6cJBtKlR4_k"
+      "noticia": "Periodista Anny Toribio se encuentra en estado delicado tras posible ACV",
+      "enlace": "https://listindiario.com/entretenimiento/20261220/periodista-anny-toribio-encuentra-delicado-posible-acv_934418.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScjsJ1SOngToBQi9A3jKEBwz3SZbUubSNOJY6WkeEBAcbeXL-c6UnEqneY5Io"
     }
   ]
 }
