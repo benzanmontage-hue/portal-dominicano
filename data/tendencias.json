@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T12:47:36.509338-04:00",
-  "hora": "12:47",
+  "updated": "2026-12-21T12:57:58.981961-04:00",
+  "hora": "12:57",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -42,7 +42,14 @@
     },
     {
       "termino": "weather",
-      "trafico": "1000+",
+      "trafico": "500+",
+      "noticia": "Gulf Coast storms could be good news for Atlanta Wednesday",
+      "enlace": "https://www.fox5atlanta.com/weather/gulf-coast-storms-could-be-good-news-atlanta-wednesday",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCYMy-APbVyaSwgv9ycw-4pSn5xIWXn3VJauUATnRk_HDdgAUVzgKtoWc5sA"
+    },
+    {
+      "termino": "weather tomorrow",
+      "trafico": "200+",
       "noticia": "Cross-country storm threatens holiday travel ahead of Christmas. Maps show latest forecast.",
       "enlace": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ6h6mGu_vcGohiALQ8B_4kUlWjzMp3YyIb2AZo6djom8xya_yt6df1uh6C-E"
@@ -67,13 +74,6 @@
       "noticia": "Periodista Anny Toribio se encuentra en estado delicado tras posible ACV",
       "enlace": "https://listindiario.com/entretenimiento/20261220/periodista-anny-toribio-encuentra-delicado-posible-acv_934418.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScjsJ1SOngToBQi9A3jKEBwz3SZbUubSNOJY6WkeEBAcbeXL-c6UnEqneY5Io"
-    },
-    {
-      "termino": "celtics - pistons",
-      "trafico": "200+",
-      "noticia": "Raptors edge Rockets to drop Houston off NBA Spurs pace",
-      "enlace": "https://www.rfi.fr/en/sports/20261221-raptors-edge-rockets-to-drop-houston-off-nba-spurs-pace",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVyckIVXoTN3w8yEouTrqei3MExoFFVzAUpK6jKID91GunsReQ6cJBtKlR4_k"
     }
   ]
 }
