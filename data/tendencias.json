@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-21T07:32:00.318922-04:00",
-  "hora": "07:32",
+  "updated": "2026-12-21T07:42:24.111508-04:00",
+  "hora": "07:42",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "águilas cibaeñas",
+      "trafico": "200+",
+      "noticia": "EN VIVO: Águilas Cibaeñas vs. Leones del Escogido",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-escogido-251787",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDxpFCqTGFbCY03gfN2eOXW7VncrcRympMVK8qsmjCdHolIB3TsUtgN5FQX2M"
+    },
     {
       "termino": "daniel betancourth",
       "trafico": "200+",
@@ -15,16 +22,16 @@
     {
       "termino": "diario libre",
       "trafico": "100+",
-      "noticia": "Casas y Gurriel lideran paliza del Licey sobre las Estrellas en la Lidom",
-      "enlace": "https://www.mlb.com/es/news/casas-y-gurriel-lideran-paliza-del-licey-sobre-las-estrellas",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXDm2Cmxg0jYfQd-S4SUUpGKOkOQJChB47dbI0OnbUJn_DvuuAejl5HdQb3mQ"
+      "noticia": "¿Qué necesitan las Águilas para clasificarse y los Gigantes para sobrevivir?",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/aguilas-solo-necesitan-un-empujon-y-gigantes-rozan-el-precipicio/3754979",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz71qFEZt6BW4B5Zy3X_raH1en-u-_sW_VQ3Hz5kB3Te3GM0Fr4YpTkzD5GEo"
     },
     {
       "termino": "weather",
       "trafico": "200+",
-      "noticia": "It’ll feel like March in Houston on Tuesday. Then comes a storm threat",
-      "enlace": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/houston-winter-solstice-monday-weather-forecast-22590573.php",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8ZI7JNSRMiLcwjEM8jOyiIt8AF08ThOFAddgSdkepBUvMxJpr3jM-vhW5k94"
+      "noticia": "Weather Alert - Snow coming Tuesday",
+      "enlace": "https://www.kwch.com/2026/12/20/weather-alert-snow-coming-tuesday/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9Eu08JFz6oQqR6QA8jLZ0ML0_Jf_D4SAwjud0pFQsHnOdlfBCAdPUiqL5J6E"
     },
     {
       "termino": "weather tomorrow",
@@ -67,13 +74,6 @@
       "noticia": "Hay alerta naranja y amarilla por tormentas y calor extremo para este lunes 21 de diciembre: las provincias afectadas",
       "enlace": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-lunes-21-de-diciembre-las-nid20122026/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRDDDeQ4py5oDZOp-yh4P4TLF2ld4GWX9EIgANPxjhe_HNexIomekBYhvBwiw"
-    },
-    {
-      "termino": "bucks - warriors",
-      "trafico": "2000+",
-      "noticia": "Ryan Rollins explains how Stephen Curry changed the game",
-      "enlace": "https://www.talkbasket.net/235425-ryan-rollins-explains-how-stephen-curry-changed-the-game",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0iJcq3vC8KolzuCsHXPHlBJbuL-IJ1X3mSEGZ6XEe3kWmXqKBWpqss1hsfN4"
     }
   ]
 }
