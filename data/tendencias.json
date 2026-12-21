@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T23:45:41.711931-04:00",
-  "hora": "23:45",
+  "updated": "2026-12-20T23:56:04.540466-04:00",
+  "hora": "23:56",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "clippers - pacers",
+      "trafico": "100+",
+      "noticia": "Ivica Zubac gets first shot at former team as Pacers visit Clippers",
+      "enlace": "https://www.cbssports.com/nba/news/ivica-zubac-gets-first-shot-at-former-team-as-pacers-visit-clippers/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
+    },
     {
       "termino": "miguel tejada",
       "trafico": "200+",
@@ -15,9 +22,9 @@
     {
       "termino": "periodista",
       "trafico": "500+",
-      "noticia": "Fallece la periodista Germania Cuello",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/20/muere-la-periodista-germania-cuello/3754911",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNPL695GdiLFTmMe0O-UwMum0z7rSBKQW1mJWlXL9EGKcgNAwumRnDcjxRAB0"
+      "noticia": "Sigue en estado delicado la periodista Anny Toribio tras sufrir un ACV",
+      "enlace": "https://listindiario.com/la-republica/20261220/periodista-anny-toribio-permanece-delicado-sufrir-acv_934421.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_WUxUbHCBZarf6evr8trZ85N8gaZalIpBEkecTsQDhsM6oyPw3fUeu0SYKIY"
     },
     {
       "termino": "celtics - pistons",
@@ -67,13 +74,6 @@
       "noticia": "Violencia en Baja California: Localizan sin vida a empresario aduanal",
       "enlace": "https://www.excelsior.com.mx/nacional/violencia-baja-california-localizan-sin-vida-empresario-aduanal",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR96yicdpvSEL_1ygvKdsRaVAXz0Ngb0MsiGz_-tRff4MyUbGbDyECYY0YIA40"
-    },
-    {
-      "termino": "cavaliers - jazz",
-      "trafico": "200+",
-      "noticia": "Cavaliers aim to snap five-game home skid against Jazz",
-      "enlace": "https://www.cbssports.com/nba/news/cavaliers-aim-to-snap-five-game-home-skid-against-jazz/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
     }
   ]
 }
