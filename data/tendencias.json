@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T22:33:02.600071-04:00",
-  "hora": "22:33",
+  "updated": "2026-12-20T22:43:25.769451-04:00",
+  "hora": "22:43",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "periodista",
+      "trafico": "200+",
+      "noticia": "Fallece la periodista Germania Cuello",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/20/muere-la-periodista-germania-cuello/3754911",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNPL695GdiLFTmMe0O-UwMum0z7rSBKQW1mJWlXL9EGKcgNAwumRnDcjxRAB0"
+    },
     {
       "termino": "celtics - pistons",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Abinader cambia de opinión: ahora dice que Danilo Medina tuvo buen manejo de la economía",
       "enlace": "https://elnacional.com.do/economia/abinader-cambia-opinion-dice-danilo-medina-tuvo-buen-manejo-economia_589325.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZhyf41IfDIuQZE2Uk_ulh4uTaCH98UwP366I8TRMakNoHihhkVSqGcNMiaJc"
-    },
-    {
-      "termino": "posiciones de deportivo la coruña contra real madrid",
-      "trafico": "10000+",
-      "noticia": "Mbappé mantiene al Real Madrid tras la estela del Barça",
-      "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/20/laliga-mbappe-mantiene-al-real-madrid-tras-la-estela-del-barca/3754960",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZqc67uRoJTcxPUAuIYTYVpn2rMCxsa2IFBMzIGEQ6HnusWHDVD0NtoEOoirc"
     }
   ]
 }
