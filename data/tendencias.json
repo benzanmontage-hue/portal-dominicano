@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-21T07:11:07.818601-04:00",
-  "hora": "07:11",
+  "updated": "2026-12-21T07:21:30.566044-04:00",
+  "hora": "07:21",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "weather",
+      "trafico": "200+",
+      "noticia": "Rainy Weather Midweek",
+      "enlace": "https://nrvnews.com/rainy-weather-midweek/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzU-gxnQYMekjInWiPIXuts2S_wRGkFjek1r2qehQipIdFIcp3jH1mVcUj7NQ"
+    },
+    {
       "termino": "weather tomorrow",
       "trafico": "200+",
-      "noticia": "Asifabad Records 8 Degrees, Hyderabad Shivers At 12",
-      "enlace": "https://www.metroindia.net/news/articlenews/asifabad-records-eight-degrees-48123",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeEdeieVdp633V7Xfq4EYHptvqFcupHVoZe-lJ3wbzhCM10c3LORRQyRC4vrQ"
+      "noticia": "US: Watch weather forecast in run-up to Christmas",
+      "enlace": "https://www.bbc.com/news/videos/c8zxx613qq41o",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5d5pdpy89VEIx4_NM3AX-h3inbcR2yYbBCuz5gNZ1p4AhSuZyBrumlfH8-SM"
     },
     {
       "termino": "clippers - pacers",
@@ -67,13 +74,6 @@
       "noticia": "Sacramento Kings vs. Miami Heat Live Score and Stats - December 20, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261220_SAC@MIA/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs6oIhugKKE3H2leqG0AMflgbQ6s5jXv76RkK1DjdDzBc4Plz2F4t-tCs_6Jk"
-    },
-    {
-      "termino": "pelicans - spurs",
-      "trafico": "500+",
-      "noticia": "no.pelicansspurs.122126.2908.jpg",
-      "enlace": "https://www.theadvocate.com/no-pelicansspurs-122126-2908-jpg/image_44a39c00-07f9-59c1-84bf-43e7ddb12dfa.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8Uw2KvTPz7lNfA4kSRCCBicEn5kC_gCZG3bihMEfEascp-uOEtQVSdgDmEhk"
     }
   ]
 }
