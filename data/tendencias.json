@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-21T18:22:31.748285-04:00",
-  "hora": "18:22",
+  "updated": "2026-12-21T18:32:57.788050-04:00",
+  "hora": "18:32",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "policía",
+      "trafico": "200+",
+      "noticia": "La Policía Nacional desvincula a 508 agentes por faltas graves y corrupción",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/21/cuantos-agentes-de-la-policia-han-sido-desvinculado-en-el-ano/3755545",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2sVLEptOS0ORG8SzQpoOd2_1YJtW2iJHKZhYT_RIzSDxh85yWKGoS-gqZ4x0"
+    },
     {
       "termino": "francisco cervelli",
       "trafico": "100+",
@@ -22,9 +29,9 @@
     {
       "termino": "chelsea - aston villa",
       "trafico": "1000+",
-      "noticia": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats   head-to-head",
-      "enlace": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT345kCIcq1UX-Y19VVUiq2jrTfLbABsPWW0mPoCeqKLmRcjk8_N580j5meSQM"
+      "noticia": "Chelsea fans’ preferred lineup against Aston Villa: Let’s try it without a striker?",
+      "enlace": "https://weaintgotnohistory.sbnation.com/premier-league/175025/chelsea-fans-preferred-lineup-against-aston-villa-lets-try-it-without-a-striker",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrzx2x_idnm4RZl5OGpBLYCCTfmSu94H02Ra7pxfECIzyMWsd5oJacTRaVdN0"
     },
     {
       "termino": "deportación",
@@ -53,13 +60,6 @@
       "noticia": "Muere a los 46 años el cantante ecuatoriano Daniel Betancourth",
       "enlace": "https://www.diariolibre.com/revista/musica/2026/12/21/daniel-betancourth-fallecimiento-y-legado-en-la-musica-ecuatoriana/3755185",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkO6HrRbTZuBLB2fou49C3APAL4dJCZjNwg_tH4aK4O6Xs4CLF199Ikfmrt9Q"
-    },
-    {
-      "termino": "diario libre",
-      "trafico": "200+",
-      "noticia": "Un dominicano figura entre los 10 fugitivos más buscados por la Policía de España",
-      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/21/kevin-bryan-solano-cruz-entre-los-fugitivos-mas-buscados-en-espana/3755304",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMd1AToxjBRsGBej52U8nO8LelN8lIcdUGeUsMy8pu6bgP9O8PNT_LLZQSU5Q"
     },
     {
       "termino": "weather",
