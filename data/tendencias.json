@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-21T16:48:37.789711-04:00",
-  "hora": "16:48",
+  "updated": "2026-12-21T16:59:02.787929-04:00",
+  "hora": "16:59",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "ath. bilbao – betis",
+      "trafico": "100+",
+      "noticia": "Sorpresa colombiana: Nelson Deossa marcó el gol que adelantó a Betis vs. Athletic Club",
+      "enlace": "https://www.espn.com.co/futbol/espana/nota/_/id/17666202/atletic-club-vs-real-betis-video-nelson-deossa-goles-laliga-espana",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcz6ReypsRTrkZWPyR04lhU5PeRhDtSnRVB2w_rYZxzywxXhR5nFThKOAjgMc"
+    },
     {
       "termino": "francisco cervelli",
       "trafico": "100+",
@@ -14,17 +21,17 @@
     },
     {
       "termino": "athletic - real betis",
-      "trafico": "200+",
-      "noticia": "¡EN VIVO! Betis debe vencer a Athletic para seguir en puestos de Champions",
-      "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17664869/athletic-vs-betis-en-vivo-laliga",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNiMlrdBVfqMwQ1G1v5UgINHSXxDPOHeSxIjpiIoqHPuSfPf-QU4ZLHxWpvl4"
+      "trafico": "500+",
+      "noticia": "Athletic - Betis en directo | Última hora de LALIGA EA Sports en vivo hoy",
+      "enlace": "https://www.marca.com/futbol/laliga-ea-sports/athletic-betis/2026/12/21/01_0101_20261221_174_185-directo.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8GW0zGorFNdUVdZgCrNQ8uXDymXcMS5LWAJbNA6XTgqlq-6WwkQsr_ni_d9U"
     },
     {
       "termino": "chelsea - aston villa",
-      "trafico": "200+",
-      "noticia": "Chelsea could become Arsenal s closest Premier League title challengers, says Paul Merson",
-      "enlace": "https://www.skysports.com/football/news/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEXm4YxDRDLwfksQnziOmAHP3b11KMxn06CJ6wo3KxsmlwMrEavdplrc6T7hQ"
+      "trafico": "500+",
+      "noticia": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY4Ykqb47sUmJGPt0eldGUnn_EXTXuZ4lI9jjSNp3ZI7o8eRp65_gptVFpsmg"
     },
     {
       "termino": "miguel diaz canel",
@@ -50,9 +57,9 @@
     {
       "termino": "águilas cibaeñas",
       "trafico": "200+",
-      "noticia": "EN VIVO: Águilas Cibaeñas vs. Leones del Escogido",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-escogido-251787",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDxpFCqTGFbCY03gfN2eOXW7VncrcRympMVK8qsmjCdHolIB3TsUtgN5FQX2M"
+      "noticia": "¿Qué necesitan las Águilas para clasificarse y los Gigantes para sobrevivir?",
+      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/aguilas-solo-necesitan-un-empujon-y-gigantes-rozan-el-precipicio/3754979",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz71qFEZt6BW4B5Zy3X_raH1en-u-_sW_VQ3Hz5kB3Te3GM0Fr4YpTkzD5GEo"
     },
     {
       "termino": "daniel betancourth",
@@ -67,13 +74,6 @@
       "noticia": "Un dominicano figura entre los 10 fugitivos más buscados por la Policía de España",
       "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/21/kevin-bryan-solano-cruz-entre-los-fugitivos-mas-buscados-en-espana/3755304",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMd1AToxjBRsGBej52U8nO8LelN8lIcdUGeUsMy8pu6bgP9O8PNT_LLZQSU5Q"
-    },
-    {
-      "termino": "weather",
-      "trafico": "500+",
-      "noticia": "Congress Passes Weather Forecasting Modernization Act",
-      "enlace": "https://eos.org/research-and-developments/congress-passes-weather-forecasting-modernization-act",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMPAgM0ZZat9IE9IW3XNDmTbnblXHkm14siQtYvNRQxSK2uFtn-twT9put4w"
     }
   ]
 }
