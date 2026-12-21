@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T21:41:14.850398-04:00",
-  "hora": "21:41",
+  "updated": "2026-12-20T21:51:35.543670-04:00",
+  "hora": "21:51",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -8,9 +8,9 @@
     {
       "termino": "tormenta",
       "trafico": "200+",
-      "noticia": "Frente frío 14 y Segunda Tormenta Invernal en México: ¿Qué estados tendrán heladas, nieve y lluvias fuertes?",
-      "enlace": "https://www.clarosports.com/actualidad/frente-frio-14-y-segunda-tormenta-invernal-en-mexico-que-estados-tendran-heladas-nieve-y-lluvias-fuertes/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoHkOTZ75JnrvDfbjLxhQoP6AVtQBHsghFHZ8R6b-nCnxgFVXukJONQN22rSY"
+      "noticia": "Rige una alerta amarilla por tormentas fuertes en seis provincias: cómo será el inicio de la semana en el AMBA",
+      "enlace": "https://www.infobae.com/sociedad/2026/12/20/rige-una-alerta-amarilla-por-tormentas-fuertes-en-el-amba-y-otras-nueve-provincias-como-sera-el-inicio-de-la-semana/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnfroCnIHAWmwYKdy7iiHXzhXzIGxyP1RxoCe8M6Iw8KaetYcLrY_KxkuP3go"
     },
     {
       "termino": "bucks - warriors",
@@ -22,9 +22,16 @@
     {
       "termino": "vladimir guerrero jr.",
       "trafico": "100+",
-      "noticia": "Licey anuncia para este lunes el debut de Vlad Guerrero Jr. frente a las Estrellas",
-      "enlace": "https://eldia.com.do/licey-anuncia-para-este-lunes-el-debut-de-vlad-guerrero-jr-frente-a-las-estrellas/",
+      "noticia": "Licey anuncia para este lunes el debut de Vladimir Guerrero Jr. frente a las Estrellas",
+      "enlace": "https://eldia.com.do/licey-anuncia-para-este-lunes-el-debut-de-vladimir-guerrero-jr-frente-a-las-estrellas/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrlqwDmzWyfcrnyqkjdXZHcneMmlWMYkXVSlJOZNjNEm3Mj1jv7VaA_uM_i7o"
+    },
+    {
+      "termino": "heat - kings",
+      "trafico": "100+",
+      "noticia": "Heat Host Kings as Davion Mitchell Returns in Miami",
+      "enlace": "https://www.suaralandak.co.id/en/heat-host-kings-miami-matchup",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4A9FEqHH_1cMJs71hLby-oxroL2dCD8K3_eQfFmZNGsnTQVZnM5OgWfpgyv8"
     },
     {
       "termino": "pelicans - spurs",
@@ -67,13 +74,6 @@
       "noticia": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
       "enlace": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0wWQNT5txaXfRGj2WZ2d-sYpOeNnGmi0TrZwZcpATR3ffPfEZrXSGq8tF8gU"
-    },
-    {
-      "termino": "grizzlies - suns",
-      "trafico": "200+",
-      "noticia": "Game Preview: The Suns’ winning streak faces a Memphis-sized test",
-      "enlace": "https://www.brightsideofthesun.com/suns-game-previews/116254/memphis-grizzlies-game-preview-devin-booker-cedric-coward-zach-edey-rebounding-winning-streak",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpZq1-tqlNa1omZJd9HQsbxeBOR-QMPaWv2llboHReTVreCcpMrpU4oPQQ2FE"
     }
   ]
 }
