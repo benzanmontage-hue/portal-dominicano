@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-21T19:45:55.979676-04:00",
-  "hora": "19:45",
+  "updated": "2026-12-21T19:56:26.235297-04:00",
+  "hora": "19:56",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nueva york",
+      "trafico": "100+",
+      "noticia": "En video: dramático rescate de una niña de 6 años que cayó a las heladas aguas del río Harlem",
+      "enlace": "https://www.telemundo.com/shows/al-rojo-vivo/video/en-video-dramatico-rescate-de-una-nina-de-6-anos-que-cayo-a-las-heladas-aguas-del-rio-harlem-tmvo13256733",
+      "imagen": ""
+    },
     {
       "termino": "policía",
       "trafico": "500+",
@@ -29,9 +36,9 @@
     {
       "termino": "chelsea - aston villa",
       "trafico": "1000+",
-      "noticia": "Chelsea fans’ preferred lineup against Aston Villa: Let’s try it without a striker?",
-      "enlace": "https://weaintgotnohistory.sbnation.com/premier-league/175025/chelsea-fans-preferred-lineup-against-aston-villa-lets-try-it-without-a-striker",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrzx2x_idnm4RZl5OGpBLYCCTfmSu94H02Ra7pxfECIzyMWsd5oJacTRaVdN0"
+      "noticia": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRtTwoFIw8ubF_e8MljgIB6WmVzSXbegOGUQvirGVnPLGqBad-L3NGn9_nlFc"
     },
     {
       "termino": "miguel diaz canel",
@@ -67,13 +74,6 @@
       "noticia": "Muere a los 46 años el cantante ecuatoriano Daniel Betancourth",
       "enlace": "https://www.diariolibre.com/revista/musica/2026/12/21/daniel-betancourth-fallecimiento-y-legado-en-la-musica-ecuatoriana/3755185",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkO6HrRbTZuBLB2fou49C3APAL4dJCZjNwg_tH4aK4O6Xs4CLF199Ikfmrt9Q"
-    },
-    {
-      "termino": "weather",
-      "trafico": "500+",
-      "noticia": "Weather Authority Alert Day Issued For Wednesday, December 23",
-      "enlace": "https://www.wsls.com/weather/2026/12/21/weather-authority-alert-day-issued-for-wednesday-december-23/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlxXkpCQI0GFVcGw9G_bcpl3LRcM6RAvnY56omMfAtFguv7B3XuEfBtaq2Q7U"
     }
   ]
 }
