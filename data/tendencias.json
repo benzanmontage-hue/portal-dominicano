@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T19:55:52.445887-04:00",
-  "hora": "19:55",
+  "updated": "2026-12-20T20:06:14.406760-04:00",
+  "hora": "20:06",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "empresario",
+      "trafico": "100+",
+      "noticia": "Costa Rica extradita a Estados Unidos a un empresario sospechoso de narcotráfico",
+      "enlace": "https://elpais.com/america/2026-12-19/costa-rica-extradita-a-estados-unidos-a-un-empresario-sospechoso-de-narcotrafico.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSprLk1wXBOX1Tb5JxwNv78Ci785yPoYBra5UpTKlZe3qcqE-Q6BDG4eAKjSHM"
+    },
     {
       "termino": "cavaliers - jazz",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Uno a uno del Real Madrid contra el Deportivo: con Bernardo Silva el equipo fluye de otra manera",
       "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdK6OfQhVa0JqOuIY-AL7m2pVKOXH-a9LAhYfUJCNrbq2j_6YLkoySI3FxRfE"
-    },
-    {
-      "termino": "alavés - elche c. f.",
-      "trafico": "100+",
-      "noticia": "Toni Martínez y Lucas Boyé son un regalo",
-      "enlace": "https://www.mundodeportivo.com/futbol/alaves/20261220/1004265374/toni-martinez-lucas-boye-son-regalo.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ8qDvwbWSZLnQogp_HuGHH9zaaLTdPpD470M6w8wqAldVnYlYnhg3mcndgps"
     }
   ]
 }
