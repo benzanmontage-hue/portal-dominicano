@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-20T20:47:46.655814-04:00",
-  "hora": "20:47",
+  "updated": "2026-12-20T20:58:08.872462-04:00",
+  "hora": "20:58",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bucks - warriors",
+      "trafico": "200+",
+      "noticia": "Bucks host Warriors as both teams try to snap losing streaks",
+      "enlace": "https://www.cbssports.com/nba/news/bucks-host-warriors-as-both-teams-try-to-snap-losing-streaks/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
+    },
+    {
+      "termino": "vladimir guerrero jr.",
+      "trafico": "100+",
+      "noticia": "Licey anuncia para este lunes el debut de Vlad Guerrero Jr. frente a las Estrellas",
+      "enlace": "https://eldia.com.do/licey-anuncia-para-este-lunes-el-debut-de-vlad-guerrero-jr-frente-a-las-estrellas/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrlqwDmzWyfcrnyqkjdXZHcneMmlWMYkXVSlJOZNjNEm3Mj1jv7VaA_uM_i7o"
+    },
     {
       "termino": "pelicans - spurs",
       "trafico": "100+",
@@ -21,7 +35,7 @@
     },
     {
       "termino": "cavaliers - jazz",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Cavaliers aim to snap five-game home skid against Jazz",
       "enlace": "https://www.cbssports.com/nba/news/cavaliers-aim-to-snap-five-game-home-skid-against-jazz/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
@@ -60,20 +74,6 @@
       "noticia": "Ja’Kobe Walter chips in with 17 points vs. HOU",
       "enlace": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/jakobe-walter-chips-in-with-17-points-vs-hou",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDHzTio-qq7ncgdjDCWk2zR0CKYFwpfmlRQtvlr3lDV5Q0KCDJMnf_zTL1-Fk"
-    },
-    {
-      "termino": "nets - wizards",
-      "trafico": "200+",
-      "noticia": "Nets seek turnaround at home as Wizards visit Brooklyn",
-      "enlace": "https://www.cbssports.com/nba/news/nets-seek-turnaround-at-home-as-wizards-visit-brooklyn/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnAWhXf7CH3CCbyO-sDPYe--dX7mN2xHnGYWiunTWN6IFUwhW_0taBeo5A_pM"
-    },
-    {
-      "termino": "escogido",
-      "trafico": "500+",
-      "noticia": "EN VIVO: Tigres del Licey vs. Leones del Escogido | 19/12/2026",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-licey-vs-escogido-251785",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRtOxiIdzc-V2N5-94eT-nvHbKt5fz8D1WkFcj4_I1Sf4Q5x1HBN8_yqQoCqc"
     }
   ]
 }
