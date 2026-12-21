@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-21T09:37:06.054951-04:00",
-  "hora": "09:37",
+  "updated": "2026-12-21T09:47:28.133227-04:00",
+  "hora": "09:47",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lance henriksen",
+      "trafico": "100+",
+      "noticia": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "enlace": "https://www.bbc.com/news/articles/cmr44019er32o",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUmU9jyIiLL42BOWZD74sCFKeKhtymY-l8Xu1YsZCVo5WuH2dN4-4LBNQ2fPY"
+    },
     {
       "termino": "águilas cibaeñas",
       "trafico": "200+",
@@ -28,10 +35,17 @@
     },
     {
       "termino": "weather",
-      "trafico": "1000+",
-      "noticia": "US: Watch weather forecast in run-up to Christmas",
-      "enlace": "https://www.bbc.com/news/videos/c8zxx613qq41o",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5d5pdpy89VEIx4_NM3AX-h3inbcR2yYbBCuz5gNZ1p4AhSuZyBrumlfH8-SM"
+      "trafico": "500+",
+      "noticia": "Seattle Weather: Morning mix rain, snow and chilly temperatures to start Monday",
+      "enlace": "https://www.fox13seattle.com/weather/mix-rain-snow-chilly-temperatures-start-monday",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1DzP8RQ8vxwbzhwWQYlk962F5krs8zVC-Woq6O19LuSEAm1t6p1CZ_8_dedo"
+    },
+    {
+      "termino": "weather tomorrow",
+      "trafico": "200+",
+      "noticia": "Snow strands passengers at Seattle’s airport as Christmas week storm begins cross-country trek",
+      "enlace": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTixvjWExGGBVpzs6CQoBo_VCETi85ujDLYPdIiISophA6YsqyQepp06ezcUTU"
     },
     {
       "termino": "clippers - pacers",
@@ -42,7 +56,7 @@
     },
     {
       "termino": "miguel tejada",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Miguel Tejada descarta buscar la dirección de las Águilas",
       "enlace": "https://elnuevodiario.com.do/miguel-tejada-descarta-buscar-la-direccion-de-las-aguilas/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtNKKPioWhq4XM80ku-u8KYxe5daLV00l_hKcgjLHDzSaXsN4L4b9M6ws50F0"
@@ -60,20 +74,6 @@
       "noticia": "Raptors edge Rockets to drop Houston off NBA Spurs pace",
       "enlace": "https://www.rfi.fr/en/sports/20261221-raptors-edge-rockets-to-drop-houston-off-nba-spurs-pace",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVyckIVXoTN3w8yEouTrqei3MExoFFVzAUpK6jKID91GunsReQ6cJBtKlR4_k"
-    },
-    {
-      "termino": "tormenta",
-      "trafico": "200+",
-      "noticia": "Mapa EN VIVO del tormentón de este lunes en AMBA: cuáles serán las horas más críticas",
-      "enlace": "https://www.minutouno.com/sociedad/mapa-vivo-del-tormenton-este-lunes-amba-cuales-seran-las-horas-mas-criticas-n6358027",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJc_-b1DtGJs9khejZPjk4cU5Pgn7HX8UJjDJUUdXrY9Kddu9y9dbcP9VKZA8"
-    },
-    {
-      "termino": "bucks - warriors",
-      "trafico": "2000+",
-      "noticia": "Taylor Jenkins calls out Bucks after another third-quarter collapse",
-      "enlace": "https://www.talkbasket.net/235429-taylor-jenkins-calls-out-bucks-after-another-third-quarter-collapse",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCx_-ViTITeTZFi8CRjKKVJAMbAxGGy4nz86StvPI4VaaaRXwGmD4YVRHK4VI"
     }
   ]
 }
