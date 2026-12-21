@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T21:30:51.086033-04:00",
-  "hora": "21:30",
+  "updated": "2026-12-20T21:41:14.850398-04:00",
+  "hora": "21:41",
   "fecha": "20/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tormenta",
+      "trafico": "200+",
+      "noticia": "Frente frío 14 y Segunda Tormenta Invernal en México: ¿Qué estados tendrán heladas, nieve y lluvias fuertes?",
+      "enlace": "https://www.clarosports.com/actualidad/frente-frio-14-y-segunda-tormenta-invernal-en-mexico-que-estados-tendran-heladas-nieve-y-lluvias-fuertes/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoHkOTZ75JnrvDfbjLxhQoP6AVtQBHsghFHZ8R6b-nCnxgFVXukJONQN22rSY"
+    },
     {
       "termino": "bucks - warriors",
       "trafico": "500+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "pelicans - spurs",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Pelicans look to snap skid against Victor Wembanyama, Spurs",
       "enlace": "https://www.cbssports.com/nba/news/pelicans-look-to-snap-skid-against-victor-wembanyama-spurs/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
@@ -64,16 +71,9 @@
     {
       "termino": "grizzlies - suns",
       "trafico": "200+",
-      "noticia": "Devin Booker scores 35 as Suns top Grizzlies for fourth straight win",
-      "enlace": "https://www.cbssports.com/nba/news/devin-booker-scores-35-as-suns-top-grizzlies-for-fourth-straight-win/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx-KWQq5Bkg4zHNM2AHQGzROjU7AA8Ey9rEi5jLc7efwvNWcGpX_aey1T_Dps"
-    },
-    {
-      "termino": "raptors - rockets",
-      "trafico": "500+",
-      "noticia": "Murray-Boyles stepping up with key Raptors Barnes, Leonard, Poeltl out",
-      "enlace": "https://ca.sports.yahoo.com/news/murray-boyles-stepping-key-raptors-005932576.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeOoc8VFxh0xn_i6Hj8t-jubsIbIQ5jKRhJdJE9aQME5CQSeGJ9rwGpa-Kgmg"
+      "noticia": "Game Preview: The Suns’ winning streak faces a Memphis-sized test",
+      "enlace": "https://www.brightsideofthesun.com/suns-game-previews/116254/memphis-grizzlies-game-preview-devin-booker-cedric-coward-zach-edey-rebounding-winning-streak",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpZq1-tqlNa1omZJd9HQsbxeBOR-QMPaWv2llboHReTVreCcpMrpU4oPQQ2FE"
     }
   ]
 }
