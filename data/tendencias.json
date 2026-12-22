@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-21T21:32:15.129625-04:00",
-  "hora": "21:32",
+  "updated": "2026-12-21T21:42:38.641199-04:00",
+  "hora": "21:42",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "spurs - bucks",
+      "trafico": "100+",
+      "noticia": "Victor Wembanyama, rolling Spurs host reeling Bucks",
+      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-rolling-spurs-host-reeling-bucks/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs6oIhugKKE3H2leqG0AMflgbQ6s5jXv76RkK1DjdDzBc4Plz2F4t-tCs_6Jk"
+    },
     {
       "termino": "weather tomorrow",
       "trafico": "500+",
@@ -29,9 +36,9 @@
     {
       "termino": "nueva york",
       "trafico": "100+",
-      "noticia": "En video: dramático rescate de una niña de 6 años que cayó a las heladas aguas del río Harlem",
-      "enlace": "https://www.telemundo.com/shows/al-rojo-vivo/video/en-video-dramatico-rescate-de-una-nina-de-6-anos-que-cayo-a-las-heladas-aguas-del-rio-harlem-tmvo13256733",
-      "imagen": ""
+      "noticia": "Una tormenta durante la semana de Navidad amenaza a millones de viajeros con nieve, ventiscas e incluso tornados",
+      "enlace": "https://cnnespanol.cnn.com/2026/12/20/clima-y-tiempo/tormenta-viajes-navidad-trax",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoiS0xHbS01Y5HO_LjKLwt7RYzQelAJhKIIbxaKNdU1s-V7yHtClCdvUOPfLU"
     },
     {
       "termino": "policía",
@@ -57,9 +64,9 @@
     {
       "termino": "chelsea - aston villa",
       "trafico": "1000+",
-      "noticia": "Chelsea vs Aston Villa LIVE! Premier League match updates, news, score and how to watch and stream",
-      "enlace": "https://www.skysports.com/football/live-blog/13610662/chelsea-vs-aston-villa-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLkuxLwJlaMp3Jv-hsN4dS6-lu2tQo8xJU60ofVGMEkmOF79MKy0_O1N9bl0E"
+      "noticia": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats   head-to-head",
+      "enlace": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRtTwoFIw8ubF_e8MljgIB6WmVzSXbegOGUQvirGVnPLGqBad-L3NGn9_nlFc"
     },
     {
       "termino": "miguel diaz canel",
@@ -67,13 +74,6 @@
       "noticia": "Ante la posibilidad de una invasión a Cuba planteada por Trump, surgen señales de cautela — incluso por parte de Rubio",
       "enlace": "https://cnnespanol.cnn.com/2026/12/21/eeuu/trump-cuba-cautela-funcionarios-marco-rubio-trax",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRlDw85qdxvntmzUcVz1v-Dq0_m0UOzUxhypyqruXtwCklVjGZ2_MocL16rzY"
-    },
-    {
-      "termino": "ministerio de salud",
-      "trafico": "100+",
-      "noticia": "PLD reclama plan de contingencia ante posible epidemia de dengue en 2027",
-      "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/21/pld-reclama-plan-de-contingencia-ante-posible-epidemia-de-dengue/3755549",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREayi1OCpeGjRjxwIlBcq70znpmotLgQd4TlasL7ZqcE3c5URbe863UadvzhI"
     }
   ]
 }
