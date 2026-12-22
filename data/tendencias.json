@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-21T20:17:15.674981-04:00",
-  "hora": "20:17",
+  "updated": "2026-12-21T20:27:40.397784-04:00",
+  "hora": "20:27",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "hornets - 76ers",
+      "trafico": "200+",
+      "noticia": "Hornets host 76ers with both teams seeking momentum",
+      "enlace": "https://www.cbssports.com/nba/news/hornets-host-76ers-with-both-teams-seeking-momentum/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs6oIhugKKE3H2leqG0AMflgbQ6s5jXv76RkK1DjdDzBc4Plz2F4t-tCs_6Jk"
+    },
+    {
+      "termino": "cavaliers - knicks",
+      "trafico": "100+",
+      "noticia": "Shorthanded Knicks visit Cavaliers without Jalen Brunson",
+      "enlace": "https://www.cbssports.com/nba/news/shorthanded-knicks-visit-cavaliers-without-jalen-brunson/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6h81vGZjVqDB0sA2BvTbbN7ykZEJ0eixFEkZB7Xpyz4YRg2AIWrYFstLMnUU"
+    },
     {
       "termino": "nueva york",
       "trafico": "100+",
@@ -50,9 +64,9 @@
     {
       "termino": "ministerio de salud",
       "trafico": "100+",
-      "noticia": "PLD reclama plan de contingencia ante posible epidemia de dengue en 2027",
-      "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/21/pld-reclama-plan-de-contingencia-ante-posible-epidemia-de-dengue/3755549",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREayi1OCpeGjRjxwIlBcq70znpmotLgQd4TlasL7ZqcE3c5URbe863UadvzhI"
+      "noticia": "PLD llama a Gobierno y oposición a unir esfuerzos ante dengue y enfermedades respiratorias",
+      "enlace": "https://listindiario.com/la-republica/20261221/pld-llama-gobierno-oposicion-unir-esfuerzos-amenaza-epidemiologica-2027_934584.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo-B2C5ZaYPbEJaybXzBuaGYHZH_eoKVsLHXCt1iwJtmqs7EdkjTccjqhRjLM"
     },
     {
       "termino": "deportación",
@@ -60,20 +74,6 @@
       "noticia": "Deportaciones no bastan para frenar inmigración irregular haitiana en RD",
       "enlace": "https://hoy.com.do/el-pais/deportaciones-bastan-frenar-inmigracion-irregular-haitiana-rd_1112434.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXRkEL4MLlk5EdF4J_1yI0i_Tpjt4mbacJ0TvAG8zhfNPcGyVRXI5aPIEV73w"
-    },
-    {
-      "termino": "lance henriksen",
-      "trafico": "500+",
-      "noticia": "Lance Henriksen, Known for Roles in ‘Aliens’ and ‘Millennium,’ Dies at 86",
-      "enlace": "https://www.nytimes.com/2026/12/21/movies/lance-henriksen-dead.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTORGZfc7HrsmQNQUg_QjacUUKEYemZaLZo0NHvZUmRQxDaJfTaKHyt67CRtRA"
-    },
-    {
-      "termino": "águilas cibaeñas",
-      "trafico": "200+",
-      "noticia": "EN VIVO: Águilas Cibaeñas vs. Leones del Escogido",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-escogido-251787",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDxpFCqTGFbCY03gfN2eOXW7VncrcRympMVK8qsmjCdHolIB3TsUtgN5FQX2M"
     }
   ]
 }
