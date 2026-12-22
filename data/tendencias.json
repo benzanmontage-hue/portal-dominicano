@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T15:45:19.244502-04:00",
-  "hora": "15:45",
+  "updated": "2026-12-22T15:55:43.883193-04:00",
+  "hora": "15:55",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "acd media",
+      "trafico": "100+",
+      "noticia": "Indotel aprueba uso del Canal 3 a favor de ACD Media: Telemicro califica de ilegal la decisión",
+      "enlace": "https://listindiario.com/entretenimiento/tv/20261222/indotel-aprueba-canal-3-favor-acd-media-telemicro-califica-ilegal-decision_934647.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQivbS4hsFUUfCYO4KCcNHKWgokWugJ_2EH7GRkabbvhdHFbhFOvO0MV-JgzUM"
+    },
     {
       "termino": "sentencia",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
       "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
-    },
-    {
-      "termino": "clippers - nuggets",
-      "trafico": "200+",
-      "noticia": "Nuggets Notes: Gordon, Hachimura, Jones, Dunn",
-      "enlace": "https://www.hoopsrumors.com/2026/12/nuggets-notes-gordon-hachimura-jones-dunn.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3MxJwO5Pl2pwohmCn8suzVPFxdstQR0BkN6npJB9syFvzbGy6nilr3lVFSUI"
     }
   ]
 }
