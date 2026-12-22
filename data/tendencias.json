@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T17:19:17.601836-04:00",
-  "hora": "17:19",
+  "updated": "2026-12-22T17:29:44.631014-04:00",
+  "hora": "17:29",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "gigantes del cibao",
+      "trafico": "100+",
+      "noticia": "EN VIVO: Gigantes del Cibao vs. Toros del Este",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-gigantes-vs-toros-251803",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT1RvQ6JjnfOt9k0NVl1m6HRKqsxIVpZnFv2pvnrNyDrr5OX9o3naX4I21t4s"
+    },
     {
       "termino": "navidad",
       "trafico": "1000+",
@@ -15,16 +22,16 @@
     {
       "termino": "fraude",
       "trafico": "200+",
-      "noticia": "Vicepresidente de EE. UU. señala a una dominicana entre los peores casos de fraude del año",
-      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/22/vance-destaca-a-dominicana-como-lo-peor-de-lo-peor-en-fraude/3756212",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9wxK9syTQdsU4pqZz1F6I4vmvqtGx6a2XoTYe7t9S4WuKbSfQn_QFrVVQAKU"
+      "noticia": "EE. UU. detalla qué pruebas aportar para denunciar fraudes de visas y pasaportes",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/21/lo-necesario-para-reportar-un-fraude-de-visas-o-pasaporte/3755341",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST1MF83FBS7dJbazfGOY9LVJCMXRMBjtRIrBefnyO-MG4gs-vk0Amc6FT9qzo"
     },
     {
       "termino": "inter - lazio",
-      "trafico": "200+",
-      "noticia": "LIVE Inter-Lazio 0-1, si riparte. Subito un cambio per Chivu, dentro Diouf per Dimarco!",
+      "trafico": "500+",
+      "noticia": "LIVE Inter-Lazio 0-2: ancora Isaksen, raddoppio biancoceleste!",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/22-12-2026/inter-lazio-supercoppa-italiana-live-risultato-diretta.shtml",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-06NCZRF4xOc3lqc2FUgFqZgz4h50M7mC2DaiaYz5MJLAssBQhlO0ijQ3Z1E"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaiRcNzIh2cKmTbl5nd5R-QqafRtac1btXeo_1zvA98qshqQolLpCS4JZOYC4"
     },
     {
       "termino": "richard portnow",
@@ -67,13 +74,6 @@
       "noticia": "“Lo que tenga que modificarse, se modificará”, dice comisión especial sobre Ley Mirabal",
       "enlace": "https://listindiario.com/la-republica/congreso/20261222/tenga-modificarse-modificara-dice-comision-especial-sobre-ley-mirabal_934659.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMTWed7zZrhRJs7owvRyrwltb8Mfa7ldK3Ntrtn4ticN1kUcwoIcINFAGWj1s"
-    },
-    {
-      "termino": "lucy guo",
-      "trafico": "500+",
-      "noticia": "Billionaire Lucy Guo is paying for strangers  Christmas wishes, from rent money to Botox",
-      "enlace": "https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROjHa0Cybr9ASa5NZMW86PLLqvy0pZjPVs32EFiT03Tgq9x6AEQFwQSNilZ8g"
     }
   ]
 }
