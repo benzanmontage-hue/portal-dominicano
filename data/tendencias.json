@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T11:23:50.161164-04:00",
-  "hora": "11:23",
+  "updated": "2026-12-22T11:34:12.904955-04:00",
+  "hora": "11:34",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "sorteo extraordinario de navidad",
+      "trafico": "200+",
+      "noticia": "Comprobar Lotería de Navidad 2026: comprueba si tu número tiene premio",
+      "enlace": "https://www.rtve.es/rtve/20261222/comprobar-numero-loteria-navidad-2026/17365074.shtml",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpN3oW3NKvz3pZzMQCd79rQZPV2G29VWKdFm75uX1rwigEdzGd5Wsd1J7AmaI"
+    },
     {
       "termino": "ley mirabal republica dominicana",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "EN VIVO: Leones del Escogido vs. Águilas Cibaeñas",
       "enlace": "https://www.mlb.com/es/video/lidom-live-escogido-vs-aguilas-251797",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTNDauLWp-hcPr8s4Nb5e-EoxeVaUQKObHTSK1EM-t-xGqjFNVs5D79WSMUZY"
-    },
-    {
-      "termino": "chris hemsworth",
-      "trafico": "200+",
-      "noticia": "Chris Hemsworth thanks fans ‘with my entire soul’ for Avengers: Doomsday success",
-      "enlace": "https://www.standard.co.uk/culture/film/chris-hemsworth-thor-avengers-marvel-cinematic-universe-patrick-stewart-b1309952.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN_5KePvJnCVJtHFYlwpuovv4qCMedJWrnqVvoP7_VMIzn8wOFbP_JH1LEUZ4"
     }
   ]
 }
