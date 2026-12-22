@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-22T19:45:14.684792-04:00",
-  "hora": "19:45",
+  "updated": "2026-12-22T19:55:41.278358-04:00",
+  "hora": "19:55",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "prisión preventiva",
+      "termino": "vladimir guerrero",
+      "trafico": "1000+",
+      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
+    },
+    {
+      "termino": "arresto domiciliario",
       "trafico": "200+",
-      "noticia": "Revocan la prisión y el arresto domiciliario a 13 médicos imputados en Senasa 2.0",
-      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/22/senasa-20-revocan-la-prision-y-el-arresto-domiciliario-a-13-medicos/3756515",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7aRac9-Y1TkEUqn9Wc0O_7F1UC_n2eRmqMOI7X9g-IlhKiB7zmsXXoT4B87o"
+      "noticia": "Juez elimina arresto domiciliario y varía prisión preventiva a imputados del caso SeNaSa 2.0-A",
+      "enlace": "https://listindiario.com/la-republica/justicia/20261222/juez-elimina-arresto-domiciliario-varia-prision-preventiva-imputados-caso-senasa-2-0_934670.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ37PYBrtc-y8nFVTy_pQTfYEdAO1zIfpfiO9iIKktzufDOrIbTYUZIlTBN28g"
     },
     {
       "termino": "la suerte 6",
@@ -67,13 +74,6 @@
       "noticia": "La revisión de la sentencia emitidas un juez de amparo",
       "enlace": "https://eldia.com.do/la-revision-de-la-sentencia-emitidas-un-juez-de-amparo/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu8-_y2VYoiG0Ql9L4sv3dr0etyoYT82Jt42PCaRLSgSWO87F4Sn_Yim44JTM"
-    },
-    {
-      "termino": "la primera",
-      "trafico": "1000+",
-      "noticia": "Abinader inaugura en Bánica la primera plaza comunitaria del país",
-      "enlace": "https://elnacional.com.do/nacionales/justicia-argentina-condena-seis-3-10-anos-muerte-maradona_589505.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfWR1KekUxCDph1fD76vMr_v3JYjul6eG8sULy0MPjvUSJZIFfZEbC2bysTWk"
     }
   ]
 }
