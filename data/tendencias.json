@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T16:27:05.686013-04:00",
-  "hora": "16:27",
+  "updated": "2026-12-22T16:37:31.973228-04:00",
+  "hora": "16:37",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "fraude",
+      "trafico": "100+",
+      "noticia": "Vicepresidente de EE. UU. señala a una dominicana entre los peores casos de fraude del año",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/22/vance-destaca-a-dominicana-como-lo-peor-de-lo-peor-en-fraude/3756212",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9wxK9syTQdsU4pqZz1F6I4vmvqtGx6a2XoTYe7t9S4WuKbSfQn_QFrVVQAKU"
+    },
     {
       "termino": "inter - lazio",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "¿Lloverá en Nochebuena y Navidad? Esto dice el pronóstico",
       "enlace": "https://www.diariolibre.com/planeta/clima/2026/12/22/clima-en-rd-como-estara-el-tiempo-en-nochebuena-y-navidad/3756253",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_CuSDoLJsIhTY3ReE4PFS5vZ12grZ2G-FMS0z69KDBoaWiNS0PjMxzSsJCp8"
-    },
-    {
-      "termino": "clima",
-      "trafico": "20000+",
-      "noticia": "Pronostican chubascos sobre varias provincias de República Dominicana",
-      "enlace": "https://listindiario.com/la-republica/ciudad/20261222/pronostican-chubascos-clima-hoy_934641.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyJur_eKau4WVx76R6Hj5ouSkwRkcp-rwFcCP6HuMxQNqCURew10xzY8CXl90"
     }
   ]
 }
