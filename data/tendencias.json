@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T08:56:27.343771-04:00",
-  "hora": "08:56",
+  "updated": "2026-12-22T09:06:47.433945-04:00",
+  "hora": "09:06",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lucy guo",
+      "trafico": "100+",
+      "noticia": "Billionaire Lucy Guo is paying for strangers  Christmas wishes, from rent money to Botox",
+      "enlace": "https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROjHa0Cybr9ASa5NZMW86PLLqvy0pZjPVs32EFiT03Tgq9x6AEQFwQSNilZ8g"
+    },
     {
       "termino": "clima",
       "trafico": "20000+",
@@ -22,9 +29,9 @@
     {
       "termino": "clippers - nuggets",
       "trafico": "200+",
-      "noticia": "Denver Nuggets vs. Los Angeles Clippers Live Score and Stats - December 21, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261221_DEN@LAC/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBFlC3WS3VOy5tv1uT1EXcfowWYHKGnzSunzG0UC6JydfczRh2flOCO-4JueM"
+      "noticia": "Nikola Jokic News: Double-double in blowout win",
+      "enlace": "https://www.rotowire.com/basketball/headlines/nikola-jokic-news-double-double-in-blowout-win-544990",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8pKHbEVQGfDsAK7nVll7n3LPaAq_lfyvD6nmGuB4Wj8cLTqqT4smUjXYijbI"
     },
     {
       "termino": "timberwolves - suns",
@@ -67,13 +74,6 @@
       "noticia": "Avengers: Doomsday  Interview: Evans, Hemsworth on X-Men, Patrick Stewart",
       "enlace": "https://variety.com/2026/film/features/avengers-doomsday-interview-chris-evans-hemsworth-russos-x-men-patrick-stewart-1236973642/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGB-EJzTiyDN7JEXV0ZHMwtTxghHroHB3pcI0z4QiAlpXbuy-M5qSli1DgzTQ"
-    },
-    {
-      "termino": "spurs - bucks",
-      "trafico": "500+",
-      "noticia": "Milwaukee Bucks vs. San Antonio Spurs Live Score and Stats - December 21, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261221_MIL@SA/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSMFsnvqytEuRQchdJ3IXlyeWFkIelU1xBv_6ydUkxH2RIZhf3ABBwPwHOHlk"
     }
   ]
 }
