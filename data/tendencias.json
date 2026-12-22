@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T13:07:40.093483-04:00",
-  "hora": "13:07",
+  "updated": "2026-12-22T13:18:09.161553-04:00",
+  "hora": "13:18",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -21,7 +21,7 @@
     },
     {
       "termino": "manuel rocha",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Manuel Rocha, exdiplomático en RD, acepta perder la ciudadanía de EE. UU.",
       "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/22/victor-manuel-rocha-y-su-condena-como-embajador-estadounidense/3756134",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCfDUQ6J9U_orOlBzXa6RWIobeNnyG2Oed4Qcfon4oLRmNN8i0AYd6RZqF3DA"
@@ -48,13 +48,6 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROjHa0Cybr9ASa5NZMW86PLLqvy0pZjPVs32EFiT03Tgq9x6AEQFwQSNilZ8g"
     },
     {
-      "termino": "tiempo",
-      "trafico": "1000+",
-      "noticia": "SISALRIL automatiza intercambio de datos de Riesgos Laborales con el IDOPPRIL",
-      "enlace": "https://www.elcaribe.com.do/panorama/pais/sisalril-automatiza-intercambio-de-datos-de-riesgos-laborales-con-el-idoppril/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg2Ui3et1k9WtJBVllwvMELd35dMoq6Xzg24exaNA6552JUkk5K5BP87IfZyM"
-    },
-    {
       "termino": "clima",
       "trafico": "20000+",
       "noticia": "¡Saquen los paraguas! Prevén lluvias en Puerto Plata y otras seis provincias de la zona norte",
@@ -74,6 +67,13 @@
       "noticia": "Nikola Jokic News: Double-double in blowout win",
       "enlace": "https://www.rotowire.com/basketball/headlines/nikola-jokic-news-double-double-in-blowout-win-544990",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8pKHbEVQGfDsAK7nVll7n3LPaAq_lfyvD6nmGuB4Wj8cLTqqT4smUjXYijbI"
+    },
+    {
+      "termino": "timberwolves - suns",
+      "trafico": "100+",
+      "noticia": "Phoenix Suns vs. Minnesota Timberwolves Live Score and Stats - December 21, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261221_PHO@MIN/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1Qi7YvXnHTdoKTPC9JnQftpEPTLY4NbYhuHDvbubJ-OvQ_6Qywe-Rhjdt_hw"
     }
   ]
 }
