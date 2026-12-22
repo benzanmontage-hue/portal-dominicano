@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T12:15:45.916085-04:00",
-  "hora": "12:15",
+  "updated": "2026-12-22T12:26:11.630949-04:00",
+  "hora": "12:26",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "sentencia",
+      "trafico": "200+",
+      "noticia": "TC confirma sentencia que ordena a PGR pagar RD$10.9 millones a Affe Gutiérrez por daños",
+      "enlace": "https://listindiario.com/la-republica/20261222/tc-confirma-sentencia-ordena-pgr-pagar-rd-10-9-millones-affe-gutierrez-danos_934642.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDKuMWt_0wXDjUY4Vta0P71nKKdI_n_DV0gF_1-h1iFRNKXHAQlApOdaqXMTg"
+    },
     {
       "termino": "manuel rocha",
       "trafico": "100+",
@@ -14,8 +21,8 @@
     },
     {
       "termino": "sorteo extraordinario de navidad",
-      "trafico": "200+",
-      "noticia": "Comprobar Lotería de Navidad 2026 | Números premiados del sorteo, pedrea y la última hora en directo",
+      "trafico": "500+",
+      "noticia": "Comprobar Lotería de Navidad 2026: números premiados del sorteo, pedrea y la última hora en directo",
       "enlace": "https://www.lavanguardia.com/loterias/20261222/11714688/loteria-navidad-2026-el-gordo-comprobar-numeros-en-directo.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvIsdi3BWhpPkOq-Oci3O9smvBq1RURbfNxdURU3TK12sPbam7v2t1DLuvdgY"
     },
@@ -34,6 +41,13 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROjHa0Cybr9ASa5NZMW86PLLqvy0pZjPVs32EFiT03Tgq9x6AEQFwQSNilZ8g"
     },
     {
+      "termino": "tiempo",
+      "trafico": "1000+",
+      "noticia": "SISALRIL automatiza intercambio de datos de Riesgos Laborales con el IDOPPRIL",
+      "enlace": "https://www.elcaribe.com.do/panorama/pais/sisalril-automatiza-intercambio-de-datos-de-riesgos-laborales-con-el-idoppril/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg2Ui3et1k9WtJBVllwvMELd35dMoq6Xzg24exaNA6552JUkk5K5BP87IfZyM"
+    },
+    {
       "termino": "clima",
       "trafico": "20000+",
       "noticia": "¡Saquen los paraguas! Prevén lluvias en Puerto Plata y otras seis provincias de la zona norte",
@@ -42,7 +56,7 @@
     },
     {
       "termino": "vladimir guerrero jr.",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
       "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
@@ -50,9 +64,9 @@
     {
       "termino": "clippers - nuggets",
       "trafico": "200+",
-      "noticia": "Aaron Gordon took his Nuggets trade  personally :  Looking to kill Denver every time we play",
-      "enlace": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEk9O1hjk9R1jJ1_jFbTnUIaIWXRVXt3urztAFKDvJcq5fsKKHN43gSjeY8uU"
+      "noticia": "Nikola Jokic News: Double-double in blowout win",
+      "enlace": "https://www.rotowire.com/basketball/headlines/nikola-jokic-news-double-double-in-blowout-win-544990",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8pKHbEVQGfDsAK7nVll7n3LPaAq_lfyvD6nmGuB4Wj8cLTqqT4smUjXYijbI"
     },
     {
       "termino": "timberwolves - suns",
@@ -60,20 +74,6 @@
       "noticia": "Phoenix Suns vs. Minnesota Timberwolves Live Score and Stats - December 21, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261221_PHO@MIN/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1Qi7YvXnHTdoKTPC9JnQftpEPTLY4NbYhuHDvbubJ-OvQ_6Qywe-Rhjdt_hw"
-    },
-    {
-      "termino": "heat - bulls",
-      "trafico": "100+",
-      "noticia": "Giannis does the math on Klay: “I need 35 years”",
-      "enlace": "https://www.eurohoops.net/en/nba-news/2053567/giannis-antetokounmpo-jokes-klay-thompson-three-pointers-miami-heat-nba/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbGg9PwDfgqX5SiZ49Ov71gZ3StVBccpiplQzTCbAwYixBcTbsTPTcTBEnIqE"
-    },
-    {
-      "termino": "lakers - pacers",
-      "trafico": "1000+",
-      "noticia": "Luka Doncic News: Nets 39 points with five treys",
-      "enlace": "https://www.rotowire.com/basketball/headlines/luka-doncic-news-nets-39-points-with-five-treys-544961",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq8ChpeqBL3R8utH0TGkRQOcwO1ticgaP_gTd4nrh7NStfGKaBHbyihHhV0cI"
     }
   ]
 }
