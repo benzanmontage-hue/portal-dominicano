@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T16:16:39.367854-04:00",
-  "hora": "16:16",
+  "updated": "2026-12-22T16:27:05.686013-04:00",
+  "hora": "16:27",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "inter - lazio",
+      "trafico": "200+",
+      "noticia": "Più soldi a chi vince, è cambiato tutto: Inter e Lazio, quanto paga portarsi a casa la Supercoppa",
+      "enlace": "https://www.gazzetta.it/Calcio/Serie-A/22-12-2026/supercoppa-italiana-quanto-vale-vincerla-il-montepremi-e-le-cifre-in-palio.shtml",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLNfrKZxAkFYC35YNHEushWK5gsC_Odt1e_3_Au4RsZux9eLqUuNu7Z8PTkoQ"
+    },
     {
       "termino": "acd media",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Pronostican chubascos sobre varias provincias de República Dominicana",
       "enlace": "https://listindiario.com/la-republica/ciudad/20261222/pronostican-chubascos-clima-hoy_934641.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyJur_eKau4WVx76R6Hj5ouSkwRkcp-rwFcCP6HuMxQNqCURew10xzY8CXl90"
-    },
-    {
-      "termino": "vladimir guerrero jr.",
-      "trafico": "1000+",
-      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
-      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
     }
   ]
 }
