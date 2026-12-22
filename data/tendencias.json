@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T07:23:03.733902-04:00",
-  "hora": "07:23",
+  "updated": "2026-12-22T07:33:26.162827-04:00",
+  "hora": "07:33",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "weather",
+      "trafico": "200+",
+      "noticia": "Good morning, Newmarket! Here s today s weather!",
+      "enlace": "https://www.newmarkettoday.ca/good-morning/good-morning-newmarket-heres-todays-weather-13156640",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHgFDzsni4Rk2JAPdI90IWK8jXDkBmmfD8rH-YLChexM7DNpqmJf4WoiWn4Ws"
+    },
     {
       "termino": "clima",
       "trafico": "10000+",
@@ -56,7 +63,7 @@
     },
     {
       "termino": "aguilas cibaeñas",
-      "trafico": "500+",
+      "trafico": "100+",
       "noticia": "EN VIVO: Leones del Escogido vs. Águilas Cibaeñas",
       "enlace": "https://www.mlb.com/es/video/lidom-live-escogido-vs-aguilas-251797",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTNDauLWp-hcPr8s4Nb5e-EoxeVaUQKObHTSK1EM-t-xGqjFNVs5D79WSMUZY"
@@ -67,13 +74,6 @@
       "noticia": "‘Avengers: Doomsday’ Stars and Russo Brothers on Honoring Patrick Stewart and the X-Men, How Parenthood Raises the Stakes and Prepping ‘Secret Wars’",
       "enlace": "https://variety.com/2026/film/features/avengers-doomsday-interview-chris-evans-hemsworth-russos-x-men-patrick-stewart-1236973642/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGB-EJzTiyDN7JEXV0ZHMwtTxghHroHB3pcI0z4QiAlpXbuy-M5qSli1DgzTQ"
-    },
-    {
-      "termino": "spurs - bucks",
-      "trafico": "500+",
-      "noticia": "San Antonio overcome Wembanyama absence to beat Milwaukee",
-      "enlace": "https://sharjah24.ae/en/Articles/2026/12/22/KMR5",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rb1FRX6Lr8ump0m5qqT9Dd4Z-2aOrHLHdvr63T5LaDPFi7AcI4M_jk_RLiw"
     }
   ]
 }
