@@ -1,9 +1,105 @@
 {
-  "updated": "2026-12-22T16:06:13.109113-04:00",
-  "hora": "16:06",
+  "updated": "2026-12-22T16:16:40.904301-04:00",
+  "hora": "16:16",
   "fecha": "22/12/2026",
   "total": 15,
   "noticias": [
+    {
+      "titulo": "José Kentenich: el “santo” olvidado por el Vaticano cuya obra echa raíces en República Dominicana - El Nacional — La voz de todos",
+      "fuente": "El Nacional — La voz de todos",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVBwU3RWQWJGVG1fYnoyYWszeU5FTFhWN28xNS1LZmY4VzFhLXpGanBjSF9XclhNd0xjdmVDYUxKMzJMRE1xd2xTamZWUFRqYnQ0eW1Ba3laNERPaEI4Yko5cFVNbGNtZld2b1dpRnZMZ0hCWW85VEFKQ2xVaGxqREE3VUdjUHM1ZHNHTnp1cjd0aHJ1cl9SR0pDWVlxSEhfR0MwUUVoWC1IZk01VHhHWjBLMWtyUUFrNmdiQjF2QkJLS1Z3SVBLUUR30gHPAUFVX3lxTE53X3IwSVpabmZIMXhhNWtqSFFRZURvZ0dfM2FLaVMzQWpnU2RFWDdycWdGb1JSZDNmS1pxMzdnYkhWT0QzTlp6U09Ca2g2RnQzVFU3aDh1dVFWaHlpNWRLZUdIdlB6Z0xweTMyVjNhYkZxTWdPZW1wM1NRNHVNMnpNUjBhRTBheFRySGYxYUl4M1VXS19xNjlsUWs3TWhBUGVpZlhKRnRsTUd0Z2tPV2xucVJwWDdrbEdtc0UtaDlKaEZEcC1jVnBYbUtuaFhkQQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 22 Dec 2026 11:25:49 GMT",
+      "imagen": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+    },
+    {
+      "titulo": "Seis medallas para República Dominicana en el Mundial de Robótica - Listín Diario",
+      "fuente": "Listín Diario",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYnZLTk5td3VrTzFCcVhISnNxTjdtUWh3b09VQ09RczM2ZlZsV2FfcEJQZ1ZpUWlBMkJsZ0ltSmRUSXNyN0JwT1RpYWRmY3E3TXBicTFKTE1jc29hYU82dnp4dHRiSC1LRTRUYmlUS1M4Y3dwOGFqWmQwc2ppblE2OFk1aEVrRk9UVjZhSWRfeGp4ZjdqRW9VenZHV3lrVkY4NVYtT3NkdzR3TnlxcDZR0gG0AUFVX3lxTFBXZ2NNeERMcm0wdnFkUU4yZlhfdWt1cndRVDVZWGkyV0VfYXZjLVN3SzF6OGpLa1haWEt4VTc1LXNEWml3UU9FbDRQSFEtVGg5alc0OEZxOU5JQUliUkQ3MGl3RXFEVTdmNUtWcHdib0ZJVVR5eXM0Tkw1M0RiUTI1ZlVhZTVVYlh3NnhoLWJQaXFNMGVwNUxlZG04VU9jZ0ZMMVluRU5jUDVTVm5OcFZ5akJhUA?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 19 Dec 2026 18:16:01 GMT",
+      "imagen": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+    },
+    {
+      "titulo": "La diáspora dominicana celebra su día con remesas récord - AlMomento.net",
+      "fuente": "AlMomento.net",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeTFyZkYyY1ZUaU5FQlp0Z1I4d29Kb1Joa0R5VFUwRE42aFRadHdYNjFpbHhsQktfVTNWSTRiek5vUTNtM081OFVub3VWc1hFRXpuWFhxRVpSdGFSeEdsR1pkVDBlSlNfeTdEQ1BtZE8tWE5hMHhnTEhWdlUtVmJUb3lQSHcxQQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 20 Dec 2026 16:46:38 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "El 84 % de los dominicanos con residencia por arraigo en España la obtuvo por vínculos familiares - Diario Libre",
+      "fuente": "Diario Libre",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkF5WjZWaElNMm5BTWNUUHdTZU1JUTlma3FNTlUzdFgtcWJYLUV4OTlYYl9SUGs2RWItS3VyMFhGd2M3ZUdOUEtZZjBYbG9PUVBOcFp1ZldvQWJUalJGNGtSMzd0blRIT250djlMYTVGazhIVXZKRVhVYU1xc054ampzUkxjdkJkT2luendiSTlfM3E2ZGh6QjZISWVCZWVleDhHeE9Fakh6REl4d2ZVVkF4c2FnajJRdDQ2ZDFMbnJheG_SAcgBQVVfeXFMTmZ2WDJqU1o2UVh6bVdwUHdzU1Zkb3BWT25jSktHaDhJQ25TbTltUzFlQ2JueHRwU2ROQ3lRTjJFME9Kb2ViMnFhZDY3R1c5Q0hocTk5Q0JTOV9LcVdWSnA0UC04S1Z6bWk3U3hpVDhNbl9FOElIQndJeGsydEwwT1FwYnNHYjZVaUxBS3RxUmIyQkxvRGRPUlFQY3IxLTRtSVJfQzFaLTFBRGZSRlBGVkVWczlQVUtVMkdfRXhHUTNPcHk1aEJ4RF8?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 21 Dec 2026 16:13:00 GMT",
+      "imagen": "https://resources.diariolibre.com/images/2026/12/21/shutterstock2725564923-b9c86090-focus-0-0-1200-675.jpg"
+    },
+    {
+      "titulo": "Día del Dominicano que Reside en el Exterior: una mirada a quienes están lejos - El Caribe",
+      "fuente": "El Caribe",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVnJicUtoclItQk84UGY4Y2VxanFCM1hyYjVTNklkanBaNk5nalZEY1JSLTNEeWVScUFaTjB4QUQwX082Zzh2S0RNbDZjMTJhUEpfcGZROHlzd2ttREJWSFhwdkRZd09TQzlmY0hEb3RLTEtvTDBxZXliVWUxMDF1SlFGNHpIdlRMOHluNVl5MEs3dDkwcjAyQ2ZKRE80MDRoc2ZnbG1tMGJDOWZFdkZNa2xnQTlibHhobFJQRg?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 20 Dec 2026 14:47:59 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Precio del dólar hoy en República Dominicana: cotización de cierre del 22 de diciembre - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0QxNlRlMHdmTHJJMUY2cFYwTFd4MmtFQkc3V24ySW5HWmZOSlliNkRBN3l0cnhGTVFjX1dFcEdOaUpLUmxzdFI0bXZQWmRVUGlrd0owN19WNDVrRC00a3dkbHJJV0dCX0pRVTF1YTYwRFViRGZtQzdRSlE5SVMtTEs3b1dtNFBqTGtSaGZmZGVkQnRKNlZpb2w2NDZ6cy0tWjlBblpKTWRRQUxzbElwcFM0Qzd0dlM2azdsdnF6dmxCa3RCN2ZybzlB0gHkAUFVX3lxTE1hSldLTUZMU00xX21XMEFGRTNWSHB6bmFTdW9iX1hja29zVHZOTks4amFjcVppU3JHdGJVZDBEZExBTno0TDFOZVBrbDhZQ0tfYjZrRUw0M3ZTckZHWTVPSFNkS1k2bHluV3ItZVNhWkN2d2VSR1U4R3Q3b1BlUHo1ZG1tNUp6VERjNi1HQVpLbXlhYTBuSG1xUDRHRWJYLTlFX3RkT3IzSF9LbHpvWVBWNEVraVpiWERlSk9LenM3a2YzUkk1c1ZmaHp5OXV1NDAzVHViUXFSM0dydzJKMFAzMnVXMQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 22 Dec 2026 19:16:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Así es el negocio de los salvamentos en República Dominicana - Remolacha",
+      "fuente": "Remolacha",
+      "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sUzhscUxtbm8tUW1nTHhtUUZ1dTlVNkhHZE1xUmZBdnpIRFA0UVdsVDJXV1JmTWgtbnhCdUNoVWFtMEpKb19NUkhDN09kTkNxYVRRLUlIeDbSAV5BVV95cUxOMDFCVF94TkJBUW5CVGdOdVo0RnF1anR5cmkxaEdjeTZlYmZ5MzRiRGtoM2FVeGFMdlRvbDNZS3ctY3FIMWticW5SS1JpZUNXdWxqSUQyVThDMFRxQmZB?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 22 Dec 2026 15:31:34 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "“Chao Bolsas Plásticas” en Chile: ¿qué aprendizajes para la República Dominicana? - El Nuevo Diario",
+      "fuente": "El Nuevo Diario",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTVoeHdJd2VLOUFDZDNsclNSTk1JcmlDYmNoZmpuTk1JYzhyMDIyZW5heWdSYTV3RTB2aWZfWjFvUkdaWjRjWUlXYjBnRTloc1hRMUh0b1RQbmdQUXVYakNXNXF6emU3QjFjSUw5RERBMFdHME9iTmt3RVhlX2ViOEVGV0FQaTE0Zm41R2s1RXM1cTU0OWVFc1AwWU1tdmg0YkZfbFFmbzlsZw?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 22 Dec 2026 14:08:54 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Clima en Santo Domingo, República Dominicana: ¿Cómo estará el pronóstico del tiempo mañana, miércoles 23 de diciembre de 2026? - Acento",
+      "fuente": "Acento",
+      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVjN3R3dJTy03QU0yTW5zeW9McERucERmTkhGRWluWmVDX1F4OV84SHdiWGt5RGI4cFdzSU5DYVJ2Z1A2VEFjOWtXN2tCT1d4OTd4Z2JKby1ja2JUWkNoWjBwNzlKY1htcTRLUmxJdG5iNGZYbGZScUc5YXJ2dkdyR0JkZEpHUU1BWFBBSEZYYTZCd0RrYklVNExvZEM0VVBZcC1LTlp2dWRfWHl3MG1kM3ZBb0xYdjVzMm5uS3dXem5ELU5jR1dQenZ2bXlPekhadVV4VkExcFNJUXVEWm9CX3F6VHBtU2d4cWJxNmNHYnFaRmhDUkNCWdIB-AFBVV95cUxPVjN3R3dJTy03QU0yTW5zeW9McERucERmTkhGRWluWmVDX1F4OV84SHdiWGt5RGI4cFdzSU5DYVJ2Z1A2VEFjOWtXN2tCT1d4OTd4Z2JKby1ja2JUWkNoWjBwNzlKY1htcTRLUmxJdG5iNGZYbGZScUc5YXJ2dkdyR0JkZEpHUU1BWFBBSEZYYTZCd0RrYklVNExvZEM0VVBZcC1LTlp2dWRfWHl3MG1kM3ZBb0xYdjVzMm5uS3dXem5ELU5jR1dQenZ2bXlPekhadVV4VkExcFNJUXVEWm9CX3F6VHBtU2d4cWJxNmNHYnFaRmhDUkNCWQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 22 Dec 2026 17:00:06 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Trevor Bauer protagoniza expulsión y altercado con compañeros en República Dominicana - El Informador",
+      "fuente": "El Informador",
+      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmp0bHdiOVJzYk9NQXZ6YzVoMnpmUTdBaVJvQk5zM1pRRVZTbVhJSjRhcG9KdnV2U1hNU1JqSkU0QjdEd0tLM1ZPVFIwR0E3VWIyY20zd2F0ZzBLM3F0SWtEWjZJZDl2cFdtT1ppUFNvUXVqSElTQ0thd3doQnVXak1zODdualItemlaLVd4QzcwUENWVll4MEpBZk14VDRsbHBNN0ZGX29RVndBZWpYT1JWNWRKMkFNdTQ3bHlxOEFNTkJ4VDVMa1hFUGFrZFVEMjNVRzRB0gHbAUFVX3lxTE1nLVRFUUhEbGxGUlU2Z2VINWVkWUVscm5XYS1tTkw3ZjBYQjJ4TDc3dU02TWFuTkZuUVAyYnljNHpial96a0pSRnVjVlRDdXd5VVNJTzlLeVc3eHFVOUtuT2NvWEJXbnFtZEt0aWZTT0R5SjNkZlduZ1EwcFZodmwzbFN6ZUUyVXFGOE5iWC1sbElYdUhqdXNLU2dpVkNGS0E5cm1vMFdYUHg0RlIzZWFnS1g5YVY5UU5qNUgxTDJpWjJ3Qkotd25OWGtVVkdsaG9DdkxUUE85bVNLbw?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 20 Dec 2026 03:12:57 GMT",
+      "imagen": "https://www.informador.mx/__export/1797736281368/sites/elinformador/img/2026/12/19/hzqxe1jxyaaflvo_version1797736280689.jpeg_1639163756.jpeg"
+    },
+    {
+      "titulo": "Su embarcación desapareció tras salir de la República Dominicana. Las autoridades federales investigan... - El Nuevo Herald",
+      "fuente": "El Nuevo Herald",
+      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNekRTU3pIZy1veElZaFhGY0JoaC1Md1ZicVZMRkZKV2pJRi1ZaDRLc0ZpUnpiY1FwM1EzRVJCMDlrYmZDNVJpM3R2a3h3eDkxa2xScEthUmt1R2N4MEd1MnlsSXlwTUtNbVJWRWQxSDZEMm5HZVNOUXk5N1pVaUtLedIBgAFBVV95cUxQcVIzc3dBZWVFdFp6TWd2SW1VQnAtVGdwaGFTQ255TDVPSlNNX0pSMW1uaGtveFRhWjNtWW5UdVl6Z0RZV29ONlhQVS1BSGQ3SXYxeDhzTWlJOHNPcThwcWxrY05GWndjTzY1VkpDQmlGMFNLZnpoN2J2cFgtbmotcg?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 19 Dec 2026 19:55:23 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Precio del dólar en República Dominicana hoy, lunes 21 de diciembre: compra y venta, cuánto cuesta el USD a DOP - El Comercio Perú",
+      "fuente": "El Comercio Perú",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUkNNNGcySnI4VmM5UktuMS1NRTdvMWJMZnFWTkhjSVlNeG5paWN2d1F5TFVwMlBpd01ib21FLXhUMldOZEpwNmk2ZERNN2JMT1E5MmNCcUNPOUxSV1hYeDZRVFRxM29HR3RzNGo1UjlTRTJuMXY3cmRVMmxOekNlNVlsVHJlX01fdGM0b3JPZEpyem5fQ1VsTUgwZEkyUVg1RkEwLWRzMnZDbk9UV0Rxa3puWmRuNG56RjY4Q2Fka3ZRMEpPNHJZT2MwMVhGNnlwbmhadFdWY09QSk1uQy1IVHRtYVJsV1RKTzhjeVFWc3puREJZTldF?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 21 Dec 2026 21:50:41 GMT",
+      "imagen": ""
+    },
     {
       "titulo": "República Dominicana separó a más de 500 policías por \"corrupción\" en cuatro meses - Infobae",
       "fuente": "Infobae",
@@ -26,102 +122,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOajgxemY3eTFTVTRsdlhic0pma2F4LWp1UTJORHNfbG9sUGhNWHVyU2gySTRQeUU1djFVd096XzIwM2xxUVBGWG9WeTdKZDNDdmN1RVRJVGNRNXZIZFdiN0plQWVid1JFOV9nZjNXTlhuNk02REQyclRBWE5qZDRsT2Q2ZHBuaGxKVGxReVFPUGFYVWkwd1pqSkNpTjdtZWRDR1E2SmtkNkwzTEt6NGNYbTdUUE5iOHJMSC1JYVlzYTZuQUdNWG5wVzhIX29fcHB3SGR2cmN3Y29BYUM3dUNyNnp6RDFsd25oNXktc0VSX2tzcGkxM09LYkpmY2NoeUxYTXNKWV8wU2YzZUZzTWhrOHAybw?oc=5",
       "dominio": "news.google.com",
       "fecha": "Tue, 22 Dec 2026 13:53:49 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Dólar en República Dominicana: tasas de compra y venta para este 16 de diciembre - Hoy Digital",
-      "fuente": "Hoy Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkZjNjBJOXhVRFl4M0Q5NGtCLTlYQi1nSDNONGZicE1qMXBJVVI3M0haNUp1bTk1ajU5bGtUclEzSDhvcUcwT2hEMkhhZkdhelZlSGtRcVZqeHlIYV9FRWlVdXYycUh2UnZXb0VYSWRGRE9lUVN4YVBDRFI4enpCdGMzcTk5eTJOTENORk1Wb05nQTl3ZDFJak9DVkdyd3FI0gGmAUFVX3lxTE1kck1TSG9HaEF0UU5oSU56VFJKMnJ1b1V1elNpOVlLUE45NTMtMi1MSGFuZUZJSjIwTmppUmtuVFNhZHo3amVGa01xRmRJQWxiM0FTWWx2S3FHRklTWUFIYmlsS1hGZjFvVWF1VS1RcjVOVEZVZkUzeENVUkFmWE1GQ1Y5VndnckxEdEZhdDFmOEFJOGc1Nl9wM1JFYUhoTzUzT3R0NEE?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Wed, 16 Dec 2026 13:37:18 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "AES y TotalEnergies inauguran en República Dominicana la primera fase de un proyecto de almacenamiento de 552,4 MWh - pv magazine Latinoamérica",
-      "fuente": "pv magazine Latinoamérica",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb3RLV0dxQzcyRk5RYTNjZ3BTaTB6MGs0VkN6YV95UzRuZkNGV3ZiWldPaE1tZHZ3X1FwenBCck1yS1BVSzRCOElVdlM5YS05Wm1aNEpsN3NEYlhIbWszR0hWMjFPNTZ5dGdMVUdjRlFaT21pdUp2bTU0NkpncjNudV9ZaTR1THJxYUZvSlNmSVMyUjJkOWg4SHowSnJIdUY3aGFKY0gxWGRIeWduX1dFQTE3VmlpWGM5U1BDcnlSekVxV2YwQmtrczNBQWVtV2pLLV9NRmgtaUtaSE0xU2FGWjExbUtUUVgxQnB0QXM4a3pRZw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 21 Dec 2026 17:05:28 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Precio del dólar en República Dominicana hoy, martes 22 de diciembre: cuánto cuesta el USD a DOP, compra y venta - El Comercio Perú",
-      "fuente": "El Comercio Perú",
-      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUnVuQzFaMTdSX2RMQTRjX2dyRzB0V2lqNzNmamtScWxjUUNYTUE4X1BOSW5FUUhUWkdmSUk2cjRWQkh0NjZvTEhvek1FcEdiVXpEVjAzVWNnNHRlcmIweWxNelFRYkE4bjNnS1hBZ1ljRnFybDJpS3VDZy1ndm96QUxRY2ViRDVRcklqaXdtMUx6SHRpSXpvTUR3MDUtaGRTeG5CbkdWV1E1azExOU5FdE1fbG43ejBYejZwdlA1MmxuWVJjWDZYeXRiZHBIcVpRTkFlU0ZlV3ZwVjhtUmwwU2lfbXhWSmIteDBLZnNFaHBCYU9mQlY4MA?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 12:26:18 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana prepara plan nacional para recuperar la producción porcina en 2027 - Porcicultura.com",
-      "fuente": "Porcicultura.com",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGktU2hRLUZZTVJqMnNFNXdCWDhWOE54Sl9va3BLMk5oNm52RWlYTmNCZ2dDWkJjcWNNRGRUOUg3OVloTTZPRUJ1NlBGVkw1a3Rhd04zRzNhaEI1RC1tWlF5WWRsMG45TDd6YWo5YUlYYzI2ZzBGMTc3ZENhVk9nVVoxeld5RzVwaFlpZkJqMThCRHZJQ080bEZRX1hUQmd2UWxIQWRaRDRGZW1jWkYtV2FuLXFjLXZFcXpXT2JnX19NSnc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 21 Dec 2026 15:29:20 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Francisco Cervelli conduce a Águilas Cibaeñas al Round Robin dominicano - teleSUR",
-      "fuente": "teleSUR",
-      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yUW5lcVVzUnE2S2Z2TE5hTlItbmRTYVlrLW04bTJzRC1mWGdkRXVQT1FsLU5xemxmS3pISUx6dW1IcFRDSEMzckc4NW1paGRGM0ZPNTlqNHVtMmE4dnFvM1RWdWxJV1VUZVhRSi1CS1BHTHM?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 16:12:59 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Opciones gratuitas para disfrutar la magia navideña en República Dominicana - www.superregional.com",
-      "fuente": "www.superregional.com",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnJ2WWVaaWhtQXB0OTR3ajNZNWRSWWs5dmpocWJkeU9BazdtSTVjUDlOSDZ4allWYUNLNVZZZmUyaWw2QmNlOVJjTlFYTWpJdG5PRFRVWF9ySmdQakppeFVyTS1JdXYza2xCeHdXV1lRVk1Xc0pGX0FyYjYxUlRwdXUxc3h3QkhvR0NGY29ZdWktTFBNZ3paR2kxVklyZkxfRXhsSGw3Z0U5RDFLV0t4eE8xdlc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 17:00:28 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana restaura la Ciudad Colonial de Santo Domingo, la más antigua de América - AlbertoNews",
-      "fuente": "AlbertoNews",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSkZSUnA2Mk9hb2p1WWV0dDdtcVZXWmw2TWtiUG05QzRoUFh5SFBZdXBvQVhnRFA4bjdRUENPY2NrQlVETERyLS1BbElIZThfejFSVVJyeWwyNDhfbndYUFpMRUdpdTc1UXQ3TDBuYV94bzVNcnpNWXpPY0tPOU5XRGhzNzFxR1p1cUxyZUdYYlZFamg0U1d6MjY3SlQ0SlBOSnBTNHBZb0Y5RTN6Q09wLWk1VWo1aGF1SWlKVXhNczV0VmZmQ015Wlo1b1E?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 02:15:21 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "La autopista Duarte, la vía de comunicación terrestre más importante de República Dominicana, se ha convertido en “el corredor de la muerte” debido a los trabajos de ampliación, estrechez de puentes, reducción de carriles, escasa señalización. Pero si en e - Instagram",
-      "fuente": "Instagram",
-      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5OXdRWXhoWE1UVEprY3FteTdhbng5WUppQU12Z1FJandDdnRDekNWVlJYU1BKUTVqN2ludkJnSzg3anlKeURhSkpoX3ZxUmNKeWc?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 12:45:28 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Precio del dólar en República Dominicana hoy, martes 22 de diciembre - Ensegundos.do",
-      "fuente": "Ensegundos.do",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnJ1MHJLemNBMGZTYndhMUhCc3BhNlVXcmMzZm9RZG9XSVVrU2RnVFdTMnlZd25XYnZTUUJIdV9GVld6ZE9ESW1hNkNrVUZWRVc5b2JlTGNQRDZuOHl4TEpWbTRRcTkyM2J2RERvc1NrUDg4TmZVd3ZnNl9Zd3dINzJCZ3ZNNE9PSmt2SlAtbUh5OFhZOXlERHRBVmdtYjJpbElz?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 12:17:21 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana registra dos muertes por rabia humana en lo que va de 2026 - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeThGOTUwTFN4OWNMbTY5UkRDMl9sUlZFbFBwOFVRZnVOSDFUZ2I3WHIzbHZBZHNxZEZEdTJqU1gzSUdWbFpCSUlIY3RNRmJZYXdIaF9XNEprX3k5Sk0zdUJqaks1OWV4cVl1bVJ6OXV0Mmp5WDlXeDh0Uk1tOWQxM1l4NmdzUG5TZ0ZqVFNOM2EydFNOQnFyVWRhM3doUFdEMmhFWnJMYXRwN1Z4R3RIRkkzVlFvcU95eGpJT1RJNlQyYzBHc1p1dktjb0R3STZ2ZkHSAewBQVVfeXFMT3pTN3d0SWQtUXRMTHFaYWpRRVRfOGxISUFJX2JsekFWWG5HbjVLSm9LQWdUb0ZpM1hkUDFEcXB6Y3BmcFN2UnJPMW1kYUdLVHJlOXZCVGtIZzVPOTJ5Z3JMcFFZWDNGVS1qUFRLNks1dWFXTkpxY2lpNlU1SlM4QmFCWVRpbDBSajQtSGYxY2tnNjdkY1RHeFY3T1hNT2NhRERxVVh6Ml9PZ1MzYTRJdEtmU1hydmpQbkxvdXc1VlhKLXVEQ2NUa0MtajItM1ctR3VyQ09nRGRtNTZNZzhPMVlmZEUzOTlBd3BNZi0?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 14:37:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Los presidentes de Panamá y República Dominicana asistirán a la reunión del Escudo de las Américas en Florida - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMmxwY2Q3U0NzYUhIVEkzWTNCNHZTRENMUjhjTGp6UFZMSWUzbThLNU5xU3dMdzBBTTUwdS1xcHhrUjBfMmlNVlVoOUY1V1BhT0xtYVRmSjEzV2JPTzZoZzhuZlVQUGg5ekhpUW9tb3dmSmRsUktlem5SNnRLYzViaEctM1JDZS1FelliSHlLb1NGRlV4eDdDUGl3UHloVi0xeFg2N0l4TWJ2dVVZSktCUExaeF9XcHZjM3ZsSGtiOVQwYmpST1F1OTdTWlZpZXY1WXV4cE9zTDdoVlRzUWZHSXBaOVFBSkJrYnFfQ0Qxazc4U2ZzQkV3VUJR0gGUAkFVX3lxTFBNTnZVdmtxSVJHTW9lcWNLX19sMTZCQ2Q2SVNvTUVQT2Foa3dpMU5sQ0pNbTBKZ05FR0dkN3dUYmdSUU5JdjNnWHQwSnVsdjVTcHE1QmlNSDRHdV9OZnZKVldhS1dpYXpOZS01WVBDTnJjT2ZGYVRhQVpIU0VZMlAtenp1VldlaWtSTW5wWEdyaFRTYm5BTk94aG1zUmR1anBJOFQ5NFduUzM5cFhnT2xOTmhYTllDaFYyRm9VakZMdVhFZ0FVall1ZmdZLV9YbHZYUHVWczA5R3RKUTU1cWM4UEVkeEw5dG5Nek1tX2RZU2tfbGNxT3p2eXlQN3JneUYxSTZNczBVT3VHN0Z4eE53Z1B5Uw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 02:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Euro hoy en República Dominicana: cotización de cierre del 22 de diciembre - Infobae",
-      "fuente": "Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM09GYnVsa1VWVXZCMWhsY2tnZV9DaW52OUNLZlJfUkpEb1FpaWxFZkJVeGZlcnNQNmtuTXFOWmlmcDliQ0NGQnl3SU1zTzdBXy1rSURacjJNMHJ6b3huSmc1SVVNeTRCVXdESVhBLVkyS1hwZk5KT0ZRYkpITU5lc2t0QVlYY3FxTEwwdU5kQ0ZZU29yZlk2dDFibVRKR1FHR3dUVy1MclNxTjRkTDV1MUtzSF9GRkNVN1HSAdQBQVVfeXFMTXVJemZTRFo0UGpqS2VOWGFEWkZlamNEeDA3andRN0YxQVpPVk4tMlYxNDN6aEZfdEpXVlJFVkV5QzFmSkN1NFh1d21Mc01nSUhtRVhKalp5VU9MMkgxTTMyUkM4Q2VrZWdaU2N5ZGF5bmVuYjI3NUNrSlo2SGxkTHJfQmtNcXppZlpHSWZHbHZQX3d1SzF0MTZEMmRHNDd1eHItVFZteXRid1ZZUVhTQ1dZdkRKZjVqMWVrUHd4a2ZidFR1Rlp5VVFIWGVzMUoxZWQ4VVo?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 19:16:00 GMT",
       "imagen": ""
     }
   ]
