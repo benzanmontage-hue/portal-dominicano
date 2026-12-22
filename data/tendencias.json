@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T12:05:20.883777-04:00",
-  "hora": "12:05",
+  "updated": "2026-12-22T12:15:45.916085-04:00",
+  "hora": "12:15",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "manuel rocha",
+      "trafico": "100+",
+      "noticia": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+      "enlace": "https://apnews.com/article/miami-cuba-espionage-spying-state-department-666b19eddc030b37dfd6340548b527d5",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSL5wcrMvUv1eZEoKM4ulOeymMHwBU0Tvdxhms7D6jCiD2D60VkuqZhbKpef9g"
+    },
     {
       "termino": "sorteo extraordinario de navidad",
       "trafico": "200+",
@@ -43,9 +50,9 @@
     {
       "termino": "clippers - nuggets",
       "trafico": "200+",
-      "noticia": "Nikola Jokic News: Double-double in blowout win",
-      "enlace": "https://www.rotowire.com/basketball/headlines/nikola-jokic-news-double-double-in-blowout-win-544990",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8pKHbEVQGfDsAK7nVll7n3LPaAq_lfyvD6nmGuB4Wj8cLTqqT4smUjXYijbI"
+      "noticia": "Aaron Gordon took his Nuggets trade  personally :  Looking to kill Denver every time we play",
+      "enlace": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEk9O1hjk9R1jJ1_jFbTnUIaIWXRVXt3urztAFKDvJcq5fsKKHN43gSjeY8uU"
     },
     {
       "termino": "timberwolves - suns",
@@ -67,13 +74,6 @@
       "noticia": "Luka Doncic News: Nets 39 points with five treys",
       "enlace": "https://www.rotowire.com/basketball/headlines/luka-doncic-news-nets-39-points-with-five-treys-544961",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq8ChpeqBL3R8utH0TGkRQOcwO1ticgaP_gTd4nrh7NStfGKaBHbyihHhV0cI"
-    },
-    {
-      "termino": "aguilas cibaeñas",
-      "trafico": "200+",
-      "noticia": "EN VIVO: Leones del Escogido vs. Águilas Cibaeñas",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-escogido-vs-aguilas-251797",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTNDauLWp-hcPr8s4Nb5e-EoxeVaUQKObHTSK1EM-t-xGqjFNVs5D79WSMUZY"
     }
   ]
 }
