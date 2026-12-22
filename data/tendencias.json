@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T16:47:57.379184-04:00",
-  "hora": "16:47",
+  "updated": "2026-12-22T16:58:25.995056-04:00",
+  "hora": "16:58",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "navidad",
+      "trafico": "1000+",
+      "noticia": "Comprobar Lotería de Navidad 2026: los números premiados del sorteo, la pedrea y la última hora en directo",
+      "enlace": "https://www.lavanguardia.com/loterias/20261222/11714688/loteria-navidad-2026-el-gordo-comprobar-numeros-en-directo.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvIsdi3BWhpPkOq-Oci3O9smvBq1RURbfNxdURU3TK12sPbam7v2t1DLuvdgY"
+    },
     {
       "termino": "fraude",
       "trafico": "200+",
@@ -20,8 +27,15 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLNfrKZxAkFYC35YNHEushWK5gsC_Odt1e_3_Au4RsZux9eLqUuNu7Z8PTkoQ"
     },
     {
-      "termino": "acd media",
+      "termino": "richard portnow",
       "trafico": "100+",
+      "noticia": "The Sopranos  Star Richard Portnow Dies By Suicide at 79",
+      "enlace": "https://www.tmz.com/2026/12/21/richard-portnow-dead/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFpS8izihTBlcJbb47yy-ZpgZpGyBINAURrGSEPuUcPrt8occzT_pRXU4VY74"
+    },
+    {
+      "termino": "acd media",
+      "trafico": "200+",
       "noticia": "Indotel aprueba uso del Canal 3 a favor de ACD Media: Telemicro califica de ilegal la decisión",
       "enlace": "https://listindiario.com/entretenimiento/tv/20261222/indotel-aprueba-canal-3-favor-acd-media-telemicro-califica-ilegal-decision_934647.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQivbS4hsFUUfCYO4KCcNHKWgokWugJ_2EH7GRkabbvhdHFbhFOvO0MV-JgzUM"
@@ -48,13 +62,6 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCfDUQ6J9U_orOlBzXa6RWIobeNnyG2Oed4Qcfon4oLRmNN8i0AYd6RZqF3DA"
     },
     {
-      "termino": "sorteo extraordinario de navidad",
-      "trafico": "500+",
-      "noticia": "Comprobar Lotería de Navidad 2026: los números premiados del sorteo, la pedrea y la última hora en directo",
-      "enlace": "https://www.lavanguardia.com/loterias/20261222/11714688/loteria-navidad-2026-el-gordo-comprobar-numeros-en-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvIsdi3BWhpPkOq-Oci3O9smvBq1RURbfNxdURU3TK12sPbam7v2t1DLuvdgY"
-    },
-    {
       "termino": "ley mirabal republica dominicana",
       "trafico": "200+",
       "noticia": "“Si violenta la Constitución, no va”: comisión que estudia Ley Mirabal revisará proyecto artículo por artículo",
@@ -67,13 +74,6 @@
       "noticia": "Billionaire Lucy Guo is paying for strangers  Christmas wishes, from rent money to Botox",
       "enlace": "https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROjHa0Cybr9ASa5NZMW86PLLqvy0pZjPVs32EFiT03Tgq9x6AEQFwQSNilZ8g"
-    },
-    {
-      "termino": "tiempo",
-      "trafico": "1000+",
-      "noticia": "¿Lloverá en Nochebuena y Navidad? Esto dice el pronóstico",
-      "enlace": "https://www.diariolibre.com/planeta/clima/2026/12/22/clima-en-rd-como-estara-el-tiempo-en-nochebuena-y-navidad/3756253",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPlBIC6_nURMjNGXq1KqF2q0KqPHY1lZkTrcGAQ5PO7Me_HI-W8b1zDOhE8aY"
     }
   ]
 }
