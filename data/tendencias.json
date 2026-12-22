@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T07:01:55.049814-04:00",
-  "hora": "07:01",
+  "updated": "2026-12-22T07:12:35.976759-04:00",
+  "hora": "07:12",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "clima",
+      "trafico": "10000+",
+      "noticia": "¡Saquen los paraguas! Prevén lluvias en Puerto Plata y otras seis provincias de la zona norte",
+      "enlace": "https://elnacional.com.do/nacionales/sistema-frontal-producira-lluvias-7-provincias-porcion-norte_589334.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSS4ocu_D84B1TcwMJl9lT4sRq8h_sPfHqX5BRShcq5KWqRIUyaVsnTPs0lGfQ"
+    },
     {
       "termino": "vladimir guerrero jr.",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "San Antonio overcome Wembanyama absence to beat Milwaukee",
       "enlace": "https://sharjah24.ae/en/Articles/2026/12/22/KMR5",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rb1FRX6Lr8ump0m5qqT9Dd4Z-2aOrHLHdvr63T5LaDPFi7AcI4M_jk_RLiw"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "200+",
-      "noticia": "Wind storm could delay flights Monday at San Diego International Airport",
-      "enlace": "https://www.sandiegouniontribune.com/2026/12/20/wind-storm-could-delay-flights-monday-at-san-diego-international-airport/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW9ISFKR2fwwwq2G7_LlJWgEYtHIa0CuwL0xWpR8bE9FDiJcjVDSDXHS3Cfrg"
     }
   ]
 }
