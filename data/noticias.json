@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-22T00:18:40.462404-04:00",
-  "hora": "00:18",
+  "updated": "2026-12-22T00:29:06.717117-04:00",
+  "hora": "00:29",
   "fecha": "22/12/2026",
   "total": 15,
   "noticias": [
+    {
+      "titulo": "Seis medallas para República Dominicana en el Mundial de Robótica - Listín Diario",
+      "fuente": "Listín Diario",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYnZLTk5td3VrTzFCcVhISnNxTjdtUWh3b09VQ09RczM2ZlZsV2FfcEJQZ1ZpUWlBMkJsZ0ltSmRUSXNyN0JwT1RpYWRmY3E3TXBicTFKTE1jc29hYU82dnp4dHRiSC1LRTRUYmlUS1M4Y3dwOGFqWmQwc2ppblE2OFk1aEVrRk9UVjZhSWRfeGp4ZjdqRW9VenZHV3lrVkY4NVYtT3NkdzR3TnlxcDZR0gG0AUFVX3lxTFBXZ2NNeERMcm0wdnFkUU4yZlhfdWt1cndRVDVZWGkyV0VfYXZjLVN3SzF6OGpLa1haWEt4VTc1LXNEWml3UU9FbDRQSFEtVGg5alc0OEZxOU5JQUliUkQ3MGl3RXFEVTdmNUtWcHdib0ZJVVR5eXM0Tkw1M0RiUTI1ZlVhZTVVYlh3NnhoLWJQaXFNMGVwNUxlZG04VU9jZ0ZMMVluRU5jUDVTVm5OcFZ5akJhUA?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sat, 19 Dec 2026 18:16:01 GMT",
+      "imagen": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+    },
     {
       "titulo": "Del legado indígena al merengue de Johnny Ventura: la historia del lerén - Diario Libre",
       "fuente": "Diario Libre",
@@ -11,6 +19,30 @@
       "dominio": "news.google.com",
       "fecha": "Mon, 21 Dec 2026 15:49:00 GMT",
       "imagen": "https://resources.diariolibre.com/images/2026/12/21/leren-navidad-dominicana-y-su-importancia-en-la-gastronomia-a9605526-focus-0-0-1200-675_wam.jpg"
+    },
+    {
+      "titulo": "Julio Iglesias reaparece en redes sociales tras años de escasa exposición pública - El Nuevo Herald",
+      "fuente": "El Nuevo Herald",
+      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11eHVXZjF2VVgwdHNJU1FDc3VpMGx4UDBGU2FBaWQ0VlY1VDY0cDZkLXJ4Z2Q3U2Y4dWlzdkktTmM1c1dQUFM1ZTFBYjQ5WlViRF9xTGVjUjIwcHJ5cldaUHNnaUZHdk1TbWE0UkZZQ0VTU2NPb3Q5SUo2T3NiUzjSAX9BVV95cUxNYV8wa09PakszekZOT2g2ZWRNRkpscmVaMUE1TS10X1czYjZ6UlBraS1mSUZDU2tkdDI0QXlnRjhsYXdjMk5BUzA2RTQ3a2VIWGFuN1dSVTRwZmdhaUVqN0dBdjlmYU9leTl2N3V6dGlEMFVVTzQ5WnF2RG9BLVpR?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 21 Dec 2026 02:11:38 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana: 93 feminicidios y 135 niños sin madre en 2026, el peor año desde 2020 - Infobae",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb0JGaXhaOU53Mjd0bHg5LURyemxyNkNBeWF0VEkwRm0tdXFnZVdUQ253TGhBWEhlMlZOODd5ZjBGeTZrM09IcjVVU3ZrOFNWSE9icHU2dE5lOHJxOEZ4bl9DbmV0MjhZQk84UVZ2MTBvbXA2dnAwWVlpM0JyZnNwMnVVX1dXc2JVRTRDdmQ0UG1wNnRDTWZNdFc3cnhkaExGbmdGbjhfSGtQZWpQS3RrY0dLS3MtVXI1Y0tmYk1TeFpyVjVlaFJzeXlzSkxJZkpodTJGbEpOU2NWcW1sMkNj0gH6AUFVX3lxTFBsYmJFQkVDOXpvS3NZeVNCYzJkRGF3dU9QUlhTU1V2QkNybFF5c2xtaWpEMVJ0SVFTRFBEamhjUHVmQ2Zid21Pc1Q1akVFMjBQMGpQNm91N2pwU1lvZzlqY28teHV6NWdWWmZtV1BiOWZRRnc4X0QxS2VBRFRZYjVwNHZzd21HbGVXV0NDRXZfeklxRkxsd3FVZEFTdGx3cWl6LTJpZWlYUGxXNmVKQ1hyd3NrdTZlTGg2UVhrTXh6QzM4LVhNNVJIcF9ESDZqR2t4ZU1UWVV5S3lnTGZOeXhsZzNVU0UxT0pZRzZKbElWWTNvRXRPbmFDcEE?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 22 Dec 2026 03:44:00 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "Precio del dólar en República Dominicana hoy, lunes 21 de diciembre: compra y venta, cuánto cuesta el USD a DOP - El Comercio Perú",
+      "fuente": "El Comercio Perú",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUkNNNGcySnI4VmM5UktuMS1NRTdvMWJMZnFWTkhjSVlNeG5paWN2d1F5TFVwMlBpd01ib21FLXhUMldOZEpwNmk2ZERNN2JMT1E5MmNCcUNPOUxSV1hYeDZRVFRxM29HR3RzNGo1UjlTRTJuMXY3cmRVMmxOekNlNVlsVHJlX01fdGM0b3JPZEpyem5fQ1VsTUgwZEkyUVg1RkEwLWRzMnZDbk9UV0Rxa3puWmRuNG56RjY4Q2Fka3ZRMEpPNHJZT2MwMVhGNnlwbmhadFdWY09QSk1uQy1IVHRtYVJsV1RKTzhjeVFWc3puREJZTldF?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 21 Dec 2026 21:50:41 GMT",
+      "imagen": ""
     },
     {
       "titulo": "República Dominicana Open Copa Cap Cana es elegido Torneo del Año 2026 por la ATP - Acento",
@@ -21,6 +53,14 @@
       "imagen": "https://media.acento.com.do/media/storage02/uploads/2026/12/Fernando-Hazoury-presidente-del-Consejo-de-Administracioin-de-Cap-Cana-OG.jpg"
     },
     {
+      "titulo": "Encuentran menor reportada como desaparecida en Santiago - Remolacha",
+      "fuente": "Remolacha",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWldmV3cwN01mRWlWSzcxV1RlSTRMVHpNSjJ1elM0Uld4Zzg1d0hfek0zamdiT3B4QWxqeWJIZkwxUURoLXNrQ3g0d2NDam02MnhCcE5iZXNSNDFxTUk2V0pLY0p2QkhubEtrUXNyZEJhcnhjU0RaZjROQ19ycFdOejlibmxiYy1OT0xGalVSOC3SAZYBQVVfeXFMT2dPMnZXVV9WYS1FV0Y2Z2N2LUpXQi1WMDd1VUdMT1JibXdKbmJtTV9ncWhSd3FZMVMtZ0VDQkdiWUc0eUFNNnBRWjBKR3ZCUDFyUTBrSHEyLXVhLUt5VElzYU1kOXhweVhFbVZqZkJvVVZ6MVMtX1oyU3ZZalNLRDZUQk93akMwaTY0WG5LcVBCUjIteGZB?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 21 Dec 2026 17:33:07 GMT",
+      "imagen": ""
+    },
+    {
       "titulo": "República Dominicana pone metas a sus embajadores para 2027 - El Nacional — La voz de todos",
       "fuente": "El Nacional — La voz de todos",
       "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLTBSZHBMeXlwdXJYRUE5emU0Y3RSMjFXU2ZrYldncG9nT3FkVnV2WnRMVFFtVjhrN0ZsQjdpVlBvT3Q0Ukd3UWI2dkZKNFBoU1FzV1pvQjBDcEh0X3dGc2RaVkJhYVNWaC1ieHZfdzd6NXQ4SW05b0s2NS1IQW1yLTFOQXdKVnh2Y0p3VVpWd3lVLXpKaFdFQVVKaHh2Z9IBowFBVV95cUxNOTJOZlNnaUNRb3dob2EtTFh4RDdTR1c1by1IaVo1MzhwTHFzenp2WEFZVF9sWFNLbEY3WW1XNG94U0Q4OFdCaTNqZGdzTW5nQ3g0VTh0MGUzNnlwdmxBQVlBZ0h0ckt3UDhZM3huTGhOY1U0SmdGbWxOT2ZBbGhvR2k2a2llbkU1OFU2NVN6R0tnT0VyangzTUE4MWI4dVQtX1FN?oc=5",
@@ -29,68 +69,20 @@
       "imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/20/6b27fbeb403f5.r_d.1023-682-5862.jpeg"
     },
     {
-      "titulo": "Abinader asegura PRM ha sido el partido “más pacífico y democrático” de la historia dominicana - El Nuevo Diario",
-      "fuente": "El Nuevo Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmhYZ3g0eUVQb2tDYS1pNWlUMS13TVhYekstd2hsSzZwSC1VQU93ajRfM0VSdHE4XzJySTg0Rk9vUjc4SXY3YUc1V0FYVllYVXQtVlF5QXhzMG9zR0FIVTNpRlRqOUxCeldYbVpFdlAyNVhsT1pTR0F3YU9ldUs1S1VkOFMtdjFzNFQzM0lDX05kNmhFRDZ6R25ray02Zy1pV0NZSG1ra2cxNGpucktaNjRkMnMxT254TTNuWUxvRQ?oc=5",
+      "titulo": "Trevor Bauer protagoniza expulsión y altercado con compañeros en República Dominicana - El Informador",
+      "fuente": "El Informador",
+      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmp0bHdiOVJzYk9NQXZ6YzVoMnpmUTdBaVJvQk5zM1pRRVZTbVhJSjRhcG9KdnV2U1hNU1JqSkU0QjdEd0tLM1ZPVFIwR0E3VWIyY20zd2F0ZzBLM3F0SWtEWjZJZDl2cFdtT1ppUFNvUXVqSElTQ0thd3doQnVXak1zODdualItemlaLVd4QzcwUENWVll4MEpBZk14VDRsbHBNN0ZGX29RVndBZWpYT1JWNWRKMkFNdTQ3bHlxOEFNTkJ4VDVMa1hFUGFrZFVEMjNVRzRB0gHbAUFVX3lxTE1nLVRFUUhEbGxGUlU2Z2VINWVkWUVscm5XYS1tTkw3ZjBYQjJ4TDc3dU02TWFuTkZuUVAyYnljNHpial96a0pSRnVjVlRDdXd5VVNJTzlLeVc3eHFVOUtuT2NvWEJXbnFtZEt0aWZTT0R5SjNkZlduZ1EwcFZodmwzbFN6ZUUyVXFGOE5iWC1sbElYdUhqdXNLU2dpVkNGS0E5cm1vMFdYUHg0RlIzZWFnS1g5YVY5UU5qNUgxTDJpWjJ3Qkotd25OWGtVVkdsaG9DdkxUUE85bVNLbw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Mon, 21 Dec 2026 23:39:07 GMT",
+      "fecha": "Sun, 20 Dec 2026 03:12:57 GMT",
       "imagen": ""
     },
     {
-      "titulo": "2026, un año marcado por tensiones entre EE.UU. y China que disputan liderar influencia en RD - Listín Diario",
-      "fuente": "Listín Diario",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTkRpbDN2QXNGMm9UbVVnWEJ2czR1Z2FCc3NLbTRJSXp4RzVSandnWU5QVlRZX0ZzdzVfSDRvUzRrbDl4Q21KdFltYTdzQU8zdW9sZGhxSWtQb1ZuTHQ4bXBQUWFRMXdvWGVGeW9WVEpEekphQXBrVW1yd0J6VUw3VnRzbVhubEhOSzZQQmZVaW96SkNTWUZIZlR4UnBrTE8zbkZ5ZEpNUDVIWVB1bGJCMmVPWGtmYUNaSHF2dGtnMlpCYVpybkstV3BOajFXbWN6S0hR0gHYAUFVX3lxTE9DX3ZGU3U3MEZoQlVnR0h4RVRSaFViRlhmdVJBMDRQUERDN3pES2N5UjBNUHk3UHg1MUI0a3hoT2ZCVlRmb24wSEdlcXB1RWNaYk1tbF9HaHNQbEV1SjhwRGxGblJqMmVwVE9GdmxrNEpVeHJkUjczd2JJb05nRlZzU1phYkZOQUhmN3ZoX0VTeW5VcDlNUnVZb01DaDZVYXo3UGJMbl8tMURtazV0NmNTcTlSSzFWM0E1YVczUFo0SU5hbElYNTJBQXJQOHJoQ3lFTkc5U200NA?oc=5",
+      "titulo": "¿Cuál es el destino favorito de los salvadoreños en El Caribe? - elsalvador.com",
+      "fuente": "elsalvador.com",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlRWUHBfSHA0WXl3cE1YWEpiLW5IZTlKTnhwRlhFdVR2X0hEOUg4UmprSWlnTmQtS19qSW1xdDV2SkxFMkd6TU1NNWVxSzQ1YnFpRnE3YkJfWWpIanZTZzFvSV9aald5S3oydzhyU1NKZEIycFZ0OFpJYnl4cGFOZ3lNaWVwaWhfQnhFQTF4UWMyQ1hCNUE?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Tue, 22 Dec 2026 04:00:00 GMT",
+      "fecha": "Tue, 22 Dec 2026 00:29:07 GMT",
       "imagen": ""
-    },
-    {
-      "titulo": "Clima en Santo Domingo, República Dominicana: ¿Cómo estará el pronóstico del tiempo mañana, martes 22 de diciembre de 2026? - Acento",
-      "fuente": "Acento",
-      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPek5iclFaNVpGNWpTUlJFOEtBRmNnOUlCT0V1TnBhWFFycUN6THdwTW9KX1dQOVJkaUFoamtQR005OGdEaEpTXzdMQUx0aGJEZEt3V1JUZ1pLeTZkRlF6UU93emV6RmxTQmc3Y3d5TjllU3NIX212R080cHhkTjcxSXJNNGFwX0JSV0dseWN4S2hoelIxY1FGd1A4RHh6UmFLeks4QjB3ZDJrdlRlZnI3Vk9nTEVPb3N0d2c4bkw1d1V6TUkwVHFfVW9ocDMxMUFUcWNrYllTQ05zZ2tmZFZVc1hwZUVJNnpZVkVjT0ROUHpSalNy0gH0AUFVX3lxTE96TmJyUVo1WkY1alNSUkU4S0FGY2c5SUJPRXVOcGFYUXJxQ3pMd3BNb0pfV1A5UmRpQWhqa1BHTTk4Z0RoSlNfN0xBTHRoYkRkS3dXUlRnWkt5NmRGUXpRT3d6ZXpGbFNCZzdjd3lOOWVTc0hfbXZHTzRweGRONzFJck00YXBfQlJXR2x5Y3hLaGh6UjFjUUZ3UDhEeHpSYUt6SzhCMHdkMmt2VGVmcjdWT2dMRU9vc3R3ZzhuTDV3VXpNSTBUcV9Vb2hwMzExQVRxY2tiWVNDTnNna2ZkVlVzWHBlRUk2ellWRWNPRE5QelJqU3I?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 21 Dec 2026 17:00:08 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana vibró con Marileidy Paulino, reina de las pistas en 2026 - Acento",
-      "fuente": "Acento",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTnVVSGZUcHVKdVduVVktMDItQ2JnNEprMmk1SlpkZGNGVVlOZ0N5QUlyR3NvT1BUVS1HQ1ROVEhWTWtNcllCUWpSZXptT1h1eXRhbTBpcDV5ajlDZlhGeE1lRnpZbGZPazRmWTUzYzhkSzBZajJhMGI4VzM5Wm90QmVRMWtCYW5obzNaMU1FVm52OXNOV1JvbU1oNDVDMnhVNXpMVU8yRDFDZDhUbkxXNURjV0E1TUVuRjlvNdIBvAFBVV95cUxQTnVVSGZUcHVKdVduVVktMDItQ2JnNEprMmk1SlpkZGNGVVlOZ0N5QUlyR3NvT1BUVS1HQ1ROVEhWTWtNcllCUWpSZXptT1h1eXRhbTBpcDV5ajlDZlhGeE1lRnpZbGZPazRmWTUzYzhkSzBZajJhMGI4VzM5Wm90QmVRMWtCYW5obzNaMU1FVm52OXNOV1JvbU1oNDVDMnhVNXpMVU8yRDFDZDhUbkxXNURjV0E1TUVuRjlvNQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 21 Dec 2026 07:00:30 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Saxofonista dominicana lleva ritmos caribeños hasta la plaza de San Pedro en el Vaticano - Acento",
-      "fuente": "Acento",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdkkzZjZadEJ4TWpIOGRScjJ0anc5eklIQlhKN2NEaG5oWTNIWldJM2NCZlh0c2lvcGcxRUJTc0h3TE13eGVMc3JqUm9PM2ZUSEtSelN3cG5pUFIwYzdZazNxTk0yaDhKX2J3aWZlbXl2azZXcU5qcnRBeW5fcXNoNlJtRXpud0NoTGtQUVBmR29ZMmhINExhT0M4TEQyZWtkQ0t5c2M5djZlQWpjYUdnOGd2RUdTV0ktWTdsWmVpZEI3TkRaRUttWUFqSdIBywFBVV95cUxNdkkzZjZadEJ4TWpIOGRScjJ0anc5eklIQlhKN2NEaG5oWTNIWldJM2NCZlh0c2lvcGcxRUJTc0h3TE13eGVMc3JqUm9PM2ZUSEtSelN3cG5pUFIwYzdZazNxTk0yaDhKX2J3aWZlbXl2azZXcU5qcnRBeW5fcXNoNlJtRXpud0NoTGtQUVBmR29ZMmhINExhT0M4TEQyZWtkQ0t5c2M5djZlQWpjYUdnOGd2RUdTV0ktWTdsWmVpZEI3TkRaRUttWUFqSQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 21 Dec 2026 10:00:21 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "Santo Domingo tendrá menos de 11 horas de luz solar al día: comenzó el invierno - El Nacional — La voz de todos",
-      "fuente": "El Nacional — La voz de todos",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQk5abGp5blFKN24zaVcwcVV0VFFqRlR2QW9HUHc3VjV6Zi1LY0tXbVZtd0pmYWh4NEU4UzE5TzBEQmxKX3d5TExxMGFiWkIyZkZyTXA3RTZaNU8wQy15eVVWd3cxTXdacWtxN3l5ZUhPNUhSVndnRTlMQjg4Q2JVdXVzS04xQW9QSmk1MFFlbGNYdG9qT1FseVZPR1lZRVlwcjl5aWNNZV9mcUlZOUHSAbMBQVVfeXFMTUlDWXlrcUVoQVgtT1Y4SjdTWXhBX0lBeTBIaDJmMktSN1ZFSlJpcXplUjcwak9nelAwR2dUR3dUQjhnZFBMZ01EbVFNN2NvUDdfbjl5NUJ2TXdQb2pnMjFOVnlBT2h6UG1NUTU3a2JCRlFYX2djRFV1WlpPNTJlWHVvZnFpYThXa29zX01NemVsUHZRdk11NzdmUjl0aVFzVmktUElIN0xQaFo1bUxGTUFNbjA?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 21 Dec 2026 22:30:34 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "¿Qué sabores de la Navidad dominicana están quedando en el olvido? - El Nacional — La voz de todos",
-      "fuente": "El Nacional — La voz de todos",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTRQTEdzZEkyYzBjUDNFVFNPblFhZS00T3NKY3g0Rzd0WGxMcnQydHRPX1NHSEdfLWk2bjVURHFLT0k1MkNqMk03WVJQUUVuUnBBVW1pUTZQa285aWpJeVBDYzJPTUt1QjhlMk96NHIwcWRXQnl4bHlNd2xvc0RpYzAzd2NJRnotejlfMzNXU2xmNmNqek5xcXFPRGd3UHfSAaQBQVVfeXFMTXVNNDRqMy1CMzJsXzh6ZGZrM1VoM1B4V0d5ZTM1U2U2VVVvcS1PSVFhbkVHTDNuNDVzeVhpdFpKRjVGWTZkcU1Uck45RVZzVDQxWWpWTFJrOXJycEJua0JGSVRXWjlKc2FrZUJVNlFuWDFYa2JDZk0yQks2dkkwdUFKNnlSZ2hTVlhMLS1BZ05jX2NCVHkyR0I2UkdaQ1hTbFUyTzA?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 21 Dec 2026 19:49:48 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "AES y TotalEnergies inauguran en República Dominicana la primera fase de un proyecto de almacenamiento de 552,4 MWh - pv magazine Latinoamérica",
-      "fuente": "pv magazine Latinoamérica",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb3RLV0dxQzcyRk5RYTNjZ3BTaTB6MGs0VkN6YV95UzRuZkNGV3ZiWldPaE1tZHZ3X1FwenBCck1yS1BVSzRCOElVdlM5YS05Wm1aNEpsN3NEYlhIbWszR0hWMjFPNTZ5dGdMVUdjRlFaT21pdUp2bTU0NkpncjNudV9ZaTR1THJxYUZvSlNmSVMyUjJkOWg4SHowSnJIdUY3aGFKY0gxWGRIeWduX1dFQTE3VmlpWGM5U1BDcnlSekVxV2YwQmtrczNBQWVtV2pLLV9NRmgtaUtaSE0xU2FGWjExbUtUUVgxQnB0QXM4a3pRZw?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 21 Dec 2026 17:05:28 GMT",
-      "imagen": "https://www.pv-magazine-latam.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.13.30-PM-scaled.jpeg"
     },
     {
       "titulo": "Los presidentes de Panamá y República Dominicana asistirán a la reunión del Escudo de las Américas en Florida - Infobae",
@@ -101,12 +93,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Detenidos por su color de piel en los operativos migratorios de República Dominicana: “No paraba de decirles que era de aquí, que era policía” - EL PAÍS",
-      "fuente": "EL PAÍS",
-      "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPSnE1V2tWeXJwT1l6VXlXMUJ5M1JNa29wZXphZDZGMTlJX1plSFFBZEkyZ3EwX2hOTHpZX294Q2FCNHNxNjhrMHBkNnJRM2FhcmpjWHdrd3RPdkhULVRmdm5RTTJLMk1lNS0zQ2lWZDFPX2FPY05maTE5eUp6NE9ES3F5THFSYV9RVGY1Mk5waW53R0MxNUNYelFXNll5ckszSWZlUGktU191N2J1OVJ5ck5MR0JXR3UyMGs3VGdidjA5dktLNkVoRzE1M3VCZkUyQ09KODkwUklqZi1uTnFFel9VMExwNDZFRWJwa2dZOHowd3UwbUVlZkVrbEhFSzNhVkFHMnZsemY4QV9VY2hRWmowTGR6dVXSAasCQVVfeXFMTU5Xc2pyVktnbFliNldGblF1Njg4MFRSeUd0ZE9FWHRsMUZHc0E0YmRSdTQ3OHhRNTVDTnJ6SVF1d0dqYVNtOW9zR2plQmJfckJibHZxdnc0VlNwTFluWmw3SDAwbGphaHRWVkxqdXhKT0lYN2NiMEtMMDh1NXF2WXZkc2xNN0djOUVBTWNUeGptVE4wVnR4RENhMzZtR0N3STV6dFZKMWR3ajdmeVhSQnVNc0d3Tk5VQURtcXBIYlR0eEgwbURyYmt3REU3THVkVzR5blVsVlFPNFROMzBjNTZkUS1YZVRZMWczZ3RfYjFadkdSck1DLUhsMlBFZV9TbUQ4RVJwUDZlNUZ5ekh4cVc1S3pIMS1VenlCOFNheVdYNEdGenRxa3BycTg?oc=5",
+      "titulo": "AES y TotalEnergies inauguran en República Dominicana la primera fase de un proyecto de almacenamiento de 552,4 MWh - pv magazine Latinoamérica",
+      "fuente": "pv magazine Latinoamérica",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb3RLV0dxQzcyRk5RYTNjZ3BTaTB6MGs0VkN6YV95UzRuZkNGV3ZiWldPaE1tZHZ3X1FwenBCck1yS1BVSzRCOElVdlM5YS05Wm1aNEpsN3NEYlhIbWszR0hWMjFPNTZ5dGdMVUdjRlFaT21pdUp2bTU0NkpncjNudV9ZaTR1THJxYUZvSlNmSVMyUjJkOWg4SHowSnJIdUY3aGFKY0gxWGRIeWduX1dFQTE3VmlpWGM5U1BDcnlSekVxV2YwQmtrczNBQWVtV2pLLV9NRmgtaUtaSE0xU2FGWjExbUtUUVgxQnB0QXM4a3pRZw?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "imagen": ""
+      "fecha": "Mon, 21 Dec 2026 17:05:28 GMT",
+      "imagen": "https://www.pv-magazine-latam.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.13.30-PM-scaled.jpeg"
     },
     {
       "titulo": "Decomisan casi 200 láminas de cocaína ocultas en recordatorios funerarios en República Dominicana; iban a Francia - LatinUS",
@@ -122,6 +114,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGktU2hRLUZZTVJqMnNFNXdCWDhWOE54Sl9va3BLMk5oNm52RWlYTmNCZ2dDWkJjcWNNRGRUOUg3OVloTTZPRUJ1NlBGVkw1a3Rhd04zRzNhaEI1RC1tWlF5WWRsMG45TDd6YWo5YUlYYzI2ZzBGMTc3ZENhVk9nVVoxeld5RzVwaFlpZkJqMThCRHZJQ080bEZRX1hUQmd2UWxIQWRaRDRGZW1jWkYtV2FuLXFjLXZFcXpXT2JnX19NSnc?oc=5",
       "dominio": "news.google.com",
       "fecha": "Mon, 21 Dec 2026 15:29:20 GMT",
+      "imagen": ""
+    },
+    {
+      "titulo": "República Dominicana restaura la Ciudad Colonial de Santo Domingo, la más antigua de América - AlbertoNews",
+      "fuente": "AlbertoNews",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSkZSUnA2Mk9hb2p1WWV0dDdtcVZXWmw2TWtiUG05QzRoUFh5SFBZdXBvQVhnRFA4bjdRUENPY2NrQlVETERyLS1BbElIZThfejFSVVJyeWwyNDhfbndYUFpMRUdpdTc1UXQ3TDBuYV94bzVNcnpNWXpPY0tPOU5XRGhzNzFxR1p1cUxyZUdYYlZFamg0U1d6MjY3SlQ0SlBOSnBTNHBZb0Y5RTN6Q09wLWk1VWo1aGF1SWlKVXhNczV0VmZmQ015Wlo1b1E?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Tue, 22 Dec 2026 02:15:21 GMT",
       "imagen": ""
     }
   ]
