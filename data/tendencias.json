@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-21T21:11:20.412384-04:00",
-  "hora": "21:11",
+  "updated": "2026-12-21T21:21:46.883074-04:00",
+  "hora": "21:21",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "weather tomorrow",
+      "trafico": "500+",
+      "noticia": "US: Watch weather forecast in run-up to Christmas",
+      "enlace": "https://www.bbc.com/news/videos/c8zxx613qq41o",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5d5pdpy89VEIx4_NM3AX-h3inbcR2yYbBCuz5gNZ1p4AhSuZyBrumlfH8-SM"
+    },
     {
       "termino": "hornets - 76ers",
       "trafico": "200+",
@@ -28,10 +35,10 @@
     },
     {
       "termino": "policía",
-      "trafico": "500+",
-      "noticia": "La Policía Nacional desvincula a 508 agentes por faltas graves y corrupción",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/21/cuantos-agentes-de-la-policia-han-sido-desvinculado-en-el-ano/3755545",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2sVLEptOS0ORG8SzQpoOd2_1YJtW2iJHKZhYT_RIzSDxh85yWKGoS-gqZ4x0"
+      "trafico": "1000+",
+      "noticia": "Director de la Policía explica por qué no negoció con atrincherados en la Ecológica",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/21/director-de-policia-explica-intervencion-en-ecologica/3755705",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnCILYGRrL2pHFOMEbngnG1QmRT6CVTwe7zHaK_A17lPCqBR2rts4vODVsyIs"
     },
     {
       "termino": "francisco cervelli",
@@ -67,13 +74,6 @@
       "noticia": "PLD reclama plan de contingencia ante posible epidemia de dengue en 2027",
       "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/21/pld-reclama-plan-de-contingencia-ante-posible-epidemia-de-dengue/3755549",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREayi1OCpeGjRjxwIlBcq70znpmotLgQd4TlasL7ZqcE3c5URbe863UadvzhI"
-    },
-    {
-      "termino": "deportación",
-      "trafico": "1000+",
-      "noticia": "Deportaciones no bastan para frenar inmigración irregular haitiana en RD",
-      "enlace": "https://hoy.com.do/el-pais/deportaciones-bastan-frenar-inmigracion-irregular-haitiana-rd_1112434.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXRkEL4MLlk5EdF4J_1yI0i_Tpjt4mbacJ0TvAG8zhfNPcGyVRXI5aPIEV73w"
     }
   ]
 }
