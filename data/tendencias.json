@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-22T00:29:05.085902-04:00",
-  "hora": "00:29",
+  "updated": "2026-12-22T00:39:30.559081-04:00",
+  "hora": "00:39",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "timberwolves - suns",
+      "trafico": "100+",
+      "noticia": "Devin Booker s 40 points lead Suns  late rally past Timberwolves",
+      "enlace": "https://www.cbssports.com/nba/news/devin-bookers-40-points-lead-suns-late-rally-past-timberwolves/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSMFsnvqytEuRQchdJ3IXlyeWFkIelU1xBv_6ydUkxH2RIZhf3ABBwPwHOHlk"
+    },
+    {
+      "termino": "heat - bulls",
+      "trafico": "100+",
+      "noticia": "Licensable picture: Roma, trasmissione tv  La volta buona",
+      "enlace": "https://www.reutersconnect.com/item/roma-trasmissione-tv-la-volta-buona/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRzZNOVQ",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdCHw2E3V7DG8kXwj4-Umtb1LHp1a2iW8IvbCgJlcIrL5I4xQZoYZ8jMHX8eg"
+    },
     {
       "termino": "ley mirabal",
       "trafico": "100+",
@@ -35,10 +49,10 @@
     },
     {
       "termino": "spurs - bucks",
-      "trafico": "200+",
-      "noticia": "Dylan Harper scores 30 as Spurs top Bucks without Victor Wembanyama",
-      "enlace": "https://www.cbssports.com/nba/news/dylan-harper-scores-30-as-spurs-top-bucks-without-victor-wembanyama/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6h81vGZjVqDB0sA2BvTbbN7ykZEJ0eixFEkZB7Xpyz4YRg2AIWrYFstLMnUU"
+      "trafico": "500+",
+      "noticia": "Stephon Castle has 25 points in win over Bucks",
+      "enlace": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/stephon-castle-has-25-points-in-win-over-bucks",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkdHJ2S9OyY_Gkh2JwHPty2AaWU8ExvlfO_52kZtqP14QjiUoxjMO6LJPOmxg"
     },
     {
       "termino": "weather tomorrow",
@@ -60,20 +74,6 @@
       "noticia": "New York Knicks vs. Cleveland Cavaliers Live Score and Stats - December 21, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261221_NY@CLE/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDDAxNxX4uvj4cl8xzNMQ_srK5ePWKHlD1zAteNfthZfP-BwaQrxnCq5-0fjY"
-    },
-    {
-      "termino": "nueva york",
-      "trafico": "100+",
-      "noticia": "Una tormenta durante la semana de Navidad amenaza a millones de viajeros con nieve, ventiscas e incluso tornados",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/20/clima-y-tiempo/tormenta-viajes-navidad-trax",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoiS0xHbS01Y5HO_LjKLwt7RYzQelAJhKIIbxaKNdU1s-V7yHtClCdvUOPfLU"
-    },
-    {
-      "termino": "policía",
-      "trafico": "2000+",
-      "noticia": "Abinader se disculpa con periodistas de RNN y califica agresión de inaceptable",
-      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/21/abinader-se-disculpa-con-periodistas-de-rnn/3755707",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkP1t-cgGiskYIMN2ilYE7n2MoQlvpcwkDTrs4A8Else6fh-jzXGuhDw_MAGE"
     }
   ]
 }
