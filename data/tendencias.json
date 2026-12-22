@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T19:56:26.235297-04:00",
-  "hora": "19:56",
+  "updated": "2026-12-21T20:06:49.209781-04:00",
+  "hora": "20:06",
   "fecha": "21/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -15,9 +15,9 @@
     {
       "termino": "policía",
       "trafico": "500+",
-      "noticia": "La Policía Nacional desvincula a 508 agentes por faltas graves y corrupción",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/21/cuantos-agentes-de-la-policia-han-sido-desvinculado-en-el-ano/3755545",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2sVLEptOS0ORG8SzQpoOd2_1YJtW2iJHKZhYT_RIzSDxh85yWKGoS-gqZ4x0"
+      "noticia": "“Una negociación ahí no cabía”, dice director de la Policía sobre incidente avenida Ecológica",
+      "enlace": "https://hoy.com.do/el-pais/negociacion-ahi-cabia-dice-director-policia-sobre-incidente-avenida-ecologica_1112506.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk6DR_EZEucwiC7odB1RBLQ1-bFvXmofg0bdR5YM7uNWg4ZZl60W0JjWWqGNE"
     },
     {
       "termino": "francisco cervelli",
@@ -48,6 +48,13 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRlDw85qdxvntmzUcVz1v-Dq0_m0UOzUxhypyqruXtwCklVjGZ2_MocL16rzY"
     },
     {
+      "termino": "ministerio de salud",
+      "trafico": "100+",
+      "noticia": "PLD reclama plan de contingencia ante posible epidemia de dengue en 2027",
+      "enlace": "https://www.diariolibre.com/politica/partidos/2026/12/21/pld-reclama-plan-de-contingencia-ante-posible-epidemia-de-dengue/3755549",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREayi1OCpeGjRjxwIlBcq70znpmotLgQd4TlasL7ZqcE3c5URbe863UadvzhI"
+    },
+    {
       "termino": "deportación",
       "trafico": "1000+",
       "noticia": "Deportaciones no bastan para frenar inmigración irregular haitiana en RD",
@@ -64,16 +71,9 @@
     {
       "termino": "águilas cibaeñas",
       "trafico": "200+",
-      "noticia": "¿Qué necesitan las Águilas para clasificarse y los Gigantes para sobrevivir?",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/aguilas-solo-necesitan-un-empujon-y-gigantes-rozan-el-precipicio/3754979",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz71qFEZt6BW4B5Zy3X_raH1en-u-_sW_VQ3Hz5kB3Te3GM0Fr4YpTkzD5GEo"
-    },
-    {
-      "termino": "daniel betancourth",
-      "trafico": "1000+",
-      "noticia": "Muere a los 46 años el cantante ecuatoriano Daniel Betancourth",
-      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/21/daniel-betancourth-fallecimiento-y-legado-en-la-musica-ecuatoriana/3755185",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkO6HrRbTZuBLB2fou49C3APAL4dJCZjNwg_tH4aK4O6Xs4CLF199Ikfmrt9Q"
+      "noticia": "EN VIVO: Águilas Cibaeñas vs. Leones del Escogido",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-escogido-251787",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDxpFCqTGFbCY03gfN2eOXW7VncrcRympMVK8qsmjCdHolIB3TsUtgN5FQX2M"
     }
   ]
 }
