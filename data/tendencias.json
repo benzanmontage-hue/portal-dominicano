@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-22T08:04:30.034957-04:00",
-  "hora": "08:04",
+  "updated": "2026-12-22T08:14:52.737194-04:00",
+  "hora": "08:14",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "weather",
-      "trafico": "200+",
-      "noticia": "Houston s forecast takes a sharp turn Tuesday. A bigger change comes next.",
-      "enlace": "https://www.yahoo.com/news/weather-news/articles/houstons-forecast-takes-sharp-turn-110000405.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJBf8qV-XF72vwYxCE2a71phVlpcg_dVpzyoj_uqnOIdnrS4XipzS6s5bdhlA"
-    },
     {
       "termino": "clima",
       "trafico": "20000+",
@@ -29,9 +22,9 @@
     {
       "termino": "clippers - nuggets",
       "trafico": "200+",
-      "noticia": "Nikola Jokic records double-double Monday",
-      "enlace": "https://www.fantasypros.com/nba/news/628402/nikola-jokic-records-double-double-monday.php",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQzNavi3dJ55LRLaKY8RnHITxruknaO9GOXojQodPEc13gV2ykxJ58vB1SMyo"
+      "noticia": "Denver Nuggets vs. Los Angeles Clippers Live Score and Stats - December 21, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261221_DEN@LAC/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBFlC3WS3VOy5tv1uT1EXcfowWYHKGnzSunzG0UC6JydfczRh2flOCO-4JueM"
     },
     {
       "termino": "timberwolves - suns",
@@ -63,7 +56,7 @@
     },
     {
       "termino": "aguilas cibaeñas",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "EN VIVO: Leones del Escogido vs. Águilas Cibaeñas",
       "enlace": "https://www.mlb.com/es/video/lidom-live-escogido-vs-aguilas-251797",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTNDauLWp-hcPr8s4Nb5e-EoxeVaUQKObHTSK1EM-t-xGqjFNVs5D79WSMUZY"
@@ -74,6 +67,13 @@
       "noticia": "Avengers: Doomsday  Interview: Evans, Hemsworth on X-Men, Patrick Stewart",
       "enlace": "https://variety.com/2026/film/features/avengers-doomsday-interview-chris-evans-hemsworth-russos-x-men-patrick-stewart-1236973642/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGB-EJzTiyDN7JEXV0ZHMwtTxghHroHB3pcI0z4QiAlpXbuy-M5qSli1DgzTQ"
+    },
+    {
+      "termino": "spurs - bucks",
+      "trafico": "500+",
+      "noticia": "San Antonio overcome Wembanyama absence to beat Milwaukee",
+      "enlace": "https://sharjah24.ae/en/Articles/2026/12/22/KMR5",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rb1FRX6Lr8ump0m5qqT9Dd4Z-2aOrHLHdvr63T5LaDPFi7AcI4M_jk_RLiw"
     }
   ]
 }
