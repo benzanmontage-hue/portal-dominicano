@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-22T00:49:55.951809-04:00",
-  "hora": "00:49",
+  "updated": "2026-12-22T07:01:55.049814-04:00",
+  "hora": "07:01",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "vladimir guerrero jr.",
+      "trafico": "100+",
+      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
+    },
+    {
+      "termino": "clippers - nuggets",
+      "trafico": "100+",
+      "noticia": "Nikola Jokic records double-double Monday",
+      "enlace": "https://www.fantasypros.com/nba/news/628402/nikola-jokic-records-double-double-monday.php",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQzNavi3dJ55LRLaKY8RnHITxruknaO9GOXojQodPEc13gV2ykxJ58vB1SMyo"
+    },
+    {
       "termino": "timberwolves - suns",
       "trafico": "100+",
-      "noticia": "Devin Booker s 40 points lead Suns  late rally past Timberwolves",
-      "enlace": "https://www.cbssports.com/nba/news/devin-bookers-40-points-lead-suns-late-rally-past-timberwolves/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSMFsnvqytEuRQchdJ3IXlyeWFkIelU1xBv_6ydUkxH2RIZhf3ABBwPwHOHlk"
+      "noticia": "Phoenix Suns vs. Minnesota Timberwolves Live Score and Stats - December 21, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261221_PHO@MIN/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1Qi7YvXnHTdoKTPC9JnQftpEPTLY4NbYhuHDvbubJ-OvQ_6Qywe-Rhjdt_hw"
     },
     {
       "termino": "heat - bulls",
       "trafico": "100+",
-      "noticia": "Heat hold off Bulls for 13th straight home win",
-      "enlace": "https://www.cbssports.com/nba/news/heat-hold-off-bulls-for-13th-straight-home-win/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6h81vGZjVqDB0sA2BvTbbN7ykZEJ0eixFEkZB7Xpyz4YRg2AIWrYFstLMnUU"
+      "noticia": "Heat 128-122 Bulls (22 Dec, 2026) Game Recap",
+      "enlace": "https://www.espn.co.uk/nba/recap?gameId=401910163",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiSmPT_fyM6fc_KCsMtQUXm4sgQFdPAMmWfqU3IhwlFxz37bSvA64DLP77A7A"
     },
     {
       "termino": "ley mirabal",
@@ -28,31 +42,31 @@
     },
     {
       "termino": "lakers - pacers",
-      "trafico": "500+",
-      "noticia": "Lakers seek fifth straight win as surging Pacers visit",
-      "enlace": "https://www.cbssports.com/nba/news/lakers-seek-fifth-straight-win-as-surging-pacers-visit/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6h81vGZjVqDB0sA2BvTbbN7ykZEJ0eixFEkZB7Xpyz4YRg2AIWrYFstLMnUU"
+      "trafico": "1000+",
+      "noticia": "Lakers edge Pacers for fifth straight win behind Luka Doncic s 39",
+      "enlace": "https://www.cbssports.com/nba/news/lakers-edge-pacers-for-fifth-straight-win-behind-luka-doncics-39/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSMFsnvqytEuRQchdJ3IXlyeWFkIelU1xBv_6ydUkxH2RIZhf3ABBwPwHOHlk"
     },
     {
       "termino": "aguilas cibaeñas",
       "trafico": "500+",
-      "noticia": "EN VIVO: Águilas Cibaeñas vs. Leones del Escogido",
-      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-escogido-251787",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDxpFCqTGFbCY03gfN2eOXW7VncrcRympMVK8qsmjCdHolIB3TsUtgN5FQX2M"
+      "noticia": "EN VIVO: Leones del Escogido vs. Águilas Cibaeñas",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-escogido-vs-aguilas-251797",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTNDauLWp-hcPr8s4Nb5e-EoxeVaUQKObHTSK1EM-t-xGqjFNVs5D79WSMUZY"
     },
     {
       "termino": "chris hemsworth",
       "trafico": "100+",
-      "noticia": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-      "enlace": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0Ywevn-LMz-d1kfojnFpSGN8xtXSi8kZV0AeoudK-YnBvUElgkuiy60Cu5Ok"
+      "noticia": "‘Avengers: Doomsday’ Stars and Russo Brothers on Honoring Patrick Stewart and the X-Men, How Parenthood Raises the Stakes and Prepping ‘Secret Wars’",
+      "enlace": "https://variety.com/2026/film/features/avengers-doomsday-interview-chris-evans-hemsworth-russos-x-men-patrick-stewart-1236973642/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGB-EJzTiyDN7JEXV0ZHMwtTxghHroHB3pcI0z4QiAlpXbuy-M5qSli1DgzTQ"
     },
     {
       "termino": "spurs - bucks",
       "trafico": "500+",
-      "noticia": "Stephon Castle has 25 points in win over Bucks",
-      "enlace": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/stephon-castle-has-25-points-in-win-over-bucks",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkdHJ2S9OyY_Gkh2JwHPty2AaWU8ExvlfO_52kZtqP14QjiUoxjMO6LJPOmxg"
+      "noticia": "San Antonio overcome Wembanyama absence to beat Milwaukee",
+      "enlace": "https://sharjah24.ae/en/Articles/2026/12/22/KMR5",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rb1FRX6Lr8ump0m5qqT9Dd4Z-2aOrHLHdvr63T5LaDPFi7AcI4M_jk_RLiw"
     },
     {
       "termino": "weather tomorrow",
@@ -60,20 +74,6 @@
       "noticia": "Wind storm could delay flights Monday at San Diego International Airport",
       "enlace": "https://www.sandiegouniontribune.com/2026/12/20/wind-storm-could-delay-flights-monday-at-san-diego-international-airport/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW9ISFKR2fwwwq2G7_LlJWgEYtHIa0CuwL0xWpR8bE9FDiJcjVDSDXHS3Cfrg"
-    },
-    {
-      "termino": "hornets - 76ers",
-      "trafico": "1000+",
-      "noticia": "Hornets hold off 76ers behind Coby White s late surge",
-      "enlace": "https://www.cbssports.com/nba/news/hornets-hold-off-76ers-behind-coby-whites-late-surge/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6h81vGZjVqDB0sA2BvTbbN7ykZEJ0eixFEkZB7Xpyz4YRg2AIWrYFstLMnUU"
-    },
-    {
-      "termino": "cavaliers - knicks",
-      "trafico": "500+",
-      "noticia": "New York Knicks vs. Cleveland Cavaliers Live Score and Stats - December 21, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261221_NY@CLE/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDDAxNxX4uvj4cl8xzNMQ_srK5ePWKHlD1zAteNfthZfP-BwaQrxnCq5-0fjY"
     }
   ]
 }
