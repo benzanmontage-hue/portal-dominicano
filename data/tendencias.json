@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T13:38:15.477063-04:00",
-  "hora": "13:38",
+  "updated": "2026-12-23T13:48:39.961343-04:00",
+  "hora": "13:48",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lotería real",
+      "trafico": "2000+",
+      "noticia": "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?",
+      "enlace": "https://hoy.com.do/vivir/loterias/loterias_1112581.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRse8iO8JMrYP7h0WdQmkZbK7WEjIguFN4Qn6u-K0SEAn8JJFxkuPr5Fqlc8lc"
+    },
     {
       "termino": "la real",
       "trafico": "200+",
@@ -27,11 +34,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBWnBYA_8bmlZjWbJ_Z_ETpYh9M_jAIPT6S1IQ34VGP2q8VKAb3ogyoDdnyH8"
     },
     {
+      "termino": "estafa",
+      "trafico": "200+",
+      "noticia": "Cuatro dominicanos condenados en EE. UU. por estafar a más de 400 adultos mayores",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/23/estafas-telefonicas-de-dominicanos-causan-perdidas-millonarias/3757206",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyN07EkeAHEd0ankOVed0MKpfzP_l_xtHSXjN9-h0-qtcJwPg_6jOTlOxlSD4"
+    },
+    {
       "termino": "2026",
       "trafico": "500+",
-      "noticia": "Iran Update, December 22, 2026",
-      "enlace": "https://understandingwar.org/research/middle-east/iran-update-december-22-2026/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVIJpn85ocsk0GS4SdX5Qc-bJQYbIiWcvCEcjK9Mq9ETHfoL1KvPmTmzNLHfs"
+      "noticia": "Our 2027 tech predictions (and how wrong we were in 2026) : Machine Gods",
+      "enlace": "https://www.npr.org/2026/12/23/nx-s1-6079963/our-2027-tech-predictions-and-how-wrong-we-were-in-2026",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaiTtxf9Sy6dwHp7iSkUZNicdBwB4F1ec49RjzlQpiGZ4edRH971CmIzkjWTo"
     },
     {
       "termino": "liliana rodríguez",
@@ -60,20 +74,6 @@
       "noticia": "Luis Chanlatte elimina salarios a miembros del Comité Ejecutivo del COD",
       "enlace": "https://listindiario.com/el-deporte/olimpismo/20261222/luis-chanlatte-elimina-salarios-miembros-comite-ejecutivo-cod_934747.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9iyJNoOmwQOm9wpIdAMN340Ss4FTYatfKVMvCYffZBIJF2wj1ZGL_nlLGOUk"
-    },
-    {
-      "termino": "christmas 2026",
-      "trafico": "2000+",
-      "noticia": "Tornado hits Jasper County: 1 dead, hundreds of homes damaged",
-      "enlace": "https://www.fox26houston.com/news/possible-tornado-jasper-county-1-dead-hundreds-homes-damaged",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbhIIEI337Qt1Wi5X9qh9Nb2ZHO508JJGkCzF0yhPocZMl256PytOemxVpJtg"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "200+",
-      "noticia": "High Wind Warning and Lake Effect Snow Warning Posted for Lewis and Jefferson Counties",
-      "enlace": "https://flackbroadcasting.com/news/high-wind-warning-and-lake-effect-snow-warning-posted-for-lewis-and-jefferson-counties",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzq9g6YQYLMiHZ4kEldFbhOfbqWYDhb3zxjH9z4RWK3glxjH7VgfkYrVbHzMM"
     }
   ]
 }
