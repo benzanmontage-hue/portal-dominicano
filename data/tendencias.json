@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T19:56:52.778403-04:00",
-  "hora": "19:56",
+  "updated": "2026-12-22T20:07:25.020981-04:00",
+  "hora": "20:07",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -14,10 +14,17 @@
     },
     {
       "termino": "arresto domiciliario",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Juez elimina arresto domiciliario y varía prisión preventiva a imputados del caso SeNaSa 2.0-A",
       "enlace": "https://listindiario.com/la-republica/justicia/20261222/juez-elimina-arresto-domiciliario-varia-prision-preventiva-imputados-caso-senasa-2-0_934670.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ37PYBrtc-y8nFVTy_pQTfYEdAO1zIfpfiO9iIKktzufDOrIbTYUZIlTBN28g"
+    },
+    {
+      "termino": "vehículo",
+      "trafico": "100+",
+      "noticia": "¿Renovó su marbete? 541,129 vehículos ya lo tienen y la DGII advierte que no habrá prórroga",
+      "enlace": "https://www.diariolibre.com/economia/finanzas/2026/12/22/renovo-su-marbete-la-dgii-advierte-que-no-habra-prorroga/3756302",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXD_vu352_JX0Dvx1XXuidL3wjT2-PhYfk4YZ4Vu9PEPPWugOMlvmwFwGw9Pw"
     },
     {
       "termino": "la suerte 6",
@@ -67,13 +74,6 @@
       "noticia": "Indotel aprueba uso del Canal 3 a favor de ACD Media: Telemicro califica de ilegal la decisión",
       "enlace": "https://listindiario.com/entretenimiento/tv/20261222/indotel-aprueba-canal-3-favor-acd-media-telemicro-califica-ilegal-decision_934647.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQivbS4hsFUUfCYO4KCcNHKWgokWugJ_2EH7GRkabbvhdHFbhFOvO0MV-JgzUM"
-    },
-    {
-      "termino": "sentencia",
-      "trafico": "1000+",
-      "noticia": "La revisión de la sentencia emitidas un juez de amparo",
-      "enlace": "https://eldia.com.do/la-revision-de-la-sentencia-emitidas-un-juez-de-amparo/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu8-_y2VYoiG0Ql9L4sv3dr0etyoYT82Jt42PCaRLSgSWO87F4Sn_Yim44JTM"
     }
   ]
 }
