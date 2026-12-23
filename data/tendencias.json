@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T20:07:25.020981-04:00",
-  "hora": "20:07",
+  "updated": "2026-12-22T20:17:51.525566-04:00",
+  "hora": "20:17",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rauw alejandro",
+      "trafico": "100+",
+      "noticia": "Artista puertorriqueño Rauw Alejandro confirma paternidad con emotivo mensaje para su hijo",
+      "enlace": "https://www.diariolibre.com/revista/musica/2026/12/22/rauw-alejandro-confirma-paternidad-y-celebra-navidad/3756605",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYyfPvEcmZSoOl8F2oZ5rNPifv8uWzLEZeoQSF6Ff2uSA_MaLCeFgKsDsaV50"
+    },
     {
       "termino": "vladimir guerrero",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "The Sopranos  Star Richard Portnow Dies By Suicide at 79",
       "enlace": "https://www.tmz.com/2026/12/21/richard-portnow-dead/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFpS8izihTBlcJbb47yy-ZpgZpGyBINAURrGSEPuUcPrt8occzT_pRXU4VY74"
-    },
-    {
-      "termino": "acd media",
-      "trafico": "500+",
-      "noticia": "Indotel aprueba uso del Canal 3 a favor de ACD Media: Telemicro califica de ilegal la decisión",
-      "enlace": "https://listindiario.com/entretenimiento/tv/20261222/indotel-aprueba-canal-3-favor-acd-media-telemicro-califica-ilegal-decision_934647.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQivbS4hsFUUfCYO4KCcNHKWgokWugJ_2EH7GRkabbvhdHFbhFOvO0MV-JgzUM"
     }
   ]
 }
