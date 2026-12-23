@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T10:51:46.239093-04:00",
-  "hora": "10:51",
+  "updated": "2026-12-23T11:02:08.308080-04:00",
+  "hora": "11:02",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "peaje",
+      "trafico": "100+",
+      "noticia": "El Gobierno ha aumentado el pago de los peajes en tres ocasiones desde 2025",
+      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/23/gobierno-ha-hecho-tres-aumentos-de-peajes-republica-dominicana/3756516",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6nHOCmMRBd4-6CfhqYREIH-AypBo9axosQO8IHvAklttxVC3VSqVGNbQwysU"
+    },
     {
       "termino": "jeremy peña",
       "trafico": "200+",
@@ -43,9 +50,9 @@
     {
       "termino": "josé luis rodríguez",
       "trafico": "500+",
-      "noticia": "Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada pérdida: “Aún no podemos creerlo, nos dejas el corazón roto”",
-      "enlace": "https://es-us.vida-estilo.yahoo.com/liliana-rodr%C3%ADguez-lilibeth-morillo-rotas-132442996.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVZos6y5devW7HK3RCwQJr5wzCkDwidOlN_upcqCPFAX4sevvaia0AL8rmVEw"
+      "noticia": "Hijas de José Luis Rodríguez  El Puma  están de luto:  Nos dejas el corazón roto",
+      "enlace": "https://www.univision.com/famosos/hijas-jose-luis-rodriguez-el-puma-liliana-lilibeth-morillo-luto",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxLv6tiNjKARaGZZYnrUCwOww_508TqwvwrHBJaDU0A1VpNWck7XaeWrGOkes"
     },
     {
       "termino": "leody taveras",
@@ -64,16 +71,9 @@
     {
       "termino": "thunder - pistons",
       "trafico": "500+",
-      "noticia": "Ausar Thompson News: Dishes career-high 13 assists in win",
-      "enlace": "https://www.rotowire.com/basketball/headlines/ausar-thompson-news-dishes-career-high-13-assists-in-win-545151",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRT3aGP8TNqaKJuSmCyIjw-ToDZuW6eLHdWIzooA_QnpPAJT0KJ6aeyTj0TiI"
-    },
-    {
-      "termino": "numeros de hoy",
-      "trafico": "200+",
-      "noticia": "Quintos premios del sorteo de la Lotería de Navidad 2026: ¿dónde han tocado?",
-      "enlace": "https://as.com/actualidad/sorteos/quintos-premios-del-sorteo-de-la-loteria-de-navidad-2026-donde-han-tocado-f202612-n/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvL2iFpVVPw7WVj4bSswYXL_4rtRu7EOq9ipAQFFZWQ6NnSURzPhIZQpvasxw"
+      "noticia": "Detroit Pistons vs. Oklahoma City Thunder Live Score and Stats - December 22, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261222_DET@OKC/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXa0kM59o-vGzKNX54yZ--ZGDVMl7uFtDWMERDeZOYaJ9HJtwLSQ4AH9DG-DY"
     }
   ]
 }
