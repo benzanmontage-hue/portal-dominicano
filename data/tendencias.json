@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-23T17:27:35.662498-04:00",
-  "hora": "17:27",
+  "updated": "2026-12-23T17:37:56.733972-04:00",
+  "hora": "17:37",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "presupuesto",
+      "trafico": "100+",
+      "noticia": "Los ayuntamientos tendrán  su Navidad  con RD$10,000 millones para 2027",
+      "enlace": "https://elnacional.com.do/nacionales/ayuntamientos-tendran-navidad-rd-10-000-millones-2027_589587.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkGgB10I3Wi6x0yRIWSWRElDVYrux5q2yzIen1moIgupsmmFyt0i9DvqGUAFE"
+    },
+    {
       "termino": "wily peralta",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Lo que debes saber sobre el Draft de Reingreso de LIDOM",
       "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17671400/lidom-lo-que-debes-saber-draft-de-reingreso-round-robin",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw9ts-9CuNQjN-748rFxeWLIqAOuChMAalIbBehVt6U8xC7smwtOlW8XMh4P8"
@@ -57,9 +64,9 @@
     {
       "termino": "estafa",
       "trafico": "500+",
-      "noticia": "Cómo evitar la estafa del depósito para entrar en Argentina",
-      "enlace": "https://www.diariopanorama.com/noticia/577248/como-evitar-estafa-deposito-para-entrar-argentina",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqQEdcB1BAcK_XOemGpyTnDw3aQqQID8FIk0UcJnePV3mB_r1Oof9aVNNIwPM"
+      "noticia": "Cuatro dominicanos condenados en EE. UU. por estafar a más de 400 adultos mayores",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/23/estafas-telefonicas-de-dominicanos-causan-perdidas-millonarias/3757206",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyN07EkeAHEd0ankOVed0MKpfzP_l_xtHSXjN9-h0-qtcJwPg_6jOTlOxlSD4"
     },
     {
       "termino": "2026",
@@ -67,13 +74,6 @@
       "noticia": "Who was the best CEO of 2026?",
       "enlace": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjbfBmysM1yb-bykOULvSEJEJHhm_v-2P8YSrnSpvY6BtsL_Ef0WcufpPpC6Y"
-    },
-    {
-      "termino": "peaje",
-      "trafico": "500+",
-      "noticia": "El Gobierno ha aumentado el pago de los peajes en tres ocasiones desde 2025",
-      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/23/gobierno-ha-hecho-tres-aumentos-de-peajes-republica-dominicana/3756516",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6nHOCmMRBd4-6CfhqYREIH-AypBo9axosQO8IHvAklttxVC3VSqVGNbQwysU"
     }
   ]
 }
