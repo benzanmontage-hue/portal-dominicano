@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:56:36-04:00",
+ "updated": "2026-12-23T00:06:57-04:00",
  "temporada": "2026",
  "inicio": "2026-10-15",
  "fin_regular": "2026-12-22",
@@ -73,51 +73,6 @@
   }
  ],
  "juegos": [
-  {
-   "id": 851467,
-   "fecha": "2026-12-12",
-   "hora": "16:00",
-   "estado": "Final",
-   "detalle": "Final",
-   "visitante": "Tigres del Licey",
-   "visitante_id": 672,
-   "carreras_v": 6,
-   "local": "Leones del Escogido",
-   "local_id": 671,
-   "carreras_l": 7,
-   "estadio": "Estadio Quisqueya Juan Marichal",
-   "serie": "Regular Season"
-  },
-  {
-   "id": 851547,
-   "fecha": "2026-12-12",
-   "hora": "18:00",
-   "estado": "Final",
-   "detalle": "Final",
-   "visitante": "Gigantes del Cibao",
-   "visitante_id": 670,
-   "carreras_v": 6,
-   "local": "Aguilas Cibaenas",
-   "local_id": 667,
-   "carreras_l": 8,
-   "estadio": "Estadio Cibao",
-   "serie": "Regular Season"
-  },
-  {
-   "id": 851420,
-   "fecha": "2026-12-12",
-   "hora": "19:30",
-   "estado": "Final",
-   "detalle": "Final",
-   "visitante": "Estrellas Orientales",
-   "visitante_id": 669,
-   "carreras_v": 9,
-   "local": "Toros del Este",
-   "local_id": 668,
-   "carreras_l": 6,
-   "estadio": "Estadio Francisco Micheli",
-   "serie": "Regular Season"
-  },
   {
    "id": 851510,
    "fecha": "2026-12-13",
