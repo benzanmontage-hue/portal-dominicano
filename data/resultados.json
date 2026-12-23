@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T20:59:19.049033-04:00",
+  "updated": "2026-12-22T21:09:42.425069-04:00",
   "fecha": "22/12/2026",
-  "hora": "20:59",
+  "hora": "21:09",
   "total_juegos": 53,
   "juegos": [
     {
@@ -43,11 +43,11 @@
       "compania": "Nacional",
       "juego": "Lotería Nacional",
       "numeros": [
-        "81",
-        "25",
-        "99"
+        "46",
+        "37",
+        "16"
       ],
-      "fecha": "2026-12-21T04:00:00.000Z",
+      "fecha": "2026-12-22T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d47c"
     },
     {
@@ -332,11 +332,11 @@
       "compania": "Anguila",
       "juego": "Anguila 9:00 PM",
       "numeros": [
-        "62",
-        "73",
-        "74"
+        "44",
+        "49",
+        "19"
       ],
-      "fecha": "2026-12-21T04:00:00.000Z",
+      "fecha": "2026-12-22T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d61d"
     },
     {
@@ -379,12 +379,12 @@
       "compania": "Anguila",
       "juego": "La Cuarteta 9:00 PM",
       "numeros": [
-        "92",
-        "00",
-        "23",
-        "83"
+        "15",
+        "81",
+        "45",
+        "36"
       ],
-      "fecha": "2026-12-21T04:00:00.000Z",
+      "fecha": "2026-12-22T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d62f"
     },
     {
@@ -578,11 +578,11 @@
       "compania": "Leidsa",
       "juego": "Quiniela Leidsa",
       "numeros": [
-        "54",
-        "36",
-        "72"
+        "40",
+        "70",
+        "53"
       ],
-      "fecha": "2026-12-21T04:00:00.000Z",
+      "fecha": "2026-12-22T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d453"
     },
     {
@@ -617,10 +617,10 @@
       "compania": "Leidsa",
       "juego": "Super Palé",
       "numeros": [
-        "54",
-        "81"
+        "40",
+        "46"
       ],
-      "fecha": "2026-12-21T04:00:00.000Z",
+      "fecha": "2026-12-22T04:00:00.000Z",
       "game_id": "6966a6d1ea7015c3b8a3d465"
     }
   ],
@@ -629,11 +629,11 @@
       "compania": "Nacional",
       "juego": "Lotería Nacional",
       "numeros": [
-        "81",
-        "25",
-        "99"
+        "46",
+        "37",
+        "16"
       ],
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-22"
     },
     {
       "compania": "Loteria Real",
@@ -669,11 +669,11 @@
       "compania": "Leidsa",
       "juego": "Quiniela Leidsa",
       "numeros": [
-        "54",
-        "36",
-        "72"
+        "40",
+        "70",
+        "53"
       ],
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-22"
     }
   ]
 }
