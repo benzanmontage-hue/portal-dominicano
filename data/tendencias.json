@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T07:11:48.116657-04:00",
-  "hora": "07:11",
+  "updated": "2026-12-23T07:22:15.010643-04:00",
+  "hora": "07:22",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -8,9 +8,9 @@
     {
       "termino": "christmas 2026",
       "trafico": "500+",
-      "noticia": "Severe storms threaten to disrupt holiday travel; Seattle faces lingering power outages",
-      "enlace": "https://www.king5.com/article/weather/severe-weather/severe-storms-threaten-disrupt-holiday-travel-forecast-christmas/507-4d1ec2f2-5753-48b3-ae05-33a131838512",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDhLmv3fyeH6nTY8Bx3ok_YX-2o_pOQu7pmggrmRtnPN4DRo76e8DIM4Eua8g"
+      "noticia": "Christmas week storm brings South threat of strong tornadoes",
+      "enlace": "https://weather.com/2026/12/23/storms/severe/christmas-week-severe-storms-forecast",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqSeUTEp-denUyC9pXm_Cd22GiXbGyHxA_TIL_VBctwK_RlkpTYMoIbi1FP2Q"
     },
     {
       "termino": "weather tomorrow",
@@ -20,11 +20,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-rWF6ZGC1F3HbncU77EXpHdy0F3K2ESf5mX0QlZ-ZbicVszfDI6mSpYm-u3M"
     },
     {
+      "termino": "senasa",
+      "trafico": "1000+",
+      "noticia": "Imputados en Senasa 2.0 salen de prisión y arresto domiciliario: reciben nuevas medidas",
+      "enlace": "https://hoy.com.do/el-pais/imputados-senasa-2-0-salen-prision-arresto-domiciliario-reciben-nuevas-medidas_1112614.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShNMvTFbdgVwdfLDejZRnV89TxbEF9CtSGhRIK8ROl4CuChGYO5nkKe-Cmq5o"
+    },
+    {
       "termino": "warriors - mavericks",
       "trafico": "2000+",
-      "noticia": "Mavs make season-best 18 treys, sink Stephen Curry-less Warriors",
-      "enlace": "https://www.reuters.com/sports/basketball/mavs-make-season-best-18-treys-sink-stephen-curry-less-warriors--flm-2026-12-23/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYV7gTxqjygG6Rl8gaJOWUn1jsgQhCP7iZqXtVJudeE-4tAziUmBmavKUGB7s"
+      "noticia": "Mavericks vs. Warriors (Dec 22, 2026) Live Score",
+      "enlace": "https://www.espn.com/nba/odds/_/gameId/401910171",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8SWEFjUhybopr6CeI958DgGJldBVKjhTUlMASrNOSURhzxxSFfDQCBWpv2HA"
     },
     {
       "termino": "josé luis rodríguez",
@@ -43,9 +50,9 @@
     {
       "termino": "clint eastwood",
       "trafico": "5000+",
-      "noticia": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-      "enlace": "https://www.reuters.com/business/media-telecom/clint-eastwood-famed-tough-guy-actor-oscar-winning-director-dies-96-2026-12-23/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzhjCJ8O6r0skFt-1DRARm6TrTJElMrTu8hp2mBnT_ylSgEKiJoQYQnJVaurY"
+      "noticia": "Live updates: Clint Eastwood dies at 96, Hollywood tributes pour in",
+      "enlace": "https://www.cnn.com/2026/12/22/entertainment/live-news/clint-eastwood-death",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmFbDzaNdFC9p08v8SbwBp_RRs1UibLOcvFjGghASKIQQL0LNlP0_qKmGvxZs"
     },
     {
       "termino": "thunder - pistons",
@@ -67,13 +74,6 @@
       "noticia": "Lotería Nacional hoy domingo 20 de diciembre: Gana Más dio 80-64-84",
       "enlace": "https://revistamercado.do/actualidad/loteria-nacional-hoy-domingo-20-de-diciembre-de-2026-gana-mas/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpN1o3OvNeVxrRCSbPkaGKp1iNKgG5TDXuLJtTr8zZpi_rIWaMzWU7kvhwonQ"
-    },
-    {
-      "termino": "resultado lotería nacional",
-      "trafico": "500+",
-      "noticia": "Resultados de la lotería, sábado de 19 diciembre 2026",
-      "enlace": "https://eldia.com.do/resultados-de-la-loteria-sabado-de-19-diciembre-2026/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv14E-QwJ42ge3Cz_cYtVCkNyIqdsBwlHVGX-cRYkQMMHfxf9uJaqRzYOKC_M"
     }
   ]
 }
