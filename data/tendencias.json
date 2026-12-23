@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T09:27:01.555838-04:00",
-  "hora": "09:27",
+  "updated": "2026-12-23T09:37:26.425306-04:00",
+  "hora": "09:37",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "jeremy peña",
+      "trafico": "100+",
+      "noticia": "MLB: Jeremy Peña Rumored as Mookie Betts’ Successor at Dodgers Shortstop in 2028",
+      "enlace": "https://en.albat.com/thebigs/mlb-jeremy-pena-rumored-as-mookie-betts-successor-at-dodgers-shortstop-in-2028-20261222-0004.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS66l0nT1pSBGbmKeWVxy4joycgHB_2hDM8veftzps8DTDhB731ORGjwXwUBzQ"
+    },
     {
       "termino": "salario",
       "trafico": "200+",
@@ -43,9 +50,9 @@
     {
       "termino": "leody taveras",
       "trafico": "200+",
-      "noticia": "Morning Briefing: Leody Taveras Homers Again",
-      "enlace": "https://metsmerizedonline.com/morning-briefing-leody-taveras-homers-again/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-sBB6WuGqzPDLOa0SOpOq6GIDE_RGd5Yu68Xcc8x9yLXvEpUvBIIpt7bHXN0"
+      "noticia": "Leody Taveras y Roansy Contreras fueron electos MVP de la Semana en LIDOM",
+      "enlace": "https://www.carteldeportivo.com/leody-taveras-y-roansy-contreras-fueron-electos-mvp-de-la-semana-en-lidom/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPRGJ-JSHWO5u0VTDaYbcLSTYESg4p99SQ3m7Nj_yLx1q-pUPeqXa3q5Quqw8"
     },
     {
       "termino": "clint eastwood",
@@ -67,13 +74,6 @@
       "noticia": "Quintos premios del sorteo de la Lotería de Navidad 2026: ¿dónde han tocado?",
       "enlace": "https://as.com/actualidad/sorteos/quintos-premios-del-sorteo-de-la-loteria-de-navidad-2026-donde-han-tocado-f202612-n/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvL2iFpVVPw7WVj4bSswYXL_4rtRu7EOq9ipAQFFZWQ6NnSURzPhIZQpvasxw"
-    },
-    {
-      "termino": "ministerio público",
-      "trafico": "200+",
-      "noticia": "La Policía se aprende el guion",
-      "enlace": "https://www.diariolibre.com/opinion/de-buena-tinta/2026/12/22/lectura-ironica-de-la-reforma-operativa-tras-el-9-de-diciembre/3756150",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEGXW_PucuzrPcU3xY-PkSUiYxu_e_TUWi4Ul8NB8_mFZKFP0Jh_noh58uJKQ"
     }
   ]
 }
