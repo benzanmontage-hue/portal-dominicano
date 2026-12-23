@@ -1,23 +1,37 @@
 {
-  "updated": "2026-12-23T00:49:49.320926-04:00",
-  "hora": "00:49",
+  "updated": "2026-12-23T07:01:07.595577-04:00",
+  "hora": "07:01",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "christmas 2026",
+      "trafico": "500+",
+      "noticia": "Severe storms threaten to disrupt holiday travel; Seattle faces lingering power outages",
+      "enlace": "https://www.king5.com/article/weather/severe-weather/severe-storms-threaten-disrupt-holiday-travel-forecast-christmas/507-4d1ec2f2-5753-48b3-ae05-33a131838512",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDhLmv3fyeH6nTY8Bx3ok_YX-2o_pOQu7pmggrmRtnPN4DRo76e8DIM4Eua8g"
+    },
+    {
       "termino": "weather tomorrow",
-      "trafico": "100+",
-      "noticia": "A massive storm is due to hit the eastern U.S. on biggest Christmas travel day",
-      "enlace": "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8RfMJ7y9ssxeairdsVEkZL_WgtiwC4ygOedtJPFaL-_Fd-yGNHgKUBAl0xBA"
+      "trafico": "200+",
+      "noticia": "Wednesday AM Forecast: Isolated strong thunderstorms possible in the morning",
+      "enlace": "https://www.wbrz.com/news/wednesday-am-forecast-isolated-strong-thunderstorms-possible-in-the-morning/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-rWF6ZGC1F3HbncU77EXpHdy0F3K2ESf5mX0QlZ-ZbicVszfDI6mSpYm-u3M"
     },
     {
       "termino": "warriors - mavericks",
-      "trafico": "1000+",
-      "noticia": "Injury Notes: Warriors, Rockets, LeBron, Brunson, Blazers, Wolves",
-      "enlace": "https://www.hoopsrumors.com/2026/12/injury-notes-warriors-rockets-lebron-brunson-blazers-wolves.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2V6KJPgdprSv08jDgUESycA5X_rrjej4w3pnzZvdV86CfvgWdBkGPwuZU77Y"
+      "trafico": "2000+",
+      "noticia": "Mavs make season-best 18 treys, sink Stephen Curry-less Warriors",
+      "enlace": "https://www.reuters.com/sports/basketball/mavs-make-season-best-18-treys-sink-stephen-curry-less-warriors--flm-2026-12-23/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYV7gTxqjygG6Rl8gaJOWUn1jsgQhCP7iZqXtVJudeE-4tAziUmBmavKUGB7s"
+    },
+    {
+      "termino": "leody taveras",
+      "trafico": "100+",
+      "noticia": "Leody Taveras y Roansy Contreras fueron electos MVP de la Semana en LIDOM",
+      "enlace": "https://www.carteldeportivo.com/leody-taveras-y-roansy-contreras-fueron-electos-mvp-de-la-semana-en-lidom/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPRGJ-JSHWO5u0VTDaYbcLSTYESg4p99SQ3m7Nj_yLx1q-pUPeqXa3q5Quqw8"
     },
     {
       "termino": "josé luis rodríguez",
@@ -28,7 +42,7 @@
     },
     {
       "termino": "clint eastwood",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
       "enlace": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNUVjGOiohX_KUfUkCF5Vc4DxfTz_-brop14QBP-6desq7RjcKNnpCYPwFVqI"
@@ -36,16 +50,23 @@
     {
       "termino": "thunder - pistons",
       "trafico": "500+",
-      "noticia": "Isaiah Joe faces former team as shorthanded Pistons visit Thunder",
-      "enlace": "https://www.cbssports.com/nba/news/isaiah-joe-faces-former-team-as-shorthanded-pistons-visit-thunder/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5B-xYbZLVwLd8Yn_4BHWENhUJvX5i1xX_d1WF9JTDfeBem1ctVrIVTNi7IrY"
+      "noticia": "Detroit Pistons vs. Oklahoma City Thunder Live Score and Stats - December 22, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261222_DET@OKC/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXa0kM59o-vGzKNX54yZ--ZGDVMl7uFtDWMERDeZOYaJ9HJtwLSQ4AH9DG-DY"
     },
     {
-      "termino": "lotería nacional noche",
-      "trafico": "1000+",
-      "noticia": "Lotería Nacional hoy domingo 20 de diciembre: Gana Más dio 80-64-84",
-      "enlace": "https://revistamercado.do/actualidad/loteria-nacional-hoy-domingo-20-de-diciembre-de-2026-gana-mas/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpN1o3OvNeVxrRCSbPkaGKp1iNKgG5TDXuLJtTr8zZpi_rIWaMzWU7kvhwonQ"
+      "termino": "numeros de hoy",
+      "trafico": "200+",
+      "noticia": "Quintos premios del sorteo de la Lotería de Navidad 2026: ¿dónde han tocado?",
+      "enlace": "https://as.com/actualidad/sorteos/quintos-premios-del-sorteo-de-la-loteria-de-navidad-2026-donde-han-tocado-f202612-n/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvL2iFpVVPw7WVj4bSswYXL_4rtRu7EOq9ipAQFFZWQ6NnSURzPhIZQpvasxw"
+    },
+    {
+      "termino": "resultado lotería nacional",
+      "trafico": "500+",
+      "noticia": "Resultados de la lotería, sábado de 19 diciembre 2026",
+      "enlace": "https://eldia.com.do/resultados-de-la-loteria-sabado-de-19-diciembre-2026/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv14E-QwJ42ge3Cz_cYtVCkNyIqdsBwlHVGX-cRYkQMMHfxf9uJaqRzYOKC_M"
     },
     {
       "termino": "ministerio público",
@@ -53,27 +74,6 @@
       "noticia": "Escenas del crimen tendrán nuevos protocolos policiales a partir de enero tras fallas en operativos",
       "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/22/escenas-del-crimen-tendran-nuevos-protocolos-policiales-desde-enero/3755846",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeI-JPBhYZmMa9eb7p9h3LRioUR_LFS4TTrWbaNu2DDWXKBk8LoQKvOA5Unek"
-    },
-    {
-      "termino": "wizards - raptors",
-      "trafico": "500+",
-      "noticia": "Washington Wizards vs Toronto Raptors: preview, prediction and stats",
-      "enlace": "https://www.nbamaniacs.com/en/washington-wizards-vs-toronto-raptors-preview-prediction-stats/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8yzFwh9r8oQRU30HDGMemamvxbEhFbpJcHIewRw8F23ZsEA9ziBQfDTtYgsU"
-    },
-    {
-      "termino": "lotería loteka",
-      "trafico": "500+",
-      "noticia": "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?",
-      "enlace": "https://hoy.com.do/vivir/loterias/loterias_1112581.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRse8iO8JMrYP7h0WdQmkZbK7WEjIguFN4Qn6u-K0SEAn8JJFxkuPr5Fqlc8lc"
-    },
-    {
-      "termino": "rauw alejandro",
-      "trafico": "200+",
-      "noticia": "Rauw Alejandro confirma paternidad con emotivo mensaje para su hijo",
-      "enlace": "https://listindiario.com/entretenimiento/farandula/20261222/artista-puertorriqueno-rauw-alejandro-confirma-paternidad-emotivo-mensaje-hijo_934727.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1yTmHOAbfmhTWUEdzYD9Qwj7v6cDK_SsbgjzuqTCw-o7Qg62SP8AF2CvbwTc"
     }
   ]
 }
