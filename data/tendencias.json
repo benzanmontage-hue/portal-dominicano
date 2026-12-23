@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T13:27:54.663537-04:00",
-  "hora": "13:27",
+  "updated": "2026-12-23T13:38:15.477063-04:00",
+  "hora": "13:38",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la real",
+      "trafico": "200+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
     {
       "termino": "lotería la primera",
       "trafico": "1000+",
@@ -22,13 +29,13 @@
     {
       "termino": "2026",
       "trafico": "500+",
-      "noticia": "The 26 Coolest Scientific Achievements of 2026",
-      "enlace": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvOUusf9z90FdmaYfSu6drAJTDh88ovpJDndoypyuA9rerDiAQFBxdJsfnw1E"
+      "noticia": "Iran Update, December 22, 2026",
+      "enlace": "https://understandingwar.org/research/middle-east/iran-update-december-22-2026/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVIJpn85ocsk0GS4SdX5Qc-bJQYbIiWcvCEcjK9Mq9ETHfoL1KvPmTmzNLHfs"
     },
     {
       "termino": "liliana rodríguez",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada muerte",
       "enlace": "https://peopleenespanol.com/liliana-rodriguez-y-lilibeth-morillo-rotas-de-dolor-ante-inesperada-muerte-12409453",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5IWzUbeb8xMD7duSkvUBiZur4Feguacakb4QOa30JRO-lUOKJeCMLkP_M-Ls"
@@ -67,13 +74,6 @@
       "noticia": "High Wind Warning and Lake Effect Snow Warning Posted for Lewis and Jefferson Counties",
       "enlace": "https://flackbroadcasting.com/news/high-wind-warning-and-lake-effect-snow-warning-posted-for-lewis-and-jefferson-counties",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzq9g6YQYLMiHZ4kEldFbhOfbqWYDhb3zxjH9z4RWK3glxjH7VgfkYrVbHzMM"
-    },
-    {
-      "termino": "warriors - mavericks",
-      "trafico": "2000+",
-      "noticia": "Steve Kerr analyzes why Warriors are struggling to rebound after loss to Mavs",
-      "enlace": "https://sports.yahoo.com/general/videos/steve-kerr-analyzes-why-warriors-143258260.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMipY4Yt5IuKxbBE3SCyVwYqMAVEkiKw8BmeWnbBc5Ex43OiXL_Zwrj3tpC04"
     }
   ]
 }
