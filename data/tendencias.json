@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-22T22:54:18.056493-04:00",
-  "hora": "22:54",
+  "updated": "2026-12-22T23:04:39.097388-04:00",
+  "hora": "23:04",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "warriors - mavericks",
+      "trafico": "200+",
+      "noticia": "Cooper Flagg, Stephen Curry clash as Mavericks visit Warriors",
+      "enlace": "https://www.cbssports.com/nba/news/cooper-flagg-stephen-curry-clash-as-mavericks-visit-warriors/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5B-xYbZLVwLd8Yn_4BHWENhUJvX5i1xX_d1WF9JTDfeBem1ctVrIVTNi7IrY"
+    },
+    {
+      "termino": "josé luis rodríguez",
+      "trafico": "100+",
+      "noticia": "Hijas de José Luis Rodríguez  El Puma  están de luto:  Nos dejas el corazón roto",
+      "enlace": "https://www.univision.com/famosos/hijas-jose-luis-rodriguez-el-puma-liliana-lilibeth-morillo-luto",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxLv6tiNjKARaGZZYnrUCwOww_508TqwvwrHBJaDU0A1VpNWck7XaeWrGOkes"
+    },
+    {
       "termino": "clint eastwood",
-      "trafico": "1000+",
-      "noticia": "Clint Eastwood, legendary actor and director, dead at 96",
-      "enlace": "https://www.cnn.com/2026/12/22/entertainment/clint-eastwood-death",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTD3AoEd1Ib4jKlSRdyWmV5zqyHM2z7hLn4klXTKKLXC1qZujoc4BiL36muxXY"
+      "trafico": "2000+",
+      "noticia": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
+      "enlace": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNUVjGOiohX_KUfUkCF5Vc4DxfTz_-brop14QBP-6desq7RjcKNnpCYPwFVqI"
     },
     {
       "termino": "thunder - pistons",
@@ -29,9 +43,9 @@
     {
       "termino": "ministerio público",
       "trafico": "200+",
-      "noticia": "Escenas del crimen tendrán nuevos protocolos policiales a partir de enero tras fallas en operativos",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/22/escenas-del-crimen-tendran-nuevos-protocolos-policiales-desde-enero/3755846",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeI-JPBhYZmMa9eb7p9h3LRioUR_LFS4TTrWbaNu2DDWXKBk8LoQKvOA5Unek"
+      "noticia": "Juez decidirá este miércoles medidas de coerción contra “El Pachá” y otros implicados en red Rompeolas",
+      "enlace": "https://eldia.com.do/juez-decidira-este-miercoles-medidas-de-coercion-contra-el-pacha-y-otros-implicados-en-red-rompeolas/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5f7COxRFvPvr9DUvQdCxpciUHU-vR9JvMTQ31A_VobxNS8K2IfZr60-rlzDY"
     },
     {
       "termino": "wizards - raptors",
@@ -60,20 +74,6 @@
       "noticia": "Imputados en Senasa 2.0 salen de prisión y arresto domiciliario: reciben nuevas medidas",
       "enlace": "https://hoy.com.do/el-pais/imputados-senasa-2-0-salen-prision-arresto-domiciliario-reciben-nuevas-medidas_1112614.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShNMvTFbdgVwdfLDejZRnV89TxbEF9CtSGhRIK8ROl4CuChGYO5nkKe-Cmq5o"
-    },
-    {
-      "termino": "vehículo",
-      "trafico": "100+",
-      "noticia": "¿En qué condiciones circulan los vehículos del transporte público? El INTRANT registra 1,353 fallas",
-      "enlace": "https://hoy.com.do/el-pais/condiciones-circulan-vehiculos-transporte-publico-intrant-registra-1-353-fallas_1112619.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm-qhh5k0aEWZHBeTqqBcEMdjy6bOaB6TYhPL0kMUT3-mtwCf1AQOy-SRHE5c"
-    },
-    {
-      "termino": "la suerte 6",
-      "trafico": "200+",
-      "noticia": "Más de 25 millones repartidos de con atención especial a El Berrón",
-      "enlace": "https://www.ondacero.es/emisoras/asturias/mas-25-millones-repartidos-atencion-especial-berron_202612226b2a7f39ca3ee244ee09d2f8.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1QfU4pWHeOt1SQgYlZb3Yy9QCKBcqBdCto8Q6gJO1SBg9N80y5p2-LkxPwvc"
     }
   ]
 }
