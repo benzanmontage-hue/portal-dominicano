@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:01:51-04:00",
+ "updated": "2026-12-22T22:12:16-04:00",
  "temporada": "2026",
  "inicio": "2026-10-15",
  "fin_regular": "2026-12-22",
@@ -11,7 +11,7 @@
    "g": 30,
    "p": 20,
    "pct": ".600",
-   "dif": "-5.5",
+   "dif": "-6.0",
    "racha": "W1",
    "pos": 1,
    "nombre": "Estrellas Orientales"
@@ -22,7 +22,7 @@
    "g": 27,
    "p": 22,
    "pct": ".551",
-   "dif": "-3.0",
+   "dif": "-3.5",
    "racha": "W1",
    "pos": 2,
    "nombre": "Leones del Escogido"
@@ -33,7 +33,7 @@
    "g": 26,
    "p": 23,
    "pct": ".531",
-   "dif": "-2.0",
+   "dif": "-2.5",
    "racha": "W2",
    "pos": 3,
    "nombre": "Tigres del Licey"
@@ -42,10 +42,10 @@
    "id": 667,
    "equipo": "Aguilas",
    "g": 24,
-   "p": 25,
-   "pct": ".490",
+   "p": 26,
+   "pct": ".480",
    "dif": "-",
-   "racha": "L1",
+   "racha": "L2",
    "pos": 4,
    "nombre": "Aguilas Cibaenas"
   },
@@ -55,7 +55,7 @@
    "g": 22,
    "p": 28,
    "pct": ".440",
-   "dif": "2.5",
+   "dif": "2.0",
    "racha": "L2",
    "pos": 5,
    "nombre": "Gigantes del Cibao"
@@ -63,11 +63,11 @@
   {
    "id": 668,
    "equipo": "Toros",
-   "g": 19,
+   "g": 20,
    "p": 30,
-   "pct": ".388",
-   "dif": "5.0",
-   "racha": "W1",
+   "pct": ".400",
+   "dif": "4.0",
+   "racha": "W2",
    "pos": 6,
    "nombre": "Toros del Este"
   }
@@ -452,14 +452,14 @@
    "id": 851416,
    "fecha": "2026-12-22",
    "hora": "19:15",
-   "estado": "Live",
-   "detalle": "In Progress",
+   "estado": "Final",
+   "detalle": "Final",
    "visitante": "Aguilas Cibaenas",
    "visitante_id": 667,
-   "carreras_v": null,
+   "carreras_v": 1,
    "local": "Toros del Este",
    "local_id": 668,
-   "carreras_l": null,
+   "carreras_l": 5,
    "estadio": "Estadio Francisco Micheli",
    "serie": "Regular Season"
   },

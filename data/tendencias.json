@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T22:01:39.275898-04:00",
-  "hora": "22:01",
+  "updated": "2026-12-22T22:12:12.443083-04:00",
+  "hora": "22:12",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "clint eastwood",
+      "trafico": "200+",
+      "noticia": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+      "enlace": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_yo6pIKHb06rR8wKWt17g0sR2sQWF1w3dI57fgOrVsGKAH7OwPJmkXRAFC80"
+    },
     {
       "termino": "thunder - pistons",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "¿En qué condiciones circulan los vehículos del transporte público? El INTRANT registra 1,353 fallas",
       "enlace": "https://hoy.com.do/el-pais/condiciones-circulan-vehiculos-transporte-publico-intrant-registra-1-353-fallas_1112619.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm-qhh5k0aEWZHBeTqqBcEMdjy6bOaB6TYhPL0kMUT3-mtwCf1AQOy-SRHE5c"
-    },
-    {
-      "termino": "la suerte 6",
-      "trafico": "200+",
-      "noticia": "Más de 25 millones repartidos de con atención especial a El Berrón",
-      "enlace": "https://www.ondacero.es/emisoras/asturias/mas-25-millones-repartidos-atencion-especial-berron_202612226b2a7f39ca3ee244ee09d2f8.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1QfU4pWHeOt1SQgYlZb3Yy9QCKBcqBdCto8Q6gJO1SBg9N80y5p2-LkxPwvc"
     }
   ]
 }
