@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T09:06:14.974915-04:00",
-  "hora": "09:06",
+  "updated": "2026-12-23T09:16:39.502482-04:00",
+  "hora": "09:16",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "salario",
+      "trafico": "200+",
+      "noticia": "Luis Chanlatte elimina salarios a miembros del Comité Ejecutivo del COD",
+      "enlace": "https://listindiario.com/el-deporte/olimpismo/20261222/luis-chanlatte-elimina-salarios-miembros-comite-ejecutivo-cod_934747.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9iyJNoOmwQOm9wpIdAMN340Ss4FTYatfKVMvCYffZBIJF2wj1ZGL_nlLGOUk"
+    },
     {
       "termino": "christmas 2026",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "La Policía se aprende el guion",
       "enlace": "https://www.diariolibre.com/opinion/de-buena-tinta/2026/12/22/lectura-ironica-de-la-reforma-operativa-tras-el-9-de-diciembre/3756150",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEGXW_PucuzrPcU3xY-PkSUiYxu_e_TUWi4Ul8NB8_mFZKFP0Jh_noh58uJKQ"
-    },
-    {
-      "termino": "wizards - raptors",
-      "trafico": "500+",
-      "noticia": "Toronto Raptors vs. Washington Wizards Live Score and Stats - December 22, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261222_TOR@WAS/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuXKs-fezrxra718MnFHLe8cEaJT74FhsJhkksfF42breWiYUS7msBjXQ5Blw"
     }
   ]
 }
