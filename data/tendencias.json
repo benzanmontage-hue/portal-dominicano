@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-23T08:24:29.065414-04:00",
-  "hora": "08:24",
+  "updated": "2026-12-23T08:34:53.891555-04:00",
+  "hora": "08:34",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "christmas 2026",
-      "trafico": "1000+",
+      "trafico": "500+",
       "noticia": "Christmas week storm brings South threat of strong tornadoes",
       "enlace": "https://weather.com/2026/12/23/storms/severe/christmas-week-severe-storms-forecast",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqSeUTEp-denUyC9pXm_Cd22GiXbGyHxA_TIL_VBctwK_RlkpTYMoIbi1FP2Q"
+    },
+    {
+      "termino": "weather tomorrow",
+      "trafico": "200+",
+      "noticia": "US Weather Tomorrow, December 24, 2026: Heavy Rain, Snow and Strong Winds Threaten Christmas Eve Travel",
+      "enlace": "https://aktualita.co/en/weather/us-weather-tomorrow-december-24-2026",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTftGNCDZZzw8INZvuQqEsZg8wBXbWXSnq1wFUBTfr-_IpI7ijj0v9AG8D5TgE"
     },
     {
       "termino": "warriors - mavericks",
@@ -36,9 +43,9 @@
     {
       "termino": "clint eastwood",
       "trafico": "5000+",
-      "noticia": "Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood",
-      "enlace": "https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2BEhLGoGBJxelBcrpSx3i1otMnGaZC5hQGLlx_d0KKFPfOaKYqLXHbJKOO8E"
+      "noticia": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
+      "enlace": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNUVjGOiohX_KUfUkCF5Vc4DxfTz_-brop14QBP-6desq7RjcKNnpCYPwFVqI"
     },
     {
       "termino": "thunder - pistons",
@@ -57,9 +64,9 @@
     {
       "termino": "ministerio público",
       "trafico": "200+",
-      "noticia": "Escenas del crimen tendrán nuevos protocolos policiales a partir de enero tras fallas en operativos",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/22/escenas-del-crimen-tendran-nuevos-protocolos-policiales-desde-enero/3755846",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeI-JPBhYZmMa9eb7p9h3LRioUR_LFS4TTrWbaNu2DDWXKBk8LoQKvOA5Unek"
+      "noticia": "La Policía se aprende el guion",
+      "enlace": "https://www.diariolibre.com/opinion/de-buena-tinta/2026/12/22/lectura-ironica-de-la-reforma-operativa-tras-el-9-de-diciembre/3756150",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEGXW_PucuzrPcU3xY-PkSUiYxu_e_TUWi4Ul8NB8_mFZKFP0Jh_noh58uJKQ"
     },
     {
       "termino": "wizards - raptors",
@@ -67,13 +74,6 @@
       "noticia": "Toronto Raptors vs. Washington Wizards Live Score and Stats - December 22, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261222_TOR@WAS/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuXKs-fezrxra718MnFHLe8cEaJT74FhsJhkksfF42breWiYUS7msBjXQ5Blw"
-    },
-    {
-      "termino": "rauw alejandro",
-      "trafico": "200+",
-      "noticia": "Rauw Alejandro confirma paternidad con emotivo mensaje para su hijo",
-      "enlace": "https://listindiario.com/entretenimiento/farandula/20261222/artista-puertorriqueno-rauw-alejandro-confirma-paternidad-emotivo-mensaje-hijo_934727.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1yTmHOAbfmhTWUEdzYD9Qwj7v6cDK_SsbgjzuqTCw-o7Qg62SP8AF2CvbwTc"
     }
   ]
 }
