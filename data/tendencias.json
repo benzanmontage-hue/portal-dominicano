@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T00:27:35.993669-04:00",
-  "hora": "00:27",
+  "updated": "2026-12-23T00:38:00.096354-04:00",
+  "hora": "00:38",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "weather tomorrow",
+      "trafico": "100+",
+      "noticia": "A massive storm is due to hit the eastern U.S. on biggest Christmas travel day",
+      "enlace": "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8RfMJ7y9ssxeairdsVEkZL_WgtiwC4ygOedtJPFaL-_Fd-yGNHgKUBAl0xBA"
+    },
     {
       "termino": "warriors - mavericks",
       "trafico": "1000+",
@@ -56,7 +63,7 @@
     },
     {
       "termino": "lotería loteka",
-      "trafico": "2000+",
+      "trafico": "500+",
       "noticia": "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?",
       "enlace": "https://hoy.com.do/vivir/loterias/loterias_1112581.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRse8iO8JMrYP7h0WdQmkZbK7WEjIguFN4Qn6u-K0SEAn8JJFxkuPr5Fqlc8lc"
@@ -67,13 +74,6 @@
       "noticia": "Rauw Alejandro confirma paternidad con emotivo mensaje para su hijo",
       "enlace": "https://listindiario.com/entretenimiento/farandula/20261222/artista-puertorriqueno-rauw-alejandro-confirma-paternidad-emotivo-mensaje-hijo_934727.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1yTmHOAbfmhTWUEdzYD9Qwj7v6cDK_SsbgjzuqTCw-o7Qg62SP8AF2CvbwTc"
-    },
-    {
-      "termino": "vladimir guerrero",
-      "trafico": "1000+",
-      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
-      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
     }
   ]
 }
