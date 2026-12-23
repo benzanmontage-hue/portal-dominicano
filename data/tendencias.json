@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T12:46:14.894511-04:00",
-  "hora": "12:46",
+  "updated": "2026-12-23T12:56:40.657230-04:00",
+  "hora": "12:56",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lotería la primera",
+      "trafico": "1000+",
+      "noticia": "Cómo gestionar un premio de Lotería: consejos para no desperdiciar ni un céntimo de El Gordo y hacerlo crecer",
+      "enlace": "https://www.rtve.es/rtve/20261221/como-gestionar-premio-loteria-consejos-no-desperdiciar-gordo/17330080.shtml",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJ2Oh5flKy6Fs9ens8B_h30zPOqkwT2HHalHf7CBRZSflxP_dsDirLKajMej4"
+    },
     {
       "termino": "al-ahli saudi - al-nassr",
       "trafico": "1000+",
@@ -52,7 +59,7 @@
       "trafico": "2000+",
       "noticia": "Possible tornado hits Jasper County: 1 dead, hundreds of homes damaged",
       "enlace": "https://www.fox26houston.com/news/possible-tornado-jasper-county-1-dead-hundreds-homes-damaged",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCSshPWQIyTpM3FFlDmsKeT7DffFW1GRC7ST-gEn5O0gLRjING_EBEa1c1yFU"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbhIIEI337Qt1Wi5X9qh9Nb2ZHO508JJGkCzF0yhPocZMl256PytOemxVpJtg"
     },
     {
       "termino": "weather tomorrow",
@@ -64,16 +71,9 @@
     {
       "termino": "warriors - mavericks",
       "trafico": "2000+",
-      "noticia": "Cooper Flagg News: Sniffs triple-double in win",
-      "enlace": "https://www.rotowire.com/basketball/headlines/cooper-flagg-news-sniffs-triple-double-in-win-545154",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7ZHFpV4Mz87aEFnowLvByv9_LbgomoU-ox4bYXQ8F71rS5SMqYuzzZzMcyMU"
-    },
-    {
-      "termino": "leody taveras",
-      "trafico": "200+",
-      "noticia": "Casas y Contreras son electos Peloteros Estrella de la Semana",
-      "enlace": "https://almomento.net/casas-y-contreras-son-electos-peloteros-estrella-de-la-semana/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOdYQUxLd6Z4whXPrUd8FxrUknbORXE5d9jBPjKr6ty64dGSM7b9Lf2WMzacM"
+      "noticia": "Steve Kerr analyzes why Warriors are struggling to rebound after loss to Mavs",
+      "enlace": "https://sports.yahoo.com/general/videos/steve-kerr-analyzes-why-warriors-143258260.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMipY4Yt5IuKxbBE3SCyVwYqMAVEkiKw8BmeWnbBc5Ex43OiXL_Zwrj3tpC04"
     }
   ]
 }
