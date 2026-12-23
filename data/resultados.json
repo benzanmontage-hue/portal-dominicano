@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T19:01:00.501818-04:00",
+  "updated": "2026-12-23T19:11:23.833011-04:00",
   "fecha": "23/12/2026",
-  "hora": "19:01",
+  "hora": "19:11",
   "total_juegos": 53,
   "juegos": [
     {
@@ -289,7 +289,8 @@
       "juego": "Anguila 7:00 PM",
       "numeros": [
         "45",
-        "46"
+        "46",
+        "04"
       ],
       "fecha": "2026-12-23T04:00:00.000Z",
       "game_id": "6a51185b07d516b9c5104c69"
@@ -470,9 +471,9 @@
       "compania": "La Primera",
       "juego": "El Quinielón Noche",
       "numeros": [
-        "11"
+        "76"
       ],
-      "fecha": "2026-12-22T04:00:00.000Z",
+      "fecha": "2026-12-23T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5d8"
     },
     {
@@ -490,25 +491,25 @@
       "compania": "La Primera",
       "juego": "Loto 5",
       "numeros": [
-        "38",
-        "28",
+        "26",
         "21",
-        "06",
-        "05",
-        "06"
+        "28",
+        "31",
+        "29",
+        "09"
       ],
-      "fecha": "2026-12-22T04:00:00.000Z",
+      "fecha": "2026-12-23T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5cc"
     },
     {
       "compania": "La Primera",
       "juego": "Primera Noche",
       "numeros": [
-        "23",
-        "21",
-        "35"
+        "40",
+        "72",
+        "89"
       ],
-      "fecha": "2026-12-22T04:00:00.000Z",
+      "fecha": "2026-12-23T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5c6"
     },
     {
@@ -648,11 +649,11 @@
       "compania": "La Primera",
       "juego": "Primera Noche",
       "numeros": [
-        "23",
-        "21",
-        "35"
+        "40",
+        "72",
+        "89"
       ],
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
     },
     {
       "compania": "La Suerte",
