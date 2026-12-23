@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T19:33:48.654224-04:00",
-  "hora": "19:33",
+  "updated": "2026-12-23T19:44:09.924529-04:00",
+  "hora": "19:44",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tormenta",
+      "trafico": "100+",
+      "noticia": "Peligrosa tormenta invernal afecta a gran parte de EE. UU. y complica viajes navideños",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/23/tormentas-electricas-y-frente-invernal-en-estados-unidos/3757228",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxgNKGfMYjnIw2MX4dkdZ1miqH6wVYSvZxMQ6va-R88ekpTWlXMh-DUUlw9_I"
+    },
     {
       "termino": "la suerte de la 6",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Soccer: Cristiano Ronaldo Chases the Only Saudi Title Missing from His Trophy Cabinet with Al Nassr",
       "enlace": "https://en.albat.com/breaking/soccer-cristiano-ronaldo-chases-the-only-saudi-title-missing-from-his-trophy-cabinet-with-al-nassr-20261222-0037.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrZsKT82hcAE03Nc5BACY9n1B8BkeQhCY2Mq4ajRliOLZsa3gFLXDbfMa2sHc"
-    },
-    {
-      "termino": "estafa",
-      "trafico": "500+",
-      "noticia": "Alerta sobre las estafas navideñas",
-      "enlace": "https://eldia.com.do/alerta-sobre-las-estafas-navidenas/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZzNTcwkxl0zNoEVfiMAftxZvCSMTqaoiE8fPgo_VFtpoPf_tuAZIUdnALfw8"
     }
   ]
 }
