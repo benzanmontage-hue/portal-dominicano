@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-22T20:28:14.404578-04:00",
-  "hora": "20:28",
+  "updated": "2026-12-22T20:38:38.370701-04:00",
+  "hora": "20:38",
   "fecha": "22/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "wizards - raptors",
+      "trafico": "100+",
+      "noticia": "Raptors Without Scottie Barnes and Kawhi Leonard: The Games Ahead",
+      "enlace": "https://www.squawka.com/ca/news/nba/raptors-without-barnes-leonard/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3st6N-AYRVadrkMfW8wNA_7H4Y1W3KyLQAPnzG0oUk9kQtOdJr3qH_SNzHyI"
+    },
     {
       "termino": "rauw alejandro",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "La Supercoppa è della Lazio! Super Isaksen abbatte l Inter, notte fonda per Chivu",
       "enlace": "https://www.gazzetta.it/Calcio/Serie-A/Inter/22-12-2026/inter-lazio-supercoppa-italiana-live-risultato-diretta.shtml",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4X3-jk74JX6s5IU3Wyf9EfMxQQyNXGPLyLt7rSRY21ZqAD9sHWVLIIeCSolg"
-    },
-    {
-      "termino": "richard portnow",
-      "trafico": "200+",
-      "noticia": "The Sopranos  Star Richard Portnow Dies By Suicide at 79",
-      "enlace": "https://www.tmz.com/2026/12/21/richard-portnow-dead/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFpS8izihTBlcJbb47yy-ZpgZpGyBINAURrGSEPuUcPrt8occzT_pRXU4VY74"
     }
   ]
 }
