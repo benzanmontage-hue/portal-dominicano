@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-24T08:22:16.837659-04:00",
-  "hora": "08:22",
+  "updated": "2026-12-24T08:32:38.468577-04:00",
+  "hora": "08:32",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "weather",
+      "trafico": "500+",
+      "noticia": "Michael Moranelli s Thursday Morning Forecast | December 24, 2026",
+      "enlace": "https://www.21alivenews.com/video/2026/12/24/michael-moranellis-thursday-morning-forecast-december-24-2026/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ31P2MF17joGYam93WrzKVum3s0kirj_JClm0Z_sfjLxdJ102eTCpIvPOsFi8"
+    },
+    {
+      "termino": "feliz navidad",
+      "trafico": "100+",
+      "noticia": "Golsmedia desea una feliz Navidad a toda la familia del fútbol valenciano",
+      "enlace": "https://golsmedia.com/golsmedia-desea-feliz-navidad-toda-familia-futbol-valenciano/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0FfxpteKtq6nswrNNYpyPrXhsJR90UrgvZ1evoCMobG7Hdzcj3HbavC3tAGc"
+    },
     {
       "termino": "x",
       "trafico": "100+",
@@ -60,20 +74,6 @@
       "noticia": "El round robin de Lidom abre el domingo 27 de diciembre y cierra el 18 de enero",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero/3756868",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCe16zWNdMErm4Z1g7L8FPFf7FPcgIxUMga002QBoq7v0K05flKxBhZMv363Y"
-    },
-    {
-      "termino": "loteria nacional",
-      "trafico": "5000+",
-      "noticia": "Lotería Nacional: sorteo del jueves 24 de diciembre",
-      "enlace": "https://elpais.com/sorteos/2026-12-24/loteria-nacional-sorteo-del-jueves-24-de-diciembre.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0D3R9rpshic1fv-C56VrfCiwsVYxmwKaJDgIrTsKApH-_v1fmG6NvDhr-PM0"
-    },
-    {
-      "termino": "76ers - rockets",
-      "trafico": "500+",
-      "noticia": "Sixers drop a lump of coal on their home floor in another embarrassing loss to Rockets",
-      "enlace": "https://www.libertyballers.com/76ers-scores-results/104240/sixers-rockets-recap-tyrese-maxey-jaylen-brown-vj-edgecombe",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6FPT9HCRSl54-hlVQM70O-a09VHxc2J70tsFCTxE2Jbv7cbdo9dLM0EGPMR8"
     }
   ]
 }
