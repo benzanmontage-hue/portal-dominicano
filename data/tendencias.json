@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-24T09:26:06.196211-04:00",
-  "hora": "09:26",
+  "updated": "2026-12-24T09:36:30.830641-04:00",
+  "hora": "09:36",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "wellington cepeda",
+      "trafico": "100+",
+      "noticia": "Wellington Cepeda no dirigió al Licey por lealtad a Gilbert Gómez",
+      "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/wellington-cepeda-dirigio-licey-lealtad-gilbert_934851.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-Gzg6nsQ51vSATucOP4eHre2CKrXal_nX8MzAMHCwe9mBuQgAD8P6GQIEqQE"
+    },
     {
       "termino": "weather",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "Ja Kobi Gillespie, Tobias Harris defeat Nets with Spurs",
       "enlace": "https://volswire.usatoday.com/story/sports/college/volunteers/mens-basketball/2026/12/24/jakobi-gillespie-tobias-harris-brooklyn-nets-san-antonio-spurs-nba/93370148007/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToWW4l3fMukkI6w6VFKl6-hMrOtEdXpCqb2fcgy9eQEQZwVk2MD1cv0uQT7Rc"
-    },
-    {
-      "termino": "tigres del licey",
-      "trafico": "500+",
-      "noticia": "El round robin de Lidom abre el domingo 27 de diciembre y cierra el 18 de enero",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero/3756868",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCe16zWNdMErm4Z1g7L8FPFf7FPcgIxUMga002QBoq7v0K05flKxBhZMv363Y"
     }
   ]
 }
