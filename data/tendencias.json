@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-24T15:43:01.475872-04:00",
-  "hora": "15:43",
+  "updated": "2026-12-24T15:53:26.612800-04:00",
+  "hora": "15:53",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lotería nueva york",
+      "trafico": "100+",
+      "noticia": "Lotería de Nueva York en vivo: resultados y ganadores del miércoles 23 de diciembre de 2026",
+      "enlace": "https://eldiariony.com/2026/12/23/loteria-de-nueva-york-en-vivo-resultados-y-ganadores-del-miercoles-23-de-diciembre-de-2026/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjRgxQJ6dIESv1Ynb6_sJJj5gPD1ELnhcHY4zPwe4zyoKsAjFM26Ia-L8m9Bw"
+    },
     {
       "termino": "lotería real",
       "trafico": "2000+",
@@ -36,9 +43,9 @@
     {
       "termino": "ensalada rusa",
       "trafico": "200+",
-      "noticia": "Ni toda la noche ni hasta el brindis: cuánto tiempo puede quedar la comida de Navidad fuera de la heladera",
-      "enlace": "https://www.canal26.com/general/2026/12/24/ni-toda-la-noche-ni-hasta-el-brindis-cuanto-tiempo-puede-quedar-la-comida-de-navidad-fuera-de-la-heladera/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDvnJEY07fu6IlspplvXd0MG0SnhBfH6FMCWvHEtxzch0RF-pufE6pH6TeWns"
+      "noticia": "Las Fiestas y el calor pueden convertir la comida en foco de infecciones gastrointestinales: qué hacer para evitarlo",
+      "enlace": "https://www.infobae.com/salud/2026/12/24/las-fiestas-y-el-calor-pueden-convertir-la-comida-en-foco-de-infecciones-gastrointestinales-que-hacer-para-evitarlo/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8Q8TzC7_FVqMSC-5QGpgvXqbA48o-Kc3cSCjkMHI9dv9yE6bzX8DQnIcv7fs"
     },
     {
       "termino": "nayib bukele",
@@ -67,13 +74,6 @@
       "noticia": "12 anonymous executives predict the events that will shake up sports and media in 2027",
       "enlace": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRI_wTP1adqOrN9j2tcjUa_FhL-fcHSLn-_CBaXX3F45FiQcAlBYXMAWJt5uU"
-    },
-    {
-      "termino": "weather",
-      "trafico": "1000+",
-      "noticia": "Deadly Christmas storm drenches East Coast with hundreds of flight cancellations, 250K without power across US",
-      "enlace": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsQ7TrJC_-3rXFyPaJJa9xNeW_5dWY_5TxSG_Fzw72RAKfLUnKgERLDZ5TGKI"
     }
   ]
 }
