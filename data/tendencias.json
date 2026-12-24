@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-24T10:59:46.136718-04:00",
-  "hora": "10:59",
+  "updated": "2026-12-24T11:10:13.535709-04:00",
+  "hora": "11:10",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "leonel fernández",
+      "trafico": "100+",
+      "noticia": "Una queja en Nochebuena",
+      "enlace": "https://hoy.com.do/opinion/queja-nochebuena_1112756.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9f6Q6ZfzVZKrQWh7l_mi7z1dgE7jt4d3KSGyGvoDsApx85powqJKfBR5gdQQ"
+    },
     {
       "termino": "wellington cepeda",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "weather",
       "trafico": "1000+",
-      "noticia": "Forecast: Warm and stormy start to Christmas Eve",
-      "enlace": "https://www.tampabay28.com/weather/forecast-warm-and-stormy-start-to-christmas-eve",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTV3SMmpZ1x45af8TsAC2XxgY4S48i9B8fGumAv0vbnMdPkDBUfDDAQWHEnTh0"
+      "noticia": "Scattered showers and stray storms possible Christmas Eve",
+      "enlace": "https://www.gulfcoastnewsnow.com/article/weather-florida-forecast-fortmyers-naples-temperatures/74788480",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQQ544JLCmfXXPuJ8_22usrjW-iPU1g4HtDJcZm5pSTwG1zW-kkTJkAQeMjB8"
     },
     {
       "termino": "feliz navidad",
@@ -50,9 +57,9 @@
     {
       "termino": "clippers - warriors",
       "trafico": "2000+",
-      "noticia": "NBA: Golden State Warriors at Los Angeles Clippers",
-      "enlace": "https://www.reutersconnect.com/item/nba-golden-state-warriors-at-los-angeles-clippers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NTg2MTQ%3D?utm_medium=rcom-article-media utm_campaign=rcom-rcp-lead",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoJ_bPPXHxDRpnpSXJImAnrR69SLQxQb2YeCnIN9GoQ8jrpizrw_Faj8mhhCc"
+      "noticia": "Warriors vs. Clippers player grades: Steph Curry and Brandin Podziemski star, everyone else struggles",
+      "enlace": "https://www.goldenstateofmind.com/warriors-player-grades/114298/warriors-clippers-player-grades-steph-curry-brandin-podziemski",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDliyyCxLT-7GZ0Olb_biMT0gD576z4VZIPBRx3EkPcBzsKvW_9a59vWldRkA"
     },
     {
       "termino": "lakers - nuggets",
@@ -67,13 +74,6 @@
       "noticia": "Utah Jazz vs. New York Knicks Live Score and Stats - December 23, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261223_UTA@NY/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8llR8IuaerkS3GhORYU-8AQ1SrsvL7VxHOTRFyfDSchImrMD2hdJCRe3wnLI"
-    },
-    {
-      "termino": "celtics - trail blazers",
-      "trafico": "200+",
-      "noticia": "‘Twas the Night Before NBA Christmas | HOOPS, 12/24/26",
-      "enlace": "https://readhoops.substack.com/p/twas-the-night-before-nba-christmas-49e",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRhDW5XrGaF36yhTQBf4mRrFUmMBJW2RXaqblxDCv72-26CEIrYbobU9i8R7E"
     }
   ]
 }
