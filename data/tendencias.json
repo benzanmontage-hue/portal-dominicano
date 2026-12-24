@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T21:17:50.064004-04:00",
-  "hora": "21:17",
+  "updated": "2026-12-23T21:28:13.241609-04:00",
+  "hora": "21:28",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tigres del licey",
+      "trafico": "100+",
+      "noticia": "Vlad Jr. dio su 1er hit con el Licey, que le arrebató el 2do lugar al Escogido",
+      "enlace": "https://www.mlb.com/es/news/estrellas-vencen-a-gigantes-y-completan-barrida-de-10-0-en-la-serie-particular",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMKC3Vh0Y9-g3ZzQ4ZE5jLIbZPsYwwpFwXvpzeFrNxfmyLXU2MI0z5SZke9s"
+    },
     {
       "termino": "76ers - rockets",
       "trafico": "200+",
@@ -20,7 +27,7 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwooqmwg-NCMSkjIGnedDNtLF1Iv7cnekRSoy9mTy4sc-qdtGnFMbM-Syn9No"
     },
     {
-      "termino": "lluvia",
+      "termino": "tormenta",
       "trafico": "500+",
       "noticia": "Peligrosa tormenta invernal afecta a gran parte de EE. UU. y complica viajes navideños",
       "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/23/tormentas-electricas-y-frente-invernal-en-estados-unidos/3757228",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "al nassr",
-      "trafico": "200+",
-      "noticia": "Licensable picture: The moon rises behind the Galata Tower in Istanbul",
-      "enlace": "https://www.reutersconnect.com/item/the-moon-rises-behind-the-galata-tower-in-istanbul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlREUEEwV1Q3Tg",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2DRS9WQ6iCvqK2S_OgF0hkTyKSNMtySJjii1U6uKxLwZU4EjVWVq0Rlk6Xoo"
     }
   ]
 }
