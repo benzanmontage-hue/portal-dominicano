@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T23:22:34.351147-04:00",
-  "hora": "23:22",
+  "updated": "2026-12-23T23:32:58.958200-04:00",
+  "hora": "23:32",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "clippers - warriors",
+      "trafico": "200+",
+      "noticia": "How to watch Warriors vs. Clippers",
+      "enlace": "https://www.goldenstateofmind.com/warriors-game-previews/114273/how-to-watch-warriors-vs-clippers",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOyipqESJD0o3eyj1DDvsalLi9ql_GxfcEvw38XWfrQLRbwsnbh5gm_EHu3Ms"
+    },
     {
       "termino": "lakers - nuggets",
       "trafico": "200+",
@@ -15,9 +22,9 @@
     {
       "termino": "knicks - jazz",
       "trafico": "200+",
-      "noticia": "Slumping Knicks host Jazz aiming to avoid falling to .500",
-      "enlace": "https://www.cbssports.com/nba/news/slumping-knicks-host-jazz-aiming-to-avoid-falling-to-500/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXa0kM59o-vGzKNX54yZ--ZGDVMl7uFtDWMERDeZOYaJ9HJtwLSQ4AH9DG-DY"
+      "noticia": "Lauri Markkanen leads Jazz past Knicks to snap five-game skid",
+      "enlace": "https://www.cbssports.com/nba/news/lauri-markkanen-leads-jazz-past-knicks-to-snap-five-game-skid/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSj4RKzKlHBAaos0hrsRZS0XcpnAZZ9qkAAs4phQ-LS3YuPLun5YzlotSexwVA"
     },
     {
       "termino": "celtics - trail blazers",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "tigres del licey",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Vlad Jr. dio su 1er hit con el Licey, que le arrebató el 2do lugar al Escogido",
       "enlace": "https://www.mlb.com/es/news/estrellas-vencen-a-gigantes-y-completan-barrida-de-10-0-en-la-serie-particular",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMKC3Vh0Y9-g3ZzQ4ZE5jLIbZPsYwwpFwXvpzeFrNxfmyLXU2MI0z5SZke9s"
@@ -64,16 +71,9 @@
     {
       "termino": "lluvia",
       "trafico": "5000+",
-      "noticia": "Nochebuena llega con lluvias en ocho provincias del norte y este",
-      "enlace": "https://elnacional.com.do/nacionales/nochebuena-llega-lluvias-ocho-provincias-norte_589604.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_luHN6IHqsZxVFfWuIc53-trvdGpxHQb9CFHgknhuwdZ_WTzxBCFlq3OK7kY"
-    },
-    {
-      "termino": "tormenta",
-      "trafico": "500+",
-      "noticia": "A qué hora cae un diluvio hoy en AMBA, con lluvias, granizo y ráfagas: las zonas en alerta por tormentas",
-      "enlace": "https://www.c5n.com/sociedad/a-que-hora-cae-un-diluvio-hoy-amba-lluvias-granizo-y-rafagas-las-zonas-alerta-tormentas-n257812",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjS373cEFtyjsBgD7NVBpsYB21XMi_FLI8OfWNr1oA4ntIO9vO-qY6XEdkCR8"
+      "noticia": "Lluvias en algunas zonas y sol en otras: así estará el clima en esta víspera de Nochebuena",
+      "enlace": "https://elnacional.com.do/nacionales/lluvias-debiles-4-provincias-producida-nubosidad-arrastra-viento_589531.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxp6Gi2C_iSe6ptgP40OFOF_BKeRKorPHp0rnA4gQcg3FaYMditPtAHfsI7hg"
     }
   ]
 }
