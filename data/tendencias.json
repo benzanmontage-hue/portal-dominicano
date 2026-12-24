@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-24T12:33:33.382927-04:00",
-  "hora": "12:33",
+  "updated": "2026-12-24T12:43:58.308644-04:00",
+  "hora": "12:43",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "San Francisco de Asís inventó el pesebre en una cueva italiana en la Navidad de 1223",
+      "enlace": "https://canaldelsol.com/noticias/san-francisco-de-asis-invento-el-pesebre-en-una-cueva-italiana-en-la-navidad-de-1223",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyJMvh8qRaJzP1o8HKYUAy4VZ3mjF3GnG7l79G3rscAXNUkepDdC9MOnBJsQA"
+    },
+    {
+      "termino": "lotería la primera",
+      "trafico": "2000+",
+      "noticia": "Resultados de las loterías dominicanas de hoy, miércoles 23 de diciembre de 2026",
+      "enlace": "https://elnuevodiario.com.do/resultados-loterias-dominicanas-23-de-diciembre-de-2026/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh34RGFYTA8e3Bg8VqBf0HGiKmcB40LCTNaE0__CUT0uxs7Uv0eyE1-UCTdJc"
+    },
     {
       "termino": "nayib bukele",
       "trafico": "100+",
@@ -36,9 +50,9 @@
     {
       "termino": "weather",
       "trafico": "1000+",
-      "noticia": "Scattered showers and stray storms possible Christmas Eve",
-      "enlace": "https://www.gulfcoastnewsnow.com/article/weather-florida-forecast-fortmyers-naples-temperatures/74788480",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQQ544JLCmfXXPuJ8_22usrjW-iPU1g4HtDJcZm5pSTwG1zW-kkTJkAQeMjB8"
+      "noticia": "First Alert Weather Day: Blustery   cold with travel concerns",
+      "enlace": "https://www.wsaw.com/2026/12/24/first-alert-weather-day-blustery-cold-with-travel-concerns/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhlhynbM4ZBIBrY9UiYTUwddy254yHK1fRmL0ZjClhMtt7-ilZkz7mPgAH6Sc"
     },
     {
       "termino": "feliz navidad",
@@ -57,23 +71,9 @@
     {
       "termino": "google",
       "trafico": "100+",
-      "noticia": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
-      "enlace": "https://9to5google.com/2026/12/22/pixel-now-playing-explore/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKs0U4vLFKTvuERBp6XsX1BHnPfJNl8XvLQq7sALXxyDCZGJTpQZ-i1xc1bUs"
-    },
-    {
-      "termino": "clippers - warriors",
-      "trafico": "2000+",
-      "noticia": "Brandon Ingram Posts 11 Points as Clippers Defeat Warriors on Wednesday",
-      "enlace": "https://knup.com/sports/nba/player-news/performance/brandon-ingram-performance-12-23-2026-735698/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
-    },
-    {
-      "termino": "lakers - nuggets",
-      "trafico": "1000+",
-      "noticia": "Lakers  Luka Doncic injures right quad against Nuggets",
-      "enlace": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_f_93Hx6yVcc1trRbOV4-3srAXC5Y2ZlhaQU5rCRF76QAbeMWOTvM8AYPblU"
+      "noticia": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "enlace": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRenrzhmSLWk2Ro5W4N1CjoosKd6tcN8_FdHhJ5Hd3MNlSQbrvjYeNabNyzx1Q"
     }
   ]
 }
