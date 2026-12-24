@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-24T19:33:33.622403-04:00",
-  "hora": "19:33",
+  "updated": "2026-12-24T19:43:57.102266-04:00",
+  "hora": "19:43",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "santa tracker",
+      "trafico": "200+",
+      "noticia": "Where s Santa? Follow his sleigh with US military s annual tracker",
+      "enlace": "https://www.bbc.com/news/videos/cmd99ngq5yz0o",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy-uCS_r_9JCims0gRoVKLFYaNpKLazoGcEQlvNQpymKIjQO6k2bpJb_cVYu4"
+    },
+    {
+      "termino": "accidente",
+      "trafico": "100+",
+      "noticia": "Muere la comunicadora Elena Ibarreto, hija del cantante Gualberto Ibarreto, en accidente de tránsito",
+      "enlace": "https://listindiario.com/entretenimiento/tv/20261224/muere-comunicadora-elena-ibarreto-hija-cantante-gualberto-ibarreto-accidente-transito_934915.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiJ3ntxzobjLJQvznyP2PA6djrYZBNyURN_P3FgOkVHcEnnyLsZB5C0ufOCeY"
+    },
     {
       "termino": "lotería nueva york",
       "trafico": "200+",
@@ -34,11 +48,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl2oMgk0d8FuSZWl58MFUn9ThMBzeQKodaFUGZMZpVgUrtX8qsuRG8GUK71l8"
     },
     {
-      "termino": "primera de hoy",
-      "trafico": "500+",
-      "noticia": "La Primera de las 12 hoy jueves 24 de diciembre: salió 01-29-31 y el Quinielón dio 46",
-      "enlace": "https://revistamercado.do/actualidad/la-primera-de-las-12-hoy-24-de-diciembre-de-2026-resultados/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD-plkl4LE2kVhAwh9l368FwNtNxx8Z1ziCSB7q9_2oN4D1PMZ6Stx4rvBkQA"
+      "termino": "primera",
+      "trafico": "200+",
+      "noticia": "Boletín COE: Se registran dos muertes dentro del operativo navideño",
+      "enlace": "https://listindiario.com/la-republica/20261224/boletin-coe-registran-dos-muertes-operativo-navideno_934933.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr5ONnfnRdT6QJdKZii9ZbYULwpDKPVWI93xmDrOLveIzI6koHnzakJuY3ok8"
     },
     {
       "termino": "josé luis rodríguez el puma",
@@ -60,20 +74,6 @@
       "noticia": "Siete claves para evitar intoxicaciones alimentarias durante la Nochebuena",
       "enlace": "https://www.diariolibre.com/revista/buena-vida/2026/12/24/siete-claves-para-evitar-intoxicaciones-alimentarias-en-nochebuena/3758180",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOkKL1SwlpWWOx2ur-Yrf-yjnM4fhS1Q1TmiifPI9t78zSPFsjVoFhUYlaygY"
-    },
-    {
-      "termino": "leonel fernández",
-      "trafico": "200+",
-      "noticia": "Una queja en Nochebuena",
-      "enlace": "https://hoy.com.do/opinion/queja-nochebuena_1112756.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9f6Q6ZfzVZKrQWh7l_mi7z1dgE7jt4d3KSGyGvoDsApx85powqJKfBR5gdQQ"
-    },
-    {
-      "termino": "wellington cepeda",
-      "trafico": "500+",
-      "noticia": "Wellington Cepeda: por qué no dirigió al Licey tras el despido de Gilbert Gómez y cuál es su cargo",
-      "enlace": "https://revistamercado.do/empresas/sport-business/wellington-cepeda-por-que-no-dirigio-al-licey-gilbert-gomez/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReRN39DVQfwWrB7uZinYysHZqj-nXJP0rBPYn3sznpuQFezm3rim5IXXZqI8Y"
     }
   ]
 }
