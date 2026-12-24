@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-23T21:28:13.241609-04:00",
-  "hora": "21:28",
+  "updated": "2026-12-23T21:38:34.606207-04:00",
+  "hora": "21:38",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "tigres del licey",
+      "termino": "nets - spurs",
       "trafico": "100+",
+      "noticia": "Victor Wembanyama returns as surging Spurs visit Nets",
+      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-returns-as-surging-spurs-visit-nets/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXa0kM59o-vGzKNX54yZ--ZGDVMl7uFtDWMERDeZOYaJ9HJtwLSQ4AH9DG-DY"
+    },
+    {
+      "termino": "tigres del licey",
+      "trafico": "200+",
       "noticia": "Vlad Jr. dio su 1er hit con el Licey, que le arrebató el 2do lugar al Escogido",
       "enlace": "https://www.mlb.com/es/news/estrellas-vencen-a-gigantes-y-completan-barrida-de-10-0-en-la-serie-particular",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMKC3Vh0Y9-g3ZzQ4ZE5jLIbZPsYwwpFwXvpzeFrNxfmyLXU2MI0z5SZke9s"
@@ -29,9 +36,9 @@
     {
       "termino": "tormenta",
       "trafico": "500+",
-      "noticia": "Peligrosa tormenta invernal afecta a gran parte de EE. UU. y complica viajes navideños",
-      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/23/tormentas-electricas-y-frente-invernal-en-estados-unidos/3757228",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxgNKGfMYjnIw2MX4dkdZ1miqH6wVYSvZxMQ6va-R88ekpTWlXMh-DUUlw9_I"
+      "noticia": "Nueva Jersey declara estado de emergencia ante llegada de poderosa tormenta",
+      "enlace": "https://www.univision.com/local/nueva-york-wxtv/estado-de-emergencia-nueva-jersey-poderosa-tormenta",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ_xhKy6bSGBE9Bfg_xrq0y8gZT4YLtZKP1gNot00AWXVcvzmpOUo-OnF4iWI"
     },
     {
       "termino": "la suerte de la 6",
@@ -57,9 +64,9 @@
     {
       "termino": "real",
       "trafico": "500+",
-      "noticia": "Outcry as Mexican vampire author charged with inciting real-life murder",
-      "enlace": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtU3vn-tQ2Gpf81MM3fXTIJld1pnTasDMNkJOC37UxHchJ9MVe_GfgJ12Iygo"
+      "noticia": "Temporary Highway 101 Off-Ramp Closure at Calle Real and Winchester Canyon Road Intersection",
+      "enlace": "https://www.independent.com/posts/temporary-highway-101-off-ramp-closure-at-calle-real-and-winchester-canyon-road",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXpY_DA_d9cvyRdOeYdLeRqNAjn34vPoA8gzPFF90Zu0V86VBTRfY6vqUco0w"
     },
     {
       "termino": "lotería real",
@@ -67,13 +74,6 @@
       "noticia": "Estos fueron los números ganadores de las loterías del martes 22 de diciembre",
       "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-martes-22-diciembre_1112681.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
-    },
-    {
-      "termino": "la real",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
