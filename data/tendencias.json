@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-24T12:54:21.270782-04:00",
-  "hora": "12:54",
+  "updated": "2026-12-24T13:04:47.406187-04:00",
+  "hora": "13:04",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "la primera de la 12",
+      "trafico": "200+",
+      "noticia": "República Dominicana supera los 12 millones de visitantes antes de finalizar diciembre de 2026",
+      "enlace": "https://www.infobae.com/republica-dominicana/2026/12/23/republica-dominicana-supera-los-12-millones-de-visitantes-antes-de-finalizar-diciembre-de-2026/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTALzDLjzBzTWdnQKf4Cr7PW_QNa9kSyi7P8zyAS64-f0Q2KKnfmqNNCpSq7Vk"
+    },
+    {
       "termino": "primera",
       "trafico": "200+",
-      "noticia": "EN VIVO | COE ofrece primer boletín del operativo de Navidad 2026",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/en-vivo-primer-boletin-del-coe-por-navidad-2026/3758001",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvkdQ55XsqTUSAmRlzY1QESkKRDImnba14zJeGHCfNESHxmO7XhIwOX7NJ7Gc"
+      "noticia": "Tres muertos, 41 accidentes y 30 intoxicaciones alcohólicas al inicio del operativo de Navidad",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/coe-tres-muertos-y-41-accidentes-al-inicio-del-operativo-de-navidad/3758015",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaV5v9pnLFlZ02p2cKfr1aV9FSpAfJhswluRrXVzVl8exeWl3ZboCyG5VDyMc"
     },
     {
       "termino": "la primera",
@@ -25,6 +32,13 @@
       "noticia": "Resultados de las loterías dominicanas de hoy, miércoles 23 de diciembre de 2026",
       "enlace": "https://elnuevodiario.com.do/resultados-loterias-dominicanas-23-de-diciembre-de-2026/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh34RGFYTA8e3Bg8VqBf0HGiKmcB40LCTNaE0__CUT0uxs7Uv0eyE1-UCTdJc"
+    },
+    {
+      "termino": "ensalada rusa",
+      "trafico": "100+",
+      "noticia": "Las Fiestas y el calor pueden convertir la comida en foco de infecciones gastrointestinales: qué hacer para evitarlo",
+      "enlace": "https://www.infobae.com/salud/2026/12/24/las-fiestas-y-el-calor-pueden-convertir-la-comida-en-foco-de-infecciones-gastrointestinales-que-hacer-para-evitarlo/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8Q8TzC7_FVqMSC-5QGpgvXqbA48o-Kc3cSCjkMHI9dv9yE6bzX8DQnIcv7fs"
     },
     {
       "termino": "nayib bukele",
@@ -60,20 +74,6 @@
       "noticia": "First Alert Weather Day: Blustery   cold with travel concerns",
       "enlace": "https://www.wsaw.com/2026/12/24/first-alert-weather-day-blustery-cold-with-travel-concerns/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhlhynbM4ZBIBrY9UiYTUwddy254yHK1fRmL0ZjClhMtt7-ilZkz7mPgAH6Sc"
-    },
-    {
-      "termino": "feliz navidad",
-      "trafico": "500+",
-      "noticia": "Golsmedia desea una feliz Navidad a toda la familia del fútbol valenciano",
-      "enlace": "https://golsmedia.com/golsmedia-desea-feliz-navidad-toda-familia-futbol-valenciano/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0FfxpteKtq6nswrNNYpyPrXhsJR90UrgvZ1evoCMobG7Hdzcj3HbavC3tAGc"
-    },
-    {
-      "termino": "x",
-      "trafico": "100+",
-      "noticia": "🤯 AI just found a way to beat Super Mario Bros in under 90 SECONDS. People have been speedrunning this game for decades, and the human record is 4 minutes and 54 seconds. This trick skips almost everything and jumps straight to the credits. No human",
-      "enlace": "https://x.com/MarioNawfal/status/2136026594728722520",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvUfZoOWet3dh2S1huWUeaVGHcC9gWoSqJx59Ct89ckwM5vpSpq3pLGfCSwE"
     }
   ]
 }
