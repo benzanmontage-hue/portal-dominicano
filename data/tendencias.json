@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-23T21:38:34.606207-04:00",
-  "hora": "21:38",
+  "updated": "2026-12-23T21:48:55.699994-04:00",
+  "hora": "21:48",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "celtics - trail blazers",
+      "trafico": "100+",
+      "noticia": "Jayson Tatum chases Celtics scoring record against Trail Blazers",
+      "enlace": "https://www.cbssports.com/nba/news/jayson-tatum-chases-celtics-scoring-record-against-trail-blazers/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXa0kM59o-vGzKNX54yZ--ZGDVMl7uFtDWMERDeZOYaJ9HJtwLSQ4AH9DG-DY"
+    },
     {
       "termino": "nets - spurs",
       "trafico": "100+",
       "noticia": "Victor Wembanyama returns as surging Spurs visit Nets",
       "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-returns-as-surging-spurs-visit-nets/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXa0kM59o-vGzKNX54yZ--ZGDVMl7uFtDWMERDeZOYaJ9HJtwLSQ4AH9DG-DY"
+    },
+    {
+      "termino": "loteria nacional",
+      "trafico": "5000+",
+      "noticia": "Sorteo Gordo de Navidad de la Lotería Nacional mexicana: cuándo es y cómo participar para ganar 204 millones de pesos",
+      "enlace": "https://elpais.com/mexico/2026-12-23/sorteo-gordo-de-navidad-de-la-loteria-nacional-mexicana-cuando-es-y-como-participar-para-ganar-204-millones-de-pesos.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cZeo46L5P9ohURsmKllINGBLCoqSqCFy1Eb4DInpx8dY7pwEgKsMZ22mpco"
     },
     {
       "termino": "tigres del licey",
@@ -60,20 +74,6 @@
       "noticia": "Los ayuntamientos tendrán  su Navidad  con RD$10,000 millones para 2027",
       "enlace": "https://elnacional.com.do/nacionales/ayuntamientos-tendran-navidad-rd-10-000-millones-2027_589587.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkGgB10I3Wi6x0yRIWSWRElDVYrux5q2yzIen1moIgupsmmFyt0i9DvqGUAFE"
-    },
-    {
-      "termino": "real",
-      "trafico": "500+",
-      "noticia": "Temporary Highway 101 Off-Ramp Closure at Calle Real and Winchester Canyon Road Intersection",
-      "enlace": "https://www.independent.com/posts/temporary-highway-101-off-ramp-closure-at-calle-real-and-winchester-canyon-road",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXpY_DA_d9cvyRdOeYdLeRqNAjn34vPoA8gzPFF90Zu0V86VBTRfY6vqUco0w"
-    },
-    {
-      "termino": "lotería real",
-      "trafico": "2000+",
-      "noticia": "Estos fueron los números ganadores de las loterías del martes 22 de diciembre",
-      "enlace": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-martes-22-diciembre_1112681.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWr-Qui9WKJB3AlFVfvK114-U9p0AiJZrnGfFjQzY6PrTnRAdwVA2ErautoHk"
     }
   ]
 }
