@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-24T11:51:54.743625-04:00",
-  "hora": "11:51",
+  "updated": "2026-12-24T12:02:19.818690-04:00",
+  "hora": "12:02",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nayib bukele",
+      "trafico": "100+",
+      "noticia": "Regresan otros 293 militares salvadoreños de Haití tras la muerte de seis soldados",
+      "enlace": "https://www.diariolibre.com/mundo/america-latina/2026/12/23/regresan-a-el-salvador-293-militares-desplegados-en-haiti/3757488",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCW4gQydRbzhnSooz9aEJRC15GnHjiKkuZSTm_EKZnY8udXRF800Qm9YKTGgU"
+    },
     {
       "termino": "leonel fernández",
       "trafico": "100+",
@@ -29,9 +36,9 @@
     {
       "termino": "weather",
       "trafico": "1000+",
-      "noticia": "Apple Issued Weather Forecasts in Japan Without a License",
-      "enlace": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrCTYJwA8IYgaw1S7BEL0taNavhBtDN9vxI20cnzapVvoWAj3uaJ8a2JFmnpw"
+      "noticia": "Scattered showers and stray storms possible Christmas Eve",
+      "enlace": "https://www.gulfcoastnewsnow.com/article/weather-florida-forecast-fortmyers-naples-temperatures/74788480",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQQ544JLCmfXXPuJ8_22usrjW-iPU1g4HtDJcZm5pSTwG1zW-kkTJkAQeMjB8"
     },
     {
       "termino": "feliz navidad",
@@ -50,9 +57,9 @@
     {
       "termino": "google",
       "trafico": "100+",
-      "noticia": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "enlace": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRenrzhmSLWk2Ro5W4N1CjoosKd6tcN8_FdHhJ5Hd3MNlSQbrvjYeNabNyzx1Q"
+      "noticia": "San Diego County families can track Santa s Christmas Eve journey",
+      "enlace": "https://www.nbcsandiego.com/news/local/san-diego-county-families-can-track-santas-christmas-eve-journey/4117883/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUMLXm_7ux5799XwCIeC3rhCdbpE5RnVeCxkmKcRIGfaZ7bYNCvfnHhVUSiiY"
     },
     {
       "termino": "clippers - warriors",
@@ -67,13 +74,6 @@
       "noticia": "Jamal Murray scores 39 as Nuggets sink 22 3s to rout Lakers",
       "enlace": "https://www.cbssports.com/nba/news/jamal-murray-scores-39-as-nuggets-sink-22-3s-to-rout-lakers/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAUlu4mVMA3nSRGKWSJyx5EQ5hZySvVr4nE96bZzt0yLt9aqPXGOMfZK9kTho"
-    },
-    {
-      "termino": "knicks - jazz",
-      "trafico": "200+",
-      "noticia": "Utah Jazz vs. New York Knicks Live Score and Stats - December 23, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261223_UTA@NY/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8llR8IuaerkS3GhORYU-8AQ1SrsvL7VxHOTRFyfDSchImrMD2hdJCRe3wnLI"
     }
   ]
 }
