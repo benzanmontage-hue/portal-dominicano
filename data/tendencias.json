@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-23T23:01:42.935966-04:00",
-  "hora": "23:01",
+  "updated": "2026-12-23T23:12:10.117261-04:00",
+  "hora": "23:12",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "lakers - nuggets",
+      "trafico": "200+",
+      "noticia": "Rui Hachimura, Nuggets look to cool off red-hot Lakers",
+      "enlace": "https://www.cbssports.com/nba/news/rui-hachimura-nuggets-look-to-cool-off-red-hot-lakers/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXa0kM59o-vGzKNX54yZ--ZGDVMl7uFtDWMERDeZOYaJ9HJtwLSQ4AH9DG-DY"
+    },
+    {
       "termino": "knicks - jazz",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Slumping Knicks host Jazz aiming to avoid falling to .500",
       "enlace": "https://www.cbssports.com/nba/news/slumping-knicks-host-jazz-aiming-to-avoid-falling-to-500/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXa0kM59o-vGzKNX54yZ--ZGDVMl7uFtDWMERDeZOYaJ9HJtwLSQ4AH9DG-DY"
@@ -49,10 +56,10 @@
     },
     {
       "termino": "lluvia",
-      "trafico": "500+",
-      "noticia": "Peligrosa tormenta invernal afecta a gran parte de EE.UU. y complica viajes navideños",
-      "enlace": "https://elnacional.com.do/mundo/peligrosa-tormenta-invernal-afecta-gran-parte-ee-uu-complica-viajes-navidenos_589583.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEYVEKAwxAZsqy5Nc6qO6lD_GiRRNGTHEWh4ms39FFJkaqavDPbSeODEVtA0E"
+      "trafico": "5000+",
+      "noticia": "Nochebuena llega con lluvias en ocho provincias del norte y este",
+      "enlace": "https://elnacional.com.do/nacionales/nochebuena-llega-lluvias-ocho-provincias-norte_589604.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_luHN6IHqsZxVFfWuIc53-trvdGpxHQb9CFHgknhuwdZ_WTzxBCFlq3OK7kY"
     },
     {
       "termino": "tormenta",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "estrellas orientales",
-      "trafico": "2000+",
-      "noticia": "Lo que debes saber sobre el Draft de Reingreso de LIDOM",
-      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17671400/lidom-lo-que-debes-saber-draft-de-reingreso-round-robin",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw9ts-9CuNQjN-748rFxeWLIqAOuChMAalIbBehVt6U8xC7smwtOlW8XMh4P8"
     }
   ]
 }
