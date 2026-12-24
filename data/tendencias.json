@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T07:09:08.535189-04:00",
-  "hora": "07:09",
+  "updated": "2026-12-24T07:19:48.766268-04:00",
+  "hora": "07:19",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -11,6 +11,13 @@
       "noticia": "🤯 AI just found a way to beat Super Mario Bros in under 90 SECONDS. People have been speedrunning this game for decades, and the human record is 4 minutes and 54 seconds. This trick skips almost everything and jumps straight to the credits. No human",
       "enlace": "https://x.com/MarioNawfal/status/2136026594728722520",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvUfZoOWet3dh2S1huWUeaVGHcC9gWoSqJx59Ct89ckwM5vpSpq3pLGfCSwE"
+    },
+    {
+      "termino": "google",
+      "trafico": "100+",
+      "noticia": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "enlace": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC0av3Q0Cnqrexp2k8OJv9dg4kVzTztsomntUrT783lebgRfJc5l18mV9x204"
     },
     {
       "termino": "clippers - warriors",
@@ -64,16 +71,9 @@
     {
       "termino": "76ers - rockets",
       "trafico": "500+",
-      "noticia": "Sixers drop a lump of coal on their home floor in another embarrassing loss to Rockets",
-      "enlace": "https://www.libertyballers.com/76ers-scores-results/104240/sixers-rockets-recap-tyrese-maxey-jaylen-brown-vj-edgecombe",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6FPT9HCRSl54-hlVQM70O-a09VHxc2J70tsFCTxE2Jbv7cbdo9dLM0EGPMR8"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "1000+",
-      "noticia": "Freeze Warning Covers Las Vegas Valley Before Christmas",
-      "enlace": "https://cwibc.co.id/en/las-vegas-valley-freeze-warning-christmas",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjw-SdWJQtqO7chCQCM4rsWy-ZUBvqjXm_WbgqVj0UFjDNAvpG9z0zJQ_EFGs"
+      "noticia": "Tyrese Maxey and Jaylen Brown fail to step up in Sixers  loss to Rockets",
+      "enlace": "https://www.phillyvoice.com/sixers-vs-rockets-76ers-news-analysis-jaylen-brown-tyrese-maxey-nick-nurse-kevin-durant-nike-lebron-james-nba/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PDqFofyuTtPe4DO74CtvY0LVDaAZaXV1YVXQWZvJWknJsraz1gomvtvW7L0"
     }
   ]
 }
