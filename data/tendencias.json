@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T22:09:39.671689-04:00",
-  "hora": "22:09",
+  "updated": "2026-12-23T22:20:03.931420-04:00",
+  "hora": "22:20",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -48,11 +48,18 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwooqmwg-NCMSkjIGnedDNtLF1Iv7cnekRSoy9mTy4sc-qdtGnFMbM-Syn9No"
     },
     {
-      "termino": "tormenta",
-      "trafico": "1000+",
+      "termino": "lluvia",
+      "trafico": "500+",
       "noticia": "Nueva Jersey declara estado de emergencia ante llegada de poderosa tormenta",
       "enlace": "https://www.univision.com/local/nueva-york-wxtv/estado-de-emergencia-nueva-jersey-poderosa-tormenta",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ_xhKy6bSGBE9Bfg_xrq0y8gZT4YLtZKP1gNot00AWXVcvzmpOUo-OnF4iWI"
+    },
+    {
+      "termino": "tormenta",
+      "trafico": "500+",
+      "noticia": "A qué hora cae un diluvio hoy en AMBA, con lluvias, granizo y ráfagas: las zonas en alerta por tormentas",
+      "enlace": "https://www.c5n.com/sociedad/a-que-hora-cae-un-diluvio-hoy-amba-lluvias-granizo-y-rafagas-las-zonas-alerta-tormentas-n257812",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjS373cEFtyjsBgD7NVBpsYB21XMi_FLI8OfWNr1oA4ntIO9vO-qY6XEdkCR8"
     },
     {
       "termino": "la suerte de la 6",
@@ -67,13 +74,6 @@
       "noticia": "Lo que debes saber sobre el Draft de Reingreso de LIDOM",
       "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17671400/lidom-lo-que-debes-saber-draft-de-reingreso-round-robin",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw9ts-9CuNQjN-748rFxeWLIqAOuChMAalIbBehVt6U8xC7smwtOlW8XMh4P8"
-    },
-    {
-      "termino": "presupuesto",
-      "trafico": "200+",
-      "noticia": "Los ayuntamientos tendrán  su Navidad  con RD$10,000 millones para 2027",
-      "enlace": "https://elnacional.com.do/nacionales/ayuntamientos-tendran-navidad-rd-10-000-millones-2027_589587.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkGgB10I3Wi6x0yRIWSWRElDVYrux5q2yzIen1moIgupsmmFyt0i9DvqGUAFE"
     }
   ]
 }
