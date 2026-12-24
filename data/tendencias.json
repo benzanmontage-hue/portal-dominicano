@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-24T12:43:58.308644-04:00",
-  "hora": "12:43",
+  "updated": "2026-12-24T12:54:21.270782-04:00",
+  "hora": "12:54",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "primera",
+      "trafico": "200+",
+      "noticia": "EN VIVO | COE ofrece primer boletín del operativo de Navidad 2026",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/en-vivo-primer-boletin-del-coe-por-navidad-2026/3758001",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvkdQ55XsqTUSAmRlzY1QESkKRDImnba14zJeGHCfNESHxmO7XhIwOX7NJ7Gc"
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "wellington cepeda",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Wellington Cepeda no dirigió al Licey por lealtad a Gilbert Gómez",
       "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/wellington-cepeda-dirigio-licey-lealtad-gilbert_934851.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-Gzg6nsQ51vSATucOP4eHre2CKrXal_nX8MzAMHCwe9mBuQgAD8P6GQIEqQE"
@@ -67,13 +74,6 @@
       "noticia": "🤯 AI just found a way to beat Super Mario Bros in under 90 SECONDS. People have been speedrunning this game for decades, and the human record is 4 minutes and 54 seconds. This trick skips almost everything and jumps straight to the credits. No human",
       "enlace": "https://x.com/MarioNawfal/status/2136026594728722520",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvUfZoOWet3dh2S1huWUeaVGHcC9gWoSqJx59Ct89ckwM5vpSpq3pLGfCSwE"
-    },
-    {
-      "termino": "google",
-      "trafico": "100+",
-      "noticia": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "enlace": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRenrzhmSLWk2Ro5W4N1CjoosKd6tcN8_FdHhJ5Hd3MNlSQbrvjYeNabNyzx1Q"
     }
   ]
 }
