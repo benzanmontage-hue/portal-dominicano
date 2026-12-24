@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23T21:59:18.061614-04:00",
-  "hora": "21:59",
+  "updated": "2026-12-23T22:09:39.671689-04:00",
+  "hora": "22:09",
   "fecha": "23/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "knicks - jazz",
+      "trafico": "100+",
+      "noticia": "Slumping Knicks host Jazz aiming to avoid falling to .500",
+      "enlace": "https://www.cbssports.com/nba/news/slumping-knicks-host-jazz-aiming-to-avoid-falling-to-500/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXa0kM59o-vGzKNX54yZ--ZGDVMl7uFtDWMERDeZOYaJ9HJtwLSQ4AH9DG-DY"
+    },
     {
       "termino": "celtics - trail blazers",
       "trafico": "100+",
@@ -22,16 +29,9 @@
     {
       "termino": "loteria nacional",
       "trafico": "5000+",
-      "noticia": "Sorteo Gordo de Navidad de la Lotería Nacional mexicana: cuándo es y cómo participar para ganar 204 millones de pesos",
-      "enlace": "https://elpais.com/mexico/2026-12-23/sorteo-gordo-de-navidad-de-la-loteria-nacional-mexicana-cuando-es-y-como-participar-para-ganar-204-millones-de-pesos.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cZeo46L5P9ohURsmKllINGBLCoqSqCFy1Eb4DInpx8dY7pwEgKsMZ22mpco"
-    },
-    {
-      "termino": "tigres del licey",
-      "trafico": "200+",
-      "noticia": "Vlad Jr. dio su 1er hit con el Licey, que le arrebató el 2do lugar al Escogido",
-      "enlace": "https://www.mlb.com/es/news/estrellas-vencen-a-gigantes-y-completan-barrida-de-10-0-en-la-serie-particular",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMKC3Vh0Y9-g3ZzQ4ZE5jLIbZPsYwwpFwXvpzeFrNxfmyLXU2MI0z5SZke9s"
+      "noticia": "¿Quiénes ganaron los premios del sorteo de Navidad de la Lotería Nacional a beneficio de la UASD?",
+      "enlace": "https://elnacional.com.do/nacionales/quienes-ganaron-premios-sorteo-navidad-loteria-nacional-beneficio-uasd_589496.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlHCEPzeDihbCK9QS0zVmDk69KvzqLQMcnK6lA2OmtHy9Ff6aKiMdUop_6cXY"
     },
     {
       "termino": "76ers - rockets",
@@ -48,8 +48,8 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwooqmwg-NCMSkjIGnedDNtLF1Iv7cnekRSoy9mTy4sc-qdtGnFMbM-Syn9No"
     },
     {
-      "termino": "lluvia",
-      "trafico": "500+",
+      "termino": "tormenta",
+      "trafico": "1000+",
       "noticia": "Nueva Jersey declara estado de emergencia ante llegada de poderosa tormenta",
       "enlace": "https://www.univision.com/local/nueva-york-wxtv/estado-de-emergencia-nueva-jersey-poderosa-tormenta",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ_xhKy6bSGBE9Bfg_xrq0y8gZT4YLtZKP1gNot00AWXVcvzmpOUo-OnF4iWI"
@@ -63,7 +63,7 @@
     },
     {
       "termino": "estrellas orientales",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Lo que debes saber sobre el Draft de Reingreso de LIDOM",
       "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17671400/lidom-lo-que-debes-saber-draft-de-reingreso-round-robin",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw9ts-9CuNQjN-748rFxeWLIqAOuChMAalIbBehVt6U8xC7smwtOlW8XMh4P8"
