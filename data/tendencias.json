@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-25T10:16:13.997046-04:00",
-  "hora": "10:16",
+  "updated": "2026-12-25T10:26:33.831969-04:00",
+  "hora": "10:26",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bravo",
+      "trafico": "100+",
+      "noticia": "Lucas Bravo Addresses Reduced Role In ‘Emily in Paris’ Season 5 Ahead of Final Season Premiere",
+      "enlace": "https://www.imdb.com/news/ni66165999/?ref_=int_nwr_1",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAgSGWv_uhNm2mjN3QBBaV0un_uKbY_99olLIPgvf8pWB1gcDoWbAf5EyVa2o"
+    },
     {
       "termino": "manny manuel",
       "trafico": "500+",
@@ -22,9 +29,9 @@
     {
       "termino": "terremoto",
       "trafico": "2000+",
-      "noticia": "Terremoto moderado de magnitud 4.3 cerca de Yokohama (prefectura de Kanagawa)",
-      "enlace": "https://www.volcanodiscovery.com/es/sismos/noticias/456742/terremoto-moderado-de-magnitud-4-3-cerca-de-yokohama-prefectura-de-kanagawa.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwfHniTpV3vTCkoz7KQixfTQs0RHpWRAchRKfvetxDDX0seIakYD1rG1gFMu0"
+      "noticia": "Navidad entre carpas y duelo: Venezuela espera respuestas tras el terremoto",
+      "enlace": "https://hoy.com.do/el-mundo/navidad-carpas-duelo-venezuela-espera-respuestas-terremoto_1112790.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJd_h5TyLtHEHQF8AZoJiTUbga-ifPqq8xB_yfo7WaxzvtIOGhYNv3K05tz7Y"
     },
     {
       "termino": "donald trump",
@@ -67,13 +74,6 @@
       "noticia": "Roblox agrees to pay $75 million in Texas child safety lawsuit",
       "enlace": "https://www.reuters.com/legal/government/roblox-agrees-pay-75-million-texas-child-safety-lawsuit-2026-12-23/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr1hF1KzTNu2I-rcFHpWxDvvAPUNuwNfDrLbI1BNNwSEtWVA99fV0bjV87FZo"
-    },
-    {
-      "termino": "horacio beamonte",
-      "trafico": "100+",
-      "noticia": "Horacio Beamonte, actor de  La Rosa de Guadalupe , fallece tras una lucha contra la leucemia",
-      "enlace": "https://listindiario.com/entretenimiento/tv/20261224/horacio-beamonte-actor-rosa-guadalupe-fallece-lucha-leucemia_934910.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdyijkKeVgI42sNm9RJ7Tni-eK6PndSi-vUsV0fYZK8sM1DFWVSFsFIGw6XFQ"
     }
   ]
 }
