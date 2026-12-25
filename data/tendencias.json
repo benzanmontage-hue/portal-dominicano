@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-25T11:38:58.102134-04:00",
-  "hora": "11:38",
+  "updated": "2026-12-25T11:49:20.082559-04:00",
+  "hora": "11:49",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "sam altman",
+      "trafico": "100+",
+      "noticia": "Sam Altman calls for creation of new federal agency for artificial intelligence",
+      "enlace": "https://stl30.com/news/nation-world/sam-altman-calls-for-creation-of-new-federal-agency-for-artificial-intelligence-openai-agents-direction-rrt?teaserSource=trending",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBqybWoeOq5MillkBtMPhBof4GPwUZ_Bk_CqpglpNjVEXXoe0LxJ4GexkjODA"
+    },
     {
       "termino": "vaguada",
       "trafico": "20000+",
@@ -64,16 +71,9 @@
     {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "Denver weather: Sun and clouds for Christmas",
-      "enlace": "https://kdvr.com/weather/weather-forecast/denver-weather-sun-and-clouds-for-christmas/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSckVCj3skTfGT_TZ95nd4EoiFyP6m0nT8HRgJPLxvW_2rX6qrEi15z4v1pcMQ"
-    },
-    {
-      "termino": "google",
-      "trafico": "100+",
-      "noticia": "Google Bets Big on Chips With Search Revenue Under Pressure",
-      "enlace": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTwCHaODIZmgGTqLT6nxydX4omj5wqkYrzk18LicI1m6g1FZXuKi9rXnSq3uY"
+      "noticia": "Scattered showers and stray storms possible Christmas Eve",
+      "enlace": "https://www.gulfcoastnewsnow.com/article/weather-florida-forecast-fortmyers-naples-temperatures/74788480",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQQ544JLCmfXXPuJ8_22usrjW-iPU1g4HtDJcZm5pSTwG1zW-kkTJkAQeMjB8"
     }
   ]
 }
