@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T12:30:45.110337-04:00",
-  "hora": "12:30",
+  "updated": "2026-12-25T12:41:09.119510-04:00",
+  "hora": "12:41",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -42,7 +42,7 @@
     },
     {
       "termino": "terremoto",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "Sismo de magnitud 3,3 cerca de Golfito, Costa Rica",
       "enlace": "https://cedarnews.net/ultima-hora/1330082/sismo-de-magnitud-33-cerca-de-golfito-costa-rica-2/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRss_TEx12SOicIj7nhT5T3_gDuFlWD23_Ix4cGBDXfZ5CyZhBAlRmWBZUamQI"
@@ -64,9 +64,9 @@
     {
       "termino": "météo",
       "trafico": "500+",
-      "noticia": "Météo : va-t-il faire beau pour le réveillon et le jour de Noël dans le Var ?",
-      "enlace": "https://www.nicematin.com/meteo/meteo-va-t-il-faire-beau-pour-le-reveillon-et-le-jour-de-noel-dans-le-var-10778656",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1NWiOJd0Nc5O218PVQ9lY2UJyzKRC-ovyiYM5a2_51nzrmgZW5dz44rtVQzs"
+      "noticia": "Météo SAMEDI 26 décembre : nouvelle offensive de la pluie et du vent",
+      "enlace": "https://france3-regions.franceinfo.fr/normandie/meteo-samedi-26-decembre-nouvelle-offensive-de-la-pluie-et-du-vent-3471623.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRG0v_PfqBUnq4sRk5WlVRcZnyu65j81-PLe7xjoADYKzLU08pcnu2Sf_U_M-E"
     },
     {
       "termino": "weather",
