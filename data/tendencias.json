@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-24T22:29:44.288134-04:00",
-  "hora": "22:29",
+  "updated": "2026-12-24T22:40:04.787585-04:00",
+  "hora": "22:40",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "jake paul",
+      "trafico": "100+",
+      "noticia": "Licensable picture: Believers attend Christmas Eve Mass in Montenegro",
+      "enlace": "https://www.reutersconnect.com/item/believers-attend-christmas-eve-mass-in-montenegro/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk9FUEFMWk1QNA",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvIFRuc6NNTRPT32-s-_KBHESflcvx8cwFoUNwg2N3l1xBy-6z2uhOZ0mCLBw"
+    },
     {
       "termino": "triple corona",
       "trafico": "100+",
@@ -50,9 +57,9 @@
     {
       "termino": "accidente",
       "trafico": "200+",
-      "noticia": "Muere la comunicadora Elena Ibarreto, hija del cantante Gualberto Ibarreto, en accidente de tránsito",
-      "enlace": "https://listindiario.com/entretenimiento/tv/20261224/muere-comunicadora-elena-ibarreto-hija-cantante-gualberto-ibarreto-accidente-transito_934915.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiJ3ntxzobjLJQvznyP2PA6djrYZBNyURN_P3FgOkVHcEnnyLsZB5C0ufOCeY"
+      "noticia": "Centella muere en accidente: tres luchadoras más están hospitalizadas y  delicadas",
+      "enlace": "https://www.univision.com/famosos/centella-muere-accidente-tres-luchadoras-mas-hospitalizadas",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyQXOQ8Nzshr40H_Uv6Eaq6e2OUAGBGlRmeJ_VmNp6iPv03_ekNQdGktU3-Ng"
     },
     {
       "termino": "marileidy paulino",
@@ -67,13 +74,6 @@
       "noticia": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
       "enlace": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYeDe1ggRmbtFH8jXTRht63oXZk1mdJvq9fxiH-qN9B2GPw1J1jibYzgQ9Kgs"
-    },
-    {
-      "termino": "divorcio",
-      "trafico": "200+",
-      "noticia": "El  divorcio del siglo  en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
-      "enlace": "https://acento.com.do/bbc-news-mundo/el-divorcio-del-siglo-en-corea-del-sur-llega-a-su-fin-tras-la-confirmacion-judicial-de-un-acuerdo-de-us700-millones-9813280.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrSMQKSIVsFnSRBdvE4pRPjbRyoc8HU0Jio47mWsvfgd0V-3nWmiOgejuH3jw"
     }
   ]
 }
