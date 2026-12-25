@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T09:34:46.930499-04:00",
-  "hora": "09:34",
+  "updated": "2026-12-25T09:45:07.102068-04:00",
+  "hora": "09:45",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -27,13 +27,6 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMvGDS81Wwl5Aa9WhI7-xkVxrXNPqJKREHaivrDkZcSfOqnZih2G9m1wNRB80"
     },
     {
-      "termino": "météo",
-      "trafico": "500+",
-      "noticia": "Météo : un Noël sous les nuages ce vendredi, 9 degrés attendus à Lyon dans l après-midi",
-      "enlace": "https://www.lyoncapitale.fr/actualite/meteo-un-noel-sous-les-nuages-ce-vendredi-9-degres-attendus-a-lyon-dans-l-apres-midi",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT14IZ_JETw5vT0mzwdurQgqSpbG34YNHnC9otgtS8fSyHkp-m1nAgwfMoivk4"
-    },
-    {
       "termino": "noelvi marte",
       "trafico": "200+",
       "noticia": "Resultados del Draft de Reingreso LIDOM: Ronny Simon encabeza selecciones",
@@ -41,11 +34,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl2oMgk0d8FuSZWl58MFUn9ThMBzeQKodaFUGZMZpVgUrtX8qsuRG8GUK71l8"
     },
     {
+      "termino": "météo",
+      "trafico": "500+",
+      "noticia": "Météo : un Noël sous les nuages ce vendredi, 9 degrés attendus à Lyon dans l après-midi",
+      "enlace": "https://www.lyoncapitale.fr/actualite/meteo-un-noel-sous-les-nuages-ce-vendredi-9-degres-attendus-a-lyon-dans-l-apres-midi",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT14IZ_JETw5vT0mzwdurQgqSpbG34YNHnC9otgtS8fSyHkp-m1nAgwfMoivk4"
+    },
+    {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "UK records its mildest Christmas Day morning on record",
-      "enlace": "https://www.bbc.com/weather/articles/cq74482xkpgzo",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbP5Wc0sHmLGFBSjlGQe5vvX-NmS8L78kLATRnpub1rc2MRyMmAQp9KUkoy74"
+      "noticia": "NFL weather report: Packers-Bears face heavy wind threat on Christmas",
+      "enlace": "https://www.thebiglead.com/nfl-weather-report-week-16-packers-bears-heavy-wind-threat-christmas/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz7QCea9CAIfxyXEwzTS3T1AUwEndmPvlyF0J6tu9IsNmz9IkY0N56PuAj3yQ"
     },
     {
       "termino": "google",
