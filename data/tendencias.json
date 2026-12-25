@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-25T11:28:37.741001-04:00",
-  "hora": "11:28",
+  "updated": "2026-12-25T11:38:58.102134-04:00",
+  "hora": "11:38",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "vaguada",
+      "trafico": "20000+",
+      "noticia": "Vaguada provocará lluvias y ráfagas de viento en varias provincias",
+      "enlace": "https://elnacional.com.do/nacionales/vaguada-provocara-lluvias-rafagas-viento-provincias_589665.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViYRrosOTq-eewcR86t11byJ80ZkpnHUawwss8DnI9ph2kX-mlknLN_9GXvg"
+    },
     {
       "termino": "bravo",
       "trafico": "100+",
@@ -36,9 +43,9 @@
     {
       "termino": "donald trump",
       "trafico": "100+",
-      "noticia": "Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church",
-      "enlace": "https://www.cnn.com/2026/12/24/politics/trump-christmas-calls",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMvGDS81Wwl5Aa9WhI7-xkVxrXNPqJKREHaivrDkZcSfOqnZih2G9m1wNRB80"
+      "noticia": "Trump s Christmas Eve calls with kids take unexpected turns: ‘Nobody plays games with us",
+      "enlace": "https://www.nbcwashington.com/news/national-international/trump-christmas-eve-calls-kids-service-members/4200011/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-LQeG5b3p_rS9n0ff4zqyq7LoVMoT0APwAmzAV_W87boLfDPelQysJEiCEbc"
     },
     {
       "termino": "noelvi marte",
@@ -50,9 +57,9 @@
     {
       "termino": "météo",
       "trafico": "500+",
-      "noticia": "Météo de Noël 2026 : un réveillon au calme, jusqu à 22 °C le 25 décembre",
-      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-20/noel-la-meteo-de-votre-reveillon-95360",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8t4SY8I9vFGlKem9LCO9a6WZAWuU_Pt1hDxiy94vDCj_UvLCWJk5x2C2uuFA"
+      "noticia": "Météo : va-t-il faire beau pour le réveillon et le jour de Noël dans le Var ?",
+      "enlace": "https://www.nicematin.com/meteo/meteo-va-t-il-faire-beau-pour-le-reveillon-et-le-jour-de-noel-dans-le-var-10778656",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1NWiOJd0Nc5O218PVQ9lY2UJyzKRC-ovyiYM5a2_51nzrmgZW5dz44rtVQzs"
     },
     {
       "termino": "weather",
@@ -67,13 +74,6 @@
       "noticia": "Google Bets Big on Chips With Search Revenue Under Pressure",
       "enlace": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTwCHaODIZmgGTqLT6nxydX4omj5wqkYrzk18LicI1m6g1FZXuKi9rXnSq3uY"
-    },
-    {
-      "termino": "roblox",
-      "trafico": "200+",
-      "noticia": "Roblox agrees to pay $75 million in Texas child safety lawsuit",
-      "enlace": "https://www.reuters.com/legal/government/roblox-agrees-pay-75-million-texas-child-safety-lawsuit-2026-12-23/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr1hF1KzTNu2I-rcFHpWxDvvAPUNuwNfDrLbI1BNNwSEtWVA99fV0bjV87FZo"
     }
   ]
 }
