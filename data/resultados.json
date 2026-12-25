@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T13:01:48.251607-04:00",
+  "updated": "2026-12-25T13:02:59.364684-04:00",
   "fecha": "25/12/2026",
-  "hora": "13:01",
+  "hora": "13:02",
   "total_juegos": 53,
   "juegos": [
     {
@@ -139,7 +139,9 @@
       "compania": "Loteria Real",
       "juego": "Quiniela Real",
       "numeros": [
-        "34"
+        "34",
+        "87",
+        "03"
       ],
       "fecha": "2026-12-25T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4ae"
