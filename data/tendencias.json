@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-24T23:12:22.461638-04:00",
-  "hora": "23:12",
+  "updated": "2026-12-24T23:22:57.437594-04:00",
+  "hora": "23:22",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "roblox",
+      "trafico": "100+",
+      "noticia": "FTC sues Roblox, alleging it misled parents on child safety",
+      "enlace": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnN4oWmlk7trT3POIG6MM1em2bM_cFhKMOBCQgtZWagMz2ZU1LFiFQKiT5cTo"
+    },
     {
       "termino": "jake paul",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "Marileidy Paulino ya entrena para Lima 2027: es tercera del mundo y quinta al Atleta del Año 2026",
       "enlace": "https://revistamercado.do/ediciones-especiales/mercado-women/trends/marileidy-paulino-ya-entrena-para-lima-2027-es-tercera-del-mundo-y-quinta-al-atleta-del-ano-2026/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbEA4lT36AJI8SpE6S-zBf_EcxfMUBG3KXz_Bzm8D4XjEw8Kj2WrvK5Vc0ro8"
-    },
-    {
-      "termino": "merry christmas",
-      "trafico": "200+",
-      "noticia": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
-      "enlace": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYeDe1ggRmbtFH8jXTRht63oXZk1mdJvq9fxiH-qN9B2GPw1J1jibYzgQ9Kgs"
     }
   ]
 }
