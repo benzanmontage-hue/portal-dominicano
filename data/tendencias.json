@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-25T00:56:25.243912-04:00",
-  "hora": "00:56",
+  "updated": "2026-12-25T07:07:46.263534-04:00",
+  "hora": "07:07",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "roblox",
+      "termino": "google",
       "trafico": "100+",
+      "noticia": "Google makes it easier to vibe code from your Android phone",
+      "enlace": "https://www.androidpolice.com/google-makes-easier-vibe-code-from-your-android-phone/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn2ZeKYVFrUA_-qZb7oF02yxR4eqyNl5Uv23pMDOdZr9M6XfDiAjQnAxzj-WM"
+    },
+    {
+      "termino": "roblox",
+      "trafico": "200+",
       "noticia": "FTC sues Roblox, alleging it misled parents on child safety",
       "enlace": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnN4oWmlk7trT3POIG6MM1em2bM_cFhKMOBCQgtZWagMz2ZU1LFiFQKiT5cTo"
@@ -36,23 +43,23 @@
     {
       "termino": "tiempo de mañana",
       "trafico": "20000+",
-      "noticia": "Nochebuena llega con lluvias en ocho provincias del norte y este",
-      "enlace": "https://elnacional.com.do/nacionales/nochebuena-llega-lluvias-ocho-provincias-norte_589604.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_luHN6IHqsZxVFfWuIc53-trvdGpxHQb9CFHgknhuwdZ_WTzxBCFlq3OK7kY"
+      "noticia": "Nochebuena estará marcada por lluvias en la tarde y temperaturas agradables",
+      "enlace": "https://listindiario.com/la-republica/20261224/nochebuena-estara-marcada-lluvias-tarde-temperaturas-agradables_934911.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTexpHfXbJwi_i0NfyuUO6d7iRLdYcet1M_X7ytMWN1mwYudCniRlsGYnUGoNs"
     },
     {
       "termino": "météo demain",
       "trafico": "500+",
-      "noticia": "Météo de Noël 2026 : un réveillon au calme, jusqu à 22 °C le 25 décembre",
-      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-20/noel-la-meteo-de-votre-reveillon-95360",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8t4SY8I9vFGlKem9LCO9a6WZAWuU_Pt1hDxiy94vDCj_UvLCWJk5x2C2uuFA"
+      "noticia": "Météo demain : un samedi dans la grisaille et la douceur avant le changement...",
+      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-24/meteo-demain-un-samedi-au-calme-et-dans-la-douceur-95488",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGHBWZWF4lntmSMHrQAaixzAKL6NlwJepDlmakJUKS32lPEdq3rP3o6eI1lzg"
     },
     {
       "termino": "weather tomorrow",
       "trafico": "1000+",
-      "noticia": "A Crisp Christmas Day",
-      "enlace": "https://www.lex18.com/weather/daily-forecast/a-crisp-christmas-day",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEkELW2X3rtPvH4Vg3kpsKugUKh-AyJ_YFSh3uXGY29RxMPSpfd5vNP7yHkY0"
+      "noticia": "Weather alert for Western Washington until early Friday evening",
+      "enlace": "https://www.thenewstribune.com/news/weather-news/article318722923.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXG8vixS1NHKCHsVZoLkcbvqFPZPIkFnWu__C-7lCvJz_El2SHJJ4V4YzVad0"
     },
     {
       "termino": "cocaína",
@@ -64,16 +71,9 @@
     {
       "termino": "santa tracker",
       "trafico": "500+",
-      "noticia": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight",
-      "enlace": "https://www.cbsnews.com/news/santa-tracker-2026/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQothXmsxOd989WJZCH3mGfXwnf7IuzfOeAnmq48WovjN6EY1GvVhn_gbtKbzI"
-    },
-    {
-      "termino": "accidente",
-      "trafico": "200+",
-      "noticia": "Centella muere en accidente: tres luchadoras más están hospitalizadas y  delicadas",
-      "enlace": "https://www.univision.com/famosos/centella-muere-accidente-tres-luchadoras-mas-hospitalizadas",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyQXOQ8Nzshr40H_Uv6Eaq6e2OUAGBGlRmeJ_VmNp6iPv03_ekNQdGktU3-Ng"
+      "noticia": "Where s Santa? Follow his route on the NORAD tracker as he travels around the world",
+      "enlace": "https://www.wesh.com/article/norad-santa-tracker-christmas-eve/74790362",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoutXQWjsZfRxPrwHGExNBF6b5m09sAjwHbjvUdz6WkEPFsLLlF7rkY1KmOlk"
     }
   ]
 }
