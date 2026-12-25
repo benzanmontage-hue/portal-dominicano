@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-25T15:28:18.339804-04:00",
-  "hora": "15:28",
+  "updated": "2026-12-25T15:38:41.185650-04:00",
+  "hora": "15:38",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "celtics - heat",
+      "trafico": "200+",
+      "noticia": "Celtics bring 10-game win streak into Christmas clash with Heat",
+      "enlace": "https://www.cbssports.com/nba/news/celtics-bring-10-game-win-streak-into-christmas-clash-with-heat/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhukkp_ItsxTL9WbvRkXNouRiSFEKcQg6y_G6mC8CVvIt8imbu1X1xbgiF0U8"
+    },
+    {
       "termino": "nfl",
       "trafico": "200+",
-      "noticia": "Week 16 NFL Playoff Picture and Review of Bracket Scenarios for AFC, NFC",
-      "enlace": "https://bleacherreport.com/articles/25548455-week-16-nfl-playoff-picture-and-review-bracket-scenarios-afc-nfc",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR365WnaP_jrfJhBPlNNMldtbAugbc5rPgJBXqoD6vmyYY6UqQ5vIuMWtW5XsA"
+      "noticia": "NFL Christmas Gameday Returns Today with Two Blockbuster Matchups",
+      "enlace": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ32ZVHI6WN6idKDjqZRF12zM-LOG0-ovkv_YGIV1DgONTDhcjeyqvf9-c_txc"
     },
     {
       "termino": "surf adaptado",
@@ -43,9 +50,9 @@
     {
       "termino": "sam altman",
       "trafico": "200+",
-      "noticia": "Sam Altman calls for creation of new federal agency for artificial intelligence",
-      "enlace": "https://stl30.com/news/nation-world/sam-altman-calls-for-creation-of-new-federal-agency-for-artificial-intelligence-openai-agents-direction-rrt?teaserSource=trending",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBqybWoeOq5MillkBtMPhBof4GPwUZ_Bk_CqpglpNjVEXXoe0LxJ4GexkjODA"
+      "noticia": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
+      "enlace": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz-2mUAWm4B9GjiIQ40ZnvAwIvFiPfQSZ8GdBBQy4fUotqlNEdHs7b3MUbD4k"
     },
     {
       "termino": "vaguada",
@@ -57,23 +64,16 @@
     {
       "termino": "ole",
       "trafico": "100+",
-      "noticia": "Ranking the 10 Most Important Pieces of Ole Miss  Returning Roster",
-      "enlace": "https://www.si.com/college/olemiss/football/ranking-the-10-most-important-pieces-of-ole-miss-returning-roster",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqJaFXCAFEdc3r99Ps7wcS9-DWTdXq3LlHsicT2WBxGDrtYIplBGRBYgtfy-I"
+      "noticia": "Portal Fits: The schools that make sense for Ole Miss 4-star OL transfer Connor Howes",
+      "enlace": "https://247sports.com/longformarticle/portal-fits-connor-howes-clemson-duke-virginia-tech-ohio-state-294777898/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNVrRJXZDtGB_R8T3luHf9wM9ik2D_3pEiFmNr6pktbfVjy78zFFkmjsxDIug"
     },
     {
       "termino": "bravo",
       "trafico": "200+",
-      "noticia": "Lucas Bravo Addresses Reduced Role In ‘Emily in Paris’ Season 5 Ahead of Final Season Premiere",
-      "enlace": "https://www.imdb.com/news/ni66165999/?ref_=int_nwr_1",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAgSGWv_uhNm2mjN3QBBaV0un_uKbY_99olLIPgvf8pWB1gcDoWbAf5EyVa2o"
-    },
-    {
-      "termino": "manny manuel",
-      "trafico": "2000+",
-      "noticia": "Manny Manuel habla tras determinación judicial",
-      "enlace": "https://eldia.com.do/manny-manuel-habla-tras-determinacion-judicial/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkEMfnd9GYlKnaZSzfy0tZCaV9p1gZ2Ego61ZHIGMAX9vLRoZ8DtCcGryhpw8"
+      "noticia": "‘Next Gen NYC’ Season 3 Cast Revealed: 3 Stars Exit, 10 Return   2 Join the Bravo Series",
+      "enlace": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/next-gen-nyc-season-3-024105245.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWkatLsp78eZTMKq4SbmStPW12r-n3N8biec2MPKEJeJCHezzL0tPU61jHKjM"
     }
   ]
 }
