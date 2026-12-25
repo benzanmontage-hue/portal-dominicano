@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-24T21:37:55.781829-04:00",
-  "hora": "21:37",
+  "updated": "2026-12-24T21:48:16.887906-04:00",
+  "hora": "21:48",
   "fecha": "24/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "triple corona",
+      "trafico": "100+",
+      "noticia": "Los principales líderes de la LIDOM",
+      "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/principales-lideres-lidom_934853.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0EUXwk6pa-JeYooSkFY6Bab_5uJZl5vedt1MJtl01cPcJ4yzZGoErdbXvxOU"
+    },
     {
       "termino": "tiempo de mañana",
       "trafico": "10000+",
@@ -15,13 +22,13 @@
     {
       "termino": "météo demain",
       "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
+      "noticia": "Météo de Noël 2026 : un réveillon au calme, jusqu à 22 °C le 25 décembre",
+      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-20/noel-la-meteo-de-votre-reveillon-95360",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8t4SY8I9vFGlKem9LCO9a6WZAWuU_Pt1hDxiy94vDCj_UvLCWJk5x2C2uuFA"
     },
     {
       "termino": "weather tomorrow",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Freeze warning for Las Vegas and Lower Colorado Valley",
       "enlace": "https://www.newsbreak.com/las-vegas-nv-daily-brief-375425538/5088727379838-freeze-warning-for-las-vegas-and-lower-colorado-valley",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpUeMJNGavuuJS-TEbf8EnCGNBHSPZ7G33pTgU18am5_7nWdiVr1lvCaKcfWA"
@@ -36,9 +43,9 @@
     {
       "termino": "santa tracker",
       "trafico": "200+",
-      "noticia": "Where s Santa? Follow his sleigh with US military s annual tracker",
-      "enlace": "https://www.bbc.com/news/videos/cmd99ngq5yz0o",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy-uCS_r_9JCims0gRoVKLFYaNpKLazoGcEQlvNQpymKIjQO6k2bpJb_cVYu4"
+      "noticia": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight",
+      "enlace": "https://www.cbsnews.com/news/santa-tracker-2026/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQothXmsxOd989WJZCH3mGfXwnf7IuzfOeAnmq48WovjN6EY1GvVhn_gbtKbzI"
     },
     {
       "termino": "accidente",
@@ -67,13 +74,6 @@
       "noticia": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
       "enlace": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYeDe1ggRmbtFH8jXTRht63oXZk1mdJvq9fxiH-qN9B2GPw1J1jibYzgQ9Kgs"
-    },
-    {
-      "termino": "justicia",
-      "trafico": "500+",
-      "noticia": "Justicia cierra año entre reformas, grandes procesos judiciales y cuestionamientos a la Policía",
-      "enlace": "https://listindiario.com/la-republica/justicia/20261223/justicia-cierra-ano-reformas-grandes-procesos-judiciales-cuestionamientos-policia_934694.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUan2E9JYaswh1upLEPIbthzimJZ9D1drYPmhs4GgZmBjkg0ZsVmkpnYF0Bok"
     }
   ]
 }
