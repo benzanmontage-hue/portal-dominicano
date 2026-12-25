@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-25T13:44:45.071365-04:00",
-  "hora": "13:44",
+  "updated": "2026-12-25T13:55:05.794954-04:00",
+  "hora": "13:55",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "nba hoy",
+      "trafico": "200+",
+      "noticia": "¡EN VIVO! La jornada de Navidad de la NBA con 5 partidos",
+      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17675659/nba-jornada-navidad-en-vivo-5-partidos-knicks-spurs-heat-celtics-lakers-sixers-thunder-wolves-nuggets-warriors",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk_6gwymvygBl5t8yLPVrfHp8hbesyMbstLmKYNtyatVxsazPoBdcW1SvT5os"
+    },
+    {
       "termino": "knicks - spurs",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Reeling Knicks face NBA-best Spurs on Christmas in Finals rematch",
       "enlace": "https://www.cbssports.com/nba/news/reeling-knicks-face-nba-best-spurs-on-christmas-in-finals-rematch/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhukkp_ItsxTL9WbvRkXNouRiSFEKcQg6y_G6mC8CVvIt8imbu1X1xbgiF0U8"
@@ -67,13 +74,6 @@
       "noticia": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
       "enlace": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-dIdQ5X2PmOpZlf1KwoCySZ-hjmvTf5NsWGNGKYpNLUlxyf_d9RIYDxV41vc"
-    },
-    {
-      "termino": "noelvi marte",
-      "trafico": "200+",
-      "noticia": "Noelvi Marte Makes Surprising Revelation About His 2024 PED Suspension",
-      "enlace": "https://www.si.com/mlb/reds/onsi/noelvi-marte-makes-surprising-revelation-about-his-2024-ped-suspension-01mammpn2jjs",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz_ynk-JoykeHKj40FINzfivFVAxY6s_s6rWWzENV9vSGGhTEsCnxD77be4JA"
     }
   ]
 }
