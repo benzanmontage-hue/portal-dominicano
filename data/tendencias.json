@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-25T07:07:46.263534-04:00",
-  "hora": "07:07",
+  "updated": "2026-12-25T07:18:24.882984-04:00",
+  "hora": "07:18",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "weather",
+      "trafico": "100+",
+      "noticia": "Bills eye Broncos revenge and top seed on packed NFL festive slate",
+      "enlace": "https://www.afp.com/en/bills-eye-broncos-revenge-and-top-seed-packed-nfl-festive-slate",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg34NWPUzsmgZ8FETgaOi3cbLV4CkaNyq4QjPzWJMmvsu-npQVmucG5OEd3N4"
+    },
     {
       "termino": "google",
       "trafico": "100+",
@@ -57,9 +64,9 @@
     {
       "termino": "weather tomorrow",
       "trafico": "1000+",
-      "noticia": "Weather alert for Western Washington until early Friday evening",
-      "enlace": "https://www.thenewstribune.com/news/weather-news/article318722923.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXG8vixS1NHKCHsVZoLkcbvqFPZPIkFnWu__C-7lCvJz_El2SHJJ4V4YzVad0"
+      "noticia": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "enlace": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ4WY1UJupXpsUfkuB21kPqmruoSLncSKU9FN9gkP8qWnXbIN9-huMMWVbdqM"
     },
     {
       "termino": "cocaína",
@@ -67,13 +74,6 @@
       "noticia": "DNCD ocupa 1.3 toneladas de presunta cocaína en costas de Pedernales y arresta a 13 personas",
       "enlace": "https://listindiario.com/la-republica/20261224/dncd-ocupa-1-3-toneladas-presunta-cocaina-costas-pedernales-arresta-13-personas_934938.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGpnXYFVLwX5G2ZbvAk3M8pKvx69jwNJhsEMa_cUXbrl7fq1tdcQvDMpYgiRc"
-    },
-    {
-      "termino": "santa tracker",
-      "trafico": "500+",
-      "noticia": "Where s Santa? Follow his route on the NORAD tracker as he travels around the world",
-      "enlace": "https://www.wesh.com/article/norad-santa-tracker-christmas-eve/74790362",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoutXQWjsZfRxPrwHGExNBF6b5m09sAjwHbjvUdz6WkEPFsLLlF7rkY1KmOlk"
     }
   ]
 }
