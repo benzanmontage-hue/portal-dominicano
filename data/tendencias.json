@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-25T18:46:04.132292-04:00",
-  "hora": "18:46",
+  "updated": "2026-12-25T18:56:20.199420-04:00",
+  "hora": "18:56",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "bills vs broncos",
-      "trafico": "100+",
+      "termino": "76ers - lakers",
+      "trafico": "200+",
       "noticia": "Buffalo Bills at Denver Broncos | Where to watch, stream and listen | Week 16",
       "enlace": "https://www.buffalobills.com/news/buffalo-bills-at-denver-broncos-where-to-watch-stream-and-listen-week-16",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzQKi3kloxFApt6xS1XZQzmXPwSkt7ks5Wi-bZkA7VOEcr-eV0Y_LzUJwRobc"
     },
     {
       "termino": "tigres del licey",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "El round robin de Lidom abre el domingo 27 de diciembre y cierra el 18 de enero",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero/3756868",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCe16zWNdMErm4Z1g7L8FPFf7FPcgIxUMga002QBoq7v0K05flKxBhZMv363Y"
+    },
+    {
+      "termino": "tribunal constitucional de españa",
+      "trafico": "100+",
+      "noticia": "En defensa de las lenguas cooficiales",
+      "enlace": "https://www.lavanguardia.com/opinion/20261225/11716760/defensa-lenguas-cooficiales.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5FoWyArMMc0xTc-mvmZfhzZ-EMCtvMSYxl43ZWymoSfipz_7N-E1Sr_-R_3o"
     },
     {
       "termino": "lakers - 76ers",
@@ -36,9 +43,9 @@
     {
       "termino": "packers vs bears",
       "trafico": "100+",
-      "noticia": "Refs give the Bears some Christmas gifts on 17-play, 94-yard opening touchdown drive",
-      "enlace": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/refs-give-the-bears-some-christmas-gifts-on-17-play-94-yard-opening-touchdown-drive",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMw2wUwMwvgk6NyMcXEAULPrkK1ZsnyZgL_A_CUYWKlwK5JrrXRzpiUEcJTiA"
+      "noticia": "Bears vs. Packers live updates: Chicago clinches playoff berth with late defensive stand",
+      "enlace": "https://www.cbssports.com/nfl/news/bears-vs-packers-live-updates-score-highlights-christmas/live/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1IT4fMfcTx1PMn0arfJUmHfwmrJEFdy999yzcG5aeFOooKArOrHFspGiFj9c"
     },
     {
       "termino": "nfl",
@@ -50,9 +57,9 @@
     {
       "termino": "surf adaptado",
       "trafico": "200+",
-      "noticia": "Georgina Melatini: ¿De qué murió la atleta paraolímpica de surf?",
-      "enlace": "https://www.tvazteca.com/azteca7/chismes-deportivos/georgina-melatini-de-que-murio-la-atleta-paraolimpica-de-surf/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeA6j2Zhhe3cUOO_tqp323ucGA5tXpt8ivdAhrdxLRdktx6ChwFDwrG3vulQQ"
+      "noticia": "¿De qué murió Georgina Melatini? Quién era la surfista argentina y qué se sabe de su muerte",
+      "enlace": "https://revistamercado.do/money-invest/daily-news/de-que-murio-georgina-melatini-surfista-argentina/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw-rS_N7KxZqClkNxGUSboCgdY7hkti7IzXxVr0VwRPReOjOzBXb5U4okpbu0"
     },
     {
       "termino": "nba hoy",
@@ -67,13 +74,6 @@
       "noticia": "The San Antonio Spurs held off New York s fourth-quarter surge",
       "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600010/postgame",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVBngdv_6HVzHMmRbUX8YJNbOc1G9yKUeeW5-kfWDadk_gAicB0vV4Zr9oiOs"
-    },
-    {
-      "termino": "green card",
-      "trafico": "200+",
-      "noticia": "US green card applicants face 10-year bar after travelling abroad on advance parole",
-      "enlace": "https://m.economictimes.com/nri/latest-updates/us-green-card-applicants-face-10-year-bar-after-travelling-abroad-on-advance-parole/articleshow/137004591.cms",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3ueietbVw7QD81EHnvo4NFAABPZOWeshf7wOSi2oKjWoMiOsh-rsK87-RQM"
     }
   ]
 }
