@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T08:32:40.729263-04:00",
-  "hora": "08:32",
+  "updated": "2026-12-25T08:43:02.494084-04:00",
+  "hora": "08:43",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -20,6 +20,13 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR8Yl9bbSIN_45ywseS35VjuD6o8Gr0ZJXjyA-z6uDscisy_HiYMYNEDZRVYw"
     },
     {
+      "termino": "météo",
+      "trafico": "200+",
+      "noticia": "Météo : un Noël sous les nuages ce vendredi, 9 degrés attendus à Lyon dans l après-midi",
+      "enlace": "https://www.lyoncapitale.fr/actualite/meteo-un-noel-sous-les-nuages-ce-vendredi-9-degres-attendus-a-lyon-dans-l-apres-midi",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT14IZ_JETw5vT0mzwdurQgqSpbG34YNHnC9otgtS8fSyHkp-m1nAgwfMoivk4"
+    },
+    {
       "termino": "noelvi marte",
       "trafico": "100+",
       "noticia": "Resultados del Draft de Reingreso LIDOM: Ronny Simon encabeza selecciones",
@@ -29,9 +36,9 @@
     {
       "termino": "weather",
       "trafico": "200+",
-      "noticia": "Cold Christmas Day sets up hard freeze tonight for Southeast Georgia and the Lowcountry",
-      "enlace": "https://www.wjcl.com/article/savannah-christmas-day-weather-hard-freeze/74793429",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzHZjU26uIY7gVEK1_E4wWfQMdvGYYo33m1muOvL3CjBE2cazTNZW3GFiAH4c"
+      "noticia": "Terrible weather for travel predicted for Cobb: Here’s why",
+      "enlace": "https://cobbcountycourier.com/2026/12/terrible-weather-for-travel-predicted-for-cobb-heres-why/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdrVAPrhPiOlL7wJ1Jf_W--Vqvqvh-ba3Paa8a1R1F2T2c9XX-l3B3Z8FzdSw"
     },
     {
       "termino": "google",
@@ -67,13 +74,6 @@
       "noticia": "Los principales líderes de la LIDOM",
       "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/principales-lideres-lidom_934853.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0EUXwk6pa-JeYooSkFY6Bab_5uJZl5vedt1MJtl01cPcJ4yzZGoErdbXvxOU"
-    },
-    {
-      "termino": "tiempo de mañana",
-      "trafico": "20000+",
-      "noticia": "Nochebuena estará marcada por lluvias en la tarde y temperaturas agradables",
-      "enlace": "https://listindiario.com/la-republica/20261224/nochebuena-estara-marcada-lluvias-tarde-temperaturas-agradables_934911.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTexpHfXbJwi_i0NfyuUO6d7iRLdYcet1M_X7ytMWN1mwYudCniRlsGYnUGoNs"
     }
   ]
 }
