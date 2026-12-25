@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-25T07:39:13.245109-04:00",
-  "hora": "07:39",
+  "updated": "2026-12-25T07:49:36.385044-04:00",
+  "hora": "07:49",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "terremoto",
+      "trafico": "200+",
+      "noticia": "Terremoto moderado mag. 4.4 - 117 km NNW of Hirara, Japan, Friday 25 Dec 2026 a las 17:26 (GMT +9)",
+      "enlace": "https://www.volcanodiscovery.com/es/sismos/informe-sismo/23884378/mag4quake-Dec-25-2026-117-km-NNW-of-Hirara-Japan.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkQBuDbmLIa6mKrF9JANCD99G_2zb78iVqRrzOmEov564rJHiP_WSOHuflB2I"
+    },
     {
       "termino": "noelvi marte",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "weather",
       "trafico": "200+",
-      "noticia": "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide",
-      "enlace": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLGo9D11t1wFDEcyQq9GlE3HXduWWLyK_CnkJneBGmRcRdLort4EHj6Byf93A"
+      "noticia": "Chilly night for Santa in West Tennessee",
+      "enlace": "https://www.wbbjtv.com/2026/12/24/chilly-night-santa-west-tennessee/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgKye9S1lh4zSmfTERcX1w5H1pgEentJLHPz_jLK6vrC3Ly0bdED8QdUkQplA"
     },
     {
       "termino": "google",
@@ -67,13 +74,6 @@
       "noticia": "Météo demain : un samedi dans la grisaille et la douceur avant le changement...",
       "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-24/meteo-demain-un-samedi-au-calme-et-dans-la-douceur-95488",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGHBWZWF4lntmSMHrQAaixzAKL6NlwJepDlmakJUKS32lPEdq3rP3o6eI1lzg"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "1000+",
-      "noticia": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "enlace": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ4WY1UJupXpsUfkuB21kPqmruoSLncSKU9FN9gkP8qWnXbIN9-huMMWVbdqM"
     }
   ]
 }
