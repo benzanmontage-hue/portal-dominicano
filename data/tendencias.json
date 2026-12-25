@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-25T08:10:22.729300-04:00",
-  "hora": "08:10",
+  "updated": "2026-12-25T08:20:44.269580-04:00",
+  "hora": "08:20",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "manny manuel",
+      "trafico": "100+",
+      "noticia": "Manny Manuel habla tras determinación judicial",
+      "enlace": "https://eldia.com.do/manny-manuel-habla-tras-determinacion-judicial/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkEMfnd9GYlKnaZSzfy0tZCaV9p1gZ2Ego61ZHIGMAX9vLRoZ8DtCcGryhpw8"
+    },
     {
       "termino": "terremoto",
       "trafico": "500+",
@@ -13,11 +20,18 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkQBuDbmLIa6mKrF9JANCD99G_2zb78iVqRrzOmEov564rJHiP_WSOHuflB2I"
     },
     {
+      "termino": "noelvi marte",
+      "trafico": "100+",
+      "noticia": "Resultados del Draft de Reingreso LIDOM: Ronny Simon encabeza selecciones",
+      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17673824/lidom-resultados-draft-de-reingreso-round-robin-2026",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl2oMgk0d8FuSZWl58MFUn9ThMBzeQKodaFUGZMZpVgUrtX8qsuRG8GUK71l8"
+    },
+    {
       "termino": "weather",
       "trafico": "200+",
-      "noticia": "It’s a cold Christmas for the Suncoast",
-      "enlace": "https://www.mysuncoast.com/2026/12/25/its-cold-christmas-suncoast/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnBk5H23zcZc5jclBO91MPQg96p3VE1Iyq5rt3IiN2ub1k33qgyYT05Y0rvNI"
+      "noticia": "Our winter storm to simmer down into Christmas Eve morning, though traffic impacts may linger",
+      "enlace": "https://www.weau.com/2026/12/24/our-winter-storm-simmer-down-into-christmas-eve/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdVRfGfi_x_VvR_fvqEJEy5boZ26_e6kn2Den0J0P5eSa72BFtRHkAPsPJxGA"
     },
     {
       "termino": "google",
@@ -60,20 +74,6 @@
       "noticia": "Nochebuena estará marcada por lluvias en la tarde y temperaturas agradables",
       "enlace": "https://listindiario.com/la-republica/20261224/nochebuena-estara-marcada-lluvias-tarde-temperaturas-agradables_934911.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTexpHfXbJwi_i0NfyuUO6d7iRLdYcet1M_X7ytMWN1mwYudCniRlsGYnUGoNs"
-    },
-    {
-      "termino": "météo demain",
-      "trafico": "500+",
-      "noticia": "Météo demain : un samedi dans la grisaille et la douceur avant le changement...",
-      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-24/meteo-demain-un-samedi-au-calme-et-dans-la-douceur-95488",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGHBWZWF4lntmSMHrQAaixzAKL6NlwJepDlmakJUKS32lPEdq3rP3o6eI1lzg"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "1000+",
-      "noticia": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "enlace": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ4WY1UJupXpsUfkuB21kPqmruoSLncSKU9FN9gkP8qWnXbIN9-huMMWVbdqM"
     }
   ]
 }
