@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T18:15:13.156127-04:00",
-  "hora": "18:15",
+  "updated": "2026-12-25T18:25:28.723186-04:00",
+  "hora": "18:25",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -13,8 +13,15 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhukkp_ItsxTL9WbvRkXNouRiSFEKcQg6y_G6mC8CVvIt8imbu1X1xbgiF0U8"
     },
     {
+      "termino": "nba",
+      "trafico": "5000+",
+      "noticia": "The San Antonio Spurs held off New York s fourth-quarter surge",
+      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600010/postgame",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVBngdv_6HVzHMmRbUX8YJNbOc1G9yKUeeW5-kfWDadk_gAicB0vV4Zr9oiOs"
+    },
+    {
       "termino": "celtics - heat",
-      "trafico": "2000+",
+      "trafico": "1000+",
       "noticia": "Celtics bring 10-game win streak into Christmas clash with Heat",
       "enlace": "https://www.cbssports.com/nba/news/celtics-bring-10-game-win-streak-into-christmas-clash-with-heat/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhukkp_ItsxTL9WbvRkXNouRiSFEKcQg6y_G6mC8CVvIt8imbu1X1xbgiF0U8"
@@ -46,13 +53,6 @@
       "noticia": "En vivo: La NBA juega en el día de Navidad",
       "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17675512/nba-juegos-navidad-en-vivo-knicks-spurs-minuto-a-minuto",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQweaRyHVsXO05ZY5fSud1ZyPstov3TEoGbNyjsAHW6-795QVQT-pYSUn55DyA"
-    },
-    {
-      "termino": "knicks - spurs",
-      "trafico": "2000+",
-      "noticia": "The San Antonio Spurs held off New York s fourth-quarter surge",
-      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600010/postgame",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVBngdv_6HVzHMmRbUX8YJNbOc1G9yKUeeW5-kfWDadk_gAicB0vV4Zr9oiOs"
     },
     {
       "termino": "green card",
