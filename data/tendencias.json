@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25T15:07:38.554945-04:00",
-  "hora": "15:07",
+  "updated": "2026-12-25T15:17:58.233262-04:00",
+  "hora": "15:17",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "nfl",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Week 16 NFL Playoff Picture and Review of Bracket Scenarios for AFC, NFC",
       "enlace": "https://bleacherreport.com/articles/25548455-week-16-nfl-playoff-picture-and-review-bracket-scenarios-afc-nfc",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR365WnaP_jrfJhBPlNNMldtbAugbc5rPgJBXqoD6vmyYY6UqQ5vIuMWtW5XsA"
@@ -22,9 +22,9 @@
     {
       "termino": "nba hoy",
       "trafico": "200+",
-      "noticia": "¡EN VIVO! La jornada de Navidad de la NBA con 5 partidos",
-      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17675659/nba-jornada-navidad-en-vivo-5-partidos-knicks-spurs-heat-celtics-lakers-sixers-thunder-wolves-nuggets-warriors",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvZANAHPIWwPNTsmVYXTFpREcQfAd0FEgzvRMTlubE30iyqilj9V302v92RXg"
+      "noticia": "NBA en día de Navidad: temas clave, predicciones y fantasy",
+      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17674225/nba-navidad-predicciones-estadisticas-faantasy",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKOG8uiuiVjJcszMo47_9v83wjDNTOa8GOZyFgrtR3Ep4QqGaW032W8JcGtZc"
     },
     {
       "termino": "knicks - spurs",
@@ -43,9 +43,16 @@
     {
       "termino": "sam altman",
       "trafico": "200+",
-      "noticia": "Silicon Valley was Hollywood’s favorite villain in 2026. We ranked the movies and shows",
-      "enlace": "https://sfstandard.com/2026/12/24/best-silicon-valley-movies-tv-shows-2026/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3yUdDQi0Up7hUAbne_N6IhNgWDPAGsAPLTmyA13-E82F6O4-oLPusc_qqX4E"
+      "noticia": "Sam Altman calls for creation of new federal agency for artificial intelligence",
+      "enlace": "https://stl30.com/news/nation-world/sam-altman-calls-for-creation-of-new-federal-agency-for-artificial-intelligence-openai-agents-direction-rrt?teaserSource=trending",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBqybWoeOq5MillkBtMPhBof4GPwUZ_Bk_CqpglpNjVEXXoe0LxJ4GexkjODA"
+    },
+    {
+      "termino": "vaguada",
+      "trafico": "20000+",
+      "noticia": "Vaguada provocará lluvias en varias provincias durante Navidad, según Indomet",
+      "enlace": "https://listindiario.com/la-republica/ciudad/20261225/indomet-pronostica-lluvias-disperas-tarde-viernes_934984.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3lnzVQS9FYHjBQGqftVQzjnJ4GYhRLTkbOyeSJcYbRhEuz81ySxi0GCpUyAQ"
     },
     {
       "termino": "ole",
@@ -57,9 +64,9 @@
     {
       "termino": "bravo",
       "trafico": "200+",
-      "noticia": "Lucas Bravo Addresses Reduced Role In ‘Emily in Paris’ Season 5 Ahead of Final Season Premiere",
-      "enlace": "https://www.imdb.com/news/ni66165999/?ref_=int_nwr_1",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAgSGWv_uhNm2mjN3QBBaV0un_uKbY_99olLIPgvf8pWB1gcDoWbAf5EyVa2o"
+      "noticia": "‘Next Gen NYC’ Season 3 Cast Revealed: 3 Stars Exit, 10 Return   2 Join the Bravo Series",
+      "enlace": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/next-gen-nyc-season-3-024105245.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWkatLsp78eZTMKq4SbmStPW12r-n3N8biec2MPKEJeJCHezzL0tPU61jHKjM"
     },
     {
       "termino": "manny manuel",
@@ -67,13 +74,6 @@
       "noticia": "Manny Manuel habla tras determinación judicial",
       "enlace": "https://eldia.com.do/manny-manuel-habla-tras-determinacion-judicial/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkEMfnd9GYlKnaZSzfy0tZCaV9p1gZ2Ego61ZHIGMAX9vLRoZ8DtCcGryhpw8"
-    },
-    {
-      "termino": "karl-anthony towns",
-      "trafico": "200+",
-      "noticia": "Reports: Knicks, Karl-Anthony Towns agree to 4-year deal",
-      "enlace": "https://www.nba.com/news/knicks-extend-karl-anthony-towns",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUhZIMX7_AtUkQAVbbfFJjcaG1_tEc-75Z4kFMxXM0U7MyqCuN_g0RAxaMLXk"
     }
   ]
 }
