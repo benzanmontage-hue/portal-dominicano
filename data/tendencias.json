@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-25T16:30:28.102509-04:00",
-  "hora": "16:30",
+  "updated": "2026-12-25T16:40:48.358635-04:00",
+  "hora": "16:40",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "nba",
+      "trafico": "1000+",
+      "noticia": "Victor Wembanyama News: Drops 41 points in Christmas Day win",
+      "enlace": "https://www.rotowire.com/basketball/headlines/victor-wembanyama-news-drops-41-points-in-christmas-day-win-545492",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCdv37cAzi_srfsPqpYLMBaoSLV0O1bW_v1Cd2DfeKW4z827BYBeWr5azKJYI"
+    },
+    {
       "termino": "celtics - heat",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Celtics bring 10-game win streak into Christmas clash with Heat",
       "enlace": "https://www.cbssports.com/nba/news/celtics-bring-10-game-win-streak-into-christmas-clash-with-heat/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhukkp_ItsxTL9WbvRkXNouRiSFEKcQg6y_G6mC8CVvIt8imbu1X1xbgiF0U8"
@@ -15,9 +22,9 @@
     {
       "termino": "nfl",
       "trafico": "500+",
-      "noticia": "Week 16 NFL Playoff Picture and Review of Bracket Scenarios for AFC, NFC",
-      "enlace": "https://bleacherreport.com/articles/25548455-week-16-nfl-playoff-picture-and-review-bracket-scenarios-afc-nfc",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR365WnaP_jrfJhBPlNNMldtbAugbc5rPgJBXqoD6vmyYY6UqQ5vIuMWtW5XsA"
+      "noticia": "NFL playoff picture: How the Broncos can clinch a playoff spot in Week 16",
+      "enlace": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-broncos-clinch-190000418.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTclyhLhbchbtQSwJ6yZSDRNTNhuQ_kXPZr9vIHhV1c8fhf4cwifyiHAZ52uWw"
     },
     {
       "termino": "surf adaptado",
@@ -36,16 +43,16 @@
     {
       "termino": "knicks - spurs",
       "trafico": "2000+",
-      "noticia": "Winners and losers for NBA s Christmas slate: Victor Wembanyama leads the Spurs to victory over Knicks",
-      "enlace": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS706FjSajYf0TDy4Ewk-r-DLhBBH1u7BuGVVyOkLEJBcradJrxTyZigHrQRhU"
+      "noticia": "Knicks coach: Spurs  youth their best asset",
+      "enlace": "https://sports.yahoo.com/nba/articles/knicks-coach-spurs-youth-best-195930164.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzBf8T2EjFFLeQnG1PbNft2zIzE4UbQvm7IwHXEzhg1t2NMa3naTWFUn44fcQ"
     },
     {
       "termino": "green card",
       "trafico": "200+",
-      "noticia": "DV-2027 Lottery Order Stayed by Los Angeles Judge Pending Appeal",
-      "enlace": "https://immigration-analytics.com/2026/12/24/dv-2027-lottery-ivannikov-stay-pending-appeal/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrd3qRByTJ6l_zaXkdQof1qexAK7dpLjwf_Gn9C99FCcCJ9OVJ3gq_Q0EEXdk"
+      "noticia": "US green card applicants face 10-year bar after travelling abroad on advance parole",
+      "enlace": "https://m.economictimes.com/nri/latest-updates/us-green-card-applicants-face-10-year-bar-after-travelling-abroad-on-advance-parole/articleshow/137004591.cms",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3ueietbVw7QD81EHnvo4NFAABPZOWeshf7wOSi2oKjWoMiOsh-rsK87-RQM"
     },
     {
       "termino": "sam altman",
@@ -67,13 +74,6 @@
       "noticia": "Lincoln Riley Announces Mass Exodus and Injury Crisis at USC as 17 Players Out For Bowl Game",
       "enlace": "https://sports.yahoo.com/college-football/articles/lincoln-riley-announces-mass-exodus-110000226.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyoSRw191-928oKuocLRibjlCw2BekzMvbIHJwVVH1h51pEbRsyR7d-Nq_DhM"
-    },
-    {
-      "termino": "bravo",
-      "trafico": "200+",
-      "noticia": "Lucas Bravo Addresses Reduced Role In ‘Emily in Paris’ Season 5 Ahead of Final Season Premiere",
-      "enlace": "https://www.imdb.com/news/ni66165999/?ref_=int_nwr_1",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAgSGWv_uhNm2mjN3QBBaV0un_uKbY_99olLIPgvf8pWB1gcDoWbAf5EyVa2o"
     }
   ]
 }
