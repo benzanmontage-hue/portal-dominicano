@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-26T08:57:07.289449-04:00",
-  "hora": "08:57",
+  "updated": "2026-12-26T09:07:30.866673-04:00",
+  "hora": "09:07",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "aston villa - leeds",
+      "trafico": "100+",
+      "noticia": "Aston Villa v Leeds United: Whites  would be in real, real trouble  without their  Harry Kane  for a long spell",
+      "enlace": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/aston-villa-v-leeds-united-whites-would-be-in-real-real-trouble-without-their-harry-kane-for-a-long-spell-9525643",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJ_6eWBIT1lD5N0VNIJ4XIYqY-iNnmmPv58GBw7_CkYH7V_GkT-cdQyQK2hrY"
+    },
+    {
+      "termino": "pensión",
+      "trafico": "100+",
+      "noticia": "Abinader concede 5,000 pensiones solidarias en la primera mitad de diciembre",
+      "enlace": "https://www.diariolibre.com/politica/gobierno/2026/12/25/luis-abinader-otorga-5000-pensiones-solidarias-en-diciembre/3758650",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbVcmMsVjIN8YugXffIKaNdXOlHPIEafGJl4hkfHs-9-N1MgpYCjsIM91DFaA"
+    },
     {
       "termino": "estafa",
       "trafico": "100+",
@@ -21,7 +35,7 @@
     },
     {
       "termino": "clima",
-      "trafico": "20000+",
+      "trafico": "50000+",
       "noticia": "Vaguada provocará lluvias y ráfagas de viento en varias provincias",
       "enlace": "https://elnacional.com.do/nacionales/vaguada-provocara-lluvias-rafagas-viento-provincias_589665.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViYRrosOTq-eewcR86t11byJ80ZkpnHUawwss8DnI9ph2kX-mlknLN_9GXvg"
@@ -29,9 +43,9 @@
     {
       "termino": "weather",
       "trafico": "1000+",
-      "noticia": "Cloudy Saturday kicks off mild finish to 2026",
-      "enlace": "https://www.rockfordnewsfirst.com/video/2026/12/26/cloudy-saturday-kicks-off-mild-finish-2026/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9-YjMWFv5IS8ioT5u_zwJvhoBegaoThh1Ptog6NyXGkd0SplITHzULQtWh3k"
+      "noticia": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "enlace": "https://www.bbc.com/news/articles/ck055pjm7gyno",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTay_oiS3AmgSFATEWO0rEpQlYhj8IG7C1iLuoliJsoFT1N4_GL2uRmgmQ0Xlo"
     },
     {
       "termino": "météo",
@@ -50,30 +64,16 @@
     {
       "termino": "cuba",
       "trafico": "200+",
-      "noticia": "Bill Cassidy, Ben Rhodes Challenge Trump s Cuba Policy",
-      "enlace": "https://www.benzinga.com/news/politics/26/12/64441304/bill-cassidy-ben-rhodes-challenge-trump-cuba-policy",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM_uH2SCCowygET86wrqBl2w5fPCpRCpn5dNQsxAghTmKbWBH5S82DBYhezok"
+      "noticia": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+      "enlace": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH7KHzjaBAC9huvjvh3jUoQj45hjx5apqjJpJRXVUgzTLJsjrUMsghIdLGDl8"
     },
     {
       "termino": "warriors - nuggets",
       "trafico": "2000+",
-      "noticia": "Game 31 wrap: (no spoiler title)",
-      "enlace": "https://dubnationhq.com/p/game-31-wrap-no-spoiler-title",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrGKOW5f6tQrnzt8sWrqxF01LAs-eJU0MuYVIb8zLYg8YLv7eo0MzPgEPygBw"
-    },
-    {
-      "termino": "timberwolves - thunder",
-      "trafico": "1000+",
-      "noticia": "What the Box Score Didn t Show About the OKC Thunder s Christmas Win Over the Timberwolves",
-      "enlace": "https://sports.yahoo.com/nba/articles/box-score-didnt-show-okc-050923080.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKP-wdIFJl_wl3tfmtGiAdAhnp7Ekg2jOVvkIRDaGaCRrawd7vbV7vzIEJJwo"
-    },
-    {
-      "termino": "météo pour demain",
-      "trafico": "100+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
+      "noticia": "NBA Roundup: Jokic owns Christmas, DiVincenzo makes emotional return",
+      "enlace": "https://www.eurohoops.net/en/nba-news/2055507/nikola-jokic-victor-wembanyama-giannis-antetokounmpo-nba-european-full-recap/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScJFTl4e3pn_r-17YSQZoEjKeJ7e91iZ2rFdUwbyjMaNeDA_V5hzZBOWSEDZA"
     }
   ]
 }
