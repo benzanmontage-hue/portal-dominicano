@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-26T14:20:59.584117-04:00",
-  "hora": "14:20",
+  "updated": "2026-12-26T14:31:23.936708-04:00",
+  "hora": "14:31",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "wizards - trail blazers",
+      "trafico": "100+",
+      "noticia": "Deni Avdija returns to Washington as Blazers visit Wizards",
+      "enlace": "https://www.cbssports.com/nba/news/deni-avdija-returns-to-washington-as-blazers-visit-wizards/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLL5oUYPxOcFg29lq-mG16bDOIQXqqOAUDteXANA1bk3Vl9RrngemilZFlMlk"
+    },
+    {
       "termino": "hull city - liverpool",
       "trafico": "200+",
       "noticia": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
       "enlace": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSny7J6zcVFYrkM8u2Pl4yWNndXTZsfwzsm1hPBnRYI4H33aJ36pI0YaLTl-9M"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZg5DRHR_z3p0dc3gxg9GYEJhqCUiBdy9q-WL8kjAzYgHCbypMaFPiWmckf7g"
     },
     {
       "termino": "la primera",
       "trafico": "1000+",
-      "noticia": "Feriado de Navidad deja 19 fallecidos en República Dominicana, 16 por accidentes de motocicletas",
-      "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/26/feriado-de-navidad-deja-19-fallecidos-en-republica-dominicana/3758952",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSITKrhhgN3Mvfu4JQv7d6XnPV6i4AfakieCzVgVbHv3w3g_X7DxhdhKDPS_uw"
+      "noticia": "Oficina de la Primera Dama gestionó más de mil ayudas durante 2026",
+      "enlace": "https://www.superregional.com/noticias/oficina-de-la-primera-dama-gestiono-mas-de-mil-ayudas-durante-2026",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU8YpZpSR824H9xESvav8321LHAvhzKd8iXbrAekJP81ZO5IFDg_CwtSSlgtY"
     },
     {
       "termino": "la primera de la 12",
@@ -67,13 +74,6 @@
       "noticia": "Dos implicados en Sevilla en una estafa de más de 160.000 euros mediante la manipulación de facturas",
       "enlace": "https://www.elcorreoweb.es/sevilla/2026/12/26/implicados-sevilla-estafa-160-000-manipulacion-facturas-137843103.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjyVzRws2yHYCUjnyD5xJAffiBFMthanQS0r_TMhlsKjb6AROkhFoGtFb6sok"
-    },
-    {
-      "termino": "iphone",
-      "trafico": "500+",
-      "noticia": "Why Apple won’t release an iPhone 19 next year",
-      "enlace": "https://mashable.com/tech/why-apple-wont-release-an-iphone-19-next-year",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWP7BIWWYJgEKwYunAxqDLSRyjxcmPO3ayyZkUcOvcmDeuUo04H8IwW8m-_yU"
     }
   ]
 }
