@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T21:10:34.135112-04:00",
-  "hora": "21:10",
+  "updated": "2026-12-25T21:20:51.500504-04:00",
+  "hora": "21:20",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -34,25 +34,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxdPkrE4PRpoSTly85Qi1xn933plneMnQtz45SC6p1a4sE00E8tbaXa6SCSw"
     },
     {
-      "termino": "lakers vs 76ers",
-      "trafico": "500+",
-      "noticia": "LeBron James leads 76ers rout of Lakers in Los Angeles return",
-      "enlace": "https://www.cbssports.com/nba/news/lebron-james-leads-76ers-rout-of-lakers-in-los-angeles-return/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLxylIgrGIv7FzuSsjmC1ttW-0tlaWba0Cz0EgdluZcUEFcZdXkPaTT3Lelnc"
-    },
-    {
       "termino": "harry potter",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
       "enlace": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWbJzuAwR0fFTpdoNOXIpXEDTPhhPrTmdnJkRTF2EcWYn0HofPaIxCIZOfbxo"
-    },
-    {
-      "termino": "76ers - lakers",
-      "trafico": "200+",
-      "noticia": "7-foot-6 Tacko Fall hilariously overtowers Kevin Hart in viral 76ers-Lakers photo",
-      "enlace": "https://www.thebiglead.com/7-foot-6-tacko-fall-hilariously-overtowers-kevin-hart-in-viral-76ers-lakers-photo/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkxkQYqmgcoa2DSj2mLzjR4IcyzlPIHX_2Yu0p8MS_bwJRI895UDwnd9MMxBQ"
     },
     {
       "termino": "tigres del licey",
@@ -62,18 +48,32 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9xI4t8vD117K4t2mxodvs5EXvsvMjO_bawMqVelR6lkQ5TAfyRCaMVg1910s"
     },
     {
-      "termino": "bills vs broncos",
-      "trafico": "100+",
-      "noticia": "How to Watch Bills vs. Broncos: TV Channel, Live Stream, Time",
-      "enlace": "https://steady.page/en/bce17578-7732-4436-9e4d-feeb857643c2/posts/33f9203d-bb6a-4172-9338-c280b541e4de/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH40eCJ9vCj81FZHk2DfM_ttiEGiYlt8151ZysDwF0-UIyPwYixlsafs6byDw"
-    },
-    {
       "termino": "tribunal constitucional de españa",
       "trafico": "200+",
       "noticia": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso",
       "enlace": "https://www.rtve.es/noticias/20261224/psoe-constitucional-pp-vox-prohiben-lenguas-cooficiales/17373467.shtml",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdWYiEMIYBKSG3ihFZhH0SwtLT43bx_5q6qvEzPDe0LPsojYAm2md2bmRgOnw"
+    },
+    {
+      "termino": "lakers - 76ers",
+      "trafico": "5000+",
+      "noticia": "LeBron James leads 76ers rout of Lakers in Los Angeles return",
+      "enlace": "https://www.cbssports.com/nba/news/lebron-james-leads-76ers-rout-of-lakers-in-los-angeles-return/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLxylIgrGIv7FzuSsjmC1ttW-0tlaWba0Cz0EgdluZcUEFcZdXkPaTT3Lelnc"
+    },
+    {
+      "termino": "nba",
+      "trafico": "2000+",
+      "noticia": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
+      "enlace": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKOG8uiuiVjJcszMo47_9v83wjDNTOa8GOZyFgrtR3Ep4QqGaW032W8JcGtZc"
+    },
+    {
+      "termino": "celtics - heat",
+      "trafico": "1000+",
+      "noticia": "Heat’s Erik Spoelstra Christmas Day streak dashed in ugly fashion by Celtics",
+      "enlace": "https://sports.yahoo.com/nba/articles/heat-erik-spoelstra-christmas-day-234636569.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsLF7D4Oc0gBAvYGejUoM9urY4nTNYZSckEe1UTA74lw87VQAgCw9tK8gOI6g"
     }
   ]
 }
