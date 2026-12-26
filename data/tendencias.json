@@ -1,23 +1,44 @@
 {
-  "updated": "2026-12-26T00:59:52.568720-04:00",
-  "hora": "00:59",
+  "updated": "2026-12-26T07:01:22.920056-04:00",
+  "hora": "07:01",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "clima",
+      "trafico": "20000+",
+      "noticia": "Vaguada provocará lluvias y ráfagas de viento en varias provincias",
+      "enlace": "https://elnacional.com.do/nacionales/vaguada-provocara-lluvias-rafagas-viento-provincias_589665.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViYRrosOTq-eewcR86t11byJ80ZkpnHUawwss8DnI9ph2kX-mlknLN_9GXvg"
+    },
+    {
+      "termino": "weather",
+      "trafico": "2000+",
+      "noticia": "Maui Weather Forecast for December 25, 2026",
+      "enlace": "https://mauinow.com/2026/12/25/maui-weather-forecast-for-december-25-2026/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8A-IyA2eypB4HvuZmpNgUL5Gzx1z-aWj6-NXc_ph7ZBZ5ftJVY7071ApYchg"
+    },
+    {
+      "termino": "météo",
+      "trafico": "100+",
+      "noticia": "Météo en Belgique : des températures très douces pour la saison",
+      "enlace": "https://www.rtbf.be/article/meteo-en-belgique-des-temperatures-tres-douces-pour-la-saison-11834833",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHnKUn-oTWnQIMVNfoxeq6-bSzEjqe71hKYUo_nN1PW320h7dY1fwM7ROJUg"
+    },
+    {
       "termino": "warriors - nuggets",
-      "trafico": "1000+",
-      "noticia": "Surging Nuggets look to solve Warriors in Christmas showdown",
-      "enlace": "https://www.cbssports.com/nba/news/surging-nuggets-look-to-solve-warriors-in-christmas-showdown/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhukkp_ItsxTL9WbvRkXNouRiSFEKcQg6y_G6mC8CVvIt8imbu1X1xbgiF0U8"
+      "trafico": "2000+",
+      "noticia": "NBA Roundup: Jokic owns Christmas, DiVincenzo makes emotional return",
+      "enlace": "https://www.eurohoops.net/en/nba-news/2055507/nikola-jokic-victor-wembanyama-giannis-antetokounmpo-nba-european-full-recap/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScJFTl4e3pn_r-17YSQZoEjKeJ7e91iZ2rFdUwbyjMaNeDA_V5hzZBOWSEDZA"
     },
     {
       "termino": "timberwolves - thunder",
-      "trafico": "2000+",
-      "noticia": "McDaniels Prepares for Timberwolves First Christmas Home Game",
-      "enlace": "https://cwibc.co.id/en/mcdaniels-timberwolves-christmas-home-game",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9uTDL0UchXYewSF6yUIJxc2oqYS90ElEle3a7gEfQGZ94smQcNejO42X1-zk"
+      "trafico": "1000+",
+      "noticia": "Brock Purdy of the San Francisco 49ers and Patrick Mahomes of the Kansas City Chiefs",
+      "enlace": "https://lufkindailynews.com/news_reuters/national/brock-purdy-of-the-san-francisco-49ers-and-patrick-mahomes-of-the-kansas-city-chiefs/image_72ba9046-f78d-5c0e-b2c7-0d50d4bbf947.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4d2WjSstyUi63fuLrdUk5eHG8yng_qyeRhhqKa9_qwmaZU204JuFGLl6xGbA"
     },
     {
       "termino": "météo pour demain",
@@ -29,44 +50,23 @@
     {
       "termino": "yadier molina",
       "trafico": "200+",
-      "noticia": "Yadier Molina denuncia amenazas de muerte tras la polémica del pelotazo a Jackson Chourio en la LVBP",
-      "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/yadier-molina-denuncia-amenazas-de-muerte-tras-polemica-del-pelotazo/3758274",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLCOjneH7T-zWhDr02ijde6UAhCle6cQ8H7gvfyHlt0wAqgI3zyQPev1kNimY"
+      "noticia": "LVBP: Jackson Chourio Speaks Out on Social Media, Sends a Message to Magallanes After Getting Plunked",
+      "enlace": "https://en.albat.com/thedugout/lvbp-jackson-chourio-speaks-out-on-social-media-sends-a-message-to-magallanes-after-getting-plunked-20261223-0025.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdIq7WK-NYWiNiOfLiNY9fX_EGYqrFWGPaobHAr4viPtYjwe-hHv8Hoya0q8A"
     },
     {
       "termino": "météo demain",
       "trafico": "500+",
-      "noticia": "Retour de la grisaille",
-      "enlace": "https://www.infoclimat.fr/photolive-photos-meteo-347171-retour-de-la-grisaille.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ZsoWb_pkhKWEh1phPTC77m3V6AYO9kyBt7VWCyvWFtSG1ZWrHA4qUyR9yNE"
-    },
-    {
-      "termino": "tiempo de mañana",
-      "trafico": "20000+",
-      "noticia": "Vaguada provocará lluvias y ráfagas de viento en varias provincias",
-      "enlace": "https://elnacional.com.do/nacionales/vaguada-provocara-lluvias-rafagas-viento-provincias_589665.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViYRrosOTq-eewcR86t11byJ80ZkpnHUawwss8DnI9ph2kX-mlknLN_9GXvg"
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "2000+",
-      "noticia": "India news: Dense fog descends over New Delhi",
-      "enlace": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL3N3BbhwGycGH9MXajrr0y_8uoysoVwhFGIy2cR7IAQgHvP8e2C1OwkhFeao"
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "quentin grimes",
       "trafico": "100+",
       "noticia": "Fantasy basketball adds, NBA bets: Jalen Suggs, Quentin Grimes are top streamers",
       "enlace": "https://www.espn.com/fantasy/basketball/story/_/id/50827607/fantasy-basketball-tips-nba-betting-picks-today",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxdPkrE4PRpoSTly85Qi1xn933plneMnQtz45SC6p1a4sE00E8tbaXa6SCSw"
-    },
-    {
-      "termino": "lakers vs 76ers",
-      "trafico": "200+",
-      "noticia": "Lakers news: JJ Redick hints at changes after blowout loss to 76ers",
-      "enlace": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-jj-redick-hints-changes-blowout-loss-76ers",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOwgkUNfHMUGe7IQnmlvMcVn_ZiZxx4AzeXpNnjkKa7P-W4zRUTwTUZ07LbK8"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcRAzx-Nxsy7QO7cjBGFWTP2An6R6xL-ROkVFfmLSWE_A0TYeqR9PiVR54NYg"
     },
     {
       "termino": "harry potter",
