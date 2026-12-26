@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-25T20:29:16.305839-04:00",
-  "hora": "20:29",
+  "updated": "2026-12-25T20:39:32.678744-04:00",
+  "hora": "20:39",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "weather tomorrow",
+      "trafico": "500+",
+      "noticia": "Ludhiana braces for stormy weekend as IMD issues orange alert for rain, hail | Hindustan Times",
+      "enlace": "https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-braces-for-stormy-weekend-as-imd-issues-orange-alert-for-rain-hail-101798219235266.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLtPNGe8Ks_eFxuZxB865SKv4axG2hEJ-SxiKhieI9kuwB142AtKqPb8sr8MY"
+    },
     {
       "termino": "quentin grimes",
       "trafico": "100+",
@@ -28,7 +35,7 @@
     },
     {
       "termino": "tigres del licey",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Las Estrellas definen su rotación y Oscar de la Cruz abrirá ante las Águilas",
       "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas/3758703",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9xI4t8vD117K4t2mxodvs5EXvsvMjO_bawMqVelR6lkQ5TAfyRCaMVg1910s"
@@ -36,9 +43,9 @@
     {
       "termino": "bills vs broncos",
       "trafico": "100+",
-      "noticia": "How to Watch Bills vs. Broncos: TV Channel, Live Stream, Time",
-      "enlace": "https://steady.page/en/bce17578-7732-4436-9e4d-feeb857643c2/posts/33f9203d-bb6a-4172-9338-c280b541e4de/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH40eCJ9vCj81FZHk2DfM_ttiEGiYlt8151ZysDwF0-UIyPwYixlsafs6byDw"
+      "noticia": "~+~(+!LIVESTREAMs)FREE!*Seattle Seahawks vs Los Angeles Rams Live…",
+      "enlace": "https://steady.page/en/nflweek16/posts/f75be8ac-b5b4-47ae-bd8c-84ce2d275e7a",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk-jZacL_x58CVYwEgZMl5-XB6adh4XIklz_WQWWiqpu8jk_Di1D3Seg_q7eg"
     },
     {
       "termino": "tribunal constitucional de españa",
@@ -67,13 +74,6 @@
       "noticia": "The Celtics annihilate the Heat and send a message to the NBA",
       "enlace": "https://www.marca.com/en/basketball/nba/2026/12/25/the-celtics-annihilate-the-heat-and-send-message-to-the-nba.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpLHoKNzjAkj2NkF_8mXG3NATKdrf-xP0u_OqjSgerbjb_mRyGU5tQAYcqdPc"
-    },
-    {
-      "termino": "packers vs bears",
-      "trafico": "100+",
-      "noticia": "Bears vs. Packers takeaways: Chicago clinches playoff berth with late defensive stand",
-      "enlace": "https://www.cbssports.com/nfl/news/bears-vs-packers-live-updates-score-highlights-christmas/live/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBUWRMVXVWFLKFG5wX5REruGAcdX-e47uCroVUuPZgnSX13rDqg6xwuj7q7Vo"
     }
   ]
 }
