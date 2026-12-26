@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-26T11:22:41.772326-04:00",
-  "hora": "11:22",
+  "updated": "2026-12-26T11:33:06.731471-04:00",
+  "hora": "11:33",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "deporte",
+      "trafico": "100+",
+      "noticia": "Pedro y Carolina destacan la educación y el deporte como motores sociales (Video)",
+      "enlace": "https://momentodeportivord.com/pedro-y-carolina-destacan-la-educacion-y-el-deporte-como-motores-sociales/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7qzD7DEeCowCnRXqH6uNmY2DgfF7KVh4ZwGKuF1qStSR6rMUepyU7xY9oiew"
+    },
     {
       "termino": "accidente en moca",
       "trafico": "100+",
@@ -64,16 +71,9 @@
     {
       "termino": "actor",
       "trafico": "500+",
-      "noticia": "Harry Potter’s Newest Voldemort Actor Officially Revealed After HBO Premiere",
-      "enlace": "https://collider.com/harry-potter-voldemort-casting-video/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3_DoshAbOybZSgrsEopuuVfL1X1ygvtZej50VeFrubJq07BFAOANl9bltsIM"
-    },
-    {
-      "termino": "cuba",
-      "trafico": "500+",
-      "noticia": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-      "enlace": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH7KHzjaBAC9huvjvh3jUoQj45hjx5apqjJpJRXVUgzTLJsjrUMsghIdLGDl8"
+      "noticia": "Every Actor Who Plays Severus Snape in Harry Potter, Explained",
+      "enlace": "https://www.imdb.com/news/ni66168130/?ref_=ttnw_art_perm",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx2T82UqyNc1obpjv0tc_doSGMNwdusYoQlEMxTohW97ycl0Fdkz4ecqWXSsQ"
     }
   ]
 }
