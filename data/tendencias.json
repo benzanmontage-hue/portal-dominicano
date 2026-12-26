@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T17:50:16.008154-04:00",
-  "hora": "17:50",
+  "updated": "2026-12-26T18:00:37.589392-04:00",
+  "hora": "18:00",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -55,6 +55,13 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIbXUHGNKDJf5faRQ2mq_6xiu95EvsyNYWrkpEjVMRlF0qgZkdkOGnLDkgmXM"
     },
     {
+      "termino": "viento",
+      "trafico": "200+",
+      "noticia": "La lluvia y el viento amainan en el área de Nueva York: qué esperar más tarde",
+      "enlace": "https://www.telemundo47.com/video/el-tiempo/el-tiempo-pronostico/la-lluvia-y-el-viento-amainan-en-el-area-de-nueva-york-que-esperar-mas-tarde/2673807/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGU8IXN3HtrDYBy-8synrOgUtpAJDvDl_Leqk3Sh3PTY99VfhsY-epOQFJiD0"
+    },
+    {
       "termino": "la primera",
       "trafico": "1000+",
       "noticia": "COE: 19 fallecidos y 267 casos de intoxicación alcohólica durante feriado de Navidad",
@@ -67,13 +74,6 @@
       "noticia": "Resultados de las loterías dominicanas de hoy, sábado 26 de diciembre de 2026",
       "enlace": "https://elnuevodiario.com.do/resultados-loterias-dominicanas-26-de-diciembre-de-2026/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdCkOo6QsbRfhg1Em4Hy61zZcBC0j7aOYw6tZlG_NgyO8khkGFye41mOJ-CJk"
-    },
-    {
-      "termino": "everton - sunderland afc",
-      "trafico": "200+",
-      "noticia": "Everton s problems mount with loss to Sunderland",
-      "enlace": "https://www.bbc.com/sport/football/live/cr5yy3dex763t",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBsNsSjjik2qWv_FwwqKVo8T-f1jg0lKBrmTy6sLptB6ifBcAmfLZn2hKivpE"
     }
   ]
 }
