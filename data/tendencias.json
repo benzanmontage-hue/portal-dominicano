@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T07:01:22.920056-04:00",
-  "hora": "07:01",
+  "updated": "2026-12-26T07:11:58.900617-04:00",
+  "hora": "07:11",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -20,6 +20,13 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8A-IyA2eypB4HvuZmpNgUL5Gzx1z-aWj6-NXc_ph7ZBZ5ftJVY7071ApYchg"
     },
     {
+      "termino": "tiempo",
+      "trafico": "200+",
+      "noticia": "Pronóstico del tiempo en Santo Domingo, República Dominicana: clima de hoy, sábado 26 de diciembre de 2026",
+      "enlace": "https://acento.com.do/ecologia/pronostico-del-tiempo-en-santo-domingo-republica-dominicana-clima-de-hoy-sabado-26-de-diciembre-de-2026-9813865.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT02Nj7lgH_HnqKfRi1HSwOP1fHSWNFQRDJlxFjD8_FIfteaJzliH8drauCkwk"
+    },
+    {
       "termino": "météo",
       "trafico": "100+",
       "noticia": "Météo en Belgique : des températures très douces pour la saison",
@@ -36,9 +43,9 @@
     {
       "termino": "timberwolves - thunder",
       "trafico": "1000+",
-      "noticia": "Brock Purdy of the San Francisco 49ers and Patrick Mahomes of the Kansas City Chiefs",
-      "enlace": "https://lufkindailynews.com/news_reuters/national/brock-purdy-of-the-san-francisco-49ers-and-patrick-mahomes-of-the-kansas-city-chiefs/image_72ba9046-f78d-5c0e-b2c7-0d50d4bbf947.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4d2WjSstyUi63fuLrdUk5eHG8yng_qyeRhhqKa9_qwmaZU204JuFGLl6xGbA"
+      "noticia": "What the Box Score Didn t Show About the OKC Thunder s Christmas Win Over the Timberwolves",
+      "enlace": "https://sports.yahoo.com/nba/articles/box-score-didnt-show-okc-050923080.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKP-wdIFJl_wl3tfmtGiAdAhnp7Ekg2jOVvkIRDaGaCRrawd7vbV7vzIEJJwo"
     },
     {
       "termino": "météo pour demain",
@@ -67,13 +74,6 @@
       "noticia": "Fantasy basketball adds, NBA bets: Jalen Suggs, Quentin Grimes are top streamers",
       "enlace": "https://www.espn.com/fantasy/basketball/story/_/id/50827607/fantasy-basketball-tips-nba-betting-picks-today",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcRAzx-Nxsy7QO7cjBGFWTP2An6R6xL-ROkVFfmLSWE_A0TYeqR9PiVR54NYg"
-    },
-    {
-      "termino": "harry potter",
-      "trafico": "200+",
-      "noticia": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-      "enlace": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWbJzuAwR0fFTpdoNOXIpXEDTPhhPrTmdnJkRTF2EcWYn0HofPaIxCIZOfbxo"
     }
   ]
 }
