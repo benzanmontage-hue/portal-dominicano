@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T08:05:12.734437-04:00",
-  "hora": "08:05",
+  "updated": "2026-12-26T08:15:38.731554-04:00",
+  "hora": "08:15",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -8,23 +8,30 @@
     {
       "termino": "clima",
       "trafico": "20000+",
-      "noticia": "Vaguada provocará lluvias y ráfagas de viento en varias provincias",
-      "enlace": "https://elnacional.com.do/nacionales/vaguada-provocara-lluvias-rafagas-viento-provincias_589665.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViYRrosOTq-eewcR86t11byJ80ZkpnHUawwss8DnI9ph2kX-mlknLN_9GXvg"
+      "noticia": "Vaguada provocará lluvias en varias provincias durante Navidad, según Indomet",
+      "enlace": "https://listindiario.com/la-republica/ciudad/20261225/indomet-pronostica-lluvias-disperas-tarde-viernes_934984.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3lnzVQS9FYHjBQGqftVQzjnJ4GYhRLTkbOyeSJcYbRhEuz81ySxi0GCpUyAQ"
     },
     {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
-      "enlace": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLGo9D11t1wFDEcyQq9GlE3HXduWWLyK_CnkJneBGmRcRdLort4EHj6Byf93A"
+      "noticia": "Skip the snow shovel this weekend — Wisconsin’s getting a break",
+      "enlace": "https://www.wsaw.com/2026/12/26/skip-snow-shovel-this-weekend-wisconsins-getting-break/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStt5XR39QWz1mFmWANJr4JGl4IfPvUDZKb--g7uWVZlVXwn_J-cx8lBgfLn6U"
     },
     {
       "termino": "météo",
       "trafico": "200+",
-      "noticia": "Météo en Belgique : des températures très douces pour la saison",
-      "enlace": "https://www.rtbf.be/article/meteo-en-belgique-des-temperatures-tres-douces-pour-la-saison-11834833",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHnKUn-oTWnQIMVNfoxeq6-bSzEjqe71hKYUo_nN1PW320h7dY1fwM7ROJUg"
+      "noticia": "Météo : pourquoi le brouillard est-il si épais dans le Sud-Ouest depuis Noël ?",
+      "enlace": "https://www.ladepeche.fr/2026/12/26/meteo-pourquoi-le-brouillard-est-il-si-epais-dans-le-sud-ouest-depuis-noel-13720487.php",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCYOMkg_CRdUnkBuvK3-PZjVBfwzq5JVKaKCYcBYGJZHI5EhMr6dHDcBxGqLA"
+    },
+    {
+      "termino": "actor",
+      "trafico": "100+",
+      "noticia": "Actress Hilary Swank gives birth to her third child at age 52",
+      "enlace": "https://www.cbsnews.com/news/hilary-swank-gives-birth-third-child-age-52/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWJJ_WtdjMJ51psUzfcIaFA-GT9G1N11gPFzkLZSrOAynY4SV45tEOwjQNBEs"
     },
     {
       "termino": "cuba",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "2000+",
-      "noticia": "What s the weather today on Boxing Day? Showers in Sydney and Melbourne, storms in Canberra, sun in Perth",
-      "enlace": "https://www.nacionale.com/en/articles/weather-today-australia-boxing-day-saturday-26-december-sydney-rain-warnings",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlL73xcUxdwoqmJGRaYIwn2fnmkzrqAsp_gHfUlKcYJyhQI0ozscuB-8B-iy0"
     }
   ]
 }
