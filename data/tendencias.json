@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-26T08:26:01.180407-04:00",
-  "hora": "08:26",
+  "updated": "2026-12-26T08:36:22.219780-04:00",
+  "hora": "08:36",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "iphone",
+      "trafico": "100+",
+      "noticia": "Why Apple won’t release an iPhone 19 next year",
+      "enlace": "https://mashable.com/tech/why-apple-wont-release-an-iphone-19-next-year",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWP7BIWWYJgEKwYunAxqDLSRyjxcmPO3ayyZkUcOvcmDeuUo04H8IwW8m-_yU"
+    },
     {
       "termino": "clima",
       "trafico": "20000+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "weather",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Skip the snow shovel this weekend — Wisconsin’s getting a break",
       "enlace": "https://www.wsaw.com/2026/12/26/skip-snow-shovel-this-weekend-wisconsins-getting-break/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStt5XR39QWz1mFmWANJr4JGl4IfPvUDZKb--g7uWVZlVXwn_J-cx8lBgfLn6U"
@@ -22,9 +29,9 @@
     {
       "termino": "météo",
       "trafico": "200+",
-      "noticia": "Météo : pourquoi le brouillard est-il si épais dans le Sud-Ouest depuis Noël ?",
-      "enlace": "https://www.ladepeche.fr/2026/12/26/meteo-pourquoi-le-brouillard-est-il-si-epais-dans-le-sud-ouest-depuis-noel-13720487.php",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCYOMkg_CRdUnkBuvK3-PZjVBfwzq5JVKaKCYcBYGJZHI5EhMr6dHDcBxGqLA"
+      "noticia": "Météo en Belgique : des températures très douces pour la saison",
+      "enlace": "https://www.rtbf.be/article/meteo-en-belgique-des-temperatures-tres-douces-pour-la-saison-11834833",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHnKUn-oTWnQIMVNfoxeq6-bSzEjqe71hKYUo_nN1PW320h7dY1fwM7ROJUg"
     },
     {
       "termino": "actor",
@@ -36,16 +43,16 @@
     {
       "termino": "cuba",
       "trafico": "200+",
-      "noticia": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-      "enlace": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl8Lz2FT0DCoOyA4VN7c0vbsVmikXxfC4AQnHXvHMa9CTQdXUnB-9LN7_0c0c"
+      "noticia": "Bill Cassidy, Ben Rhodes Challenge Trump s Cuba Policy",
+      "enlace": "https://www.benzinga.com/news/politics/26/12/64441304/bill-cassidy-ben-rhodes-challenge-trump-cuba-policy",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM_uH2SCCowygET86wrqBl2w5fPCpRCpn5dNQsxAghTmKbWBH5S82DBYhezok"
     },
     {
       "termino": "warriors - nuggets",
       "trafico": "2000+",
-      "noticia": "NBA Roundup: Jokic owns Christmas, DiVincenzo makes emotional return",
-      "enlace": "https://www.eurohoops.net/en/nba-news/2055507/nikola-jokic-victor-wembanyama-giannis-antetokounmpo-nba-european-full-recap/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScJFTl4e3pn_r-17YSQZoEjKeJ7e91iZ2rFdUwbyjMaNeDA_V5hzZBOWSEDZA"
+      "noticia": "The Denver Nuggets surge past Warriors with dominant third-quarter run",
+      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600014/postgame",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKUmO9Z8YvmKa_C92uAPseYP_xnWBKJArZE5P8LZlB0LDQGZC95sARp5reW6g"
     },
     {
       "termino": "timberwolves - thunder",
@@ -67,13 +74,6 @@
       "noticia": "LVBP: Jackson Chourio Speaks Out on Social Media, Sends a Message to Magallanes After Getting Plunked",
       "enlace": "https://en.albat.com/thedugout/lvbp-jackson-chourio-speaks-out-on-social-media-sends-a-message-to-magallanes-after-getting-plunked-20261223-0025.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdIq7WK-NYWiNiOfLiNY9fX_EGYqrFWGPaobHAr4viPtYjwe-hHv8Hoya0q8A"
-    },
-    {
-      "termino": "météo demain",
-      "trafico": "500+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
