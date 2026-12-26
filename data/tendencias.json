@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-26T08:36:22.219780-04:00",
-  "hora": "08:36",
+  "updated": "2026-12-26T08:46:45.713952-04:00",
+  "hora": "08:46",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "estafa",
+      "trafico": "100+",
+      "noticia": "La Guardia Civil alerta de SMS fraudulentos que anuncian premios para robar datos personales y bancarios en Navarra",
+      "enlace": "https://cadenaser.com/navarra/2026/12/26/la-guardia-civil-alerta-de-sms-fraudulentos-que-anuncian-premios-para-robar-datos-personales-y-bancarios-en-navarra-radio-pamplona/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4wILIvPWswQYGvUkHaGIzbIlyutZmtQ4fUOnxsSuI0UxTjKYXf5rINapCc7E"
+    },
     {
       "termino": "iphone",
       "trafico": "100+",
@@ -28,17 +35,17 @@
     },
     {
       "termino": "météo",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Météo en Belgique : des températures très douces pour la saison",
       "enlace": "https://www.rtbf.be/article/meteo-en-belgique-des-temperatures-tres-douces-pour-la-saison-11834833",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHnKUn-oTWnQIMVNfoxeq6-bSzEjqe71hKYUo_nN1PW320h7dY1fwM7ROJUg"
     },
     {
       "termino": "actor",
-      "trafico": "100+",
-      "noticia": "Actress Hilary Swank gives birth to her third child at age 52",
-      "enlace": "https://www.cbsnews.com/news/hilary-swank-gives-birth-third-child-age-52/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWJJ_WtdjMJ51psUzfcIaFA-GT9G1N11gPFzkLZSrOAynY4SV45tEOwjQNBEs"
+      "trafico": "200+",
+      "noticia": "The Surprising Thing About the New ‘Harry Potter’ Series",
+      "enlace": "https://www.theatlantic.com/culture/2026/12/harry-potter-hbo-show-tv-review/689918/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyZBMLvGLHhLs-T3-IfM8Qjo5-3xh6wNB1vMruMXhQToWoLiv44xOpJcP3x_U"
     },
     {
       "termino": "cuba",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "yadier molina",
-      "trafico": "200+",
-      "noticia": "LVBP: Jackson Chourio Speaks Out on Social Media, Sends a Message to Magallanes After Getting Plunked",
-      "enlace": "https://en.albat.com/thedugout/lvbp-jackson-chourio-speaks-out-on-social-media-sends-a-message-to-magallanes-after-getting-plunked-20261223-0025.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdIq7WK-NYWiNiOfLiNY9fX_EGYqrFWGPaobHAr4viPtYjwe-hHv8Hoya0q8A"
     }
   ]
 }
