@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-26T12:04:14.760393-04:00",
-  "hora": "12:04",
+  "updated": "2026-12-26T12:14:38.119463-04:00",
+  "hora": "12:14",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "everton - sunderland afc",
+      "trafico": "100+",
+      "noticia": "EPL Streams: Premier League Soccer Live Stream From Anywhere",
+      "enlace": "https://steady.page/en/cca51888-8567-46a5-ada6-103c5a481ef4/posts/cd7acad0-4791-4cf7-985b-03bdf99257ae",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWRXqQiWAl68hAesMbpuRpInD6U6L9wbO7jveTCaEg4-LeVs6PKeTBEFm-Yw"
+    },
     {
       "termino": "deporte",
       "trafico": "100+",
@@ -67,13 +74,6 @@
       "noticia": "La Guadeloupe maintenue en vigilance jaune pour fortes pluies et orages jusqu’à samedi matin",
       "enlace": "https://la1ere.franceinfo.fr/meteo/la-guadeloupe-maintenue-en-vigilance-jaune-pour-fortes-pluies-et-orages-jusqu-a-samedi-matin-1770710.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiR4g_Es9YsdCz18QAzeaNXKy5iwOr35TOL48T_2jlQfNeRF4Cj7uYAX8J0hY"
-    },
-    {
-      "termino": "actor",
-      "trafico": "500+",
-      "noticia": "Every Actor Who Plays Severus Snape in Harry Potter, Explained",
-      "enlace": "https://www.imdb.com/news/ni66168130/?ref_=ttnw_art_perm",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx2T82UqyNc1obpjv0tc_doSGMNwdusYoQlEMxTohW97ycl0Fdkz4ecqWXSsQ"
     }
   ]
 }
