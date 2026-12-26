@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-26T10:20:14.911622-04:00",
-  "hora": "10:20",
+  "updated": "2026-12-26T10:30:37.274513-04:00",
+  "hora": "10:30",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "accidente en moca",
+      "trafico": "100+",
+      "noticia": "Cuatro miembros de una familia oriunda de Moca, fallecen en accidente de tránsito en Estados Unidos",
+      "enlace": "https://listindiario.com/la-republica/20261225/cuatro-miembros-familia-oriunda-moca-fallecen-accidente-transito-estados-unidos_934995.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-_qZKO49TdlYIjW9mmyj4c49EDWxnttJG5e44SupVbgZ3prfw1aBgLqabK94"
+    },
     {
       "termino": "aston villa - leeds",
       "trafico": "200+",
@@ -29,9 +36,9 @@
     {
       "termino": "iphone",
       "trafico": "200+",
-      "noticia": "Apple says security flaw exploited in  extremely sophisticated attack",
-      "enlace": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAg0UV6IMrv55QntjXi3B827ny7JI2C3alh467LaF-byGz5yiz68466lMek3I"
+      "noticia": "Why Apple won’t release an iPhone 19 next year",
+      "enlace": "https://mashable.com/tech/why-apple-wont-release-an-iphone-19-next-year",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWP7BIWWYJgEKwYunAxqDLSRyjxcmPO3ayyZkUcOvcmDeuUo04H8IwW8m-_yU"
     },
     {
       "termino": "clima",
@@ -42,24 +49,24 @@
     },
     {
       "termino": "weather",
-      "trafico": "2000+",
-      "noticia": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
-      "enlace": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCSceayYvkRdKw5zMC1cOc4Wye3a518CMg5CxYkJ1CiHGiukPJLYuLgW11Dt4"
+      "trafico": "1000+",
+      "noticia": "Minnesota weather: Calm weekend with mild temperatures",
+      "enlace": "https://www.fox9.com/weather/minnesota-weather-calm-weekend-mild-temperatures-dec-26-2026",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyhpFnZH4Hhe2t_jdjjcGLWI0GpYg5p-JJnwvztohLG10L5l6aS0_S20ChYEc"
     },
     {
       "termino": "météo",
       "trafico": "500+",
-      "noticia": "Météo : plus de 25°C en journée, nuit tropicale... La Catalogne bat des records de chaleur le jour de Noël",
-      "enlace": "https://www.lindependant.fr/2026/12/26/meteo-plus-de-25c-en-journee-nuit-tropicale-la-catalogne-bat-des-records-de-chaleur-le-jour-de-noel-13720627.php",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8n-AZYVyg3ZIFm0V8zSGrTAHSysedl9BfHQbe5f7oNOozCmbSivm8XiAiVrg"
+      "noticia": "La Guadeloupe maintenue en vigilance jaune pour fortes pluies et orages jusqu’à samedi matin",
+      "enlace": "https://la1ere.franceinfo.fr/meteo/la-guadeloupe-maintenue-en-vigilance-jaune-pour-fortes-pluies-et-orages-jusqu-a-samedi-matin-1770710.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiR4g_Es9YsdCz18QAzeaNXKy5iwOr35TOL48T_2jlQfNeRF4Cj7uYAX8J0hY"
     },
     {
       "termino": "actor",
-      "trafico": "200+",
-      "noticia": "Every Actor Who Plays Severus Snape in Harry Potter, Explained",
-      "enlace": "https://www.imdb.com/news/ni66168130/?ref_=ttnw_art_perm",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx2T82UqyNc1obpjv0tc_doSGMNwdusYoQlEMxTohW97ycl0Fdkz4ecqWXSsQ"
+      "trafico": "500+",
+      "noticia": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
+      "enlace": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFCh22qVP7msB5gMz1PdOZeI55NP9SMldRxjS-mAPdX7xJEi4OpTz_zitwzGI"
     },
     {
       "termino": "cuba",
@@ -67,13 +74,6 @@
       "noticia": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
       "enlace": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH7KHzjaBAC9huvjvh3jUoQj45hjx5apqjJpJRXVUgzTLJsjrUMsghIdLGDl8"
-    },
-    {
-      "termino": "nuggets - warriors",
-      "trafico": "200+",
-      "noticia": "NBA Roundup: Jokic owns Christmas, DiVincenzo makes emotional return",
-      "enlace": "https://www.eurohoops.net/en/nba-news/2055507/nikola-jokic-victor-wembanyama-giannis-antetokounmpo-nba-european-full-recap/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScJFTl4e3pn_r-17YSQZoEjKeJ7e91iZ2rFdUwbyjMaNeDA_V5hzZBOWSEDZA"
     }
   ]
 }
