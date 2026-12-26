@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-25T20:49:50.528986-04:00",
-  "hora": "20:49",
+  "updated": "2026-12-25T21:00:12.163253-04:00",
+  "hora": "21:00",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "météo demain",
+      "trafico": "500+",
+      "noticia": "Retour de la grisaille",
+      "enlace": "https://www.infoclimat.fr/photolive-photos-meteo-347171-retour-de-la-grisaille.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ZsoWb_pkhKWEh1phPTC77m3V6AYO9kyBt7VWCyvWFtSG1ZWrHA4qUyR9yNE"
+    },
     {
       "termino": "tiempo de mañana",
       "trafico": "10000+",
@@ -58,7 +65,7 @@
       "termino": "bills vs broncos",
       "trafico": "100+",
       "noticia": "How to Watch Bills vs. Broncos: TV Channel, Live Stream, Time",
-      "enlace": "https://steady.page/en/b29d90be-e5fa-49c5-b8f7-b26544b79f08/posts/8922bda5-ae8b-4016-b900-e043655ad221",
+      "enlace": "https://steady.page/en/bce17578-7732-4436-9e4d-feeb857643c2/posts/33f9203d-bb6a-4172-9338-c280b541e4de/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH40eCJ9vCj81FZHk2DfM_ttiEGiYlt8151ZysDwF0-UIyPwYixlsafs6byDw"
     },
     {
@@ -67,13 +74,6 @@
       "noticia": "El PSOE estudiará ir al Constitucional si el PP y Vox prohíben el uso de las lenguas cooficiales en el Congreso",
       "enlace": "https://www.rtve.es/noticias/20261224/psoe-constitucional-pp-vox-prohiben-lenguas-cooficiales/17373467.shtml",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdWYiEMIYBKSG3ihFZhH0SwtLT43bx_5q6qvEzPDe0LPsojYAm2md2bmRgOnw"
-    },
-    {
-      "termino": "lakers - 76ers",
-      "trafico": "2000+",
-      "noticia": "Lakers  Luka Doncic out with quad injury for Christmas Day clash with Sixers",
-      "enlace": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROKrRadlYm2a6IQKgS_XRoxnC2M9Q83O3oXqW8C4N94mXFPkJ1YuG-yBV8cCw"
     }
   ]
 }
