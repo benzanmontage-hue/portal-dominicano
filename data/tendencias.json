@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-26T18:41:53.372968-04:00",
-  "hora": "18:41",
+  "updated": "2026-12-26T18:52:13.200757-04:00",
+  "hora": "18:52",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "jazz - pacers",
+      "trafico": "100+",
+      "noticia": "Jazz look to build momentum at home against Pacers",
+      "enlace": "https://www.cbssports.com/nba/news/jazz-look-to-build-momentum-at-home-against-pacers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbm9oe7ub6o98L6qnzYDRNCcbuzhwwH6SU464qK7TxOLx1xXarfC_LZzVSs20"
+    },
     {
       "termino": "hawks - hornets",
       "trafico": "200+",
@@ -31,7 +38,7 @@
       "trafico": "2000+",
       "noticia": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
       "enlace": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzfwTN-1sCq9JEwSqItzlKhT2tryZDUAz_df74g1u9ziM_1AdvlYpECA73qa8"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSt4DLMQ2c0Vxo7vkFjHc13oK3KAMIJSYBgZMv4yeJlSodVMbVpEJ94mvCinik"
     },
     {
       "termino": "wizards - trail blazers",
@@ -67,13 +74,6 @@
       "noticia": "COE: 19 fallecidos y 267 casos de intoxicación alcohólica durante feriado de Navidad",
       "enlace": "https://listindiario.com/la-republica/20261226/coe-reporta-19-fallecidos-feriado-navidad-seis-operativo_935075.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsXHGx8d72TwEBrO2sV4ILs_cidbrLE4aO8SMgokskvZlumOvKmUdc5ZqGA6Q"
-    },
-    {
-      "termino": "la primera de la 12",
-      "trafico": "200+",
-      "noticia": "Resultados de las loterías dominicanas de hoy, sábado 26 de diciembre de 2026",
-      "enlace": "https://elnuevodiario.com.do/resultados-loterias-dominicanas-26-de-diciembre-de-2026/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdCkOo6QsbRfhg1Em4Hy61zZcBC0j7aOYw6tZlG_NgyO8khkGFye41mOJ-CJk"
     }
   ]
 }
