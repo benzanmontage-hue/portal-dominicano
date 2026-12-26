@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-25T20:39:32.678744-04:00",
-  "hora": "20:39",
+  "updated": "2026-12-25T20:49:50.528986-04:00",
+  "hora": "20:49",
   "fecha": "25/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tiempo de mañana",
+      "trafico": "10000+",
+      "noticia": "Vaguada provocará lluvias y ráfagas de viento en varias provincias",
+      "enlace": "https://elnacional.com.do/nacionales/vaguada-provocara-lluvias-rafagas-viento-provincias_589665.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViYRrosOTq-eewcR86t11byJ80ZkpnHUawwss8DnI9ph2kX-mlknLN_9GXvg"
+    },
     {
       "termino": "weather tomorrow",
       "trafico": "500+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "lakers vs 76ers",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "LeBron James set to face son Bronny, Lakers on Christmas",
       "enlace": "https://www.cbssports.com/nba/news/lebron-james-set-to-face-son-bronny-lakers-on-christmas/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhukkp_ItsxTL9WbvRkXNouRiSFEKcQg6y_G6mC8CVvIt8imbu1X1xbgiF0U8"
@@ -34,6 +41,13 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWbJzuAwR0fFTpdoNOXIpXEDTPhhPrTmdnJkRTF2EcWYn0HofPaIxCIZOfbxo"
     },
     {
+      "termino": "76ers - lakers",
+      "trafico": "200+",
+      "noticia": "LeBron James takes shot at Lakers fans for lack of appreciation",
+      "enlace": "https://lakersnation.com/lebron-james-didnt-feel-appreciated-by-lakers-fans-during-time-in-los-angeles/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSX0cC3uqes6TBrdMsGQxISbklPwYyI50VAKbeKsir_x82X0hN485YLcSitOOo"
+    },
+    {
       "termino": "tigres del licey",
       "trafico": "500+",
       "noticia": "Las Estrellas definen su rotación y Oscar de la Cruz abrirá ante las Águilas",
@@ -43,9 +57,9 @@
     {
       "termino": "bills vs broncos",
       "trafico": "100+",
-      "noticia": "~+~(+!LIVESTREAMs)FREE!*Seattle Seahawks vs Los Angeles Rams Live…",
-      "enlace": "https://steady.page/en/nflweek16/posts/f75be8ac-b5b4-47ae-bd8c-84ce2d275e7a",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk-jZacL_x58CVYwEgZMl5-XB6adh4XIklz_WQWWiqpu8jk_Di1D3Seg_q7eg"
+      "noticia": "How to Watch Bills vs. Broncos: TV Channel, Live Stream, Time",
+      "enlace": "https://steady.page/en/b29d90be-e5fa-49c5-b8f7-b26544b79f08/posts/8922bda5-ae8b-4016-b900-e043655ad221",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH40eCJ9vCj81FZHk2DfM_ttiEGiYlt8151ZysDwF0-UIyPwYixlsafs6byDw"
     },
     {
       "termino": "tribunal constitucional de españa",
@@ -57,23 +71,9 @@
     {
       "termino": "lakers - 76ers",
       "trafico": "2000+",
-      "noticia": "LeBron James takes shot at Lakers fans for lack of appreciation",
-      "enlace": "https://lakersnation.com/lebron-james-didnt-feel-appreciated-by-lakers-fans-during-time-in-los-angeles/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSX0cC3uqes6TBrdMsGQxISbklPwYyI50VAKbeKsir_x82X0hN485YLcSitOOo"
-    },
-    {
-      "termino": "nba",
-      "trafico": "2000+",
-      "noticia": "OKC Thunder vs. Minnesota Timberwolves Live NBA Updates, Scores and Highlights",
-      "enlace": "https://bleacherreport.com/liveblogs/25548974-okc-thunder-vs-minnesota-timberwolves-live-nba-updates-scores-and-highlights",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2e-Sv-b4XFm-D7L3BQc2_0uNtj8DUo25VIREhRjye5x5fxAqhEecAZ200zLM"
-    },
-    {
-      "termino": "celtics - heat",
-      "trafico": "1000+",
-      "noticia": "The Celtics annihilate the Heat and send a message to the NBA",
-      "enlace": "https://www.marca.com/en/basketball/nba/2026/12/25/the-celtics-annihilate-the-heat-and-send-message-to-the-nba.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpLHoKNzjAkj2NkF_8mXG3NATKdrf-xP0u_OqjSgerbjb_mRyGU5tQAYcqdPc"
+      "noticia": "Lakers  Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+      "enlace": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROKrRadlYm2a6IQKgS_XRoxnC2M9Q83O3oXqW8C4N94mXFPkJ1YuG-yBV8cCw"
     }
   ]
 }
