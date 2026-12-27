@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T12:41:58.323253-04:00",
-  "hora": "12:41",
+  "updated": "2026-12-27T12:52:22.708560-04:00",
+  "hora": "12:52",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "la primera",
+      "trafico": "1000+",
+      "noticia": "Tránsito vehicular creció un 13.3 % durante la Navidad de 2026",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/27/peajes-gratuitos-y-aumento-de-transito-vehicular-en-navidad/3759156",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsdienTtcnyrSDQ1HhYPAYg2hIcoz1ijML3vUfETbiNwE5YM4o0KOaa870X1w"
+    },
     {
       "termino": "manchester united - nottingham forest",
       "trafico": "200+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "al-nassr - al wasl",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Kingsley Coman leads Al Nassr s reserves against Al Wasl",
       "enlace": "https://jadwallive.com/en/news/22048",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHhKKqoBnyJvIiUldbLy1o1zssUU9IPO5gIqu62Q_H28ZNlXLwqbDrdt2qBVM"
@@ -28,7 +35,7 @@
     },
     {
       "termino": "héctor borg",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Héctor Borg llevó a las Estrellas Orientales al primer lugar y ahora posee siete ofertas de MLB",
       "enlace": "https://listindiario.com/el-deporte/beisbol/20261226/hector-borg-llevo-estrellas-orientales-primer-lugar-posee-siete-ofertas-mlb_935112.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5PNoumhxuqJ1iAhqtnVYo4mnQh8BHTvVze-faM7GjbmOBDhRTW8X-pT-HPcA"
@@ -67,13 +74,6 @@
       "noticia": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
       "enlace": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEd2AmzGrgTYt0t6GMd39teS1MpfDwNa8chI7FhmNUJbpvb_8fkzYHbz9FOIU"
-    },
-    {
-      "termino": "clippers - grizzlies",
-      "trafico": "200+",
-      "noticia": "[WATCH-LIVE] Sydney FC vs Melbourne City Live A-League Action",
-      "enlace": "https://steady.page/en/golive/posts/6f2704b2-086b-4d57-974a-58818dd3f184",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmGjtTyvyUqZhq-LW_NgxfutcLT6PIMJUws6HkQ4G3qny5Z6Zii1Z-Q-esqhk"
     }
   ]
 }
