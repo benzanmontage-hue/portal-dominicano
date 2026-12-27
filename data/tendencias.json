@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-26T21:16:53.566072-04:00",
-  "hora": "21:16",
+  "updated": "2026-12-26T21:27:14.376058-04:00",
+  "hora": "21:27",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "magic - raptors",
+      "trafico": "100+",
+      "noticia": "Short-handed Raptors, Magic look to bounce back",
+      "enlace": "https://www.cbssports.com/nba/news/short-handed-raptors-magic-look-to-bounce-back/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTySAI4Lr3U-yDSUGrYrko0Vn-tgZV4b2vsGZ4bt_SHAxRpv01YZsjt8NFaO0w"
+    },
     {
       "termino": "nets - pelicans",
       "trafico": "200+",
@@ -15,9 +22,9 @@
     {
       "termino": "jazz - pacers",
       "trafico": "200+",
-      "noticia": "Jazz look to build momentum at home against Pacers",
-      "enlace": "https://www.cbssports.com/nba/news/jazz-look-to-build-momentum-at-home-against-pacers/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbm9oe7ub6o98L6qnzYDRNCcbuzhwwH6SU464qK7TxOLx1xXarfC_LZzVSs20"
+      "noticia": "Pacers hold off late Jazz rally for 118-114 win",
+      "enlace": "https://www.cbssports.com/nba/news/pacers-hold-off-late-jazz-rally-for-118-114-win/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQFgz1uOQPbhPCNu-2vaVwUSSjCh8GF0TyYwleDBbw96wEWsVmHJ89ttk3M6k"
     },
     {
       "termino": "hawks - hornets",
@@ -64,16 +71,9 @@
     {
       "termino": "hull city - liverpool",
       "trafico": "500+",
-      "noticia": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
-      "enlace": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR09SS5lf-sr13mlV-NTcFQ6mIajz0dRZhmb6lEPMlQXdtrlwTa8dn9rAqpZZ0"
-    },
-    {
-      "termino": "viento",
-      "trafico": "200+",
-      "noticia": "Prevén lluvias fuertes en al menos 18 municipios de Yucatán este sábado",
-      "enlace": "https://www.poresto.com/yucatan/2026/12/26/preven-lluvias-fuertes-menos-municipios-yucatan-sabado.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPVSNa10aQrYaglgT8fIpkRkwmMMLAHBUS-bwX-RpaU3OFD_bi2xMzjgN02mI"
+      "noticia": "Hull City 1-1 Liverpool: Tigers score controversial equaliser to hold Reds",
+      "enlace": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcFPtRhbb-WS_Ez2WtdQxeQq3RpTYcBtIQFM7VpY72-3tnlMhwER46BoiuhYg"
     }
   ]
 }
