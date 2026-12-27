@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T12:52:22.708560-04:00",
-  "hora": "12:52",
+  "updated": "2026-12-27T13:02:42.561048-04:00",
+  "hora": "13:02",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "leonel fernández",
+      "trafico": "100+",
+      "noticia": "Leonel ve dudoso anuncio de que la economía creció 4.6%, porque hay muchas familias en problemas",
+      "enlace": "https://elnacional.com.do/politica/lf-califica-dudoso-anuncio-economia-crecio-4-6-hay-muchas-familias-problema_589760.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTi6kDPYNHdN__cyUorHnqoGbiJSjLjh4cabq_cDsy1fO8Ms1C2x85nuKhvpQM"
+    },
     {
       "termino": "la primera",
       "trafico": "1000+",
@@ -49,7 +56,7 @@
     },
     {
       "termino": "ramón santiago",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Ramón Santiago anuncia rotación para los primeros cuatro juegos",
       "enlace": "https://elnacional.com.do/deportes/ramon-santiago-anuncia-rotacion-primeros-cuatro-juegos_589757.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnU1vUirIOiSBeWah2e2WM07wnRTJDnN5StXxiJBmU_vJttA91pbeQNFiEAM"
@@ -67,13 +74,6 @@
       "noticia": "Águilas Cibaeñas eligen a Wily Peralta, cuatro relevistas y Pablo Reyes en el Draft de Reingreso 2026-2027",
       "enlace": "https://aguilas.com.do/aguilas-cibaenas-eligen-a-wily-peralta-cuatro-relevistas-y-pablo-reyes-en-el-draft-de-reingreso-2026-2027/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRXKsf4-kQ4XcgDqns2XM8JINfDBdKOY_TakzJFH1NO_EtyvG9sZ1xuDjRsdg"
-    },
-    {
-      "termino": "cuba",
-      "trafico": "1000+",
-      "noticia": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-      "enlace": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEd2AmzGrgTYt0t6GMd39teS1MpfDwNa8chI7FhmNUJbpvb_8fkzYHbz9FOIU"
     }
   ]
 }
