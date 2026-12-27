@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T16:52:16.656938-04:00",
-  "hora": "16:52",
+  "updated": "2026-12-27T17:02:41.994372-04:00",
+  "hora": "17:02",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lanzador",
+      "trafico": "200+",
+      "noticia": "Fallece prospecto dominicano de los Marlins de Miami en accidente",
+      "enlace": "https://elnacional.com.do/deportes/fallece-prospecto-dominicano-marlins-miami-accidente_589781.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFkZaZYLnb8qnIj8GS2pA7EnQmP2i44XxG8TENHgJG2jAHyW-dfAH2sNX0ykc"
+    },
     {
       "termino": "rockets - thunder",
       "trafico": "200+",
@@ -14,17 +21,10 @@
     },
     {
       "termino": "crystal palace - arsenal",
-      "trafico": "1000+",
-      "noticia": "Crystal Palace vs Arsenal: Premier League preview, team news, stats   head-to-head",
+      "trafico": "2000+",
+      "noticia": "Crystal Palace 1-1 Arsenal: Gunners frustrated by struggling Eagles",
       "enlace": "https://www.bbc.com/sport/football/live/cqgkk72m5rlnt",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPYTDoS83DKCa6vn4PGn9s4ZpMgNPK3_637WEVo4BSceIRXIeiIfd8tsSgO_4"
-    },
-    {
-      "termino": "pedro montero",
-      "trafico": "200+",
-      "noticia": "Fallece prospecto dominicano de los Marlins de Miami en accidente",
-      "enlace": "https://elnacional.com.do/deportes/fallece-prospecto-dominicano-marlins-miami-accidente_589781.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFkZaZYLnb8qnIj8GS2pA7EnQmP2i44XxG8TENHgJG2jAHyW-dfAH2sNX0ykc"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvlbK7YvWmjQ3QCTsMg0pNU95NqQQ8Vn5Y_h8OvwT3XURLJaDnL4Zop6VqdLo"
     },
     {
       "termino": "leonel fernández",
@@ -71,9 +71,9 @@
     {
       "termino": "lluvia",
       "trafico": "1000+",
-      "noticia": "Clima en Ayacucho: probabilidad de lluvia y temperaturas máximas y mínimas",
-      "enlace": "https://www.infobae.com/peru/2026/12/27/clima-en-ayacucho-probabilidad-de-lluvia-y-temperaturas-maximas-y-minimas/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC7WiIgYNpwIZcmu5m6Z1b-pb8ogWR4Wf7y0sM5ngkPtUcCvBBrUeVAUUCw98"
+      "noticia": "Millones de estadounidenses enfrentarán el paso de otra tormenta invernal",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/26/alertas-por-tormenta-costa-este-en-estados-unidos/3759147",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2LJ3_FFrR_Cgsr916rDTABjtbA67ikg7KFjWHONmayeDiqZ0N5Bpl7vnGS-Y"
     }
   ]
 }
