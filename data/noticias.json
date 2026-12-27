@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T07:08:39.003240-04:00",
-  "hora": "07:08",
+  "updated": "2026-12-27T07:19:10.579026-04:00",
+  "hora": "07:19",
   "fecha": "27/12/2026",
   "total": 15,
   "noticias": [
@@ -18,7 +18,7 @@
       "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXVqMEJ5cVF6R3U4cFV1d2ZCWUFWS2J2ekt2dlJLQWstcVllM0EtT2k0MUpGcWZOYmRYOUg1dkVxYzlYXzZ2VEFhRm9QSFM1aWg0WEU2ZU1xSHFRMlRKWmpXOS1wakFROEZBYkN3RmpOM1JGbVNRUUN4Z1Ixek8teXNhRkdleEpRVGlMRHMxbzZrTW9QNVJ3Z2pieXVyTGFh?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sat, 26 Dec 2026 23:23:00 GMT",
-      "imagen": ""
+      "imagen": "https://dims.apnews.com/dims4/default/aa3a79e/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png"
     },
     {
       "titulo": "República Dominicana decomisa 70 mil galones de diésel que iban a Cuba con apoyo de Estados Unidos - Yahoo",
@@ -26,7 +26,7 @@
       "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVnR0VDYzcnBZb2NMb25iRElmb081d0ExLUVGd2pBN0g4OUZ2Mm1xNDNjUEpOcm9jS2luWWJXTVFnQlJPdVMzU2tOQ2JtODhoZlQtdjM1d1VvWkNmRmhNaTROLUt1X3Z4OHN4dXZpNmxGdjVTYWFoTlB2VGxEbTY5Q25FTUtsczVEM2ZIOWdJSkhSRXM?oc=5",
       "dominio": "news.google.com",
       "fecha": "Sat, 26 Dec 2026 23:58:48 GMT",
-      "imagen": ""
+      "imagen": "https://s.yimg.com/lo/mysterio/api/6fe6d621bf34a0399c519ca4ae780650cb1dc508a3359754d6990263fd387e1d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fanimal_pol_tico_619%2Fb016d8290c34578de824a8ef6c62d21e"
     },
     {
       "titulo": "República Dominicana decomisa diésel que tenía como destino a Cuba - Telemundo Miami (51)",
@@ -43,6 +43,14 @@
       "dominio": "news.google.com",
       "fecha": "Sun, 27 Dec 2026 07:41:10 GMT",
       "imagen": "https://sana.sy/es/wp-content/uploads/2026/12/La-Republica-Dominicana-incauta-un-cargamento-de-diesel-con-destino-a-Cuba.jpg"
+    },
+    {
+      "titulo": "República Dominicana intercepta combustible destinado a Cuba en plena escalada de tensión con EE.UU. - TRT Español",
+      "fuente": "TRT Español",
+      "enlace": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91QTJnNFlLOVRmemRSbk5KN0djbW0tSGpVcmpZaEZBTURMQzdRbG9yWUtPb0JDV2ZTWjJSckZ3aU1HRXR4VVJVbmd0cTlHWVg4NlBJV3hCcXVveEE?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 27 Dec 2026 11:17:59 GMT",
+      "imagen": ""
     },
     {
       "titulo": "Isla compartida, historia compleja: Cómo coexisten Haití y República Dominicana - Global Voices en Español",
@@ -106,14 +114,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPSnE1V2tWeXJwT1l6VXlXMUJ5M1JNa29wZXphZDZGMTlJX1plSFFBZEkyZ3EwX2hOTHpZX294Q2FCNHNxNjhrMHBkNnJRM2FhcmpjWHdrd3RPdkhULVRmdm5RTTJLMk1lNS0zQ2lWZDFPX2FPY05maTE5eUp6NE9ES3F5THFSYV9RVGY1Mk5waW53R0MxNUNYelFXNll5ckszSWZlUGktU191N2J1OVJ5ck5MR0JXR3UyMGs3VGdidjA5dktLNkVoRzE1M3VCZkUyQ09KODkwUklqZi1uTnFFel9VMExwNDZFRWJwa2dZOHowd3UwbUVlZkVrbEhFSzNhVkFHMnZsemY4QV9VY2hRWmowTGR6dVXSAasCQVVfeXFMTU5Xc2pyVktnbFliNldGblF1Njg4MFRSeUd0ZE9FWHRsMUZHc0E0YmRSdTQ3OHhRNTVDTnJ6SVF1d0dqYVNtOW9zR2plQmJfckJibHZxdnc0VlNwTFluWmw3SDAwbGphaHRWVkxqdXhKT0lYN2NiMEtMMDh1NXF2WXZkc2xNN0djOUVBTWNUeGptVE4wVnR4RENhMzZtR0N3STV6dFZKMWR3ajdmeVhSQnVNc0d3Tk5VQURtcXBIYlR0eEgwbURyYmt3REU3THVkVzR5blVsVlFPNFROMzBjNTZkUS1YZVRZMWczZ3RfYjFadkdSck1DLUhsMlBFZV9TbUQ4RVJwUDZlNUZ5ekh4cVc1S3pIMS1VenlCOFNheVdYNEdGenRxa3BycTg?oc=5",
       "dominio": "news.google.com",
       "fecha": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "imagen": ""
-    },
-    {
-      "titulo": "República Dominicana decomisa combustible con destino declarado a Cuba - A tiempo noticias Puebla",
-      "fuente": "A tiempo noticias Puebla",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ2FNSm5RRVViZFZTTWIySzhadDhJMVktQTJqMGxRQ0U4Ukd5NDlYTXpfc0g0Sm90MUVFMzFnbUs5dGJ2V1RlS215bGlSMzVzUWM1NHNEbGFWTmxTZ25NYW0xV2xpWlNia2ZMVTF4cjVwZjNEc21WTFNCZWVpdEI5bmNqZlZZSFdVWnhKZmFROWE2NlRqdXA5blpVZUxwWmE2UHVoMnp5X2tJcHhENDBoMDBR?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sat, 26 Dec 2026 23:36:56 GMT",
       "imagen": ""
     },
     {
