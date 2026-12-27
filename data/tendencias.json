@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T11:39:47.531607-04:00",
-  "hora": "11:39",
+  "updated": "2026-12-27T11:50:08.628592-04:00",
+  "hora": "11:50",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -20,11 +20,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGdZxcaaSQXP2jEW3k0FYmQsJCNLdn4FPLS5mjTnxSa1T1MyfsqwQVJh9gkGQ"
     },
     {
+      "termino": "héctor borg",
+      "trafico": "100+",
+      "noticia": "Héctor Borg llevó a las Estrellas Orientales al primer lugar y ahora posee siete ofertas de MLB",
+      "enlace": "https://listindiario.com/el-deporte/beisbol/20261226/hector-borg-llevo-estrellas-orientales-primer-lugar-posee-siete-ofertas-mlb_935112.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5PNoumhxuqJ1iAhqtnVYo4mnQh8BHTvVze-faM7GjbmOBDhRTW8X-pT-HPcA"
+    },
+    {
       "termino": "lluvia",
       "trafico": "200+",
-      "noticia": "Millones de estadounidenses enfrentarán el paso de otra tormenta invernal",
-      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/26/alertas-por-tormenta-costa-este-en-estados-unidos/3759147",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2LJ3_FFrR_Cgsr916rDTABjtbA67ikg7KFjWHONmayeDiqZ0N5Bpl7vnGS-Y"
+      "noticia": "Escasas posibilidades de lluvias; sólo en 6 provincias ocurrirán chubascos",
+      "enlace": "https://elnacional.com.do/nacionales/escasas-posibilidades-lluvias-6-provincias-ocurriran-chubascos_589759.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHQD8HVe9KK3gCeEAlLtqsMuCQJPDA7oJ1IG1b7zxV6Gpce8FqvtNvlJhGAeI"
     },
     {
       "termino": "ramón santiago",
@@ -67,13 +74,6 @@
       "noticia": "NBA roundup: Monster performance for Cooper Flagg, Schroder shines for Hornets",
       "enlace": "https://www.eurohoops.net/en/nba-news/2055834/nba-roundup-monster-performance-for-cooper-flagg-dennis-schroder-shines-for-hornets/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp0holqDInJQywA8qYq6O95NSSYmThu-eF3H374HTmviysJKHJ1cLVXxXByxw"
-    },
-    {
-      "termino": "bulls - pistons",
-      "trafico": "200+",
-      "noticia": "Amen Thompson Outpaces Ausar in Three Point Shooting",
-      "enlace": "https://cwibc.co.id/en/amen-ausar-thompson-shooting-gap",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM6zeWawdEqgPs1G7Pv5w673t7JNVUEgH8FHcyuWb8Xr9i-1Bm1oCiLWURj5c"
     }
   ]
 }
