@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-27T17:54:48.826657-04:00",
-  "hora": "17:54",
+  "updated": "2026-12-27T18:05:15.081833-04:00",
+  "hora": "18:05",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pelota invernal",
+      "trafico": "2000+",
+      "noticia": "EN VIVO: Águilas Cibaeñas vs. Estrellas Orientales",
+      "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-estrellas-251836",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTI-8TUjGbaGkVAxg5Wi02lT5Yj4v39g8QfTUthsbtJE7Tgbke0_1RbsohmbQ"
+    },
     {
       "termino": "accidente",
       "trafico": "500+",
       "noticia": "Fallece en El Cercado joven lanzador dominicano fichado por los Marlins de Miami",
       "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/27/fallece-en-accidente-de-transito-joven-lanzador-dominicano/3759514",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOu3ebY50zWLP_uWQoTMru89RLtXgKdsitFeEEIxnxKn1cVEbhr4V0fei59Lk"
+    },
+    {
+      "termino": "palace vs arsenal",
+      "trafico": "500+",
+      "noticia": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+      "enlace": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU"
     },
     {
       "termino": "rockets - thunder",
@@ -36,9 +50,9 @@
     {
       "termino": "posiciones de coventry city contra chelsea",
       "trafico": "200+",
-      "noticia": "Jets 34-0 Patriots (Dec 27, 2026) Game Recap",
-      "enlace": "https://www.espn.com/nfl/recap/_/gameId/401873151",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTC3ZYzKUd8YabdYAXUXldoh2_-CtjHeDm26Le3_B1Z0A9i08AT5lil9-k3S6E"
+      "noticia": "Nets vs. Knicks (Dec 27, 2026) Live Score",
+      "enlace": "https://www.espn.com/nba-g-league/game/_/gameId/401914718",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlTn2zSH25hk6CZhXhfOOUVgi0tDxKi4ZM9CtsfzvMcXRrIAw9MG7ErgOtqVY"
     },
     {
       "termino": "leonel fernández",
@@ -57,23 +71,9 @@
     {
       "termino": "manchester united - nottingham forest",
       "trafico": "2000+",
-      "noticia": "Relegation fears remain, but Man United s big win bodes well for survival",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1jvIJ2uWjRiSKqx4VntfFVRIT0kzWL_COVnpDRRmB5dp3osFHMgJ4wkQdWCA"
-    },
-    {
-      "termino": "al-nassr - al wasl",
-      "trafico": "2000+",
-      "noticia": "Why is Cristiano Ronaldo Not Playing for Al Nassr vs. Al Wasl?",
-      "enlace": "https://athlonsports.com/soccer/why-is-cristiano-ronaldo-not-playing-for-al-nassr-vs-al-wasl",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfqZMPu81kX4oASsKuIGeysLzP2id2x5lDVuGZr5fAMj7JbJc7BHveNZDmI0A"
-    },
-    {
-      "termino": "marco rubio",
-      "trafico": "500+",
-      "noticia": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "enlace": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUNZDjH1sRPwdkRXbBD0g4TwWxDaaLzLFc93TCzpO8tuOXYFA0pAvu_Dd6ZcE"
+      "noticia": "Marcus Rashford scores for Man United for the first time in more than 2 years",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOLB02xjy11IceMWZR-zJPBmj-Idc_pEbu0HtYwSOw9uCTn4SaUUkxWU0wJNE"
     }
   ]
 }
