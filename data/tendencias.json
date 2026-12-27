@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-26T23:33:11.724368-04:00",
-  "hora": "23:33",
+  "updated": "2026-12-26T23:43:35.056301-04:00",
+  "hora": "23:43",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "mavericks - suns",
+      "trafico": "200+",
+      "noticia": "Cooper Flagg looks to stay scorching as Mavericks host Suns",
+      "enlace": "https://www.cbssports.com/nba/news/cooper-flagg-looks-to-stay-scorching-as-mavericks-host-suns/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQFgz1uOQPbhPCNu-2vaVwUSSjCh8GF0TyYwleDBbw96wEWsVmHJ89ttk3M6k"
+    },
     {
       "termino": "bulls - pistons",
       "trafico": "200+",
       "noticia": "Amen Thompson Outpaces Ausar in Three Point Shooting",
       "enlace": "https://cwibc.co.id/en/amen-ausar-thompson-shooting-gap",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM6zeWawdEqgPs1G7Pv5w673t7JNVUEgH8FHcyuWb8Xr9i-1Bm1oCiLWURj5c"
-    },
-    {
-      "termino": "mavericks - suns",
-      "trafico": "100+",
-      "noticia": "Cooper Flagg looks to stay scorching as Mavericks host Suns",
-      "enlace": "https://www.cbssports.com/nba/news/cooper-flagg-looks-to-stay-scorching-as-mavericks-host-suns/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQFgz1uOQPbhPCNu-2vaVwUSSjCh8GF0TyYwleDBbw96wEWsVmHJ89ttk3M6k"
     },
     {
       "termino": "magic - raptors",
@@ -71,9 +71,9 @@
     {
       "termino": "wizards - trail blazers",
       "trafico": "500+",
-      "noticia": "Alex Sarr, Will Riley Lead Washington Wizards to Win vs. Portland",
-      "enlace": "https://roundtable.io/sports/nba/wizards/game-day/alex-sarr-will-riley-lead-washington-wizards-to-win-vs-portland",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJjBLwj8-l9tZ0w2BGLaJB7W5_buu4MOrDkn3CGKEQPwLZZKi-hhvbbcc5wOQ"
+      "noticia": "Ja Morant reminds critics of extremely high ceiling despite Blazers losing to Wizards",
+      "enlace": "https://sports.yahoo.com/nba/articles/ja-morant-reminds-critics-extremely-215839855.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLrDvbfNAAi9GoI5Gw5GNRtpFZdG5Tac3Kc0NdX2vfvrvDClIObQdP1K9xEdI"
     }
   ]
 }
