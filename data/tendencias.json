@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T00:35:29.890800-04:00",
-  "hora": "00:35",
+  "updated": "2026-12-27T00:45:50.888342-04:00",
+  "hora": "00:45",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "clippers - grizzlies",
+      "trafico": "100+",
+      "noticia": "Grizzlies take stellar road record into clash with Clippers",
+      "enlace": "https://www.cbssports.com/nba/news/grizzlies-take-stellar-road-record-into-clash-with-clippers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbm9oe7ub6o98L6qnzYDRNCcbuzhwwH6SU464qK7TxOLx1xXarfC_LZzVSs20"
+    },
     {
       "termino": "mavericks - suns",
       "trafico": "200+",
@@ -15,9 +22,9 @@
     {
       "termino": "bulls - pistons",
       "trafico": "200+",
-      "noticia": "Amen Thompson Outpaces Ausar in Three Point Shooting",
-      "enlace": "https://cwibc.co.id/en/amen-ausar-thompson-shooting-gap",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM6zeWawdEqgPs1G7Pv5w673t7JNVUEgH8FHcyuWb8Xr9i-1Bm1oCiLWURj5c"
+      "noticia": "Caleb Wilson set to return after missing 20 games due to right hand fracture",
+      "enlace": "https://www.nba.com/news/caleb-wilson-returns-to-action",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Xr92OomAuqD9bm8kIApvRuWpXiClF3H8Y5gz1DV1ZTHjtRLfSWSdWufc9iI"
     },
     {
       "termino": "magic - raptors",
@@ -67,13 +74,6 @@
       "noticia": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
       "enlace": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSt4DLMQ2c0Vxo7vkFjHc13oK3KAMIJSYBgZMv4yeJlSodVMbVpEJ94mvCinik"
-    },
-    {
-      "termino": "wizards - trail blazers",
-      "trafico": "500+",
-      "noticia": "Ja Morant reminds critics of extremely high ceiling despite Blazers losing to Wizards",
-      "enlace": "https://sports.yahoo.com/nba/articles/ja-morant-reminds-critics-extremely-215839855.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLrDvbfNAAi9GoI5Gw5GNRtpFZdG5Tac3Kc0NdX2vfvrvDClIObQdP1K9xEdI"
     }
   ]
 }
