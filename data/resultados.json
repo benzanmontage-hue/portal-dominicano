@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T12:00:30.229629-04:00",
+  "updated": "2026-12-27T12:10:51.924300-04:00",
   "fecha": "27/12/2026",
-  "hora": "12:00",
+  "hora": "12:10",
   "total_juegos": 53,
   "juegos": [
     {
@@ -211,7 +211,9 @@
       "compania": "Anguila",
       "juego": "Anguila 12:00 PM",
       "numeros": [
-        "71"
+        "71",
+        "79",
+        "32"
       ],
       "fecha": "2026-12-27T04:00:00.000Z",
       "game_id": "6a3e94f85036a431f5f407b0"
@@ -460,9 +462,9 @@
       "compania": "La Primera",
       "juego": "El Quinielón Día",
       "numeros": [
-        "46"
+        "65"
       ],
-      "fecha": "2026-12-26T04:00:00.000Z",
+      "fecha": "2026-12-27T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5d2"
     },
     {
@@ -478,11 +480,11 @@
       "compania": "La Primera",
       "juego": "La Primera Día",
       "numeros": [
-        "18",
-        "82",
-        "83"
+        "38",
+        "32",
+        "01"
       ],
-      "fecha": "2026-12-26T04:00:00.000Z",
+      "fecha": "2026-12-27T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5c0"
     },
     {
