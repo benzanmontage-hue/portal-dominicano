@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T19:28:38.857154-04:00",
-  "hora": "19:28",
+  "updated": "2026-12-27T19:39:02.702693-04:00",
+  "hora": "19:39",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "knicks - nets",
+      "trafico": "200+",
+      "noticia": "Nets aim to snap 15-game skid against slumping Knicks",
+      "enlace": "https://www.cbssports.com/nba/news/nets-aim-to-snap-15-game-skid-against-slumping-knicks/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvb-8uT_jLM15wzqHQF8j1H7w2aZjND9A64Ag0jE8yRRjhd_933NZxZ82jiPo"
+    },
     {
       "termino": "pelota invernal",
       "trafico": "5000+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "rockets - thunder",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Surging Thunder test momentum against rested Rockets",
       "enlace": "https://www.cbssports.com/nba/news/surging-thunder-test-momentum-against-rested-rockets/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvb-8uT_jLM15wzqHQF8j1H7w2aZjND9A64Ag0jE8yRRjhd_933NZxZ82jiPo"
@@ -50,9 +57,9 @@
     {
       "termino": "posiciones de coventry city contra chelsea",
       "trafico": "200+",
-      "noticia": "Suns vs. Capitanes (Dec 27, 2026) Live Score",
-      "enlace": "https://www.espn.com/nba-g-league/game/_/gameId/401914724",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLF8NWKVSGktPBd3Kyl6DLZc5TRIUIWT4olhVyUzF97Erq8kgxZc69_0VYuzY"
+      "noticia": "Miami vs. Utah (Dec 30, 2026) Live Score",
+      "enlace": "https://www.espn.com/college-football/game/_/gameId/401874299/miami-utah",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTojvIynoA3SYPmWEE39dxGxvOP1OT0AjrhInSOMQhB9i-eEfw7dKpGCxnHnvc"
     },
     {
       "termino": "leonel fernández",
@@ -67,13 +74,6 @@
       "noticia": "Secretaria de Educación de la Fuerza del Pueblo juramenta nuevos miembros del sector magisterial en La Vega",
       "enlace": "https://elnuevodiario.com.do/secretaria-de-educacion-de-la-fuerza-del-pueblo-juramenta-nuevos-miembros-del-sector-magisterial-en-la-vega/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSa5ggnYvMsoYljlL5BTCXPyWPZnsO4JLF1YadWNekD-0KoWyB0j0DqCyQFac"
-    },
-    {
-      "termino": "manchester united - nottingham forest",
-      "trafico": "2000+",
-      "noticia": "Relegation fears remain, but Man United s big win bodes well for survival",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1jvIJ2uWjRiSKqx4VntfFVRIT0kzWL_COVnpDRRmB5dp3osFHMgJ4wkQdWCA"
     }
   ]
 }
