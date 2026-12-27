@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T09:02:45.658033-04:00",
-  "hora": "09:02",
+  "updated": "2026-12-27T09:13:06.874589-04:00",
+  "hora": "09:13",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lluvia",
+      "trafico": "100+",
+      "noticia": "Adiós a la incertidumbre, conoce las condiciones climáticas en Bogotá este 26 de diciembre",
+      "enlace": "https://www.infobae.com/colombia/2026/12/26/adios-a-la-incertidumbre-conoce-las-condiciones-climaticas-en-bogota-este-26-de-diciembre/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrYzZlswbiYMv3as41-0EfLDsWgJddiXhhianCROPJmeu846K8Hl_ktJ9W8sI"
+    },
     {
       "termino": "bronny james",
       "trafico": "100+",
@@ -29,9 +36,9 @@
     {
       "termino": "cuba",
       "trafico": "500+",
-      "noticia": "Why have US lawmakers warned Trump over attacking Cuba?",
-      "enlace": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBN8RsXDy39gpKC3bE_2cEOL7Pa6-srvKk58B4InKGlAQEiwcyQvXrik45Jok"
+      "noticia": "Why are tensions high between the US and Cuba right now?",
+      "enlace": "https://www.bbc.com/news/articles/c6vggln8l99do",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz0QIfzqYhpaBngxq5F9jpIb0Xh_WqGnTw8z_zESSu03hCcNYUD4kegKPs4pU"
     },
     {
       "termino": "clippers - grizzlies",
@@ -57,9 +64,9 @@
     {
       "termino": "magic - raptors",
       "trafico": "100+",
-      "noticia": "Desmond Bane News: Continues impressive scoring stretch",
-      "enlace": "https://www.rotowire.com/basketball/headlines/desmond-bane-news-continues-impressive-scoring-stretch-545681",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBM-37sExHGJZpnMK5oKiJitK1FnL5H_wNqge7UYklUXo3se9yV1Kfl8eiGb0"
+      "noticia": "ORL 94, TOR 84: Jamal Cain and Anthony Black Postgame Media Availability",
+      "enlace": "https://www.nba.com/watch/video/jamal-cain-and-anthony-black-presser-full",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH4TjWlF5YkPiIUtLVMXYmrV7YxXAkvL8RkHrKts2nsHSl0TsKy5fNpKGjkrE"
     },
     {
       "termino": "nets - pelicans",
@@ -67,13 +74,6 @@
       "noticia": "Julius Randle explains physical battle with Zion Williamson",
       "enlace": "https://www.talkbasket.net/236560-julius-randle-explains-physical-battle-with-zion-williamson",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZAXK4TNt3TN8B7jZ_-rpVH1bLR1194DWRmBOX8fau87Qc7fqCgKugnUWY_LE"
-    },
-    {
-      "termino": "jazz - pacers",
-      "trafico": "200+",
-      "noticia": "Jazz’s Will Hardy calls out starters for lack of energy, execution",
-      "enlace": "https://hoopswire.com/jazzs-will-hardy-calls-out-starters-for-lack-of-energy-execution/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWiMmQdlqVR__2IMvb50YjiHu1XrK3LztXShUL39__3_8IMEjY43O4QgAdirU"
     }
   ]
 }
