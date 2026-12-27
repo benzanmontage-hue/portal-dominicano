@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T16:31:26.419373-04:00",
-  "hora": "16:31",
+  "updated": "2026-12-27T16:41:52.858165-04:00",
+  "hora": "16:41",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rockets - thunder",
+      "trafico": "200+",
+      "noticia": "Surging Thunder test momentum against rested Rockets",
+      "enlace": "https://www.cbssports.com/nba/news/surging-thunder-test-momentum-against-rested-rockets/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvb-8uT_jLM15wzqHQF8j1H7w2aZjND9A64Ag0jE8yRRjhd_933NZxZ82jiPo"
+    },
     {
       "termino": "crystal palace - arsenal",
       "trafico": "1000+",
@@ -64,16 +71,9 @@
     {
       "termino": "lluvia",
       "trafico": "1000+",
-      "noticia": "Escasas posibilidades de lluvias; sólo en 6 provincias ocurrirán chubascos",
-      "enlace": "https://elnacional.com.do/nacionales/escasas-posibilidades-lluvias-6-provincias-ocurriran-chubascos_589759.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHQD8HVe9KK3gCeEAlLtqsMuCQJPDA7oJ1IG1b7zxV6Gpce8FqvtNvlJhGAeI"
-    },
-    {
-      "termino": "ramón santiago",
-      "trafico": "500+",
-      "noticia": "Ramón Santiago anuncia rotación para los primeros cuatro juegos",
-      "enlace": "https://elnacional.com.do/deportes/ramon-santiago-anuncia-rotacion-primeros-cuatro-juegos_589757.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnU1vUirIOiSBeWah2e2WM07wnRTJDnN5StXxiJBmU_vJttA91pbeQNFiEAM"
+      "noticia": "Clima en Ayacucho: probabilidad de lluvia y temperaturas máximas y mínimas",
+      "enlace": "https://www.infobae.com/peru/2026/12/27/clima-en-ayacucho-probabilidad-de-lluvia-y-temperaturas-maximas-y-minimas/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC7WiIgYNpwIZcmu5m6Z1b-pb8ogWR4Wf7y0sM5ngkPtUcCvBBrUeVAUUCw98"
     }
   ]
 }
