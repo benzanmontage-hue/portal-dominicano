@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T13:44:09.537344-04:00",
-  "hora": "13:44",
+  "updated": "2026-12-27T13:54:36.012625-04:00",
+  "hora": "13:54",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pedro montero",
+      "trafico": "100+",
+      "noticia": "Muere prospecto dominicano de los Marlins de Miami en accidente de tránsito en San Juan",
+      "enlace": "https://elnuevodiario.com.do/muere-prospecto-dominicano-de-los-marlins-de-miami-en-accidente-de-transito-en-san-juan/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlQYEneMxdfXyTiArRbqT0OOdb4RPbfV3DrJ4cx_tTn3SPaG5_zUFwXurV-Xk"
+    },
     {
       "termino": "leonel fernández",
       "trafico": "100+",
@@ -15,16 +22,16 @@
     {
       "termino": "la primera",
       "trafico": "1000+",
-      "noticia": "Tránsito vehicular creció un 13.3 % durante la Navidad de 2026",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/27/peajes-gratuitos-y-aumento-de-transito-vehicular-en-navidad/3759156",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsdienTtcnyrSDQ1HhYPAYg2hIcoz1ijML3vUfETbiNwE5YM4o0KOaa870X1w"
+      "noticia": "Cruz Roja despliega más de 3,600 personas para atender emergencias durante Navidad",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/27/operativo-navidad-de-cruz-roja-dominicana-para-emergencias/3759379",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTytoHvGeTuwrl2vA5xaW7Zmf1xcC0wuqnGa5sTbMI32dc6cn-S9UJMu5Hv6Nw"
     },
     {
       "termino": "manchester united - nottingham forest",
-      "trafico": "500+",
-      "noticia": "Premier League: Bottom side Man Utd on top but still goalless with Nottm Forest",
+      "trafico": "1000+",
+      "noticia": "Nottingham Forest",
       "enlace": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShennsptPTVRXZh2VafhxzIzGD6z6erLGpul4NSwyG1m-KskmMgMLSgBY4k3s"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTj32iVP0p50CImLYKoq83pkBCPjeqiUKyqTqJ6fOgrLUeB3XbasJxODGOjLvU"
     },
     {
       "termino": "al-nassr - al wasl",
@@ -67,13 +74,6 @@
       "noticia": "Bronny James defends LeBron, bests dad in NBA s first father-son duel",
       "enlace": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSey2z0Mv1HpbQM2odOGmXL5FDkdmX_DNkxumlC0wQuCF-K95RPQcV4YaAFEmg"
-    },
-    {
-      "termino": "estadio cibao",
-      "trafico": "500+",
-      "noticia": "Águilas Cibaeñas eligen a Wily Peralta, cuatro relevistas y Pablo Reyes en el Draft de Reingreso 2026-2027",
-      "enlace": "https://aguilas.com.do/aguilas-cibaenas-eligen-a-wily-peralta-cuatro-relevistas-y-pablo-reyes-en-el-draft-de-reingreso-2026-2027/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRXKsf4-kQ4XcgDqns2XM8JINfDBdKOY_TakzJFH1NO_EtyvG9sZ1xuDjRsdg"
     }
   ]
 }
