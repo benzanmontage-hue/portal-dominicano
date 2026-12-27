@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T18:15:44.118165-04:00",
-  "hora": "18:15",
+  "updated": "2026-12-27T18:26:11.640877-04:00",
+  "hora": "18:26",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -20,13 +20,6 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOu3ebY50zWLP_uWQoTMru89RLtXgKdsitFeEEIxnxKn1cVEbhr4V0fei59Lk"
     },
     {
-      "termino": "palace vs arsenal",
-      "trafico": "200+",
-      "noticia": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-      "enlace": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU"
-    },
-    {
       "termino": "rockets - thunder",
       "trafico": "500+",
       "noticia": "Surging Thunder test momentum against rested Rockets",
@@ -43,16 +36,23 @@
     {
       "termino": "crystal palace - arsenal",
       "trafico": "2000+",
-      "noticia": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
-      "enlace": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2jAgGntAR7H8kXTBeqVMPsjI6KnrrXbN9X2QKfkP2XUw_xmn_llHkuoAhPWw"
+      "noticia": "Crystal Palace 1-1 Arsenal: Premier League – as it happened",
+      "enlace": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdf4g6DKx7fi4eq0FlYKOerPgpNSa8pl-1p1FBqgXpn3Sr_ihr3UwKirKwYC0"
+    },
+    {
+      "termino": "man utd – nottm forest",
+      "trafico": "500+",
+      "noticia": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+      "enlace": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU"
     },
     {
       "termino": "posiciones de coventry city contra chelsea",
       "trafico": "200+",
-      "noticia": "Nets vs. Knicks (Dec 27, 2026) Live Score",
-      "enlace": "https://www.espn.com/nba-g-league/game/_/gameId/401914718",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlTn2zSH25hk6CZhXhfOOUVgi0tDxKi4ZM9CtsfzvMcXRrIAw9MG7ErgOtqVY"
+      "noticia": "Ravens pick up first win since October in wild one over the Browns",
+      "enlace": "https://www.espn.com/video/clip/_/id/50894607/ravens-pick-first-win-october-wild-one-browns",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiKz1RryzQj2eRfDc3tWHsD_m8F86nmODIQFoKeSwN3yK-eq2Ve2H55bGd8is"
     },
     {
       "termino": "leonel fernández",
@@ -71,9 +71,9 @@
     {
       "termino": "manchester united - nottingham forest",
       "trafico": "2000+",
-      "noticia": "Marcus Rashford scores for Man United for the first time in more than 2 years",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOLB02xjy11IceMWZR-zJPBmj-Idc_pEbu0HtYwSOw9uCTn4SaUUkxWU0wJNE"
+      "noticia": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
+      "enlace": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnfZ9pbDTAVZ0_fZRrVs7ozveqtVePKmjPlGNq_MJSijp9F_ow7Xwp24KJtF0"
     }
   ]
 }
