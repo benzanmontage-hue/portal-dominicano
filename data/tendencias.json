@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-27T14:36:03.177936-04:00",
-  "hora": "14:36",
+  "updated": "2026-12-27T14:46:22.973384-04:00",
+  "hora": "14:46",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "crystal palace - arsenal",
+      "trafico": "200+",
+      "noticia": "Could Eddie Nketiah come back to haunt Arsenal at Selhurst Park?",
+      "enlace": "https://www.justarsenal.com/could-eddie-nketiah-come-back-to-haunt-arsenal-at-selhurst-park/428518",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNc9Su6-vHpXb_arLAcbK22CX867U9xgQM2xrEdjY4r_mgiu633-9DZ0zcA-M"
+    },
+    {
+      "termino": "premier league",
+      "trafico": "200+",
+      "noticia": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+      "enlace": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJDRRvzW-XH6hNZXnc1icVZ0LWld19Pd-h07-y_C0-STvtgVSJdq5LNJ-5mqI"
+    },
+    {
       "termino": "pedro montero",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Muere prospecto dominicano de los Marlins de Miami en accidente de tránsito en San Juan",
       "enlace": "https://elnuevodiario.com.do/muere-prospecto-dominicano-de-los-marlins-de-miami-en-accidente-de-transito-en-san-juan/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlQYEneMxdfXyTiArRbqT0OOdb4RPbfV3DrJ4cx_tTn3SPaG5_zUFwXurV-Xk"
@@ -28,10 +42,10 @@
     },
     {
       "termino": "manchester united - nottingham forest",
-      "trafico": "2000+",
-      "noticia": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-      "enlace": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTj32iVP0p50CImLYKoq83pkBCPjeqiUKyqTqJ6fOgrLUeB3XbasJxODGOjLvU"
+      "trafico": "1000+",
+      "noticia": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
+      "enlace": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQje8g8RtL4E-EwQSPh89n4zUQBbKur0T7_75supdW4y7NNFQo4TPtJHfcN3o8"
     },
     {
       "termino": "al-nassr - al wasl",
@@ -57,23 +71,9 @@
     {
       "termino": "lluvia",
       "trafico": "500+",
-      "noticia": "La lluvia y el viento amainan en el área de Nueva York: qué esperar más tarde",
-      "enlace": "https://www.telemundo47.com/video/el-tiempo/el-tiempo-pronostico/la-lluvia-y-el-viento-amainan-en-el-area-de-nueva-york-que-esperar-mas-tarde/2673807/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGU8IXN3HtrDYBy-8synrOgUtpAJDvDl_Leqk3Sh3PTY99VfhsY-epOQFJiD0"
-    },
-    {
-      "termino": "ramón santiago",
-      "trafico": "500+",
-      "noticia": "Ramón Santiago anuncia rotación para los primeros cuatro juegos",
-      "enlace": "https://elnacional.com.do/deportes/ramon-santiago-anuncia-rotacion-primeros-cuatro-juegos_589757.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnU1vUirIOiSBeWah2e2WM07wnRTJDnN5StXxiJBmU_vJttA91pbeQNFiEAM"
-    },
-    {
-      "termino": "bronny james",
-      "trafico": "200+",
-      "noticia": "Bronny James defends LeBron, bests dad in NBA s first father-son duel",
-      "enlace": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSey2z0Mv1HpbQM2odOGmXL5FDkdmX_DNkxumlC0wQuCF-K95RPQcV4YaAFEmg"
+      "noticia": "Este domingo reducirán las lluvias y la humedad, se prevé un ambiente mayormente soleado",
+      "enlace": "https://listindiario.com/la-republica/20261227/domingo-reduciran-lluvias-humedad-preve-ambiente-mayormente-soleado_935142.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF8CvLIXE4OnQw6V8i6DTiKW4n_EhiJnlJM3mwdazraRnhyGC4qSwOQ9fNBZ0"
     }
   ]
 }
