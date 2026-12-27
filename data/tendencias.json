@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-26T19:54:10.490555-04:00",
-  "hora": "19:54",
+  "updated": "2026-12-26T20:04:30.582587-04:00",
+  "hora": "20:04",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nets - pelicans",
+      "trafico": "100+",
+      "noticia": "Nets host Pelicans in first meeting since trade",
+      "enlace": "https://www.cbssports.com/nba/news/nets-host-pelicans-in-first-meeting-since-trade/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxjfh3MYJgpLEfFGjvf0Gu5Jsh5i4BV9rZATNwvyQ79QQzy0A0YsgCZD3q_3s"
+    },
     {
       "termino": "jazz - pacers",
       "trafico": "200+",
@@ -64,16 +71,9 @@
     {
       "termino": "viento",
       "trafico": "200+",
-      "noticia": "Calor y viento este sábado en Comodoro: la máxima podría alcanzar los 26 °C",
-      "enlace": "https://www.adnsur.com.ar/sociedad/calor-y-viento-este-sabado-en-comodoro--la-maxima-podria-alcanzar-los-26--c_a6b2f967c280f748726fb16fe",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR34Fh0uJEctLuOsO0-EcV8tw64P0S1Xpcdykfp5r7fP3PJOSkCNLfY6ATSs6U"
-    },
-    {
-      "termino": "la primera",
-      "trafico": "1000+",
-      "noticia": "Oficina de la Primera Dama gestionó más de mil ayudas durante 2026",
-      "enlace": "https://www.superregional.com/noticias/oficina-de-la-primera-dama-gestiono-mas-de-mil-ayudas-durante-2026",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU8YpZpSR824H9xESvav8321LHAvhzKd8iXbrAekJP81ZO5IFDg_CwtSSlgtY"
+      "noticia": "Una manada de caballos es sorprendida por un temporal de viento y nieve: la escena navideña que recorre el mundo",
+      "enlace": "https://www.clarin.com/internacional/manada-caballos-sorprendida-temporal-viento-nieve-escena-navidena-recorre-mundo_0_nl5LeWPrUc.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUM-8cvfZcupLZEyX6g2578NwdjZ5DM62JDmgVp_4tiTUV-om8yPm2CsNwc1U"
     }
   ]
 }
