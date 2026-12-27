@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-27T08:52:22.975752-04:00",
-  "hora": "08:52",
+  "updated": "2026-12-27T09:02:45.658033-04:00",
+  "hora": "09:02",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bronny james",
+      "trafico": "100+",
+      "noticia": "Bronny James defends LeBron, bests dad in NBA s first father-son duel",
+      "enlace": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSey2z0Mv1HpbQM2odOGmXL5FDkdmX_DNkxumlC0wQuCF-K95RPQcV4YaAFEmg"
+    },
+    {
+      "termino": "ramón santiago",
+      "trafico": "100+",
+      "noticia": "VIDEO: Ramón Santiago apuesta a la versatilidad ofensiva del Escogido para el Round Robin",
+      "enlace": "https://listindiario.com/videos/20261226/video-ramon-santiago-apuesta-versatilidad-ofensiva-escogido-round-robin_935125.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1J6UNMhFYqGMZBg1sTyqUdfgULIxdG3Uo_tPQnd7CS1-KsLCGddI1Bl7QjOY"
+    },
     {
       "termino": "estadio cibao",
       "trafico": "100+",
@@ -15,9 +29,9 @@
     {
       "termino": "cuba",
       "trafico": "500+",
-      "noticia": "Why are tensions high between the US and Cuba right now?",
-      "enlace": "https://www.bbc.com/news/articles/c6vggln8l99do",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz0QIfzqYhpaBngxq5F9jpIb0Xh_WqGnTw8z_zESSu03hCcNYUD4kegKPs4pU"
+      "noticia": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "enlace": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBN8RsXDy39gpKC3bE_2cEOL7Pa6-srvKk58B4InKGlAQEiwcyQvXrik45Jok"
     },
     {
       "termino": "clippers - grizzlies",
@@ -60,20 +74,6 @@
       "noticia": "Jazz’s Will Hardy calls out starters for lack of energy, execution",
       "enlace": "https://hoopswire.com/jazzs-will-hardy-calls-out-starters-for-lack-of-energy-execution/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWiMmQdlqVR__2IMvb50YjiHu1XrK3LztXShUL39__3_8IMEjY43O4QgAdirU"
-    },
-    {
-      "termino": "hawks - hornets",
-      "trafico": "500+",
-      "noticia": "Player Highlights | Naz Reid Goes Off! 31 PTS   10 REB in Win vs. Hawks | 12/26/2026 #hornets #nba",
-      "enlace": "https://bvmsports.com/2026/12/26/player-highlights-naz-reid-goes-off-31-pts-10-reb-in-win-vs-hawks-12-26-2026-hornets-nba/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8i6tbvObGJt2537kdRHbvSvu2adzkeHYrF-n6-hQQ5fizHKvEn3bvuBjg8xg"
-    },
-    {
-      "termino": "diésel",
-      "trafico": "2000+",
-      "noticia": "República Dominicana decomisa embarcación que trasladaba combustible a Cuba",
-      "enlace": "https://www.diariolibre.com/economia/consumo/2026/12/26/rd-decomisa-diesel-que-seria-enviado-a-cuba/3759008",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6np6wjHmJq5xJut1Gz8pVgPhZglmYvWr97L2pBnKMHUR6aUxNLFtTQcyEyn8"
     }
   ]
 }
