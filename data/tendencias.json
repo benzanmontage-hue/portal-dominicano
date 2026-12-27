@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-26T22:20:33.446243-04:00",
-  "hora": "22:20",
+  "updated": "2026-12-26T22:30:57.903108-04:00",
+  "hora": "22:30",
   "fecha": "26/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bulls - pistons",
+      "trafico": "100+",
+      "noticia": "Pistons vs Bulls LIVE, Score Updates, Stats and NBA Play-by-Play (63-58)",
+      "enlace": "https://www.vavel.com/en-us/nba/2026/12/26/1285184-pistons-vs-bulls-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAr0hh5LVMZ28VoJAFPsmpFvG8y0gth-J2C3bDXZ4A4s_tlsXCVQXtqzNCMm4"
+    },
+    {
+      "termino": "mavericks - suns",
+      "trafico": "100+",
+      "noticia": "Cooper Flagg looks to stay scorching as Mavericks host Suns",
+      "enlace": "https://www.cbssports.com/nba/news/cooper-flagg-looks-to-stay-scorching-as-mavericks-host-suns/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQFgz1uOQPbhPCNu-2vaVwUSSjCh8GF0TyYwleDBbw96wEWsVmHJ89ttk3M6k"
+    },
     {
       "termino": "magic - raptors",
       "trafico": "100+",
@@ -15,9 +29,9 @@
     {
       "termino": "nets - pelicans",
       "trafico": "200+",
-      "noticia": "Nets host Pelicans in first meeting since trade",
-      "enlace": "https://www.cbssports.com/nba/news/nets-host-pelicans-in-first-meeting-since-trade/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxjfh3MYJgpLEfFGjvf0Gu5Jsh5i4BV9rZATNwvyQ79QQzy0A0YsgCZD3q_3s"
+      "noticia": "Julius Randle, Trey Murphy power Nets past Pelicans 113-110",
+      "enlace": "https://www.cbssports.com/nba/news/julius-randle-trey-murphy-power-nets-past-pelicans-113-110/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbBSNfuDq7iRdZatGFXdj-GbWjbhBopGJq45OW2mCNzH7MF09CmGzVdl-1d4c"
     },
     {
       "termino": "jazz - pacers",
@@ -29,9 +43,9 @@
     {
       "termino": "hawks - hornets",
       "trafico": "500+",
-      "noticia": "[Live/fREE]*** Hawks VS Hornets Live Free Today NBA Game",
-      "enlace": "https://steady.page/en/2cc6967c-aa7f-4618-8466-cf58c5d64d0e/posts/e76182e9-4f06-449d-addf-93ef6cbf788f/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYG5sRzFaG_XM3Jkt0RJ1SUjh-9302ABPBeBEvVKI2xGhMPPrpf-695Wsf6ik"
+      "noticia": "Player Highlights | Naz Reid Goes Off! 31 PTS   10 REB in Win vs. Hawks | 12/26/2026 #hornets #nba",
+      "enlace": "https://bvmsports.com/2026/12/26/player-highlights-naz-reid-goes-off-31-pts-10-reb-in-win-vs-hawks-12-26-2026-hornets-nba/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8i6tbvObGJt2537kdRHbvSvu2adzkeHYrF-n6-hQQ5fizHKvEn3bvuBjg8xg"
     },
     {
       "termino": "diésel",
@@ -60,20 +74,6 @@
       "noticia": "Alex Sarr, Will Riley Lead Washington Wizards to Win vs. Portland",
       "enlace": "https://roundtable.io/sports/nba/wizards/game-day/alex-sarr-will-riley-lead-washington-wizards-to-win-vs-portland",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJjBLwj8-l9tZ0w2BGLaJB7W5_buu4MOrDkn3CGKEQPwLZZKi-hhvbbcc5wOQ"
-    },
-    {
-      "termino": "actor miguel angel robles hercules",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
-    },
-    {
-      "termino": "hull city - liverpool",
-      "trafico": "500+",
-      "noticia": "Hull City 1-1 Liverpool: Tigers score controversial equaliser to hold Reds",
-      "enlace": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcFPtRhbb-WS_Ez2WtdQxeQq3RpTYcBtIQFM7VpY72-3tnlMhwER46BoiuhYg"
     }
   ]
 }
