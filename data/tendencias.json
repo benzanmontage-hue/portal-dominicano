@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T10:56:54.560631-04:00",
-  "hora": "10:56",
+  "updated": "2026-12-27T11:07:17.638108-04:00",
+  "hora": "11:07",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "marco rubio",
+      "trafico": "100+",
+      "noticia": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+      "enlace": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGdZxcaaSQXP2jEW3k0FYmQsJCNLdn4FPLS5mjTnxSa1T1MyfsqwQVJh9gkGQ"
+    },
     {
       "termino": "lluvia",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "ORL 94, TOR 84: Jamal Cain and Anthony Black Postgame Media Availability",
       "enlace": "https://www.nba.com/watch/video/jamal-cain-and-anthony-black-presser-full",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH4TjWlF5YkPiIUtLVMXYmrV7YxXAkvL8RkHrKts2nsHSl0TsKy5fNpKGjkrE"
-    },
-    {
-      "termino": "nets - pelicans",
-      "trafico": "200+",
-      "noticia": "Julius Randle explains physical battle with Zion Williamson",
-      "enlace": "https://www.talkbasket.net/236560-julius-randle-explains-physical-battle-with-zion-williamson",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZAXK4TNt3TN8B7jZ_-rpVH1bLR1194DWRmBOX8fau87Qc7fqCgKugnUWY_LE"
     }
   ]
 }
