@@ -1,37 +1,44 @@
 {
-  "updated": "2026-12-27T17:33:58.543342-04:00",
-  "hora": "17:33",
+  "updated": "2026-12-27T17:44:23.274468-04:00",
+  "hora": "17:44",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "lanzador",
-      "trafico": "200+",
+      "termino": "accidente",
+      "trafico": "500+",
       "noticia": "Fallece en El Cercado joven lanzador dominicano fichado por los Marlins de Miami",
       "enlace": "https://www.diariolibre.com/actualidad/sucesos/2026/12/27/fallece-en-accidente-de-transito-joven-lanzador-dominicano/3759514",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOu3ebY50zWLP_uWQoTMru89RLtXgKdsitFeEEIxnxKn1cVEbhr4V0fei59Lk"
     },
     {
       "termino": "rockets - thunder",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Surging Thunder test momentum against rested Rockets",
       "enlace": "https://www.cbssports.com/nba/news/surging-thunder-test-momentum-against-rested-rockets/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvb-8uT_jLM15wzqHQF8j1H7w2aZjND9A64Ag0jE8yRRjhd_933NZxZ82jiPo"
     },
     {
+      "termino": "estados unidos",
+      "trafico": "100+",
+      "noticia": "¿Qué dice la ley sobre un posible ataque de EE. UU. a Cuba?",
+      "enlace": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/27/legisladores-estadounidenses-rechazan-ataque-contra-cuba/3759377",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcD4BBxjW8QuCjiX2ZI-5Nrpz4lqbYsK8wftlvtBVD7YJ11W7TzoFo30e2B8g"
+    },
+    {
       "termino": "crystal palace - arsenal",
       "trafico": "2000+",
-      "noticia": "Crystal Palace 1-1 Arsenal: Gunners frustrated by struggling Eagles",
-      "enlace": "https://www.bbc.com/sport/football/live/cqgkk72m5rlnt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTv5OgyKlpvYKWQhotZtGzA2kbdJOOM4OULoc7uMXzMP-QNUHWiwjvKkgseVpQ"
+      "noticia": "C Palace 1-1 Arsenal (Dec 27, 2026) Game Analysis",
+      "enlace": "https://www.espn.com/soccer/report/_/gameId/401878735",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1UEPUuqJhG37UQaNL7HrxMJmeMrCT8zBAmIUjPzW2oEoP2p0CJmNceYmhmDM"
     },
     {
       "termino": "posiciones de coventry city contra chelsea",
       "trafico": "200+",
-      "noticia": "Man Utd 2-0 Nottm Forest (Dec 27, 2026) Player Stats",
-      "enlace": "https://www.espn.com/soccer/player-stats/_/gameId/401879195",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUNEBTwWnn9OlK3LLIpDnUQl92YU8uIZslDW8HFO2VqV70UP-z0OVVCjFvdEE"
+      "noticia": "Nets vs. Knicks (Dec 27, 2026) Live Score",
+      "enlace": "https://www.espn.com/nba-g-league/game/_/gameId/401914718",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlTn2zSH25hk6CZhXhfOOUVgi0tDxKi4ZM9CtsfzvMcXRrIAw9MG7ErgOtqVY"
     },
     {
       "termino": "leonel fernández",
@@ -50,9 +57,9 @@
     {
       "termino": "manchester united - nottingham forest",
       "trafico": "2000+",
-      "noticia": "Relegation fears remain, but Man United s big win bodes well for survival",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1jvIJ2uWjRiSKqx4VntfFVRIT0kzWL_COVnpDRRmB5dp3osFHMgJ4wkQdWCA"
+      "noticia": "Why Cunha is absent for the Forest game",
+      "enlace": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTa_w3NutDyXz3aZ3Ky1V08XP-rwrui_JR2UtNGBSORPMqcuj0GAa0eDZ0IglA"
     },
     {
       "termino": "al-nassr - al wasl",
@@ -67,13 +74,6 @@
       "noticia": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
       "enlace": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGdZxcaaSQXP2jEW3k0FYmQsJCNLdn4FPLS5mjTnxSa1T1MyfsqwQVJh9gkGQ"
-    },
-    {
-      "termino": "héctor borg",
-      "trafico": "200+",
-      "noticia": "Héctor Borg llevó a las Estrellas Orientales al primer lugar y ahora posee siete ofertas de MLB",
-      "enlace": "https://listindiario.com/el-deporte/beisbol/20261226/hector-borg-llevo-estrellas-orientales-primer-lugar-posee-siete-ofertas-mlb_935112.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5PNoumhxuqJ1iAhqtnVYo4mnQh8BHTvVze-faM7GjbmOBDhRTW8X-pT-HPcA"
     }
   ]
 }
