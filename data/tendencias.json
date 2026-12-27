@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T08:42:02.844581-04:00",
-  "hora": "08:42",
+  "updated": "2026-12-27T08:52:22.975752-04:00",
+  "hora": "08:52",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "estadio cibao",
+      "trafico": "100+",
+      "noticia": "Águilas Cibaeñas eligen a Wily Peralta, cuatro relevistas y Pablo Reyes en el Draft de Reingreso 2026-2027",
+      "enlace": "https://aguilas.com.do/aguilas-cibaenas-eligen-a-wily-peralta-cuatro-relevistas-y-pablo-reyes-en-el-draft-de-reingreso-2026-2027/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRXKsf4-kQ4XcgDqns2XM8JINfDBdKOY_TakzJFH1NO_EtyvG9sZ1xuDjRsdg"
+    },
     {
       "termino": "cuba",
       "trafico": "500+",
@@ -67,13 +74,6 @@
       "noticia": "República Dominicana decomisa embarcación que trasladaba combustible a Cuba",
       "enlace": "https://www.diariolibre.com/economia/consumo/2026/12/26/rd-decomisa-diesel-que-seria-enviado-a-cuba/3759008",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6np6wjHmJq5xJut1Gz8pVgPhZglmYvWr97L2pBnKMHUR6aUxNLFtTQcyEyn8"
-    },
-    {
-      "termino": "fefita la grande",
-      "trafico": "2000+",
-      "noticia": "Merenguero canta fuera de discoteca tras autoridades impedir su entrada por presunta minoría de edad",
-      "enlace": "https://listindiario.com/entretenimiento/musica/20261226/merenguero-canta-fuera-discoteca-autoridades-impedir-entrada-presunta-minoria-edad_935068.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0WwVjesEReuKydczkPc5UQJke1Y29TbNQwKao1qy_r5eP1j1-1AubYX-CHX4"
     }
   ]
 }
