@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-27T12:10:52.758043-04:00",
-  "hora": "12:10",
+  "updated": "2026-12-27T12:21:17.121181-04:00",
+  "hora": "12:21",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "al-nassr - al wasl",
+      "termino": "manchester united - nottingham forest",
       "trafico": "200+",
-      "noticia": "Al Nassr vs Al Wasl: the Jadwal Live numbers report",
-      "enlace": "https://jadwallive.com/en/news/22074",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWwSmE7Vf7eTJFy8qmfEhF5Pu1FMRvchbUHgF32VAyKx0ytbTeJp0nvolYnVU"
+      "noticia": "Pochettino names team to face Forest",
+      "enlace": "https://www.manutd.com/en/news/mauricio-pochettino-names-team-to-face-forest",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWZu_kIQ2FQ7GwwB_qYQd6To71IByhDLGlCaGvmKzoM0X7WEkGGPyS3Q1Osgo"
+    },
+    {
+      "termino": "al-nassr - al wasl",
+      "trafico": "500+",
+      "noticia": "Kingsley Coman leads Al Nassr s reserves against Al Wasl",
+      "enlace": "https://jadwallive.com/en/news/22048",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHhKKqoBnyJvIiUldbLy1o1zssUU9IPO5gIqu62Q_H28ZNlXLwqbDrdt2qBVM"
     },
     {
       "termino": "marco rubio",
@@ -29,9 +36,9 @@
     {
       "termino": "lluvia",
       "trafico": "500+",
-      "noticia": "Escasas posibilidades de lluvias; sólo en 6 provincias ocurrirán chubascos",
-      "enlace": "https://elnacional.com.do/nacionales/escasas-posibilidades-lluvias-6-provincias-ocurriran-chubascos_589759.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHQD8HVe9KK3gCeEAlLtqsMuCQJPDA7oJ1IG1b7zxV6Gpce8FqvtNvlJhGAeI"
+      "noticia": "Cielo soleado y temperaturas de hasta 32 °C marcarán las condiciones del tiempo este domingo",
+      "enlace": "https://www.diariolibre.com/planeta/clima/2026/12/27/pronostican-condiciones-mayormente-soleadas-en-el-clima-en-rd/3759289",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbr0aYFNUN0PA5cUXYaCkKjh24uExBe-eYbmtRpQ3XP5rWuHwvj2aYlz3duGg"
     },
     {
       "termino": "ramón santiago",
@@ -67,13 +74,6 @@
       "noticia": "[WATCH-LIVE] Sydney FC vs Melbourne City Live A-League Action",
       "enlace": "https://steady.page/en/golive/posts/6f2704b2-086b-4d57-974a-58818dd3f184",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmGjtTyvyUqZhq-LW_NgxfutcLT6PIMJUws6HkQ4G3qny5Z6Zii1Z-Q-esqhk"
-    },
-    {
-      "termino": "mavericks - suns",
-      "trafico": "200+",
-      "noticia": "NBA roundup: Monster performance for Cooper Flagg, Schroder shines for Hornets",
-      "enlace": "https://www.eurohoops.net/en/nba-news/2055834/nba-roundup-monster-performance-for-cooper-flagg-dennis-schroder-shines-for-hornets/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp0holqDInJQywA8qYq6O95NSSYmThu-eF3H374HTmviysJKHJ1cLVXxXByxw"
     }
   ]
 }
