@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T10:44:35.697498-04:00",
-  "hora": "10:44",
+  "updated": "2026-12-28T10:55:17.468861-04:00",
+  "hora": "10:55",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "perú",
+      "trafico": "100+",
+      "noticia": "El Niño golpea a Latinoamérica con inundaciones, sequías y temperaturas récord",
+      "enlace": "https://www.diariolibre.com/planeta/medioambiente/2026/12/26/el-nino-golpea-a-latinoamerica/3758991",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdmSza49kncgux6B31f8OvNyi1KCYGyufoSEsmZuXkP1-pqoNwyp-Hd2j10hk"
+    },
     {
       "termino": "barco",
       "trafico": "200+",
@@ -22,14 +29,14 @@
     {
       "termino": "listin diario",
       "trafico": "200+",
-      "noticia": "Fuerte sacudida electoral en Haití deja fuera de juego a implacables críticos de RD",
-      "enlace": "https://listindiario.com/la-republica/20261228/fuerte-sacudida-electoral-haiti-significa-esto-republica-dominicana_935202.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuSqrtxDK78Hja8oKdxfCC7XaO3nIj3dnDm0zNAlRWWaMD0b7WzG-XMKS2OHY"
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     },
     {
       "termino": "cuba",
       "trafico": "5000+",
-      "noticia": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+      "noticia": "Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says",
       "enlace": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGYeW1OBfEHKH426k55LJOeFi6STpVlPsDD5AVSts39mpas47Hn9D_w0lWyug"
     },
@@ -57,23 +64,16 @@
     {
       "termino": "lakers - grizzlies",
       "trafico": "1000+",
-      "noticia": "NBA Nightly Recap | December 27, 2026",
-      "enlace": "https://www.nba.com/watch/video/nba-nightly-recap-december-27-2026?plsrc=nba collection=2026-27-game-recaps",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAIXcGiJY-07F6LDGSAoDPtMnfeWyDIoKR0FSwo0ugAH9eSUPhO7FSS8r6BZ8"
+      "noticia": "NBA December 27 Recap: Great Performances as Reaves Scores 40 and Maxey Hits 39",
+      "enlace": "https://respectmyregion.com/nba-december-27-2026-recap/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTup31AODLtE1OVFC5WTxFDKMxNM6wbIK_DqNx8uYzXjX5--Ony4EkWQ6Z1beY"
     },
     {
       "termino": "karl-anthony towns",
       "trafico": "100+",
-      "noticia": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-      "enlace": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUkzUaUBNeDOAPMhIaGOp5YFsoeLmjRuuMcocPMylo2jsqYfNAHlfRLLP-dDk"
-    },
-    {
-      "termino": "warriors - timberwolves",
-      "trafico": "2000+",
-      "noticia": "Warriors 105-104 Timberwolves (Dec 27, 2026) Game Recap",
-      "enlace": "https://www.espn.com/nba/recap?gameId=401910204",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJxaZSh4KjwSHDgqP2a9NQeNJC5JGMCbRiXei3O0j3ogQ8wfgpzduT-qpOKT8"
+      "noticia": "‘That’s a dirty play’: Charles Barkley calls out Knicks’ KAT for dangerous play on Wemby",
+      "enlace": "https://www.nj.com/knicks/2026/12/thats-a-dirty-play-charles-barkley-calls-out-knicks-kat.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDRgu0IS6qoInTq_sqwZ8HQTCs7sxTa67qU8WCwvCsFmRBma8NsS_slCUFmO4"
     }
   ]
 }
