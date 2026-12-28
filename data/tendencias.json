@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-28T15:38:57.796726-04:00",
-  "hora": "15:38",
+  "updated": "2026-12-28T15:49:23.786341-04:00",
+  "hora": "15:49",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "nueva york",
-      "trafico": "200+",
-      "noticia": "Una bomba ciclónica azota el este de EE.UU. y deja a más de 620.000 clientes sin electricidad",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/26/clima-y-tiempo/noreaster-lluvia-nieve-viento-tormenta-navidad-trax",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEA5zbdln6uXthhkKKuJstPtFFy9QpM84AtTZ_OhESboawH9ivF8ddV6ok2Os"
-    },
     {
       "termino": "elsa pataky",
       "trafico": "100+",
@@ -42,7 +35,7 @@
     },
     {
       "termino": "dia de los inocentes",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Drama y broma",
       "enlace": "https://hoy.com.do/opinion/drama-broma_1112958.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdtXxdzPcblDyHQViIwd4B2J5TZUS9pwJYGeUjbx0V37jFVQPVUknjqPzVGq0"
@@ -50,9 +43,16 @@
     {
       "termino": "listin diario",
       "trafico": "200+",
-      "noticia": "EN VIVO: Embajador de Cuba en República Dominicana ofrece rueda de prensa tras ataque de EE. UU.",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/28/en-vivo-rueda-de-prensa-del-embajador-de-cuba-en-rd/3760146",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSX0DS1JWhE3niYtxMuAZ8hPwfEgNTIXxr_zcka0LoFsFNdzVf_7LytXQUerPk"
+      "noticia": "Cancillería emite comunicado sobre Cuba, pero no toma posición concreta sobre ataque de EE.UU.",
+      "enlace": "https://listindiario.com/la-republica/20261228/cancilleria-informa-identifica-dominicanos-quieran-salir-cuba_935269.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxX5SSCa1WedIOT4_wCvJcN4s9I3K-O0KPIeUBMFExYe7P8gyV0zRWGb85DsQ"
+    },
+    {
+      "termino": "cnn",
+      "trafico": "200+",
+      "noticia": "CNN s Patrick Oppmann on a potential Cuban response:  The Cubans know that would invite their annihilation",
+      "enlace": "https://www.cnn.com/2026/12/28/world/video/cnns-patrick-oppmann-on-a-potential-cuban-response-the-cubans-know-that-would-invite-their-annihilation",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6tUqh3z_7NtKIGAOaiFtWN7OtpyVwmnX3nCkongDdx2b9t9TgL4MTtyH9cg8"
     },
     {
       "termino": "cuba",
