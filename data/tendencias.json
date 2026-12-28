@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T00:00:45.992429-04:00",
-  "hora": "00:00",
+  "updated": "2026-12-28T00:11:10.169688-04:00",
+  "hora": "00:11",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "yaxel lendeborg",
+      "trafico": "100+",
+      "noticia": "Warriors star rookie takes time out of Christmas game for heartwarming family moment",
+      "enlace": "https://sports.yahoo.com/nba/articles/warriors-star-rookie-takes-time-052113711.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAZMYhsv2n959FShx4-xpKW0QBZhC8l97t2_OQCughYm12EuZwTnskRLdoWDk"
+    },
     {
       "termino": "clippers - 76ers",
       "trafico": "500+",
@@ -21,7 +28,7 @@
     },
     {
       "termino": "warriors - timberwolves",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Timberwolves, Warriors look to snap skids in San Francisco",
       "enlace": "https://www.cbssports.com/nba/news/timberwolves-warriors-look-to-snap-skids-in-san-francisco/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTySAI4Lr3U-yDSUGrYrko0Vn-tgZV4b2vsGZ4bt_SHAxRpv01YZsjt8NFaO0w"
@@ -63,13 +70,6 @@
     },
     {
       "termino": "béisbol",
-      "trafico": "1000+",
-      "noticia": "El juego sin hit ni carrera más reciente de cada equipo de Grandes Ligas",
-      "enlace": "https://www.mlb.com/es/news/el-ultimo-juego-sin-hit-de-cada-equipo-de-grandes-ligas",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoZlpFFGLWog56TuPcaaAyudira9WZuCrThGdE2fYPwkcvkGgfgScm8QmsO4A"
-    },
-    {
-      "termino": "pelota invernal",
       "trafico": "5000+",
       "noticia": "LIDOM: ¿Cómo llegan los cuatro equipos al Round Robin?",
       "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17680024/lidom-round-robin-todos-contra-todos",
