@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T13:31:48.586575-04:00",
-  "hora": "13:31",
+  "updated": "2026-12-28T13:42:12.923100-04:00",
+  "hora": "13:42",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nueva york",
+      "trafico": "200+",
+      "noticia": "Gas pimienta se podrá adquirir en múltiples negocios del estado de NY",
+      "enlace": "https://eldia.com.do/gas-pimienta-se-podra-adquirir-en-multiples-negocios-del-estado-de-ny/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtM1mITOaYC2hNWVkBW8guloMgnoUmkWxx2PQgyqrjdcSVIC3W6s6GE_VKR4U"
+    },
     {
       "termino": "diaz canel cuba",
       "trafico": "500+",
@@ -36,9 +43,9 @@
     {
       "termino": "barco",
       "trafico": "500+",
-      "noticia": "Desesperada búsqueda de un joven de 22 años que cayó al río Luján durante una fiesta a bordo de un barco en el Delta",
-      "enlace": "https://www.infobae.com/sociedad/2026/12/28/desesperada-busqueda-de-un-joven-de-22-anos-que-cayo-al-rio-lujan-durante-una-fiesta-a-bordo-de-un-barco-en-el-delta/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB_ZtvMgU6_qZIR0r8-EWiALIqIZONSMhk8JerfIIfdxfO1Xk4NDKMGtaKXBY"
+      "noticia": "Desesperada búsqueda de Facundo Herrera, un joven de 22 años que cayó al río en Tigre durante una fiesta en un barco",
+      "enlace": "https://www.clarin.com/sociedad/desesperada-busqueda-facundo-herrera-joven-22-anos-cayo-rio-tigre-fiesta-barco_0_hzVNPwKYwn.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3esrlfU_KtePucyfcjCtDeg6ghtaHfaG7PfyQReWLrRdjGkCR2CD5cm_79As"
     },
     {
       "termino": "dia de los inocentes",
@@ -57,7 +64,7 @@
     {
       "termino": "cuba",
       "trafico": "10000+",
-      "noticia": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
+      "noticia": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
       "enlace": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREGgBRFAxWnQs-kyj0vgrKEECKdswlW4PVOwDGyOwznoCfY9pgDuoU6Izd_Mo"
     },
@@ -67,13 +74,6 @@
       "noticia": "Sonia de Noruega habla de la muerte de Harald V: cómo fueron sus últimos días y qué contó Haakon",
       "enlace": "https://revistamercado.do/money-invest/daily-news/sonia-de-noruega-habla-muerte-harald-v-ultimos-dias/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5EnmBxrwtC-_tZy-siyzM6Lv9HJ_5l6i12185qORliZUYTUErny6XZO_gRVw"
-    },
-    {
-      "termino": "rafael castro",
-      "trafico": "100+",
-      "noticia": "Rafael Castro debuta en la NBA y eleva a 18 los dominicanos que han jugado en la historia de la liga",
-      "enlace": "https://elnuevodiario.com.do/rafael-castro-debuta-en-la-nba-y-eleva-a-18-los-dominicanos-que-han-jugado-en-la-historia-de-la-liga/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAjxEE_LZhzESWmc01eNsj0HqeDkSZmHh9OsvVs5xFobRo4H0fDh8zx4Z8zaM"
     }
   ]
 }
