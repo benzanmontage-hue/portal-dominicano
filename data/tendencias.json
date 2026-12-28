@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-27T23:50:21.155174-04:00",
-  "hora": "23:50",
-  "fecha": "27/12/2026",
+  "updated": "2026-12-28T00:00:45.992429-04:00",
+  "hora": "00:00",
+  "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "clippers - 76ers",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "LeBron James leads 76ers into Sunday clash with Clippers",
       "enlace": "https://www.cbssports.com/nba/news/lebron-james-leads-76ers-into-sunday-clash-with-clippers/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3smSsWCoF6pv45uQxY_WtUFxor5AKf6UiBnzSfM4DiXBFtJL9PbywVmBqsrI"
@@ -15,16 +15,9 @@
     {
       "termino": "lakers - grizzlies",
       "trafico": "500+",
-      "noticia": "Memphis Grizzlies vs Los Angeles Lakers: preview, stats and prediction",
-      "enlace": "https://www.nbamaniacs.com/en/memphis-grizzlies-vs-los-angeles-lakers-preview-stats-prediction/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDyTz47JdVID0O8Yc0LpeUJ3EP5uLMHVUj1NrTUMQGH8Yuz9UcpXnTMDLYcds"
-    },
-    {
-      "termino": "karl-anthony towns",
-      "trafico": "100+",
-      "noticia": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-      "enlace": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx2SaLh_GMVsAPbG0Hu85hQobHrNi9zRmsWEjS6dbWfXQJ1t91-eJcJkYeaQI"
+      "noticia": "Grizzlies vs Lakers LIVE, Score Updates, Stats and NBA Play-by-Play (64-78)",
+      "enlace": "https://www.vavel.com/en-us/nba/2026/12/27/1285260-grizzlies-vs-lakers-live-score-updates-stats-and-nba-play-by-play.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2MXFBS1E7DMew-g0WyV9KNKcENxVr6y51to8Wnf7yn0-JCilHD0EWApOPZ88"
     },
     {
       "termino": "warriors - timberwolves",
@@ -42,7 +35,7 @@
     },
     {
       "termino": "spurs - hawks",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "The San Antonio Spurs controlled Atlanta with relentless efficiency",
       "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600453/postgame",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNR65IehP-1bvlN9ubhwjaP8W16AVhLoRzeDRpnJf_Z74ujzbwXNy2G_vhPRs"
@@ -72,8 +65,15 @@
       "termino": "béisbol",
       "trafico": "1000+",
       "noticia": "El juego sin hit ni carrera más reciente de cada equipo de Grandes Ligas",
-      "enlace": "https://www.mlb.com/es/news/every-mlb-team-s-last-no-hitter-c276325568",
+      "enlace": "https://www.mlb.com/es/news/el-ultimo-juego-sin-hit-de-cada-equipo-de-grandes-ligas",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoZlpFFGLWog56TuPcaaAyudira9WZuCrThGdE2fYPwkcvkGgfgScm8QmsO4A"
+    },
+    {
+      "termino": "pelota invernal",
+      "trafico": "5000+",
+      "noticia": "LIDOM: ¿Cómo llegan los cuatro equipos al Round Robin?",
+      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17680024/lidom-round-robin-todos-contra-todos",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyUWU0e0sGHd9-ZT43KPWX9YRZ55nNFV0VyGORhk7p9I5McFC-V1aGcGHfYGE"
     }
   ]
 }
