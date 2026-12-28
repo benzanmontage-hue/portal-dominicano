@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-27T21:14:25.846324-04:00",
-  "hora": "21:14",
+  "updated": "2026-12-27T21:24:49.751217-04:00",
+  "hora": "21:24",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "warriors - timberwolves",
+      "trafico": "200+",
+      "noticia": "Timberwolves, Warriors look to snap skids in San Francisco",
+      "enlace": "https://www.cbssports.com/nba/news/timberwolves-warriors-look-to-snap-skids-in-san-francisco/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTySAI4Lr3U-yDSUGrYrko0Vn-tgZV4b2vsGZ4bt_SHAxRpv01YZsjt8NFaO0w"
+    },
+    {
+      "termino": "ministro",
+      "trafico": "100+",
+      "noticia": "¿Puede un menor trabajar en un local nocturno? Esto es lo que dice la ley",
+      "enlace": "https://listindiario.com/la-republica/20261227/menor-trabajar-local-nocturno-esto-dice-ley_935173.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaSwwhhOc-IeUrl9T3YHe_NvJjQwU8V_BczR60K8IQLceJ-X-EO4P6pfJ0NdQ"
+    },
     {
       "termino": "spurs - hawks",
       "trafico": "100+",
@@ -56,24 +70,10 @@
     },
     {
       "termino": "estados unidos",
-      "trafico": "200+",
-      "noticia": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-      "enlace": "https://www.bbc.com/mundo/articles/cke88e7l3572o",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRol26ZTfHmkX46prwJadQ_rmdcx-pZx1fTZVGW_vaDBUb3l5FZBqFmNdnQJrE"
-    },
-    {
-      "termino": "rockets - thunder",
-      "trafico": "1000+",
-      "noticia": "Licensable video: The Houston Rockets are preparing to host the NBA s Oklahoma City Thunder",
-      "enlace": "https://www.reutersconnect.com/item/the-houston-rockets-are-preparing-to-host-the-nbas-oklahoma-city-thunder/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMzYzNzExMDAx",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc_pFjnv0mGmPBlNMGtuliISA5D8OfGQME717svIr7nWnGWGRc3J6cubvDswU"
-    },
-    {
-      "termino": "posiciones de manchester united contra nottingham forest",
-      "trafico": "200+",
-      "noticia": "Manchester United 2 - Nottingham Forest 0: Resumen, goles y resultado | Premier League hoy, en vivo",
-      "enlace": "https://as.com/futbol/internacional/manchester-united-nottingham-forest-en-directo-premier-league-hoy-en-vivo-f202612-d/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREQI7qftyiB3QDuRAqGlwzvhIsCzaS06Q5olx5Kw7Rn7t2vtfWEqDjL3gSNOI"
+      "trafico": "500+",
+      "noticia": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+      "enlace": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO6Zm7lgoB-2UTTfp6P5LZpXgGWGr7cNFhtG5lCxXxoidpEZVwYh9Tur7cE-g"
     }
   ]
 }
