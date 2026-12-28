@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T12:29:09.140176-04:00",
-  "hora": "12:29",
+  "updated": "2026-12-28T12:39:32.468509-04:00",
+  "hora": "12:39",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "elsa pataky",
+      "trafico": "100+",
+      "noticia": "Are this Hollywood couple splitting? He’s ditched his ring and they’re looking tense on the red carpet",
+      "enlace": "https://closeronline.co.uk/celebrity/news/are-this-hollywood-couple-splitting-hes-ditched-his-ring-and-theyre-looking-tense-on-the-red-carpet/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ9UlG-LRAvqs0LRnc5rlXgTOMiN0i9F99sxE3-XZVuE25DkTF01I_NdWiU4o"
+    },
     {
       "termino": "manuel cuesta morúa",
       "trafico": "200+",
@@ -36,9 +43,9 @@
     {
       "termino": "listin diario",
       "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
+      "noticia": "Fuerte sacudida electoral en Haití deja fuera de juego a implacables críticos de RD",
+      "enlace": "https://listindiario.com/la-republica/20261228/fuerte-sacudida-electoral-haiti-significa-esto-republica-dominicana_935202.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuSqrtxDK78Hja8oKdxfCC7XaO3nIj3dnDm0zNAlRWWaMD0b7WzG-XMKS2OHY"
     },
     {
       "termino": "cuba",
@@ -64,16 +71,9 @@
     {
       "termino": "clippers - 76ers",
       "trafico": "1000+",
-      "noticia": "Sixers Notes: Maxey, Embiid, Philon, James",
-      "enlace": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-embiid-philon-james.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIpVOOg0IyvZe82AJVsG8tnGT6h6QeXi1ghfibk7WwSLmh1odCJO0vwxIHVCc"
-    },
-    {
-      "termino": "lakers - grizzlies",
-      "trafico": "1000+",
-      "noticia": "Starting 5: Austin Reaves headlines standout performances across the league",
-      "enlace": "https://www.nba.com/news/starting-5-december-28-2026",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm7ugcqy8F6ZO-iSgJ3ZFgGjH0oGOd_nKCQyhoawPoxPVcXjEtLfS0OV6H4Vo"
+      "noticia": "Tyrese Maxey nets season-high 39 with 7 3s in 76ers  win:  He s back to himself",
+      "enlace": "https://www.espn.com/nba/story/_/id/50898632/tyrese-maxey-scores-season-high-39-points-76ers-win-vs-clippers",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEqN0fzgQt7EbsgIFXXYskWx69IxFMQkaOb8IkBttfwxScCuzbhj7SD9S1eB8"
     }
   ]
 }
