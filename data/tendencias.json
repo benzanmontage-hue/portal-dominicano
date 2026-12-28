@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T16:20:50.242786-04:00",
-  "hora": "16:20",
+  "updated": "2026-12-28T16:31:17.110535-04:00",
+  "hora": "16:31",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nueva york",
+      "trafico": "200+",
+      "noticia": "Ataques de EE. UU. en Cuba: lo que se ve y se escucha en las calles de La Habana",
+      "enlace": "https://www.diariolibre.com/mundo/america-latina/2026/12/28/reacciones-cubanas-tras-ataque-militar-en-la-habana/3760481",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdoSilzd4p73m5y-HeSF0kqq34wPz609reOzGXePvUbpIX6Ee-nzQSnrRI4wg"
+    },
     {
       "termino": "elsa pataky",
       "trafico": "100+",
@@ -43,9 +50,9 @@
     {
       "termino": "listin diario",
       "trafico": "200+",
-      "noticia": "Cancillería emite comunicado sobre Cuba, pero no toma posición concreta sobre ataque de EE.UU.",
-      "enlace": "https://listindiario.com/la-republica/20261228/cancilleria-informa-identifica-dominicanos-quieran-salir-cuba_935269.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxX5SSCa1WedIOT4_wCvJcN4s9I3K-O0KPIeUBMFExYe7P8gyV0zRWGb85DsQ"
+      "noticia": "Gobierno reafirma que República Dominicana es un oasis de paz y democracia a la vez que garantiza esfuerzos para preservar la estabilidad del país ante acontecimientos en la región",
+      "enlace": "https://presidencia.gob.do/noticias/gobierno-reafirma-que-republica-dominicana-es-un-oasis-de-paz-y-democracia-la-vez-que",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2LLmd5qKXxAR-zNhwqSxK6xEKMMsgCSA6ZMq3mPJm755jcyGKWarImXsX7Fs"
     },
     {
       "termino": "cuba",
@@ -67,13 +74,6 @@
       "noticia": "¿Quién es Rafael Castro, el nuevo rostro dominicano que llega a la NBA?",
       "enlace": "https://eldia.com.do/rafael-castro-el-dominicano-no-15-jugar-en-nba/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfEiFiVN2qsjbnVpoA6abloaj8ik5fbkF7ngELnzRcqpuSypoNRiCIJs92f5w"
-    },
-    {
-      "termino": "clippers - 76ers",
-      "trafico": "1000+",
-      "noticia": "Sixers Notes: Maxey, Embiid, Philon, James",
-      "enlace": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-embiid-philon-james.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIpVOOg0IyvZe82AJVsG8tnGT6h6QeXi1ghfibk7WwSLmh1odCJO0vwxIHVCc"
     }
   ]
 }
