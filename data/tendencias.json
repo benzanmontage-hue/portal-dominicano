@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-28T18:36:12.069897-04:00",
-  "hora": "18:36",
+  "updated": "2026-12-28T18:46:35.560636-04:00",
+  "hora": "18:46",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nayib bukele",
+      "trafico": "200+",
+      "noticia": "ONU destina 7,5 millones dólares para ayuda  urgente  a Haití por violencia en Carrefour",
+      "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/28/onu-destina-asistencia-humanitaria-haiti-ante-crisis-en-carrefour/3760287",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6aL2Z9u_WniuvfUI5GXOPdZpXAOM2LC3SEt2r0M14vTnZAyp-bEtePjXaaFU"
+    },
+    {
+      "termino": "nueva york",
+      "trafico": "200+",
+      "noticia": "Una bomba ciclónica azota el este de EE.UU. y deja a más de 620.000 clientes sin electricidad",
+      "enlace": "https://cnnespanol.cnn.com/2026/12/26/clima-y-tiempo/noreaster-lluvia-nieve-viento-tormenta-navidad-trax",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEA5zbdln6uXthhkKKuJstPtFFy9QpM84AtTZ_OhESboawH9ivF8ddV6ok2Os"
+    },
     {
       "termino": "elsa pataky",
       "trafico": "100+",
@@ -29,9 +43,9 @@
     {
       "termino": "barco",
       "trafico": "500+",
-      "noticia": "Desesperada búsqueda de Facundo Herrera: cayó de un barco durante una fiesta y desapareció",
-      "enlace": "https://www.a24.com/policiales/desesperada-busqueda-facundo-herrera-cayo-un-barco-una-fiesta-y-desaparecio-n1630047",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-jEQNtPQAOJf6HhbWkAyiMgYRWdBXlQGywLSPg0YzBhLnFrQgLF8pP_0ADGY"
+      "noticia": "Fuegos artificiales y música a tope: el video de la fiesta en el barco del que cayó Facundo Herrera.",
+      "enlace": "https://www.clarin.com/videos/fuegos-artificiales-musica-tope-video-fiesta-barco-cayo-facundo-herrera_3_uYoU9uIslO.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf_7399-3PCRb9uBS4iApP4WTIBnPPjcv98UaFf6YlXRc_YsmjPp0sIreP5eI"
     },
     {
       "termino": "dia de los inocentes",
@@ -57,23 +71,9 @@
     {
       "termino": "cuba",
       "trafico": "10000+",
-      "noticia": "Live updates: Trump calls Cuba ‘a direct threat’ in effort to justify US strikes",
-      "enlace": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7gCc_XmSccLrhmk09Xs5XISRj1ExEMQUUxyiZQg2QnzM3d-A7vDRqYwdHhxQ"
-    },
-    {
-      "termino": "sonia de noruega",
-      "trafico": "200+",
-      "noticia": "Sonia de Noruega habla de la muerte de Harald V: cómo fueron sus últimos días y qué contó Haakon",
-      "enlace": "https://revistamercado.do/money-invest/daily-news/sonia-de-noruega-habla-muerte-harald-v-ultimos-dias/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5EnmBxrwtC-_tZy-siyzM6Lv9HJ_5l6i12185qORliZUYTUErny6XZO_gRVw"
-    },
-    {
-      "termino": "rafael castro",
-      "trafico": "100+",
-      "noticia": "Rafael Castro estira a 18 los dominicanos que han llegado a la NBA",
-      "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba/3760447",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtVr4W_IiC0X6re6EITSRBi9G5gQl1KPLNJiHnwNyd_Na10qgLoAE6c3gtDRI"
+      "noticia": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
+      "enlace": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREGgBRFAxWnQs-kyj0vgrKEECKdswlW4PVOwDGyOwznoCfY9pgDuoU6Izd_Mo"
     }
   ]
 }
