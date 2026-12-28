@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T22:27:14.826658-04:00",
-  "hora": "22:27",
+  "updated": "2026-12-27T22:37:37.206814-04:00",
+  "hora": "22:37",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "clippers - 76ers",
+      "trafico": "100+",
+      "noticia": "LeBron James leads 76ers into Sunday clash with Clippers",
+      "enlace": "https://www.cbssports.com/nba/news/lebron-james-leads-76ers-into-sunday-clash-with-clippers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3smSsWCoF6pv45uQxY_WtUFxor5AKf6UiBnzSfM4DiXBFtJL9PbywVmBqsrI"
+    },
     {
       "termino": "lakers - grizzlies",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "EN VIVO: Águilas Cibaeñas vs. Estrellas Orientales",
       "enlace": "https://www.mlb.com/es/video/lidom-live-aguilas-vs-estrellas-251836",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTI-8TUjGbaGkVAxg5Wi02lT5Yj4v39g8QfTUthsbtJE7Tgbke0_1RbsohmbQ"
-    },
-    {
-      "termino": "accidente",
-      "trafico": "1000+",
-      "noticia": "Fallece prospecto de los Marlins Pedro Montero en accidente de motocicleta",
-      "enlace": "https://www.mlb.com/es/news/marlins-prospect-pedro-montero-dies",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfpWu0t_iawuXqUaWVXCTECQbRcolGzztO4ykHgkt8fursPzM4iKm0O7SDrLw"
     }
   ]
 }
