@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-28T16:41:42.352781-04:00",
-  "hora": "16:41",
+  "updated": "2026-12-28T16:52:07.142560-04:00",
+  "hora": "16:52",
   "fecha": "28/12/2026",
   "total": 15,
   "noticias": [
-    {
-      "titulo": "República Dominicana incauta más de 70.000 galones de diésel con destino a Cuba en medio de la presión estadounidense - CNN en Español",
-      "fuente": "CNN en Español",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0tuNTV1VTdzWjlnYU4xcEZLUTRuLUhTTTJvUGZFZTdQQkRZamFZbWF1bnBoMXpMSHJXNXBqaGhud0JIblpZUmdFSVFocExYR1ZvdDZxOVpBVm05dWNQN3JXelAxbFJxemtack5YbDV2bnBHNXpCbkdlUVJ4ZkhhX3RENURqMm5laG1LQmIwMmFpcWNlcE15eTlWSEgyUQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Sun, 27 Dec 2026 22:06:00 GMT",
-      "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/2026-05-15t205908z-223535467-rc2o9land2ud-rtrmadp-3-cuba-crisis-fuel-20261227220236488.jpg?c=16x9&q=w_800,c_fill"
-    },
     {
       "titulo": "República Dominicana incauta 70.000 galones de diésel de barco que se dirigía a Cuba - Los Angeles Times",
       "fuente": "Los Angeles Times",
@@ -19,6 +11,14 @@
       "dominio": "news.google.com",
       "fecha": "Sat, 26 Dec 2026 23:23:34 GMT",
       "imagen": "https://ca-times.brightspotcdn.com/dims4/default/371fd11/2147483647/strip/true/crop/1000x525+0+0/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F27%2Fdf%2F583ec1044822a259af5c031752f8%2Flat3.png"
+    },
+    {
+      "titulo": "República Dominicana incauta más de 70.000 galones de diésel con destino a Cuba en medio de la presión estadounidense - CNN en Español",
+      "fuente": "CNN en Español",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0tuNTV1VTdzWjlnYU4xcEZLUTRuLUhTTTJvUGZFZTdQQkRZamFZbWF1bnBoMXpMSHJXNXBqaGhud0JIblpZUmdFSVFocExYR1ZvdDZxOVpBVm05dWNQN3JXelAxbFJxemtack5YbDV2bnBHNXpCbkdlUVJ4ZkhhX3RENURqMm5laG1LQmIwMmFpcWNlcE15eTlWSEgyUQ?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Sun, 27 Dec 2026 22:06:00 GMT",
+      "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/2026-05-15t205908z-223535467-rc2o9land2ud-rtrmadp-3-cuba-crisis-fuel-20261227220236488.jpg?c=16x9&q=w_800,c_fill"
     },
     {
       "titulo": "Caos de vuelos a Cuba desde Miami: pasajeros buscan rutas por República Dominicana y Colombia - Univision",
@@ -85,6 +85,14 @@
       "imagen": ""
     },
     {
+      "titulo": "Díaz-Canel: “Cuba nunca atacará a Estados Unidos” - Remolacha",
+      "fuente": "Remolacha",
+      "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUVHh4VDg1cldzU2lyb2V6aGJOQTJtSXIyVHlLdTkxTDRzVjBxOEtxS2FSa2lKYXcwNmxCeDZNX3BJNVlZTFVUQWJiQ1ZfYWFGR0JuQlNvQ0tQSkJEYnp5dlIzQW91M0tmZ09qUlJGeFBVaDYt0gF6QVVfeXFMUEF0UlN1VkE5WDBLbGFfb2ZUYlpFMUptbWhhVWNqdy1JazlERGZCN19PaEhPNlQ1SlA0ZE5fS2czWXA1ZjhUcWREbnhWSUZpa280OXNwNkMyR1N6R3dKbTQ2MDNRWnN6eVhncHdrbTVLNmJhVzdpbG9Wa2c?oc=5",
+      "dominio": "news.google.com",
+      "fecha": "Mon, 28 Dec 2026 19:41:30 GMT",
+      "imagen": ""
+    },
+    {
       "titulo": "República Dominicana intercepta combustible destinado a Cuba en plena escalada de tensión con EE.UU. - TRT Español",
       "fuente": "TRT Español",
       "enlace": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91QTJnNFlLOVRmemRSbk5KN0djbW0tSGpVcmpZaEZBTURMQzdRbG9yWUtPb0JDV2ZTWjJSckZ3aU1HRXR4VVJVbmd0cTlHWVg4NlBJV3hCcXVveEE?oc=5",
@@ -101,14 +109,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Gobierno identifica dominicanos en Cuba que desean regresar - DiarioDigitalRD",
-      "fuente": "DiarioDigitalRD",
-      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVU9ZQlRoQUN2WnhIZjNaelh2ZlhVbVBwYVBtTUNJLWRKRGk3R2V3alBWMVBWYnVtRkc3Z0kyVk9Mc2FUbkpGVVIzcUliQWpPRklCUXJiOV9lYXpERk5Mb2hQYzM2MXRWMko4eE8xY2JobWJtaUp4Q24tdkZ3Q242anJTdXJ3N3BXZ3c2amF3MTMxQ2g3TThRQXBHOGFTUUhxMUllTVJnQQ?oc=5",
-      "dominio": "news.google.com",
-      "fecha": "Mon, 28 Dec 2026 19:24:36 GMT",
-      "imagen": ""
-    },
-    {
       "titulo": "Detenidos por su color de piel en los operativos migratorios de República Dominicana: “No paraba de decirles que era de aquí, que era policía” - EL PAÍS",
       "fuente": "EL PAÍS",
       "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPSnE1V2tWeXJwT1l6VXlXMUJ5M1JNa29wZXphZDZGMTlJX1plSFFBZEkyZ3EwX2hOTHpZX294Q2FCNHNxNjhrMHBkNnJRM2FhcmpjWHdrd3RPdkhULVRmdm5RTTJLMk1lNS0zQ2lWZDFPX2FPY05maTE5eUp6NE9ES3F5THFSYV9RVGY1Mk5waW53R0MxNUNYelFXNll5ckszSWZlUGktU191N2J1OVJ5ck5MR0JXR3UyMGs3VGdidjA5dktLNkVoRzE1M3VCZkUyQ09KODkwUklqZi1uTnFFel9VMExwNDZFRWJwa2dZOHowd3UwbUVlZkVrbEhFSzNhVkFHMnZsemY4QV9VY2hRWmowTGR6dVXSAasCQVVfeXFMTU5Xc2pyVktnbFliNldGblF1Njg4MFRSeUd0ZE9FWHRsMUZHc0E0YmRSdTQ3OHhRNTVDTnJ6SVF1d0dqYVNtOW9zR2plQmJfckJibHZxdnc0VlNwTFluWmw3SDAwbGphaHRWVkxqdXhKT0lYN2NiMEtMMDh1NXF2WXZkc2xNN0djOUVBTWNUeGptVE4wVnR4RENhMzZtR0N3STV6dFZKMWR3ajdmeVhSQnVNc0d3Tk5VQURtcXBIYlR0eEgwbURyYmt3REU3THVkVzR5blVsVlFPNFROMzBjNTZkUS1YZVRZMWczZ3RfYjFadkdSck1DLUhsMlBFZV9TbUQ4RVJwUDZlNUZ5ekh4cVc1S3pIMS1VenlCOFNheVdYNEdGenRxa3BycTg?oc=5",
@@ -117,11 +117,11 @@
       "imagen": ""
     },
     {
-      "titulo": "St. Regis desde 1235 €, Four Seasons en 2027: los nuevos hoteles de lujo de República Dominicana - La Revue des Hôtels",
-      "fuente": "La Revue des Hôtels",
-      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTVORDN2RGlzcUJoRWRpZ3N2a1FMeEprcElEd2lYbjZfNllkX1RoX3VzV0o4ZjBtTnc3ajNyM242TGllMUV0UkdHYjFEczRiNDJ1TVlCeHU3MTVrNHVyOGFFM0NfeTRka1c2YlJiVENmOUZHRUF5SGRoT0NSakhpRA?oc=5",
+      "titulo": "Gobierno identifica dominicanos en Cuba que desean regresar - DiarioDigitalRD",
+      "fuente": "DiarioDigitalRD",
+      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVU9ZQlRoQUN2WnhIZjNaelh2ZlhVbVBwYVBtTUNJLWRKRGk3R2V3alBWMVBWYnVtRkc3Z0kyVk9Mc2FUbkpGVVIzcUliQWpPRklCUXJiOV9lYXpERk5Mb2hQYzM2MXRWMko4eE8xY2JobWJtaUp4Q24tdkZ3Q242anJTdXJ3N3BXZ3c2amF3MTMxQ2g3TThRQXBHOGFTUUhxMUllTVJnQQ?oc=5",
       "dominio": "news.google.com",
-      "fecha": "Mon, 28 Dec 2026 14:06:29 GMT",
+      "fecha": "Mon, 28 Dec 2026 19:24:36 GMT",
       "imagen": ""
     }
   ]
