@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T19:28:23.657959-04:00",
-  "hora": "19:28",
+  "updated": "2026-12-28T19:38:49.938409-04:00",
+  "hora": "19:38",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "junior lake",
+      "trafico": "100+",
+      "noticia": "Junior Lake figura entre los históricos del Round Robin de Lidom",
+      "enlace": "https://elnuevodiario.com.do/junior-lake-figura-entre-los-historicos-del-round-robin-de-lidom/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWkOjwPtVyc-ZbGXIc4a0p-ocW0X0DclnRKIn8QU5hJC5ZZYGz6ItmEg5GQ-I"
+    },
     {
       "termino": "nayib bukele",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
       "enlace": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREGgBRFAxWnQs-kyj0vgrKEECKdswlW4PVOwDGyOwznoCfY9pgDuoU6Izd_Mo"
-    },
-    {
-      "termino": "sonia de noruega",
-      "trafico": "200+",
-      "noticia": "Sonia de Noruega habla de la muerte de Harald V: cómo fueron sus últimos días y qué contó Haakon",
-      "enlace": "https://revistamercado.do/money-invest/daily-news/sonia-de-noruega-habla-muerte-harald-v-ultimos-dias/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5EnmBxrwtC-_tZy-siyzM6Lv9HJ_5l6i12185qORliZUYTUErny6XZO_gRVw"
     }
   ]
 }
