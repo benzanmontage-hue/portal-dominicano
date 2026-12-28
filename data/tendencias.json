@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T07:57:12.426663-04:00",
-  "hora": "07:57",
+  "updated": "2026-12-28T08:07:35.740376-04:00",
+  "hora": "08:07",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "listin diario",
+      "trafico": "1000+",
+      "noticia": "EE.UU. lanzó un  ataque de precisión  contra Cuba y destruyó una instalación militar en La Habana; hay 1 herido",
+      "enlace": "https://www.bbc.com/mundo/live/cmy00g5rjdent",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWMo-dJBHKakXHJ5afRIx_GsIkv7rsxElFPmUkA1oMjyPC7igJ03oziBoxA84"
+    },
     {
       "termino": "cuba",
       "trafico": "2000+",
@@ -67,13 +74,6 @@
       "noticia": "Atlanta Hawks vs. San Antonio Spurs Live Score and Stats - December 27, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261227_ATL@SA/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRICaT7IAbDLggR1X925KCSj08bSFqoBPRUulfGKOTXyJy-xc6EuVSACOJLTOs"
-    },
-    {
-      "termino": "luis urueta",
-      "trafico": "100+",
-      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
-      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
     }
   ]
 }
