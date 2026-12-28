@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-27T21:56:03.767419-04:00",
-  "hora": "21:56",
+  "updated": "2026-12-27T22:06:26.086862-04:00",
+  "hora": "22:06",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "warriors - timberwolves",
+      "termino": "lakers - grizzlies",
       "trafico": "200+",
+      "noticia": "Lakers Face Grizzlies Without Doncic After Two Losses",
+      "enlace": "https://cwibc.co.id/en/lakers-grizzlies-doncic-injury",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYuYcD12M7QDljAeAen9gDnh0vW6SkT0RLGFcU6evAotc3b_gwEm_8jo5LLz0"
+    },
+    {
+      "termino": "karl-anthony towns",
+      "trafico": "100+",
+      "noticia": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+      "enlace": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx2SaLh_GMVsAPbG0Hu85hQobHrNi9zRmsWEjS6dbWfXQJ1t91-eJcJkYeaQI"
+    },
+    {
+      "termino": "warriors - timberwolves",
+      "trafico": "500+",
       "noticia": "Timberwolves, Warriors look to snap skids in San Francisco",
       "enlace": "https://www.cbssports.com/nba/news/timberwolves-warriors-look-to-snap-skids-in-san-francisco/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTySAI4Lr3U-yDSUGrYrko0Vn-tgZV4b2vsGZ4bt_SHAxRpv01YZsjt8NFaO0w"
@@ -21,7 +35,7 @@
     },
     {
       "termino": "spurs - hawks",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Wembanyama ruled out vs. Hawks with ankle injury",
       "enlace": "https://www.nba.com/news/victor-wembanyama-wont-play-against-hawks",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYEnEkmobgR2WpqWDTNssHFGuTLknzu04yyM9UZaZazzuY-3hQtYbzcSR-W2c"
@@ -60,20 +74,6 @@
       "noticia": "Fallece prospecto de los Marlins Pedro Montero en accidente de motocicleta",
       "enlace": "https://www.mlb.com/es/news/marlins-prospect-pedro-montero-dies",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfpWu0t_iawuXqUaWVXCTECQbRcolGzztO4ykHgkt8fursPzM4iKm0O7SDrLw"
-    },
-    {
-      "termino": "palace vs arsenal",
-      "trafico": "100+",
-      "noticia": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-      "enlace": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU"
-    },
-    {
-      "termino": "estados unidos",
-      "trafico": "500+",
-      "noticia": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
-      "enlace": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO6Zm7lgoB-2UTTfp6P5LZpXgGWGr7cNFhtG5lCxXxoidpEZVwYh9Tur7cE-g"
     }
   ]
 }
