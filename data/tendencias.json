@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27T20:53:17.614938-04:00",
-  "hora": "20:53",
+  "updated": "2026-12-27T21:03:53.222667-04:00",
+  "hora": "21:03",
   "fecha": "27/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "luis urueta",
+      "trafico": "100+",
+      "noticia": "Vladimir Guerrero Jr. pega su 1er hit con el Licey",
+      "enlace": "https://www.mlb.com/es/video/vladimir-guerrero-jr-pega-su-1er-hit-con-tigres",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCGOZE4shXc0Cli3xXZ3LPJ_adfxXJljr1FkYXBmak_t1zOCijQ-Hvnudq0ng"
+    },
     {
       "termino": "cavaliers - wizards",
       "trafico": "100+",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "palace vs arsenal",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
       "enlace": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU"
@@ -55,25 +62,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc_pFjnv0mGmPBlNMGtuliISA5D8OfGQME717svIr7nWnGWGRc3J6cubvDswU"
     },
     {
+      "termino": "posiciones de manchester united contra nottingham forest",
+      "trafico": "200+",
+      "noticia": "Manchester United 2 - Nottingham Forest 0: Resumen, goles y resultado | Premier League hoy, en vivo",
+      "enlace": "https://as.com/futbol/internacional/manchester-united-nottingham-forest-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREQI7qftyiB3QDuRAqGlwzvhIsCzaS06Q5olx5Kw7Rn7t2vtfWEqDjL3gSNOI"
+    },
+    {
       "termino": "crystal palace - arsenal",
       "trafico": "2000+",
-      "noticia": "Arsenal must  look in the mirror  after Crystal Palace draw - Mikel Arteta",
-      "enlace": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvlEA_3ayxyslTHNXkRDYVaPGU8OV5jb3u5wFM0cI5uRn6T9N5sqablFcqXMk"
-    },
-    {
-      "termino": "premier league",
-      "trafico": "200+",
-      "noticia": "Denis Smith hails Phil Parkinson s  magnificent  Wrexham job ahead of Stoke trip",
-      "enlace": "https://www.northwaleschronicle.co.uk/sport/26843033.denis-smith-praises-phil-parkinsons-job-wrexham/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrFH4NkREWuDClfTEDjxfY2-V2GkFyUN2GDuRFsDv-BRcJrRiecWuLRQ6dG3c"
-    },
-    {
-      "termino": "posiciones de coventry city contra chelsea",
-      "trafico": "200+",
-      "noticia": "Panthers 16-6 Steelers (Dec 27, 2026) Game Recap",
-      "enlace": "https://www.espn.com/nfl/recap/_/gameId/401873144",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdpn1LBr2lWaFg8-GczdxnugnrIyHRKSHKkPCUtHs5ieSOYEZ56Eg_aYnKBEs"
+      "noticia": "Frank miffed after VAR allows Arsenal goal:  No doubt  Havertz got advantage",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI_5770rtP1d2aqwZ8LZ0n3IlG6ZIEOHP4-aSLsoqaYJQKLgzVncYD2QD0K5o"
     }
   ]
 }
