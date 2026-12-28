@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-28T11:16:14.003628-04:00",
-  "hora": "11:16",
+  "updated": "2026-12-28T11:26:39.903885-04:00",
+  "hora": "11:26",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "manuel cuesta morúa",
+      "trafico": "100+",
+      "noticia": "Cuba detiene a Manuel Cuesta Morúa horas después de ofensiva estadounidense",
+      "enlace": "https://hoy.com.do/el-mundo/el-caribe/cuba-detiene-manuel-cuesta-morua-horas-despues-ofensiva-estadounidense_1112985.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0LO9aHLlvz8qfPiwGmrJ-6aZiHvFL-hGogo_ZzBlIpOuCLqlcHvZTRSOTooQ"
+    },
     {
       "termino": "perú",
       "trafico": "100+",
       "noticia": "El Niño golpea a Latinoamérica con inundaciones, sequías y temperaturas récord",
       "enlace": "https://www.diariolibre.com/planeta/medioambiente/2026/12/26/el-nino-golpea-a-latinoamerica/3758991",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdmSza49kncgux6B31f8OvNyi1KCYGyufoSEsmZuXkP1-pqoNwyp-Hd2j10hk"
+    },
+    {
+      "termino": "cuba hoy",
+      "trafico": "500+",
+      "noticia": "Trump dice que el ataque a Cuba fue  un éxito  y acusa a La Habana de un programa encubierto de armas  increíblemente sofisticado",
+      "enlace": "https://www.bbc.com/mundo/live/cmy00g5rjdent",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6HdTln-WGidxYLDViK7tYd3n_m2zA33rMgWEczRsSzTm4DlXDtDvJQGqbcgE"
     },
     {
       "termino": "barco",
@@ -36,9 +50,9 @@
     {
       "termino": "cuba",
       "trafico": "5000+",
-      "noticia": "Cuba Live Updates: U.S. Launches Military Strikes Targeting Drones and Missiles, Trump Says",
-      "enlace": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREGgBRFAxWnQs-kyj0vgrKEECKdswlW4PVOwDGyOwznoCfY9pgDuoU6Izd_Mo"
+      "noticia": "Live updates: US launches airstrikes on Cuba after threatening the island for months",
+      "enlace": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9EmShGXf5bIqSGTDN3KePlbEKRE_qH1rUGkBYc9wrP1_MpplxMLCE64waaNA"
     },
     {
       "termino": "sonia de noruega",
@@ -60,20 +74,6 @@
       "noticia": "Tyrese Maxey drills the triple",
       "enlace": "https://www.nba.com/watch/video/tyrese-maxey-drills-the-triple-8",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6EHfu-Fjx2Qj6L1ZjjAvRLWvxEdpyhhovUnZge7CQ6dz64To_lE9z6p0Qo8Q"
-    },
-    {
-      "termino": "lakers - grizzlies",
-      "trafico": "1000+",
-      "noticia": "NBA Nightly Recap | December 27, 2026",
-      "enlace": "https://www.nba.com/watch/video/nba-nightly-recap-december-27-2026?plsrc=nba collection=2026-27-game-recaps",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAIXcGiJY-07F6LDGSAoDPtMnfeWyDIoKR0FSwo0ugAH9eSUPhO7FSS8r6BZ8"
-    },
-    {
-      "termino": "karl-anthony towns",
-      "trafico": "100+",
-      "noticia": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-      "enlace": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUkzUaUBNeDOAPMhIaGOp5YFsoeLmjRuuMcocPMylo2jsqYfNAHlfRLLP-dDk"
     }
   ]
 }
