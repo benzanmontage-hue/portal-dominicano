@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-28T09:20:17.999445-04:00",
-  "hora": "09:20",
+  "updated": "2026-12-28T09:30:40.361467-04:00",
+  "hora": "09:30",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "barco",
+      "trafico": "100+",
+      "noticia": "Trabajan para reflotar una embarcación encallada en España con 1,500 litros de gasóleo",
+      "enlace": "https://noticiassin.com/mundo/espana/2026/12/27/reflotan-en-lanzarote-una-embarcacion-encallada-con-1-500-litros-de-gasoleo-2196113/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShbywkJRMIjOjzlNTNdqAAs3q44nsscpF6lIyD3KI7VUzrx7hroroVSiYxfpk"
+    },
+    {
       "termino": "listin diario",
-      "trafico": "1000+",
-      "noticia": "EE.UU. lanza un  ataque de precisión  contra Cuba y destruye una instalación militar en La Habana; hay 1 herido",
-      "enlace": "https://www.bbc.com/mundo/live/cmy00g5rjdent",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWMo-dJBHKakXHJ5afRIx_GsIkv7rsxElFPmUkA1oMjyPC7igJ03oziBoxA84"
+      "trafico": "200+",
+      "noticia": "Abinader gana espacio directo en cena y reunión con Trump en Miami",
+      "enlace": "https://listindiario.com/la-republica/20261228/abinader-gana-espacio-directo-cena-reunion-trump-miami_935245.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5tafn50dqA7W7eDMtx9WRAbxO0w6Vary7kU2glHji8UZ1ien5_L-jJVBwWpE"
     },
     {
       "termino": "cuba",
       "trafico": "5000+",
       "noticia": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
       "enlace": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR714Qmdj6vqGYvr8O4hjCs7h915f14smQLjj8_qCEWj5ekAMVKUWHZEqyOsQU"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYyDR9Uc7tvDGAamJpCeStmMktuWL5a3XRMXn5jgJc8Iy3jLpwJbBzQw8gmlU"
     },
     {
       "termino": "sonia de noruega",
@@ -63,17 +70,10 @@
     },
     {
       "termino": "ministro",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "¿Puede un menor trabajar en un local nocturno? Esto es lo que dice la ley",
       "enlace": "https://listindiario.com/la-republica/20261227/menor-trabajar-local-nocturno-esto-dice-ley_935173.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaSwwhhOc-IeUrl9T3YHe_NvJjQwU8V_BczR60K8IQLceJ-X-EO4P6pfJ0NdQ"
-    },
-    {
-      "termino": "spurs - hawks",
-      "trafico": "200+",
-      "noticia": "Atlanta Hawks vs. San Antonio Spurs Live Score and Stats - December 27, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261227_ATL@SA/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRICaT7IAbDLggR1X925KCSj08bSFqoBPRUulfGKOTXyJy-xc6EuVSACOJLTOs"
     }
   ]
 }
