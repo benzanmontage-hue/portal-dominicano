@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-28T18:25:46.494749-04:00",
-  "hora": "18:25",
+  "updated": "2026-12-28T18:36:12.069897-04:00",
+  "hora": "18:36",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "nueva york",
-      "trafico": "200+",
-      "noticia": "Gas pimienta ahora se podrá adquirir en múltiples negocios estado NY; muchos dominicanos lo usan",
-      "enlace": "https://elnuevodiario.com.do/gas-pimienta-ahora-se-podra-adquirir-en-multiples-negocios-estado-ny-muchos-dominicanos-lo-usan/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ0bnBJRkCGsNhOci6zfy2WS0JaoSie4cob4JK_g1YxWVGeriLHAL7DEhjNtw"
-    },
     {
       "termino": "elsa pataky",
       "trafico": "100+",
@@ -28,7 +21,7 @@
     },
     {
       "termino": "perú",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Perú declara emergencia eléctrica por altas temperaturas de El Niño",
       "enlace": "https://www.elcaribe.com.do/panorama/internacionales/peru-declara-emergencia-electrica-por-altas-temperaturas-de-el-nino/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSat3nWFkvao23jtSOwayQ4Rc8b5FiDVs2J86GBpHZzp6Ams9jE6a7AMoIf75E"
@@ -55,6 +48,13 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYi4LjJjmxSPHZ0r3dqM6Ur3gcM_B41Uik_kVj1c3ucsNRcck3a6RneV2P8ao"
     },
     {
+      "termino": "cnn",
+      "trafico": "200+",
+      "noticia": "CNN s Patrick Oppmann on a potential Cuban response:  The Cubans know that would invite their annihilation",
+      "enlace": "https://www.cnn.com/2026/12/28/world/video/cnns-patrick-oppmann-on-a-potential-cuban-response-the-cubans-know-that-would-invite-their-annihilation",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6tUqh3z_7NtKIGAOaiFtWN7OtpyVwmnX3nCkongDdx2b9t9TgL4MTtyH9cg8"
+    },
+    {
       "termino": "cuba",
       "trafico": "10000+",
       "noticia": "Live updates: Trump calls Cuba ‘a direct threat’ in effort to justify US strikes",
@@ -71,9 +71,9 @@
     {
       "termino": "rafael castro",
       "trafico": "100+",
-      "noticia": "¿Quién es Rafael Castro, el nuevo rostro dominicano que llega a la NBA?",
-      "enlace": "https://eldia.com.do/rafael-castro-el-dominicano-no-15-jugar-en-nba/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfEiFiVN2qsjbnVpoA6abloaj8ik5fbkF7ngELnzRcqpuSypoNRiCIJs92f5w"
+      "noticia": "Rafael Castro estira a 18 los dominicanos que han llegado a la NBA",
+      "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba/3760447",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtVr4W_IiC0X6re6EITSRBi9G5gQl1KPLNJiHnwNyd_Na10qgLoAE6c3gtDRI"
     }
   ]
 }
