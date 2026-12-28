@@ -1,23 +1,16 @@
 {
-  "updated": "2026-12-28T07:46:48.438475-04:00",
-  "hora": "07:46",
+  "updated": "2026-12-28T07:57:12.426663-04:00",
+  "hora": "07:57",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "listin diario",
-      "trafico": "500+",
-      "noticia": "Trump ataca a Cuba; dice fue una operación fácil",
-      "enlace": "https://listindiario.com/las-mundiales/20261228/trump-ataca-cuba-dice-operacion-facil_935250.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmCxBUnzqeX5_S67If7eiywpn_ga8c1JDhDZs-VkjcGLH0S6syhv3TMPSUNgI"
-    },
-    {
       "termino": "cuba",
       "trafico": "2000+",
-      "noticia": "What to Know About the U.S. Military Strike on Cuba",
-      "enlace": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNBnyK6dVvGW8rhBrPz1sDv8Th2X6G6O496YIlR0a7dE9aOSclPD8kIH0PIFw"
+      "noticia": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+      "enlace": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYyDR9Uc7tvDGAamJpCeStmMktuWL5a3XRMXn5jgJc8Iy3jLpwJbBzQw8gmlU"
     },
     {
       "termino": "sonia de noruega",
@@ -50,9 +43,9 @@
     {
       "termino": "karl-anthony towns",
       "trafico": "100+",
-      "noticia": "Video: Karl-Anthony Towns’ Dangerous Closeouts On Victor Wembanyama Draw Criticism",
-      "enlace": "https://fadeawayworld.net/nba/new-york-knicks/video-karl-anthony-towns-dangerous-closeouts-victor-wembanyama-draw-criticism",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqWvQEeeGl7-NEf-koq_lSrEJ3lArVB1mPjM_G37iaMHqB21hR21b69Fsxhv8"
+      "noticia": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+      "enlace": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUkzUaUBNeDOAPMhIaGOp5YFsoeLmjRuuMcocPMylo2jsqYfNAHlfRLLP-dDk"
     },
     {
       "termino": "warriors - timberwolves",
@@ -74,6 +67,13 @@
       "noticia": "Atlanta Hawks vs. San Antonio Spurs Live Score and Stats - December 27, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261227_ATL@SA/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRICaT7IAbDLggR1X925KCSj08bSFqoBPRUulfGKOTXyJy-xc6EuVSACOJLTOs"
+    },
+    {
+      "termino": "luis urueta",
+      "trafico": "100+",
+      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
     }
   ]
 }
