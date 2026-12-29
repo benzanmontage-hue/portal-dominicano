@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-29T07:04:01.204833-04:00",
-  "hora": "07:04",
+  "updated": "2026-12-29T07:14:39.421315-04:00",
+  "hora": "07:14",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "météo",
+      "trafico": "200+",
+      "noticia": "Y aura-t-il de la neige pour le Réveillon et le jour du Nouvel An ?",
+      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-26/y-aura-t-il-de-la-neige-pour-le-reveillon-et-le-jour-du-nouvel-an-95519",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9Ire3UX1qw7nynK4p1DoIzARqem6IuXq2r1lVJKaSzFqXG1Mp-NLw9g-n12I"
+    },
+    {
       "termino": "clima",
-      "trafico": "10000+",
+      "trafico": "20000+",
       "noticia": "Lunes con algunas lluvias dispersas y fuerte oleaje",
       "enlace": "https://listindiario.com/la-republica/20261228/lunes-lluvias-dispersas-fuerte-oleaje_935260.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSW18jR79insmyCL5sdZUPNiYi2caGSgy_rYT-p7JdUqkQFQAbT9zvFOxqiODM"
-    },
-    {
-      "termino": "nuggets - timberwolves",
-      "trafico": "200+",
-      "noticia": "Wolves snap two-game skid in team effort vs Denver",
-      "enlace": "https://sports.yahoo.com/general/videos/wolves-snap-two-game-skid-064101298.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0f2rTJSYkv4g3jOWQxhY7Fb-igOS84gt0rRiUxQxy4OkY9iKe6Iyzypk8HJA"
     },
     {
       "termino": "julián andrés quiñones",
@@ -25,6 +25,13 @@
       "noticia": "Al Qadsiah envía condolencias a Julián Quiñones por fallecimiento de su esposa",
       "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17683669/julian-quinones-fallece-esposa-mensaje-al-qadsiah",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfnlcTJSkCU5y5T7tktZFQmjOOY0ye0h9cXRPPgqFGwz-ko4rfDRLuZMq4hWA"
+    },
+    {
+      "termino": "nuggets - timberwolves",
+      "trafico": "500+",
+      "noticia": "Wolves snap two-game skid in team effort vs Denver",
+      "enlace": "https://sports.yahoo.com/general/videos/wolves-snap-two-game-skid-064101298.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0f2rTJSYkv4g3jOWQxhY7Fb-igOS84gt0rRiUxQxy4OkY9iKe6Iyzypk8HJA"
     },
     {
       "termino": "giants vs lions",
@@ -67,13 +74,6 @@
       "noticia": "Pelicans vs Raptors Prediction, Picks   Best Bet for Tonight s NBA Game",
       "enlace": "https://www.covers.com/nba/pelicans-vs-raptors-prediction-picks-dec-28-2026",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKjLrvhUT7gQNZ9OtBGJ8Ny-R47ykt1c769txRjpGUh_efi17VCnljzIoyaZ4"
-    },
-    {
-      "termino": "gobierno",
-      "trafico": "200+",
-      "noticia": "Gobierno reafirma que República Dominicana es un oasis de paz y democracia a la vez que garantiza esfuerzos para preservar la estabilidad del país ante acontecimientos en la región",
-      "enlace": "https://www.presidencia.gob.do/noticias/gobierno-reafirma-que-republica-dominicana-es-un-oasis-de-paz-y-democracia-la-vez-que",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQofnTJZgZQAZg5nmuwzwQ1Y4Zm9y6vL6aDQuUuvEfLksXNQtBvnLeQi6qacWM"
     }
   ]
 }
