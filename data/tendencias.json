@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T20:32:19.751611-04:00",
-  "hora": "20:32",
+  "updated": "2026-12-28T20:42:44.225524-04:00",
+  "hora": "20:42",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "gobierno",
+      "trafico": "100+",
+      "noticia": "Gobierno reafirma que República Dominicana es un oasis de paz y democracia a la vez que garantiza esfuerzos para preservar la estabilidad del país ante acontecimientos en la región",
+      "enlace": "https://www.presidencia.gob.do/noticias/gobierno-reafirma-que-republica-dominicana-es-un-oasis-de-paz-y-democracia-la-vez-que",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQofnTJZgZQAZg5nmuwzwQ1Y4Zm9y6vL6aDQuUuvEfLksXNQtBvnLeQi6qacWM"
+    },
     {
       "termino": "juego de hoy lidom",
       "trafico": "100+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "junior lake",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Junior Lake figura entre los históricos del Round Robin de Lidom",
       "enlace": "https://elnuevodiario.com.do/junior-lake-figura-entre-los-historicos-del-round-robin-de-lidom/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWkOjwPtVyc-ZbGXIc4a0p-ocW0X0DclnRKIn8QU5hJC5ZZYGz6ItmEg5GQ-I"
@@ -67,13 +74,6 @@
       "noticia": "Estados Unidos lanza un ataque contra Cuba, en vivo",
       "enlace": "https://cnnespanol.cnn.com/2026/12/28/mundo/live-news/estados-unidos-lanza-un-ataque-contra-cuba-live-trax",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2R8VONtOV5poGOe9fK66RfaLF1tAM-loETX2XK6RpTPtG9D1_-2-uu1_Hgtw"
-    },
-    {
-      "termino": "cuba",
-      "trafico": "10000+",
-      "noticia": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
-      "enlace": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTETmtl-BqYO2NqFcIIDoMyv_RfHqcdGUk8WY1Y8z9P6nxtbp_CTLhe00XrNXk"
     }
   ]
 }
