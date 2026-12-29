@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T21:34:35.860419-04:00",
-  "hora": "21:34",
+  "updated": "2026-12-28T21:44:55.804001-04:00",
+  "hora": "21:44",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "suns - warriors",
+      "trafico": "200+",
+      "noticia": "Game Thread: Phoenix Suns host Golden State Warriors",
+      "enlace": "https://www.brightsideofthesun.com/suns-game-threads/116777/game-thread-phoenix-suns-host-golden-state-warriors",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsdSjiGN56AXHzH3XABZCUrZd7VRcyC3agqjWLqRxYzTM6kXD66llx0zfdXYA"
+    },
     {
       "termino": "celtics - cavaliers",
       "trafico": "200+",
@@ -67,13 +74,6 @@
       "noticia": "ONU destina 7,5 millones dólares para ayuda  urgente  a Haití por violencia en Carrefour",
       "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/28/onu-destina-asistencia-humanitaria-haiti-ante-crisis-en-carrefour/3760287",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6aL2Z9u_WniuvfUI5GXOPdZpXAOM2LC3SEt2r0M14vTnZAyp-bEtePjXaaFU"
-    },
-    {
-      "termino": "nueva york",
-      "trafico": "200+",
-      "noticia": "Resumen: Tormenta trae lluvias intensas y ráfagas de viento superiores a las 50 mph en NJ y NY",
-      "enlace": "https://www.telemundo47.com/noticias/local/live-blog-tormenta-lluvias-vientos-nueva-york-nueva-jersey/2674028/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt0wfkN5yXcC5iHp4OVFfwBRUq6-RPRt-BngyGk9wY5kXuaDavRRstapMVEpc"
     }
   ]
 }
