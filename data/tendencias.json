@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T08:27:31.663760-04:00",
-  "hora": "08:27",
+  "updated": "2026-12-29T08:37:51.417690-04:00",
+  "hora": "08:37",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "leones del escogido",
+      "trafico": "100+",
+      "noticia": "Leones dejan en el terreno a las Estrellas",
+      "enlace": "https://www.mlb.com/es/video/leones-dejan-en-el-terreno-a-las-estrellas",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqOZh198TvaoVG_RPOhkLJSJGv6R5ohLn7oZ1ZpNst4COWTfMzf4D7MSeo5wc"
+    },
     {
       "termino": "clima",
       "trafico": "20000+",
@@ -29,9 +36,9 @@
     {
       "termino": "giants vs lions",
       "trafico": "100+",
-      "noticia": "Jahmyr Gibbs scores twice as Lions hold off Giants to book NFC North showdown",
-      "enlace": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPbej4hAUc9CfgjSdRb87f9dBtDTxJOpy5plbdSgExV-HsAxKAtJw4zOoU77w"
+      "noticia": "Lions down Giants to set up Bears showdown",
+      "enlace": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/lions-giants-mnf/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiOHPiUd-lCE8a6ybDjEsoEeJs_LR6hpbjX57D_agA90S4uS9yrUyBnYXTcYI"
     },
     {
       "termino": "suns - warriors",
@@ -57,9 +64,9 @@
     {
       "termino": "weather tomorrow",
       "trafico": "1000+",
-      "noticia": "WCYB Spirit of the Season: The Hawkins Kids",
-      "enlace": "https://wcyb.com/news/local/wcyb-spirit-of-the-season-the-hawkins-kids",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Qixu9FfIWPzZCIPLowhIO0qdnlhyW0DxaZqTgI1o4MWpGPO4ziVOOs2-_0c"
+      "noticia": "What California should expect as El Niño arrives in full force",
+      "enlace": "https://www.cnn.com/2026/12/28/weather/video/what-california-should-expect-as-el-nino-arrives-in-full-force-digvid",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkk8lG65wTyyDA5vzmCINf9lO0tqB9SXGp2wW5nwhIEy-u8N2_MhiOhAYGkik"
     },
     {
       "termino": "raptors - pelicans",
@@ -67,13 +74,6 @@
       "noticia": "Pelicans vs Raptors Prediction, Picks   Best Bet for Tonight s NBA Game",
       "enlace": "https://www.covers.com/nba/pelicans-vs-raptors-prediction-picks-dec-28-2026",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKjLrvhUT7gQNZ9OtBGJ8Ny-R47ykt1c769txRjpGUh_efi17VCnljzIoyaZ4"
-    },
-    {
-      "termino": "gobierno",
-      "trafico": "200+",
-      "noticia": "Gobierno dominicano: Vuelo para salida voluntaria de Cuba hacia RD será el martes por la tarde",
-      "enlace": "https://listindiario.com/la-republica/20261228/gobierno-facilitara-avion-retorno-voluntario-dominicanos-cuba_935328.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEjjSiHTi6RLZ7qGTWioO03uYcrVPtNw6GoicC2qwVi8Qrzd5_rJIRgQJ2N_M"
     }
   ]
 }
