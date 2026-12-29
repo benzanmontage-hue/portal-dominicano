@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T19:59:38.742892-04:00",
-  "hora": "19:59",
+  "updated": "2026-12-28T20:10:02.816240-04:00",
+  "hora": "20:10",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "juego de hoy lidom",
+      "trafico": "100+",
+      "noticia": "Vlad Jr. dio su 1er hit con el Licey, que le arrebató el 2do lugar al Escogido",
+      "enlace": "https://www.mlb.com/es/news/estrellas-vencen-a-gigantes-y-completan-barrida-de-10-0-en-la-serie-particular",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMKC3Vh0Y9-g3ZzQ4ZE5jLIbZPsYwwpFwXvpzeFrNxfmyLXU2MI0z5SZke9s"
+    },
     {
       "termino": "junior lake",
       "trafico": "100+",
@@ -18,6 +25,13 @@
       "noticia": "ONU destina 7,5 millones dólares para ayuda  urgente  a Haití por violencia en Carrefour",
       "enlace": "https://www.diariolibre.com/mundo/haiti/2026/12/28/onu-destina-asistencia-humanitaria-haiti-ante-crisis-en-carrefour/3760287",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6aL2Z9u_WniuvfUI5GXOPdZpXAOM2LC3SEt2r0M14vTnZAyp-bEtePjXaaFU"
+    },
+    {
+      "termino": "nueva york",
+      "trafico": "200+",
+      "noticia": "Hermano de dominicano encarcelado por error y muerto en accidente era el sospechoso de violación",
+      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/28/nuevos-datos-sobre-tragedia-de-familia-dominicana-fallecida-en-ny/3760441",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmks4LZHqrLy-x3hFWAJK2yRoq-OuckAYmN5TkNQ1z57dRu1e_GP6PeDmVuZA"
     },
     {
       "termino": "elsa pataky",
@@ -60,20 +74,6 @@
       "noticia": "Díaz-Canel niega diálogo con EE. UU: Es totalmente falso. No dialogamos bajo presión",
       "enlace": "https://www.diariolibre.com/mundo/america-latina/2026/12/28/diaz-canel-niega-dialogo-con-ee-uu-es-totalmente-falso/3760642",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8zD3z2MXcVMbf2MC2iQZ72vzIP4I44uBrdkcYIw0CSjD01Q_MQS9q9VZdc0Y"
-    },
-    {
-      "termino": "cuba",
-      "trafico": "10000+",
-      "noticia": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
-      "enlace": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDTtC7SzbPkgmlPSpJn57EDVHVDxyaU-NiJFVzwxPc3FZs6MboQzfMNJjh7to"
-    },
-    {
-      "termino": "sonia de noruega",
-      "trafico": "200+",
-      "noticia": "Sonia de Noruega habla de la muerte de Harald V: cómo fueron sus últimos días y qué contó Haakon",
-      "enlace": "https://revistamercado.do/money-invest/daily-news/sonia-de-noruega-habla-muerte-harald-v-ultimos-dias/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5EnmBxrwtC-_tZy-siyzM6Lv9HJ_5l6i12185qORliZUYTUErny6XZO_gRVw"
     }
   ]
 }
