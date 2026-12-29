@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-29T17:11:55.586203-04:00",
-  "hora": "17:11",
+  "updated": "2026-12-29T17:22:22.868267-04:00",
+  "hora": "17:22",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "oposición",
+      "trafico": "200+",
+      "noticia": "Ya no habrá que ir a la DGII para levantar oposiciones de vehículos financiados",
+      "enlace": "https://elnacional.com.do/economia/habra-dgii-levantar-oposiciones-vehiculos-financiados_589978.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGPmaqdkLmR58NZ0ihDi08fXlxJe_tXETyA70fj4ALCsrpAFRIYOEdqD8_yxA"
+    },
+    {
+      "termino": "jasson domínguez",
+      "trafico": "100+",
+      "noticia": "Marte, Luciano y Domínguez recuperaron crédito a los ojos de MLB",
+      "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/28/marte-luciano-y-dominguez-oxigenaron-estatus-a-los-ojos-de-mlb/3759682",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRARGzLldhEi7TGLPY-j_2GQI8bhWPZ6cZ1Dmw9XCwQ_tPwPSIGE0J-FAm_Q4E"
+    },
     {
       "termino": "tottenham - brighton",
       "trafico": "100+",
@@ -15,8 +29,8 @@
     {
       "termino": "everton - manchester city",
       "trafico": "500+",
-      "noticia": "[Live/fREE]*** Hull City vs Leeds United Live Free Today Premier League Game",
-      "enlace": "https://steady.page/en/livescore/posts/55225f97-fc10-4a70-9ffd-a34725d312b1",
+      "noticia": "[Live/fREE]*** Premier League live streams from anywhere Live Free…",
+      "enlace": "https://steady.page/en/livescore/posts/404bcd9a-2562-466b-8b32-b89acf928f6d",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkc3BBnMatAy6zeeodYWCAsqKNoyKyYjPPfH8k5T1hq6qwXLUKKOF2HA2dIVM"
     },
     {
@@ -25,13 +39,6 @@
       "noticia": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
       "enlace": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
-    },
-    {
-      "termino": "milagros germán",
-      "trafico": "1000+",
-      "noticia": "Exministra de Cultura justifica gastos con la tarjeta",
-      "enlace": "https://listindiario.com/la-republica/20261229/exministra-cultura-justifica-gastos-tarjeta_935347.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1aNqZqofh0OahztISYSKHhCnRD1dJ3hsYtDYZROq6cMF_NGhQc7wIFP6Q_PA"
     },
     {
       "termino": "lotería real",
@@ -48,6 +55,13 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzFdgj44TBfDrq0XNNdoBxgX5czJ9HiPX3jOZYFuhKWJU4s9ZFZroSjjrEn-g"
     },
     {
+      "termino": "tarjeta de crédito",
+      "trafico": "1000+",
+      "noticia": "Exministra de Cultura justifica gastos con la tarjeta",
+      "enlace": "https://listindiario.com/la-republica/20261229/exministra-cultura-justifica-gastos-tarjeta_935347.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1aNqZqofh0OahztISYSKHhCnRD1dJ3hsYtDYZROq6cMF_NGhQc7wIFP6Q_PA"
+    },
+    {
       "termino": "demar derozan",
       "trafico": "200+",
       "noticia": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources - The Athletic",
@@ -60,20 +74,6 @@
       "noticia": "¿En qué escala salarial estás y cómo te afecta el ajuste del ISR en 2027?",
       "enlace": "https://www.diariolibre.com/economia/finanzas/2026/12/29/escala-salarial-del-isr-en-2027-cuanto-pagaras-en-rd/3761266",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToxqu4kZpYiFHmv66Hs0tul-n0JkoNra2nVSneqW2RYmOVcGejFdw3eP2ggIg"
-    },
-    {
-      "termino": "leones del escogido",
-      "trafico": "500+",
-      "noticia": "Águilas apalean al Licey para sumar su primer triunfo del round robin",
-      "enlace": "https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNYNZvUcHCl_X-iDGo4NBZC1EkKfUNFJmjVQpvxmFSGZgG07duz2f2oHFKPQ"
-    },
-    {
-      "termino": "clima",
-      "trafico": "10000+",
-      "noticia": "Cómo es el clima en San Pedro de Macorís: temperaturas, lluvias y mapa en vivo",
-      "enlace": "https://acento.com.do/ecologia/como-es-el-clima-en-san-pedro-de-macoris-temperaturas-lluvias-y-mapa-en-vivo-9815391.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRem0rMmqD0uHzwNP4fo0EQH_AlqtnpEbcptzyEtCsZnOuU09hGxPDOXHVNH8Q"
     }
   ]
 }
