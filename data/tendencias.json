@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T21:03:27.211064-04:00",
-  "hora": "21:03",
+  "updated": "2026-12-28T21:13:49.545844-04:00",
+  "hora": "21:13",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -55,6 +55,13 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6aL2Z9u_WniuvfUI5GXOPdZpXAOM2LC3SEt2r0M14vTnZAyp-bEtePjXaaFU"
     },
     {
+      "termino": "nueva york",
+      "trafico": "200+",
+      "noticia": "Resumen: Tormenta trae lluvias intensas y ráfagas de viento superiores a las 50 mph en NJ y NY",
+      "enlace": "https://www.telemundo47.com/noticias/local/live-blog-tormenta-lluvias-vientos-nueva-york-nueva-jersey/2674028/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt0wfkN5yXcC5iHp4OVFfwBRUq6-RPRt-BngyGk9wY5kXuaDavRRstapMVEpc"
+    },
+    {
       "termino": "elsa pataky",
       "trafico": "100+",
       "noticia": "Are this Hollywood couple splitting? He’s ditched his ring and they’re looking tense on the red carpet",
@@ -67,13 +74,6 @@
       "noticia": "Cuba detiene a Manuel Cuesta Morúa horas después de ofensiva estadounidense",
       "enlace": "https://hoy.com.do/el-mundo/el-caribe/cuba-detiene-manuel-cuesta-morua-horas-despues-ofensiva-estadounidense_1112985.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0LO9aHLlvz8qfPiwGmrJ-6aZiHvFL-hGogo_ZzBlIpOuCLqlcHvZTRSOTooQ"
-    },
-    {
-      "termino": "perú",
-      "trafico": "2000+",
-      "noticia": "China’s Growing Influence in Peru’s Copper Sector Raises Strategic Questions",
-      "enlace": "https://dialogo-americas.com/articles/chinas-growing-influence-in-perus-copper-sector-raises-strategic-questions/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbLbQDn6glmi61eOIkFOTGyjtjth5WWe1Hjxha5_v-WAzf_PI3VLS1ItJqe5o"
     }
   ]
 }
