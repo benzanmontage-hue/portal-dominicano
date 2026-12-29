@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-29T18:35:00.534438-04:00",
-  "hora": "18:35",
+  "updated": "2026-12-29T18:45:24.171668-04:00",
+  "hora": "18:45",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "premier league",
-      "trafico": "100+",
-      "noticia": "Hull City 0-5 Leeds United: Daniel Farke s side brush aside Hull to move into top four",
-      "enlace": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6Rad4__-yOV1d5s0zvuzE9DcVDRgU0p1YnPJyRcLcunFbgiK2m2IMVHwlq9E"
-    },
     {
       "termino": "vaguada",
       "trafico": "10000+",
@@ -38,7 +31,7 @@
       "trafico": "100+",
       "noticia": "Marmoush strikes but Brighton fightback denies Spurs",
       "enlace": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB8OYQ5bGY_NAYxIXAhGZOua_BlUO6caxOcCRTukuge5YHiXZuc7O6edYaHKA"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPgQ9-NBIfz0fBsdofqI6R91c0Aa6fU2YNMWuUdovJ_wAVX_4KPYKX86z9X6w"
     },
     {
       "termino": "everton - manchester city",
@@ -74,6 +67,13 @@
       "noticia": "Exministra de Cultura justifica gastos con la tarjeta",
       "enlace": "https://listindiario.com/la-republica/20261229/exministra-cultura-justifica-gastos-tarjeta_935347.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1aNqZqofh0OahztISYSKHhCnRD1dJ3hsYtDYZROq6cMF_NGhQc7wIFP6Q_PA"
+    },
+    {
+      "termino": "demar derozan",
+      "trafico": "200+",
+      "noticia": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources - The Athletic",
+      "enlace": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1P572ZjQM9X4xjc6A2zfHF7dyAD7PqWYWhR_hECfnYUj28Zlg6BtFNJ7D1uU"
     }
   ]
 }
