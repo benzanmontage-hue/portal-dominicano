@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T19:49:14.710192-04:00",
-  "hora": "19:49",
+  "updated": "2026-12-29T19:59:36.710132-04:00",
+  "hora": "19:59",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -11,6 +11,20 @@
       "noticia": "Muere el actor Carlos Robles (‘Águila Roja’) a los 46 años",
       "enlace": "https://as.com/meristation/cine/muere-el-actor-carlos-robles-aguila-roja-a-los-46-anos-f202612-n/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ttr0VMiI-gDzVoBuidtZobTu1Q8vC8WKTnj2zTgn-c-H5JtEi5yEsp9kHMo"
+    },
+    {
+      "termino": "avión",
+      "trafico": "100+",
+      "noticia": "Investigan una supuesta amenaza de bomba en un vuelo en el aeropuerto de LaGuardia",
+      "enlace": "https://www.telemundo47.com/noticias/local/investigan-supuesta-amenaza-bomba-vuelo-frontier-nueva-york-detroit/2674355/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTveaWRm0YYY4a2hmEKTwUX8O2jnu3lVSohFPlqlx5fjX9D2peWwhEK4WWyFrE"
+    },
+    {
+      "termino": "muerte",
+      "trafico": "100+",
+      "noticia": "Policía busca a tres personas por muerte a cuchilladas y machetazos de joven",
+      "enlace": "https://elnacional.com.do/nacionales/policiales/policia-busca-tres-personas-muerte-cuchilladas-machetazos-joven_589987.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-0AVVu68OdI9SEiksUgK8P1Owah3BdAdDUpgwO16wRsx_QOkN8Clvh4Me4Qc"
     },
     {
       "termino": "vaguada",
@@ -49,7 +63,7 @@
     },
     {
       "termino": "anthony davis",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
       "enlace": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
@@ -60,20 +74,6 @@
       "noticia": "Lotería Nacional, Leidsa y más: resultados del 28 de diciembre de 2026",
       "enlace": "https://elnuevodiario.com.do/resultados-loterias-dominicanas-28-de-diciembre-de-2026/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIyuws7lhlUK7E7iPY80NcPommtSeGKXuBljy8enNJV7x_zbHkT0f_Dz1QYHU"
-    },
-    {
-      "termino": "real de hoy",
-      "trafico": "1000+",
-      "noticia": "Real Madrid - Dubai Basketball en directo | Última hora de Euroliga en vivo hoy",
-      "enlace": "https://www.marca.com/baloncesto/euroliga/real-madrid-dubai-basketball/2026/12/29/02_0203_20261229_6210_15331-directo.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4nnz2izEF6ueFaAfziU4roa4-0iFG9W7jrKSLxBN1jDdoAG4yMjhXOhIGPbU"
-    },
-    {
-      "termino": "tarjeta de crédito",
-      "trafico": "1000+",
-      "noticia": "Exministra de Cultura justifica gastos con la tarjeta",
-      "enlace": "https://listindiario.com/la-republica/20261229/exministra-cultura-justifica-gastos-tarjeta_935347.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1aNqZqofh0OahztISYSKHhCnRD1dJ3hsYtDYZROq6cMF_NGhQc7wIFP6Q_PA"
     }
   ]
 }
