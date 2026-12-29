@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T13:31:35.506811-04:00",
-  "hora": "13:31",
+  "updated": "2026-12-29T13:42:00.011133-04:00",
+  "hora": "13:42",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "lotería real",
+      "trafico": "2000+",
+      "noticia": "Lotería Nacional, Leidsa y más: resultados del 28 de diciembre de 2026",
+      "enlace": "https://elnuevodiario.com.do/resultados-loterias-dominicanas-28-de-diciembre-de-2026/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIyuws7lhlUK7E7iPY80NcPommtSeGKXuBljy8enNJV7x_zbHkT0f_Dz1QYHU"
+    },
     {
       "termino": "tarjeta de crédito",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "Muere esposa de Julián Quiñones: lo que se sabe de su causa de fallecimiento",
       "enlace": "https://www.univision.com/famosos/muere-esposa-julian-quinones-ana-gabriela-causa-fallecimiento-lo-que-se-sabe",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB435ylJKvJBVifw5aT_5FIaQK1IQg5rycKO_kfyDuPnsQ0jbpr2jWeicv1uI"
-    },
-    {
-      "termino": "nuggets - timberwolves",
-      "trafico": "500+",
-      "noticia": "NBA Roundup: Gobert outduels Jokic, Poeltl and Queta fuel wins",
-      "enlace": "https://www.eurohoops.net/en/nba-news/2056833/nikola-jokic-nba-european-full-recap/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKNddm9s8HuLPFMKobURIjGS4UptInZ0OYb7e9QbRQNftZZ-rgj7dr-pZ6PH8"
     }
   ]
 }
