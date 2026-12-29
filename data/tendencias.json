@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T09:29:41.457937-04:00",
-  "hora": "09:29",
+  "updated": "2026-12-29T09:40:04.606826-04:00",
+  "hora": "09:40",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -14,7 +14,7 @@
     },
     {
       "termino": "leones del escogido",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Leones dejan en el terreno a las Estrellas",
       "enlace": "https://www.mlb.com/es/video/leones-dejan-en-el-terreno-a-las-estrellas",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqOZh198TvaoVG_RPOhkLJSJGv6R5ohLn7oZ1ZpNst4COWTfMzf4D7MSeo5wc"
@@ -48,13 +48,6 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKNddm9s8HuLPFMKobURIjGS4UptInZ0OYb7e9QbRQNftZZ-rgj7dr-pZ6PH8"
     },
     {
-      "termino": "warriors - suns",
-      "trafico": "200+",
-      "noticia": "Golden State Warriors vs Phoenix Suns Dec 28, 2026 Box Scores",
-      "enlace": "https://www.nba.com/game/gsw-vs-phx-0022600460/box-score",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaXqKbG0v-CyaXC24l3XSLBH_SQ6KCaSSFzFF8NJChAtQ5zZGBLzG0NIywR2I"
-    },
-    {
       "termino": "giants vs lions",
       "trafico": "100+",
       "noticia": "Monday Night Football: Lions hold on to defeat Giants 17-10",
@@ -74,6 +67,13 @@
       "noticia": "Cleveland Cavaliers vs. Boston Celtics Live Score and Stats - December 28, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261228_CLE@BOS/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhbnw5UXBNevWF_Wm_D93SuQvBsSmZdelY6wp6Y_IBK7TB3mC5hL_g97cKo-8"
+    },
+    {
+      "termino": "tiempo mañana",
+      "trafico": "1000+",
+      "noticia": "Así estará el clima en República Dominicana este 28 de diciembre",
+      "enlace": "https://remolacha.net/2026/12/asi-estara-el-clima-en-republica-dominicana-este-28-de-diciembre/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3o-lTX7v0yixDArG2Kw3wlJbDvMxdI8r5VTInVngboZq0ijabv6WlcwRos2c"
     }
   ]
 }
