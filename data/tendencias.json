@@ -1,10 +1,31 @@
 {
-  "updated": "2026-12-28T20:53:05.945920-04:00",
-  "hora": "20:53",
+  "updated": "2026-12-28T21:03:27.211064-04:00",
+  "hora": "21:03",
   "fecha": "28/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "tiempo de mañana",
+      "trafico": "10000+",
+      "noticia": "Lunes con algunas lluvias dispersas y fuerte oleaje",
+      "enlace": "https://listindiario.com/la-republica/20261228/lunes-lluvias-dispersas-fuerte-oleaje_935260.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSW18jR79insmyCL5sdZUPNiYi2caGSgy_rYT-p7JdUqkQFQAbT9zvFOxqiODM"
+    },
+    {
+      "termino": "weather tomorrow",
+      "trafico": "500+",
+      "noticia": "Severe thunderstorms and excessive lightning threaten three provinces",
+      "enlace": "https://www.msn.com/en-za/news/other/severe-thunderstorms-and-excessive-lightning-threaten-three-provinces/ar-AA2kucz8",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAkOoQPzgViQZ8J5ukgTaB5X2ikRzz15apMKEPZ-PucuWxUI8g8OWVQJKUtYw"
+    },
+    {
+      "termino": "raptors - pelicans",
+      "trafico": "100+",
+      "noticia": "Pelicans look to halt 7-game slide against slumping Raptors",
+      "enlace": "https://www.cbssports.com/nba/news/pelicans-look-to-halt-7-game-slide-against-slumping-raptors/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-e4ijcGNNEIx9ZnljLClaK99M7jXE_ObC7zTPVWhEn1v947IeFgOzYVStwiU"
+    },
     {
       "termino": "gobierno",
       "trafico": "100+",
@@ -50,30 +71,9 @@
     {
       "termino": "perú",
       "trafico": "2000+",
-      "noticia": "Peru declares nationwide electricity emergency until May 2027 over El Niño risks",
-      "enlace": "https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq8d7YoD9YxFOBgUJdtFPPE4GGZglzq4CviHfhl-FuIwmuvRO3LGdhr2HX3EI"
-    },
-    {
-      "termino": "barco",
-      "trafico": "500+",
-      "noticia": "Habló el amigo del joven desaparecido en el río Luján y su relato dejó dudas sobre la caída",
-      "enlace": "https://www.minutouno.com/sociedad/hablo-el-amigo-del-joven-desaparecido-el-rio-lujan-y-su-relato-dejo-dudas-la-caida-n6360411",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROyJcdvpq-oCNLRcH7JHF1GVhgMgMWOHp1q_DqqiI-Js-13hf0cvmjhG7_uL4"
-    },
-    {
-      "termino": "dia de los inocentes",
-      "trafico": "2000+",
-      "noticia": "Drama y broma",
-      "enlace": "https://hoy.com.do/opinion/drama-broma_1112958.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdtXxdzPcblDyHQViIwd4B2J5TZUS9pwJYGeUjbx0V37jFVQPVUknjqPzVGq0"
-    },
-    {
-      "termino": "listin diario",
-      "trafico": "500+",
-      "noticia": "Estados Unidos lanza un ataque contra Cuba, en vivo",
-      "enlace": "https://cnnespanol.cnn.com/2026/12/28/mundo/live-news/estados-unidos-lanza-un-ataque-contra-cuba-live-trax",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2R8VONtOV5poGOe9fK66RfaLF1tAM-loETX2XK6RpTPtG9D1_-2-uu1_Hgtw"
+      "noticia": "China’s Growing Influence in Peru’s Copper Sector Raises Strategic Questions",
+      "enlace": "https://dialogo-americas.com/articles/chinas-growing-influence-in-perus-copper-sector-raises-strategic-questions/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbLbQDn6glmi61eOIkFOTGyjtjth5WWe1Hjxha5_v-WAzf_PI3VLS1ItJqe5o"
     }
   ]
 }
