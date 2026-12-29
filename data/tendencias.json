@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-29T16:19:44.071482-04:00",
-  "hora": "16:19",
+  "updated": "2026-12-29T16:30:09.776622-04:00",
+  "hora": "16:30",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "tottenham - brighton",
+      "trafico": "100+",
+      "noticia": "Kudus gets new knee injury as Tonali is ill for Tottenham",
+      "enlace": "https://www.tufutbolero.com/en/news/kudus-gets-new-knee-injury-as-tonali-is-ill-for-tottenham-12a29a",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdQ7yBgOFxb8wxZbdr1sgMWgEuV_DvbfRuUbUtBoXZeYlQZFWJ9QmGouicJ4I"
+    },
+    {
       "termino": "everton - manchester city",
       "trafico": "200+",
-      "noticia": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-      "enlace": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3m5nft-0Ftlok4GGWoPIfcejKxeUZT1OJDZ8QaP0aDYiJ1TUH3uq_wFjH3AY"
+      "noticia": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "enlace": "https://www.bbc.com/sport/football/articles/cklyeeld5eg3o",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJh7fLStlDoB3AtZlP4Vrl0eUCra9gi4uswIbTYNSJfu3XKeHZCC9RD8NibSk"
     },
     {
       "termino": "anthony davis",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
       "enlace": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
@@ -64,15 +71,8 @@
     {
       "termino": "clima",
       "trafico": "10000+",
-      "noticia": "Cómo es el clima en La Romana: temperaturas, lluvias y mapa en vivo",
-      "enlace": "https://acento.com.do/ecologia/como-es-el-clima-en-la-romana-temperaturas-lluvias-y-mapa-en-vivo-9815378.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRem0rMmqD0uHzwNP4fo0EQH_AlqtnpEbcptzyEtCsZnOuU09hGxPDOXHVNH8Q"
-    },
-    {
-      "termino": "tiempo",
-      "trafico": "1000+",
-      "noticia": "Cómo es el clima en Santo Domingo Este: temperaturas, lluvias y mapa en vivo",
-      "enlace": "https://acento.com.do/ecologia/como-es-el-clima-en-santo-domingo-este-temperaturas-lluvias-y-mapa-en-vivo-9815396.html",
+      "noticia": "Cómo es el clima en San Pedro de Macorís: temperaturas, lluvias y mapa en vivo",
+      "enlace": "https://acento.com.do/ecologia/como-es-el-clima-en-san-pedro-de-macoris-temperaturas-lluvias-y-mapa-en-vivo-9815391.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRem0rMmqD0uHzwNP4fo0EQH_AlqtnpEbcptzyEtCsZnOuU09hGxPDOXHVNH8Q"
     }
   ]
