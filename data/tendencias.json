@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T14:44:39.357594-04:00",
-  "hora": "14:44",
+  "updated": "2026-12-29T14:45:50.762412-04:00",
+  "hora": "14:45",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "anthony davis",
+      "trafico": "200+",
+      "noticia": "Warriors acquire Anthony Davis in blockbuster trade for Draymond Green, Kristaps Porziņģis, per report",
+      "enlace": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJtDzOg-g3oC75noGKZOn707bIdR0J6WwJbKeaOkxOkqVBiyFuGTMM4Op4dqA"
+    },
     {
       "termino": "lotería real",
       "trafico": "2000+",
@@ -67,13 +74,6 @@
       "noticia": "Wily Peralta y Cristopher Molina:  Estamos aquí para ayudar a las Águilas a ganar el título",
       "enlace": "https://elnacional.com.do/deportes/willy-peralta_589769.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7vn6aEKPlr-YAqUsTXbO9rTTyegmX_ge1Km7zozZEDtd7oeg95EMqCoeJxPw"
-    },
-    {
-      "termino": "x",
-      "trafico": "100+",
-      "noticia": "Salesforce CEO Marc Benioff unfollows everyone on X except Elon Musk in dramatic social media purge",
-      "enlace": "https://finance.yahoo.com/markets/article/salesforce-ceo-marc-benioff-unfollows-everyone-on-x-except-elon-musk-in-dramatic-social-media-purge-125844096.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVa9wDuY6TxjMwFom0Ap7V5UL00zB6Khoxlxa0iZIAYt8e98HTT2Nk6pIULn8"
     }
   ]
 }
