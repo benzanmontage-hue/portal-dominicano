@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T18:45:24.171668-04:00",
-  "hora": "18:45",
+  "updated": "2026-12-29T18:55:48.754829-04:00",
+  "hora": "18:55",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "avión",
+      "trafico": "200+",
+      "noticia": "Gobierno dominicano: Vuelo para salida voluntaria de Cuba hacia RD será el martes por la tarde",
+      "enlace": "https://listindiario.com/la-republica/20261228/gobierno-facilitara-avion-retorno-voluntario-dominicanos-cuba_935328.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEjjSiHTi6RLZ7qGTWioO03uYcrVPtNw6GoicC2qwVi8Qrzd5_rJIRgQJ2N_M"
+    },
     {
       "termino": "vaguada",
       "trafico": "10000+",
@@ -35,10 +42,10 @@
     },
     {
       "termino": "everton - manchester city",
-      "trafico": "1000+",
-      "noticia": "!TRANSMISSÃO AO VIVO!) Sporting CP vs Benfica – Em Direto e Grátis –…",
-      "enlace": "https://steady.page/en/autvlive/posts/77ad8d29-506d-4417-91ae-ef804f153ae1",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0PYBS69kK2cVY05ljt42usEF502x-AglRQlXQX8NJzjPdydAsxPT0pUDbrqo"
+      "trafico": "2000+",
+      "noticia": "Manchester City drop Donnarumma then two points at improved Everton",
+      "enlace": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDoYDhvrR9VldjdebIE2s2iyY2UBV4ogZMsAUN8Iy3liktQr0W8K6Q3ZrSf8U"
     },
     {
       "termino": "anthony davis",
@@ -67,13 +74,6 @@
       "noticia": "Exministra de Cultura justifica gastos con la tarjeta",
       "enlace": "https://listindiario.com/la-republica/20261229/exministra-cultura-justifica-gastos-tarjeta_935347.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1aNqZqofh0OahztISYSKHhCnRD1dJ3hsYtDYZROq6cMF_NGhQc7wIFP6Q_PA"
-    },
-    {
-      "termino": "demar derozan",
-      "trafico": "200+",
-      "noticia": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources - The Athletic",
-      "enlace": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1P572ZjQM9X4xjc6A2zfHF7dyAD7PqWYWhR_hECfnYUj28Zlg6BtFNJ7D1uU"
     }
   ]
 }
