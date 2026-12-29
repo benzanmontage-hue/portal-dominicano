@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T19:38:49.305630-04:00",
-  "hora": "19:38",
+  "updated": "2026-12-29T19:49:14.710192-04:00",
+  "hora": "19:49",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "carlos robles",
+      "trafico": "100+",
+      "noticia": "Muere el actor Carlos Robles (‘Águila Roja’) a los 46 años",
+      "enlace": "https://as.com/meristation/cine/muere-el-actor-carlos-robles-aguila-roja-a-los-46-anos-f202612-n/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ttr0VMiI-gDzVoBuidtZobTu1Q8vC8WKTnj2zTgn-c-H5JtEi5yEsp9kHMo"
+    },
     {
       "termino": "vaguada",
       "trafico": "10000+",
@@ -36,9 +43,9 @@
     {
       "termino": "everton - manchester city",
       "trafico": "2000+",
-      "noticia": "Everton 0-0 Manchester City: Premier League – as it happened",
-      "enlace": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvRy8YEw80jEPQlLdAQKJ6RE3_TFWn9_w7soK1iDZjpn3hbhzV27_Zu4Hd_m0"
+      "noticia": "Everton earn hard-fought draw against Man City",
+      "enlace": "https://www.bbc.com/sport/football/live/cm6224946ln6t",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUTFI1vZGpnE-MWZbh9O8ZihwAY_qcHemkbXrGLLuN1AwKMF9kImP_gqD0OMQ"
     },
     {
       "termino": "anthony davis",
@@ -67,13 +74,6 @@
       "noticia": "Exministra de Cultura justifica gastos con la tarjeta",
       "enlace": "https://listindiario.com/la-republica/20261229/exministra-cultura-justifica-gastos-tarjeta_935347.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1aNqZqofh0OahztISYSKHhCnRD1dJ3hsYtDYZROq6cMF_NGhQc7wIFP6Q_PA"
-    },
-    {
-      "termino": "demar derozan",
-      "trafico": "200+",
-      "noticia": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources - The Athletic",
-      "enlace": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1P572ZjQM9X4xjc6A2zfHF7dyAD7PqWYWhR_hECfnYUj28Zlg6BtFNJ7D1uU"
     }
   ]
 }
