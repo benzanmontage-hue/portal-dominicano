@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-28T23:59:44.977257-04:00",
-  "hora": "23:59",
-  "fecha": "28/12/2026",
+  "updated": "2026-12-29T00:10:05.158809-04:00",
+  "hora": "00:10",
+  "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "nuggets - timberwolves",
+      "trafico": "100+",
+      "noticia": "Surging Nuggets host slumping Timberwolves to renew rivalry",
+      "enlace": "https://www.cbssports.com/nba/news/surging-nuggets-host-slumping-timberwolves-to-renew-rivalry/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU167cFm6upeGygnykkeda1diJRQeoUgByaWofB3qK5OSCN0UvSyLDnkQzqfY"
+    },
     {
       "termino": "giants vs lions",
       "trafico": "100+",
@@ -15,7 +22,7 @@
     {
       "termino": "suns - warriors",
       "trafico": "2000+",
-      "noticia": "Warriors vs Suns LIVE, Score Updates, Stats and NBA Play-by-Play (61-80)",
+      "noticia": "Warriors vs Suns LIVE, Score Updates, Stats and NBA Play-by-Play (82-91)",
       "enlace": "https://www.vavel.com/en-us/nba/2026/12/28/1285310-warriors-vs-suns-live-score-nba.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkimzGNO8yaiKpEFSyuf-MaVpLnE1_yUkKywNMtcsvWBC5jDZ62_-ctIAVLB4"
     },
@@ -34,13 +41,6 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZrSS7B-mi37s411dnwFqZkgnWO5Pr3njRPMIja2i0JBForGmCm4rLPQUeUYA"
     },
     {
-      "termino": "raptors - pelicans",
-      "trafico": "200+",
-      "noticia": "RJ Barrett, Raptors pull away to hand Pelicans eighth straight loss",
-      "enlace": "https://www.cbssports.com/nba/news/rj-barrett-raptors-pull-away-to-hand-pelicans-eighth-straight-loss/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU167cFm6upeGygnykkeda1diJRQeoUgByaWofB3qK5OSCN0UvSyLDnkQzqfY"
-    },
-    {
       "termino": "tiempo de mañana",
       "trafico": "10000+",
       "noticia": "Lunes con algunas lluvias dispersas y fuerte oleaje",
@@ -55,6 +55,13 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAkOoQPzgViQZ8J5ukgTaB5X2ikRzz15apMKEPZ-PucuWxUI8g8OWVQJKUtYw"
     },
     {
+      "termino": "raptors - pelicans",
+      "trafico": "200+",
+      "noticia": "RJ Barrett, Raptors pull away to hand Pelicans eighth straight loss",
+      "enlace": "https://www.cbssports.com/nba/news/rj-barrett-raptors-pull-away-to-hand-pelicans-eighth-straight-loss/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU167cFm6upeGygnykkeda1diJRQeoUgByaWofB3qK5OSCN0UvSyLDnkQzqfY"
+    },
+    {
       "termino": "gobierno",
       "trafico": "200+",
       "noticia": "Gobierno reafirma que República Dominicana es un oasis de paz y democracia a la vez que garantiza esfuerzos para preservar la estabilidad del país ante acontecimientos en la región",
@@ -67,13 +74,6 @@
       "noticia": "Vlad Jr. dio su 1er hit con el Licey, que le arrebató el 2do lugar al Escogido",
       "enlace": "https://www.mlb.com/es/news/estrellas-vencen-a-gigantes-y-completan-barrida-de-10-0-en-la-serie-particular",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMKC3Vh0Y9-g3ZzQ4ZE5jLIbZPsYwwpFwXvpzeFrNxfmyLXU2MI0z5SZke9s"
-    },
-    {
-      "termino": "junior lake",
-      "trafico": "500+",
-      "noticia": "Junior Lake figura entre los históricos del Round Robin de Lidom",
-      "enlace": "https://elnuevodiario.com.do/junior-lake-figura-entre-los-historicos-del-round-robin-de-lidom/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWkOjwPtVyc-ZbGXIc4a0p-ocW0X0DclnRKIn8QU5hJC5ZZYGz6ItmEg5GQ-I"
     }
   ]
 }
