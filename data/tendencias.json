@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T18:24:40.367284-04:00",
-  "hora": "18:24",
+  "updated": "2026-12-29T18:35:00.534438-04:00",
+  "hora": "18:35",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "premier league",
+      "trafico": "100+",
+      "noticia": "Hull City 0-5 Leeds United: Daniel Farke s side brush aside Hull to move into top four",
+      "enlace": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6Rad4__-yOV1d5s0zvuzE9DcVDRgU0p1YnPJyRcLcunFbgiK2m2IMVHwlq9E"
+    },
     {
       "termino": "vaguada",
       "trafico": "10000+",
@@ -36,9 +43,9 @@
     {
       "termino": "everton - manchester city",
       "trafico": "1000+",
-      "noticia": "Premier League LIVE: Match stats, reaction   live text commentary from across the Premier League",
-      "enlace": "https://www.bbc.com/sport/football/live/c6n90j2req39t",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOlknh-4Z6-tIbrY81oV9wLn6SSAOQZZ67UM9xoqGeYAnG5wQvWjTFdbg5Drs"
+      "noticia": "!TRANSMISSÃO AO VIVO!) Sporting CP vs Benfica – Em Direto e Grátis –…",
+      "enlace": "https://steady.page/en/autvlive/posts/77ad8d29-506d-4417-91ae-ef804f153ae1",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0PYBS69kK2cVY05ljt42usEF502x-AglRQlXQX8NJzjPdydAsxPT0pUDbrqo"
     },
     {
       "termino": "anthony davis",
@@ -67,13 +74,6 @@
       "noticia": "Exministra de Cultura justifica gastos con la tarjeta",
       "enlace": "https://listindiario.com/la-republica/20261229/exministra-cultura-justifica-gastos-tarjeta_935347.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1aNqZqofh0OahztISYSKHhCnRD1dJ3hsYtDYZROq6cMF_NGhQc7wIFP6Q_PA"
-    },
-    {
-      "termino": "demar derozan",
-      "trafico": "200+",
-      "noticia": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources - The Athletic",
-      "enlace": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1P572ZjQM9X4xjc6A2zfHF7dyAD7PqWYWhR_hECfnYUj28Zlg6BtFNJ7D1uU"
     }
   ]
 }
