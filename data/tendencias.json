@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-29T15:48:37.544342-04:00",
-  "hora": "15:48",
+  "updated": "2026-12-29T15:58:58.798090-04:00",
+  "hora": "15:58",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "everton - manchester city",
+      "trafico": "200+",
+      "noticia": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+      "enlace": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3m5nft-0Ftlok4GGWoPIfcejKxeUZT1OJDZ8QaP0aDYiJ1TUH3uq_wFjH3AY"
+    },
+    {
       "termino": "anthony davis",
       "trafico": "500+",
-      "noticia": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
-      "enlace": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
+      "noticia": "Reports: Wizards trade Anthony Davis to Warriors",
+      "enlace": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvKNrfTQfWOjWF9Hpafkp5z9mDGlFx_9WBZtpJg62ca9SvKKy-3u007c4xRtM"
     },
     {
       "termino": "milagros germán",
@@ -29,9 +36,9 @@
     {
       "termino": "real de hoy",
       "trafico": "1000+",
-      "noticia": "Real Madrid-Dubai Basketball: a por el triunfo en el último partido de 2026",
-      "enlace": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/previas/real-madrid-dubai-basketball-a-ganar-en-el-ultimo-duelo-del-2026-29-12-2026",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFqWAYjVTFHjC_OQdrkAoOYO98N4gMlT0NiGm8qHQ-Df45NQ96SqNRsEe1VC4"
+      "noticia": "Real Madrid-Betis, en directo | Última hora de la final de LaLiga FC Futures hoy en vivo",
+      "enlace": "https://www.marca.com/futbol/2026/12/29/6b33f06cb93452d8405f4c6e-directo.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzFdgj44TBfDrq0XNNdoBxgX5czJ9HiPX3jOZYFuhKWJU4s9ZFZroSjjrEn-g"
     },
     {
       "termino": "demar derozan",
@@ -67,13 +74,6 @@
       "noticia": "Cómo es el clima en Azua de Compostela: temperaturas, lluvias y mapa en vivo",
       "enlace": "https://acento.com.do/ecologia/como-es-el-clima-en-azua-de-compostela-temperaturas-lluvias-y-mapa-en-vivo-9815355.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRem0rMmqD0uHzwNP4fo0EQH_AlqtnpEbcptzyEtCsZnOuU09hGxPDOXHVNH8Q"
-    },
-    {
-      "termino": "francisco cervelli",
-      "trafico": "100+",
-      "noticia": "Cervelli:  La filosofía de las Águilas es atacar ; atribuye explosión ofensiva al trabajo en equipo",
-      "enlace": "https://elnacional.com.do/deportes/cervelli-filosofia-aguilas-atacar-atribuye-explosicion-ofensiva-trabajo-equipo_589951.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBJsWEcGG1T-RjjIHtQvMHMfcjo2TKGmU8WCKF_BGkfSekJzhPtT1MsHrdV1s"
     }
   ]
 }
