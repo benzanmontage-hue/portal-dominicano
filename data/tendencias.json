@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T17:32:46.414337-04:00",
-  "hora": "17:32",
+  "updated": "2026-12-29T17:43:09.503489-04:00",
+  "hora": "17:43",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "vaguada",
+      "trafico": "10000+",
+      "noticia": "Vaguada incrementará las lluvias en este martes en varias provincias incluido el Gran Santo Domingo",
+      "enlace": "https://listindiario.com/la-republica/20261229/vaguada-provocara-incremento-lluvias-martes_935382.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTueo0r8FG8wxE-jzsyWBqBtSeYi5p8rsOyKtsCg8SAm_9nRTKgD0AHtJ2X3Ok"
+    },
     {
       "termino": "oposición",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "tottenham - brighton",
       "trafico": "100+",
-      "noticia": "Kudus gets new knee injury as Tonali is ill for Tottenham",
-      "enlace": "https://www.tufutbolero.com/en/news/kudus-gets-new-knee-injury-as-tonali-is-ill-for-tottenham-12a29a",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdQ7yBgOFxb8wxZbdr1sgMWgEuV_DvbfRuUbUtBoXZeYlQZFWJ9QmGouicJ4I"
+      "noticia": "Tottenham team confirmed vs Brighton - Tonali and Kudus absent with Maddison on bench",
+      "enlace": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-team-confirmed-vs-brighton-35116224",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuLCsJInU0IU2pwEz5xvgV9wLH4kUAWA7LWb7pVZK-gDwQMVGvCcRT7ut9Eek"
     },
     {
       "termino": "everton - manchester city",
@@ -67,13 +74,6 @@
       "noticia": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources - The Athletic",
       "enlace": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1P572ZjQM9X4xjc6A2zfHF7dyAD7PqWYWhR_hECfnYUj28Zlg6BtFNJ7D1uU"
-    },
-    {
-      "termino": "impuesto sobre la renta",
-      "trafico": "2000+",
-      "noticia": "¿En qué escala salarial estás y cómo te afecta el ajuste del ISR en 2027?",
-      "enlace": "https://www.diariolibre.com/economia/finanzas/2026/12/29/escala-salarial-del-isr-en-2027-cuanto-pagaras-en-rd/3761266",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToxqu4kZpYiFHmv66Hs0tul-n0JkoNra2nVSneqW2RYmOVcGejFdw3eP2ggIg"
     }
   ]
 }
