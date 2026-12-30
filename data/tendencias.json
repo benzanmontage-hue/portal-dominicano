@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-30T11:04:29.591001-04:00",
-  "hora": "11:04",
+  "updated": "2026-12-30T11:14:55.024938-04:00",
+  "hora": "11:14",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "espacio aéreo",
-      "trafico": "500+",
-      "noticia": "Vuelos a Cuba previstos desde República Dominicana siguen en programación pese tensiones en la isla",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
+      "termino": "escudo de las américas",
+      "trafico": "100+",
+      "noticia": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+      "enlace": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS55NLf823a3bvxvCKYZU9MuZ7jU8xRDAY1krThtgm7xEHC40NG81epcYWhki8"
+    },
+    {
+      "termino": "diogenes vinicius",
+      "trafico": "100+",
+      "noticia": "Corpo de Diógenes, goleiro do Santos, é encontrado após acidente em Búzios",
+      "enlace": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/30/corpo-acidente-buzios.ghtml",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmAn5oVYjpSXkPnKQRVq9-h-3nmJTWaI53nYr3nW-CGZ1m-6ZXZl6tam8ClB8"
     },
     {
       "termino": "actor",
@@ -41,18 +48,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtcZD9pmtWLD3iZOlVyyg_NKHevtWAsEy-u-WAcRB3c-BIP327Xk1OtvYDVRc"
     },
     {
+      "termino": "lebron james",
+      "trafico": "1000+",
+      "noticia": "LeBron James celebrates 42nd birthday as 76ers visit Suns",
+      "enlace": "https://www.cbssports.com/nba/news/lebron-james-celebrates-42nd-birthday-as-76ers-visit-suns/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
+    },
+    {
       "termino": "lakers - rockets",
       "trafico": "1000+",
       "noticia": "NBA: Houston Rockets at Los Angeles Lakers",
       "enlace": "https://www.reutersconnect.com/item/nba-houston-rockets-at-los-angeles-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODQ1NDE",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkAQ3l7_NvDKkTO_EGgDKViFI81CDKUTVLN0NWfQjOvmuG0BpCC36k8TL0UAk"
-    },
-    {
-      "termino": "kings - 76ers",
-      "trafico": "1000+",
-      "noticia": "LeBron James celebrates 42nd birthday as 76ers visit Suns",
-      "enlace": "https://www.cbssports.com/nba/news/lebron-james-celebrates-42nd-birthday-as-76ers-visit-suns/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
     },
     {
       "termino": "mavericks - heat",
@@ -67,13 +74,6 @@
       "noticia": "Milwaukee Bucks vs. Oklahoma City Thunder Live Score and Stats - December 29, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261229_MIL@OKC/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1y9oihb0q98lcvbOiZ8ZMsV_wraBBo-9LxZf7RQ6P5W2JcPw3_tJ6BxnGScc"
-    },
-    {
-      "termino": "grizzlies - spurs",
-      "trafico": "500+",
-      "noticia": "Game Recap: Spurs 123, Grizzlies 104 (Dec. 29)",
-      "enlace": "https://www.nba.com/watch/video/game-recap-spurs-123-grizzlies-104-dec-29",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0YrlV0Sj0HbmYqwLSU6LAlwjB1u7Jo5kYPaTIFWZY8xwqI1C_1RApET0-2IY"
     }
   ]
 }
