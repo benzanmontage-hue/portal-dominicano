@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T22:04:16.920754-04:00",
-  "hora": "22:04",
+  "updated": "2026-12-29T22:14:40.943609-04:00",
+  "hora": "22:14",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "thunder - bucks",
+      "trafico": "100+",
+      "noticia": "*ｆＲＥＥ Bucks vs Thunder 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ",
+      "enlace": "https://steady.page/en/nba-game/posts/1509c648-7830-4022-b750-e778b117c5dc",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTelLQOGVfLVzgdiTrmIsNhnMcGRVp1e9oA40laIQJk2D0rphKyDAgkcQ8vHz8"
+    },
     {
       "termino": "grizzlies - spurs",
       "trafico": "200+",
@@ -15,13 +22,13 @@
     {
       "termino": "vladimir guerrero",
       "trafico": "100+",
-      "noticia": "Blue Jays  Vladimir Guerrero Jr. is stacking up the right at-bats for Licey",
-      "enlace": "https://jaysjournal.com/blue-jays-vladimir-guerrero-jr-is-stacking-up-the-right-at-bats-for-licey",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXXCtaGkQGpM-thrlpFg0gre28BRsKzZtrbf2-uuZu4lXoNf2C8VI3BvxqfAk"
+      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
     },
     {
       "termino": "aeropuerto internacional las américas",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Vuelos a Cuba previstos desde República Dominicana siguen en programación pese tensiones en la isla",
       "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
@@ -55,13 +62,6 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ttr0VMiI-gDzVoBuidtZobTu1Q8vC8WKTnj2zTgn-c-H5JtEi5yEsp9kHMo"
     },
     {
-      "termino": "avión",
-      "trafico": "200+",
-      "noticia": "Investigan una supuesta amenaza de bomba en un vuelo en el aeropuerto de LaGuardia",
-      "enlace": "https://www.telemundo47.com/noticias/local/investigan-supuesta-amenaza-bomba-vuelo-frontier-nueva-york-detroit/2674355/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTveaWRm0YYY4a2hmEKTwUX8O2jnu3lVSohFPlqlx5fjX9D2peWwhEK4WWyFrE"
-    },
-    {
       "termino": "muerte",
       "trafico": "200+",
       "noticia": "Policía busca a tres personas por muerte a cuchilladas y machetazos de joven",
@@ -69,11 +69,11 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-0AVVu68OdI9SEiksUgK8P1Owah3BdAdDUpgwO16wRsx_QOkN8Clvh4Me4Qc"
     },
     {
-      "termino": "premier league",
-      "trafico": "100+",
-      "noticia": "Premier League LIVE: Match stats, reaction   live text commentary from across the Premier League",
-      "enlace": "https://www.bbc.com/sport/football/live/c6n90j2req39t",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOlknh-4Z6-tIbrY81oV9wLn6SSAOQZZ67UM9xoqGeYAnG5wQvWjTFdbg5Drs"
+      "termino": "avión",
+      "trafico": "200+",
+      "noticia": "Investigan una supuesta amenaza de bomba en un vuelo en el aeropuerto de LaGuardia",
+      "enlace": "https://www.telemundo47.com/noticias/local/investigan-supuesta-amenaza-bomba-vuelo-frontier-nueva-york-detroit/2674355/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTveaWRm0YYY4a2hmEKTwUX8O2jnu3lVSohFPlqlx5fjX9D2peWwhEK4WWyFrE"
     }
   ]
 }
