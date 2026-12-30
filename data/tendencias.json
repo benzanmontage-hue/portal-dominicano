@@ -1,51 +1,58 @@
 {
-  "updated": "2026-12-30T00:51:44.065363-04:00",
-  "hora": "00:51",
+  "updated": "2026-12-30T07:03:10.058035-04:00",
+  "hora": "07:03",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "demar derozan",
+      "trafico": "200+",
+      "noticia": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources - The Athletic",
+      "enlace": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1P572ZjQM9X4xjc6A2zfHF7dyAD7PqWYWhR_hECfnYUj28Zlg6BtFNJ7D1uU"
+    },
+    {
       "termino": "lakers - rockets",
-      "trafico": "500+",
-      "noticia": "Austin Reaves, Lakers host Rockets in West showdown",
-      "enlace": "https://www.cbssports.com/nba/news/austin-reaves-lakers-host-rockets-in-west-showdown/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDxSvQ40IEBp1IxCxBHbDY8HuhaTM717ujNbRn6bMkPTITz38fBnHFsV3YAi4"
+      "trafico": "1000+",
+      "noticia": "NBA: Houston Rockets at Los Angeles Lakers",
+      "enlace": "https://www.reutersconnect.com/item/nba-houston-rockets-at-los-angeles-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODQ1NDE",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkAQ3l7_NvDKkTO_EGgDKViFI81CDKUTVLN0NWfQjOvmuG0BpCC36k8TL0UAk"
     },
     {
       "termino": "kings - 76ers",
-      "trafico": "500+",
-      "noticia": "Live updates: Sixers take commanding lead into halftime against Kings",
-      "enlace": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-kings-lebron-james-tyrese-maxey-jaylen-brown-joel-embiid-live-updates/777283/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSv-SGplsj3Y23ANCAfqMkwzpyvGa7fjUp_LuZxBD9sLe1shtNcWQI8WOxef1U"
+      "trafico": "1000+",
+      "noticia": "LeBron James sets triple-double record as 76ers rout Kings",
+      "enlace": "https://www.cbssports.com/nba/news/lebron-james-sets-triple-double-record-as-76ers-rout-kings/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
     },
     {
       "termino": "mavericks - heat",
       "trafico": "200+",
-      "noticia": "Cooper Flagg s 39-point triple-double leads Mavericks past Heat",
-      "enlace": "https://www.cbssports.com/nba/news/cooper-flaggs-39-point-triple-double-leads-mavericks-past-heat/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz2-dMDqz7pIxKMhbHKsvXIpONyIqnZVDe0O5AmIQzf5IvLsOeK7Wj9Q1ICr4"
+      "noticia": "NBA player of the night: Flagg posts 39 points and triple-double",
+      "enlace": "https://sportnewsafrica.com/en/news/nba-cooper-flagg-seals-triple-double-with-injured-arm-115-99/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6amKrAwPpEPiQQ_e9fg-VyUO4FHzAfufPNi1fWtcHJZMMPkzIwwK-wYvvaMs"
     },
     {
       "termino": "thunder - bucks",
       "trafico": "100+",
-      "noticia": "LIVESTREAMs!!FREEIIHF NBA BASketball Live Streams: Thunder Vs Bucks…",
-      "enlace": "https://steady.page/en/nba-game/posts/8977672a-68c0-4ee0-8014-945638adb80e",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTelLQOGVfLVzgdiTrmIsNhnMcGRVp1e9oA40laIQJk2D0rphKyDAgkcQ8vHz8"
+      "noticia": "NBA: Milwaukee Bucks at Oklahoma City Thunder",
+      "enlace": "https://www.reutersconnect.com/item/nba-milwaukee-bucks-at-oklahoma-city-thunder/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODE1NzU",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjGmd4Cmp0iOI4HV2ugNW6VTATdzJkQ-lh6HDvO1pREbo-7aslYQbXcO1hewQ"
     },
     {
       "termino": "grizzlies - spurs",
       "trafico": "500+",
-      "noticia": "The San Antonio Spurs extended their second-quarter surge into victory.",
-      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600466/postgame",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbp2-jdpmdNbKNWhqmIIUZ7xl7w8J9T5XsNwyzIce-7Zta2g0WYI7OOraGYko"
+      "noticia": "NBA: San Antonio Spurs at Memphis Grizzlies",
+      "enlace": "https://www.reutersconnect.com/item/nba-san-antonio-spurs-at-memphis-grizzlies/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODI4OTA",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT85WMq-BkfRoBUpBLblj5vPDN_mMw-w8xpjBYduoSJQwVU5PuZiLLeSAgoYA8"
     },
     {
       "termino": "vladimir guerrero",
       "trafico": "200+",
-      "noticia": "Blue Jays  Vladimir Guerrero Jr. is stacking up the right at-bats for Licey",
-      "enlace": "https://jaysjournal.com/blue-jays-vladimir-guerrero-jr-is-stacking-up-the-right-at-bats-for-licey",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXXCtaGkQGpM-thrlpFg0gre28BRsKzZtrbf2-uuZu4lXoNf2C8VI3BvxqfAk"
+      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
     },
     {
       "termino": "aeropuerto internacional las américas",
@@ -57,9 +64,9 @@
     {
       "termino": "rusia",
       "trafico": "200+",
-      "noticia": "Putin expresa apoyo solidario a Cuba en conversación con Díaz-Canel",
-      "enlace": "https://elnacional.com.do/mundo/putin-expresa-apoyo-solidario-cuba-conversacion-diaz-canel_589969.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj-uOI9AVI9pbqVVXRihzNkOa7dy-ZJ2P9wVLFbtCYkfiGr7JcGnA5UciOAaE"
+      "noticia": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
+      "enlace": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaQkmMYSRIc7pE0nZ2kDzvNfg65ech167InGWosa0y6-1BHaWPKi6W7RytFTw"
     },
     {
       "termino": "ahorro",
@@ -67,13 +74,6 @@
       "noticia": "Asociación de Bancos aclara que el balance mínimo no significa retención de dinero",
       "enlace": "https://listindiario.com/economia/20261229/aba-explica-balances-minimos-cuentas-ahorro-significan-retencion-fondos_935408.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGorvdL9lySW56d8zJPdlgcsEwF12Mh8YafJd883JCDRJirpJltpsQkmFc3hM"
-    },
-    {
-      "termino": "pacers - clippers",
-      "trafico": "200+",
-      "noticia": "The Indiana Pacers surge past the Clippers in fourth-quarter finish",
-      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600464/postgame",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdVK4YoRoufSGstS90E_xI5TIRocjpSojJ2S6ilTA-jrilGComMCa-QJkwe2Q"
     }
   ]
 }
