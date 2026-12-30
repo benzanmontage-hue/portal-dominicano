@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T21:12:22.732885-04:00",
-  "hora": "21:12",
+  "updated": "2026-12-29T21:22:46.568389-04:00",
+  "hora": "21:22",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "ahorro",
+      "trafico": "100+",
+      "noticia": "Asociación de Bancos aclara que el balance mínimo no significa retención de dinero",
+      "enlace": "https://listindiario.com/economia/20261229/aba-explica-balances-minimos-cuentas-ahorro-significan-retencion-fondos_935408.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGorvdL9lySW56d8zJPdlgcsEwF12Mh8YafJd883JCDRJirpJltpsQkmFc3hM"
+    },
     {
       "termino": "pacers - clippers",
       "trafico": "100+",
@@ -20,18 +27,11 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7ttr0VMiI-gDzVoBuidtZobTu1Q8vC8WKTnj2zTgn-c-H5JtEi5yEsp9kHMo"
     },
     {
-      "termino": "posiciones de everton fc contra manchester city",
-      "trafico": "2000+",
-      "noticia": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-      "enlace": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiJHVkgQzBscLndK7ppdwd2wkL7HC4zW8_VN2VXt1WEGHn1iwkHWhZ8dydKj0"
-    },
-    {
       "termino": "avión",
       "trafico": "200+",
-      "noticia": "Investigan una supuesta amenaza de bomba en un vuelo en el aeropuerto de LaGuardia",
-      "enlace": "https://www.telemundo47.com/noticias/local/investigan-supuesta-amenaza-bomba-vuelo-frontier-nueva-york-detroit/2674355/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTveaWRm0YYY4a2hmEKTwUX8O2jnu3lVSohFPlqlx5fjX9D2peWwhEK4WWyFrE"
+      "noticia": "Dos cazas F-16 se incendian tras colisionar en un aeropuerto de Arizona, en EE.UU.",
+      "enlace": "https://elnuevodiario.com.do/dos-cazas-f-16-se-incendian-tras-colisionar-en-un-aeropuerto-de-arizona-en-ee-uu/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDXTC-IYzscfJ6ztcNxBlRWfKLhNDPGdOZO29YG8eH10OXqaI2hy9f30YReXI"
     },
     {
       "termino": "muerte",
@@ -42,10 +42,10 @@
     },
     {
       "termino": "premier league",
-      "trafico": "200+",
-      "noticia": "Marmoush strikes but Brighton fightback denies Spurs",
-      "enlace": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB8OYQ5bGY_NAYxIXAhGZOua_BlUO6caxOcCRTukuge5YHiXZuc7O6edYaHKA"
+      "trafico": "100+",
+      "noticia": "Premier League LIVE: Match stats, reaction   live text commentary from across the Premier League",
+      "enlace": "https://www.bbc.com/sport/football/live/c6n90j2req39t",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOlknh-4Z6-tIbrY81oV9wLn6SSAOQZZ67UM9xoqGeYAnG5wQvWjTFdbg5Drs"
     },
     {
       "termino": "tasa",
