@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-30T08:37:17.910056-04:00",
-  "hora": "08:37",
+  "updated": "2026-12-30T08:47:40.764622-04:00",
+  "hora": "08:47",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "subsidio",
+      "termino": "actor",
       "trafico": "100+",
-      "noticia": "Subsidio para mayores de 52 años en 2027: 480 euros al mes y el nuevo límite de ingresos en España",
-      "enlace": "https://revistamercado.do/actualidad/subsidio-mayores-52-anos-2027-limite-ingresos-requisitos/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8keh3U3CcIb3UTKptvf8v8Wced6k-44BbSXENQ1tOH9xZGeKKfHys_Yv6XrE"
+      "noticia": "Broadway actor sues ‘GTA 6’ makers for allegedly using face for strip club owner without permission",
+      "enlace": "https://www.yahoo.com/entertainment/celebrity/articles/broadway-actor-sues-gta-6-165016851.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzG2FepihjCU2w0nzG5I7cJcLXDbNQmIywb-XE-HqFeJ6-xmzLGKfERNBo8Hg"
     },
     {
       "termino": "vehículo",
@@ -18,6 +18,13 @@
       "noticia": "Inscripción y levantamiento de oposición a vehículos en garantía se realizará de forma automática",
       "enlace": "https://www.diariolibre.com/economia/negocios/2026/12/29/micm-y-dgii-se-interconectan-para-facilitar-oposiciones-a-vehiculos/3761376",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJEd8BeqUtn-tvP2Av7NijHvX84YJqZVwFj5HpNTtMh40NDKimiKbRNftI4pM"
+    },
+    {
+      "termino": "subsidio",
+      "trafico": "100+",
+      "noticia": "Subsidio para mayores de 52 años en 2027: 480 euros al mes y el nuevo límite de ingresos en España",
+      "enlace": "https://revistamercado.do/actualidad/subsidio-mayores-52-anos-2027-limite-ingresos-requisitos/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8keh3U3CcIb3UTKptvf8v8Wced6k-44BbSXENQ1tOH9xZGeKKfHys_Yv6XrE"
     },
     {
       "termino": "alerta meteorológica",
@@ -67,13 +74,6 @@
       "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
       "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
-    },
-    {
-      "termino": "aeropuerto internacional las américas",
-      "trafico": "500+",
-      "noticia": "Vuelos a Cuba previstos desde República Dominicana siguen en programación pese tensiones en la isla",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
     }
   ]
 }
