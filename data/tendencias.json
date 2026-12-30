@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-29T23:27:24.213228-04:00",
-  "hora": "23:27",
+  "updated": "2026-12-29T23:37:48.238231-04:00",
+  "hora": "23:37",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "lakers - rockets",
+      "trafico": "200+",
+      "noticia": "Austin Reaves, Lakers host Rockets in West showdown",
+      "enlace": "https://www.cbssports.com/nba/news/austin-reaves-lakers-host-rockets-in-west-showdown/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDxSvQ40IEBp1IxCxBHbDY8HuhaTM717ujNbRn6bMkPTITz38fBnHFsV3YAi4"
+    },
+    {
       "termino": "kings - 76ers",
       "trafico": "200+",
-      "noticia": "76ers vs Kings: Prediction, Team News and LeBron James Questionable",
-      "enlace": "https://www.squawka.com/ca/news/nba/76ers-vs-kings-prediction-team-news/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShDv4A9Ln_z6-RQInZ06tlOGC7gH1PnG-a00SbYfltTBo2T6erpLGe8X7HAsI"
+      "noticia": "Sixers well positioned to extend winning streak against league-worst Kings",
+      "enlace": "https://www.libertyballers.com/76ers-game-previews/104568/league-worst-sacramento-kings-prime-opportunity-philadelphia-76ers-sixers-extend-nba-winning-streak",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCHqy-yjjAsKvKKoeclMFzEAzs0-ADYxISOynDluxX9qIBv_qDIbNz4ZCo3Zk"
     },
     {
       "termino": "mavericks - heat",
@@ -28,7 +35,7 @@
     },
     {
       "termino": "grizzlies - spurs",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "West-leading Spurs seek sixth straight win against Grizzlies",
       "enlace": "https://www.cbssports.com/nba/news/west-leading-spurs-seek-sixth-straight-win-against-grizzlies/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDxSvQ40IEBp1IxCxBHbDY8HuhaTM717ujNbRn6bMkPTITz38fBnHFsV3YAi4"
@@ -50,9 +57,9 @@
     {
       "termino": "rusia",
       "trafico": "200+",
-      "noticia": "La Cancillería informa que 12 dominicanos han llegado al país procedente de Rusia",
-      "enlace": "https://listindiario.com/la-republica/20261229/cancilleria-informa-12-dominicanos-han-llegado-pais-procedente-rusia_935421.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSROl3P8vBgziYW_bWnuOW4eT1cMJdUAAwuXdIWZ6uK5kN4IxCavy2BvIxie_Y"
+      "noticia": "Putin expresa apoyo solidario a Cuba en conversación con Díaz-Canel",
+      "enlace": "https://elnacional.com.do/mundo/putin-expresa-apoyo-solidario-cuba-conversacion-diaz-canel_589969.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj-uOI9AVI9pbqVVXRihzNkOa7dy-ZJ2P9wVLFbtCYkfiGr7JcGnA5UciOAaE"
     },
     {
       "termino": "ahorro",
@@ -67,13 +74,6 @@
       "noticia": "Kelly Oubre Jr. caps 23-point comeback as Pacers stun Clippers",
       "enlace": "https://www.cbssports.com/nba/news/kelly-oubre-jr-caps-23-point-comeback-as-pacers-stun-clippers/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrsDEjMin10jUw4PL5j6ld9_USbiOgDzMU-kw-p49_zsTTFLd40m0ie6PSxtI"
-    },
-    {
-      "termino": "renuncia",
-      "trafico": "100+",
-      "noticia": "Así puedes renunciar a la residencia de EE. UU. y solicitar una visa de turista",
-      "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/29/residencia-permanente-de-estados-unidos-y-visa-no-inmigrante/3761096",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTMvyu6Ke--HPxV-cXXXzb6GTv97P-GFosW6yocxZ5Yr2vBhGOQ4ZPntwxyCE"
     }
   ]
 }
