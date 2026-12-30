@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-30T12:59:08.895560-04:00",
-  "hora": "12:59",
+  "updated": "2026-12-30T13:09:33.753964-04:00",
+  "hora": "13:09",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "lotería la primera",
+      "trafico": "5000+",
+      "noticia": "Lotería Nacional hoy, 30 de diciembre de 2026: Gana Más y sorteo de la noche",
+      "enlace": "https://elnuevodiario.com.do/loterias/loteria-nacional/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7VlLnOLua4orRrK6jgaaSQH1yYh1s5xJfNzSNhLe1Tfhj5WgUZ-f7Cie-UzA"
+    },
+    {
       "termino": "la primera",
       "trafico": "1000+",
-      "noticia": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-      "enlace": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQosZ3NDK8JIvkOWQSrOCygXOatBkcq-wLfPekSXczFNTOjEuoM-CI8-Sr74I4"
+      "noticia": "NBA All Star: Wemby y Giannis lideran votación",
+      "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17686274/nba-all-star-2027-wembanyama-antetokounmpo-votacion",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFCXL0KD6tvQu3z6w1EyjY2dJnpKJ8iaAz7VeyXMHW9--6KmAT6e3f6A0sQEw"
     },
     {
       "termino": "vinicius",
@@ -67,13 +74,6 @@
       "noticia": "Estados Unidos investigará 3.7 millones de vehículos de Tesla por fallos en las puertas",
       "enlace": "https://www.diariolibre.com/usa/actualidad/2026/12/29/estados-unidos-investigara-37-millones-de-vehiculos-de-tesla/3761275",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTRqiJqOg2MqxJbvoJDnnUtILeyS5B1oxCNdMmcg8b7eaKsBlukPE515KAiHA"
-    },
-    {
-      "termino": "alerta meteorológica",
-      "trafico": "100+",
-      "noticia": "Tijuana Prepares for New Year’s Rain With Road Closures, Military Support and Emergency Shelters",
-      "enlace": "https://www.sandiegored.com/en/news/tijuana-prepares-for-new-years-rain-with-road-closures-military-support-and-emergency-shelters/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaT3gq62voGUZyQACZFgi-msJYFViPfHzE7X0U84yhJrz46DU0aJisZny7scE"
     }
   ]
 }
