@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T20:30:49.814330-04:00",
-  "hora": "20:30",
+  "updated": "2026-12-29T20:41:15.561888-04:00",
+  "hora": "20:41",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pacers - clippers",
+      "trafico": "100+",
+      "noticia": "Pacers open homestand against reeling Clippers",
+      "enlace": "https://www.cbssports.com/nba/news/pacers-open-homestand-against-reeling-clippers/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDxSvQ40IEBp1IxCxBHbDY8HuhaTM717ujNbRn6bMkPTITz38fBnHFsV3YAi4"
+    },
     {
       "termino": "carlos robles",
       "trafico": "200+",
@@ -15,16 +22,16 @@
     {
       "termino": "posiciones de everton fc contra manchester city",
       "trafico": "2000+",
-      "noticia": "Everton 0-0 Man City: Geronimo Rulli justifies replacing Gianluigi Donnarumma as saves earn a point",
-      "enlace": "https://www.skysports.com/football/news/13626741/everton-0-0-man-city-geronimo-rulli-justifies-replacing-gianluigi-donnarumma-as-saves-earn-a-point",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHCmqzpT0uuUwQqWvorXYwiTPwrvwpZPYuYk_L8_z7BuFngdcOcEAQucaiRpI"
+      "noticia": "Everton earn hard-fought draw against Man City",
+      "enlace": "https://www.bbc.com/sport/football/live/cm6224946ln6t",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUTFI1vZGpnE-MWZbh9O8ZihwAY_qcHemkbXrGLLuN1AwKMF9kImP_gqD0OMQ"
     },
     {
       "termino": "avión",
       "trafico": "100+",
-      "noticia": "Dos cazas F-16 se incendian tras colisionar en un aeropuerto de Arizona, en EE.UU.",
-      "enlace": "https://elnuevodiario.com.do/dos-cazas-f-16-se-incendian-tras-colisionar-en-un-aeropuerto-de-arizona-en-ee-uu/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDXTC-IYzscfJ6ztcNxBlRWfKLhNDPGdOZO29YG8eH10OXqaI2hy9f30YReXI"
+      "noticia": "Investigan una supuesta amenaza de bomba en un vuelo en el aeropuerto de LaGuardia",
+      "enlace": "https://www.telemundo47.com/noticias/local/investigan-supuesta-amenaza-bomba-vuelo-frontier-nueva-york-detroit/2674355/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTveaWRm0YYY4a2hmEKTwUX8O2jnu3lVSohFPlqlx5fjX9D2peWwhEK4WWyFrE"
     },
     {
       "termino": "muerte",
@@ -67,13 +74,6 @@
       "noticia": "Marte, Luciano y Domínguez recuperaron crédito a los ojos de MLB",
       "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/28/marte-luciano-y-dominguez-oxigenaron-estatus-a-los-ojos-de-mlb/3759682",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRARGzLldhEi7TGLPY-j_2GQI8bhWPZ6cZ1Dmw9XCwQ_tPwPSIGE0J-FAm_Q4E"
-    },
-    {
-      "termino": "tottenham - brighton",
-      "trafico": "100+",
-      "noticia": "Marmoush strikes but Brighton fightback denies Spurs",
-      "enlace": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB8OYQ5bGY_NAYxIXAhGZOua_BlUO6caxOcCRTukuge5YHiXZuc7O6edYaHKA"
     }
   ]
 }
