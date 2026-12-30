@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29T21:33:07.499322-04:00",
-  "hora": "21:33",
+  "updated": "2026-12-29T21:43:30.090659-04:00",
+  "hora": "21:43",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "grizzlies - spurs",
+      "trafico": "100+",
+      "noticia": "West-leading Spurs seek sixth straight win against Grizzlies",
+      "enlace": "https://www.cbssports.com/nba/news/west-leading-spurs-seek-sixth-straight-win-against-grizzlies/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDxSvQ40IEBp1IxCxBHbDY8HuhaTM717ujNbRn6bMkPTITz38fBnHFsV3YAi4"
+    },
     {
       "termino": "vladimir guerrero",
       "trafico": "100+",
@@ -13,18 +20,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXXCtaGkQGpM-thrlpFg0gre28BRsKzZtrbf2-uuZu4lXoNf2C8VI3BvxqfAk"
     },
     {
-      "termino": "rusia",
-      "trafico": "100+",
-      "noticia": "Ataque de EEUU a Cuba, última hora de hoy, en directo | Putin expresa su  solidaridad  a un aliado histórico como Cuba más de 24 horas después del ataque",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/29/6b3350ec08df1ff64eeb43e7-directo.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLouBgIWYg2xhgOHnt0lo8RKnpzvmbFibmGcpjNVNdDIX8snDuepHD5H0lAqE"
-    },
-    {
       "termino": "aeropuerto internacional las américas",
       "trafico": "100+",
       "noticia": "Vuelos a Cuba previstos desde República Dominicana siguen en programación pese tensiones en la isla",
       "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
+    },
+    {
+      "termino": "rusia",
+      "trafico": "100+",
+      "noticia": "Ataque de EEUU a Cuba, última hora de hoy, en directo | Putin expresa su  solidaridad  a un aliado histórico como Cuba más de 24 horas después del ataque",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/29/6b3350ec08df1ff64eeb43e7-directo.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLouBgIWYg2xhgOHnt0lo8RKnpzvmbFibmGcpjNVNdDIX8snDuepHD5H0lAqE"
     },
     {
       "termino": "ahorro",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "pacers - clippers",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Pacers open homestand against reeling Clippers",
       "enlace": "https://www.cbssports.com/nba/news/pacers-open-homestand-against-reeling-clippers/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDxSvQ40IEBp1IxCxBHbDY8HuhaTM717ujNbRn6bMkPTITz38fBnHFsV3YAi4"
@@ -67,13 +74,6 @@
       "noticia": "Premier League LIVE: Match stats, reaction   live text commentary from across the Premier League",
       "enlace": "https://www.bbc.com/sport/football/live/c6n90j2req39t",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOlknh-4Z6-tIbrY81oV9wLn6SSAOQZZ67UM9xoqGeYAnG5wQvWjTFdbg5Drs"
-    },
-    {
-      "termino": "tasa",
-      "trafico": "200+",
-      "noticia": "RD cerraría 2026 con una tasa de 7.4 homicidios por cada 100,000 habitantes",
-      "enlace": "https://hoy.com.do/el-pais/rd-cerraria-2026-tasa-7-4-homicidios-100-000-habitantes_1113084.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDht85aoc2ffvSM-6v7pAhEieiDTBseG4pq3xPzuO4Dl7m3aiV0tAJq9NHd6k"
     }
   ]
 }
