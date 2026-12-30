@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-30T10:33:20.548975-04:00",
-  "hora": "10:33",
+  "updated": "2026-12-30T10:43:45.660908-04:00",
+  "hora": "10:43",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "espacio aéreo",
+      "trafico": "500+",
+      "noticia": "Vuelos a Cuba previstos desde República Dominicana siguen en programación pese tensiones en la isla",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
+    },
+    {
       "termino": "actor",
       "trafico": "100+",
-      "noticia": "‘Avengers: Doomsday’ actor calls for his shelved Marvel movie to finally be released",
-      "enlace": "https://ew.com/avengers-doomsday-actor-calls-for-release-of-his-shelved-marvel-movie-12428688",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7xLjLbUxZTYm1ZqKLbT-1-MNBluyw0yhR1MSeIc71Bk1tX-2fzat6c6oZUTo"
+      "noticia": "HBO s  Harry Potter  recast Ginny Weasley after one season. Here s what we know.",
+      "enlace": "https://www.yahoo.com/entertainment/tv/article/hbos-harry-potter-recast-ginny-weasley-after-one-season-heres-what-we-know-103842287.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTURtSiG7u_rHE57x9CzXQOs-jqEww1hRMsq-wjdZbJC9YlAt6ciHpJJx6H6gg"
     },
     {
       "termino": "subsidio",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Subsidio para mayores de 52 años en 2027: 480 euros al mes y el nuevo límite de ingresos en España",
       "enlace": "https://revistamercado.do/actualidad/subsidio-mayores-52-anos-2027-limite-ingresos-requisitos/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8keh3U3CcIb3UTKptvf8v8Wced6k-44BbSXENQ1tOH9xZGeKKfHys_Yv6XrE"
@@ -34,18 +41,11 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtcZD9pmtWLD3iZOlVyyg_NKHevtWAsEy-u-WAcRB3c-BIP327Xk1OtvYDVRc"
     },
     {
-      "termino": "lebron james",
-      "trafico": "200+",
-      "noticia": "LeBron defers to Sixers  front office, touts Draymond Green s value to contenders",
-      "enlace": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFlhr70kkQFIbVquMufLsLnhToDUGxEJ5_BeLeArWa8fS7BzDovBm7HtOJk7Q"
-    },
-    {
       "termino": "lakers - rockets",
       "trafico": "1000+",
-      "noticia": "NBA: Houston Rockets at Los Angeles Lakers",
-      "enlace": "https://www.reutersconnect.com/item/nba-houston-rockets-at-los-angeles-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODQ1NDE",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkAQ3l7_NvDKkTO_EGgDKViFI81CDKUTVLN0NWfQjOvmuG0BpCC36k8TL0UAk"
+      "noticia": "The Los Angeles Lakers surge past Houston with third-quarter dominance.",
+      "enlace": "https://www.nba.com/inside-the-game/blueprint/0022600470/postgame",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFBTt8q68sSgbtHD2kwvt8qnprR9AgrcX7LhU2niWjm9xzhsvr2Z2yhCeid-g"
     },
     {
       "termino": "kings - 76ers",
