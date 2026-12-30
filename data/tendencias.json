@@ -1,16 +1,30 @@
 {
-  "updated": "2026-12-30T08:06:03.406020-04:00",
-  "hora": "08:06",
+  "updated": "2026-12-30T08:16:28.440498-04:00",
+  "hora": "08:16",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "subsidio",
+      "trafico": "100+",
+      "noticia": "Subsidio para mayores de 52 años en 2027: 480 euros al mes y el nuevo límite de ingresos en España",
+      "enlace": "https://revistamercado.do/actualidad/subsidio-mayores-52-anos-2027-limite-ingresos-requisitos/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8keh3U3CcIb3UTKptvf8v8Wced6k-44BbSXENQ1tOH9xZGeKKfHys_Yv6XrE"
+    },
     {
       "termino": "alerta meteorológica",
       "trafico": "100+",
       "noticia": "Concordia permanece bajo alerta amarilla por tormentas, pero el miércoles podría pasar a nivel naranja",
       "enlace": "https://despertarentrerriano.com/concordia-permanece-bajo-alerta-amarilla-por-tormentas-pero-el-miercoles-podria-pasar-a-nivel-naranja/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtcZD9pmtWLD3iZOlVyyg_NKHevtWAsEy-u-WAcRB3c-BIP327Xk1OtvYDVRc"
+    },
+    {
+      "termino": "lebron james",
+      "trafico": "200+",
+      "noticia": "She s not satisfied  - Jason Whitlock warns LeBron James to buckle up as Savannah reveals she wants to find a new identity",
+      "enlace": "https://www.basketballnetwork.net/off-the-court/jason-whitlock-warns-lebron-james-to-buckle-up-as-savannah-reveals-she-wants-to-find-a-new-identity",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLiSrneGlcUr5TePbuikiOKjyo1TYS92y1e7lXToPDZfOVazjFiq0gHJpNf34"
     },
     {
       "termino": "lakers - rockets",
@@ -29,9 +43,9 @@
     {
       "termino": "mavericks - heat",
       "trafico": "200+",
-      "noticia": "NBA player of the night: Flagg posts 39 points and triple-double",
-      "enlace": "https://sportnewsafrica.com/en/news/nba-cooper-flagg-seals-triple-double-with-injured-arm-115-99/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6amKrAwPpEPiQQ_e9fg-VyUO4FHzAfufPNi1fWtcHJZMMPkzIwwK-wYvvaMs"
+      "noticia": "Cooper Flagg s 39-point triple-double leads Mavericks past Heat",
+      "enlace": "https://www.cbssports.com/nba/news/cooper-flaggs-39-point-triple-double-leads-mavericks-past-heat/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
     },
     {
       "termino": "thunder - bucks",
@@ -50,30 +64,16 @@
     {
       "termino": "vladimir guerrero",
       "trafico": "200+",
-      "noticia": "Blue Jays  Vladimir Guerrero Jr. is stacking up the right at-bats for Licey",
-      "enlace": "https://jaysjournal.com/blue-jays-vladimir-guerrero-jr-is-stacking-up-the-right-at-bats-for-licey",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXXCtaGkQGpM-thrlpFg0gre28BRsKzZtrbf2-uuZu4lXoNf2C8VI3BvxqfAk"
+      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
     },
     {
       "termino": "aeropuerto internacional las américas",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Vuelos a Cuba previstos desde República Dominicana siguen en programación pese tensiones en la isla",
       "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
-    },
-    {
-      "termino": "rusia",
-      "trafico": "200+",
-      "noticia": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
-      "enlace": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaQkmMYSRIc7pE0nZ2kDzvNfg65ech167InGWosa0y6-1BHaWPKi6W7RytFTw"
-    },
-    {
-      "termino": "ahorro",
-      "trafico": "200+",
-      "noticia": "Asociación de Bancos aclara que el balance mínimo no significa retención de dinero",
-      "enlace": "https://listindiario.com/economia/20261229/aba-explica-balances-minimos-cuentas-ahorro-significan-retencion-fondos_935408.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGorvdL9lySW56d8zJPdlgcsEwF12Mh8YafJd883JCDRJirpJltpsQkmFc3hM"
     }
   ]
 }
