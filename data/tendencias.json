@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T07:13:54.265952-04:00",
-  "hora": "07:13",
+  "updated": "2026-12-30T07:24:21.909928-04:00",
+  "hora": "07:24",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -11,6 +11,13 @@
       "noticia": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources - The Athletic",
       "enlace": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1P572ZjQM9X4xjc6A2zfHF7dyAD7PqWYWhR_hECfnYUj28Zlg6BtFNJ7D1uU"
+    },
+    {
+      "termino": "alerta meteorológica",
+      "trafico": "100+",
+      "noticia": "Concordia permanece bajo alerta amarilla por tormentas, pero el miércoles podría pasar a nivel naranja",
+      "enlace": "https://despertarentrerriano.com/concordia-permanece-bajo-alerta-amarilla-por-tormentas-pero-el-miercoles-podria-pasar-a-nivel-naranja/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtcZD9pmtWLD3iZOlVyyg_NKHevtWAsEy-u-WAcRB3c-BIP327Xk1OtvYDVRc"
     },
     {
       "termino": "lakers - rockets",
@@ -50,16 +57,9 @@
     {
       "termino": "vladimir guerrero",
       "trafico": "200+",
-      "noticia": "Blue Jays  Vladimir Guerrero Jr. is stacking up the right at-bats for Licey",
-      "enlace": "https://jaysjournal.com/blue-jays-vladimir-guerrero-jr-is-stacking-up-the-right-at-bats-for-licey",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXXCtaGkQGpM-thrlpFg0gre28BRsKzZtrbf2-uuZu4lXoNf2C8VI3BvxqfAk"
-    },
-    {
-      "termino": "rusia",
-      "trafico": "200+",
-      "noticia": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
-      "enlace": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaQkmMYSRIc7pE0nZ2kDzvNfg65ech167InGWosa0y6-1BHaWPKi6W7RytFTw"
+      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
     },
     {
       "termino": "aeropuerto internacional las américas",
@@ -69,11 +69,11 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
     },
     {
-      "termino": "ahorro",
+      "termino": "rusia",
       "trafico": "200+",
-      "noticia": "Asociación de Bancos aclara que el balance mínimo no significa retención de dinero",
-      "enlace": "https://listindiario.com/economia/20261229/aba-explica-balances-minimos-cuentas-ahorro-significan-retencion-fondos_935408.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGorvdL9lySW56d8zJPdlgcsEwF12Mh8YafJd883JCDRJirpJltpsQkmFc3hM"
+      "noticia": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
+      "enlace": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaQkmMYSRIc7pE0nZ2kDzvNfg65ech167InGWosa0y6-1BHaWPKi6W7RytFTw"
     }
   ]
 }
