@@ -1,16 +1,37 @@
 {
-  "updated": "2026-12-29T21:22:46.568389-04:00",
-  "hora": "21:22",
+  "updated": "2026-12-29T21:33:07.499322-04:00",
+  "hora": "21:33",
   "fecha": "29/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "vladimir guerrero",
+      "trafico": "100+",
+      "noticia": "Blue Jays  Vladimir Guerrero Jr. is stacking up the right at-bats for Licey",
+      "enlace": "https://jaysjournal.com/blue-jays-vladimir-guerrero-jr-is-stacking-up-the-right-at-bats-for-licey",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXXCtaGkQGpM-thrlpFg0gre28BRsKzZtrbf2-uuZu4lXoNf2C8VI3BvxqfAk"
+    },
+    {
+      "termino": "rusia",
+      "trafico": "100+",
+      "noticia": "Ataque de EEUU a Cuba, última hora de hoy, en directo | Putin expresa su  solidaridad  a un aliado histórico como Cuba más de 24 horas después del ataque",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/29/6b3350ec08df1ff64eeb43e7-directo.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLouBgIWYg2xhgOHnt0lo8RKnpzvmbFibmGcpjNVNdDIX8snDuepHD5H0lAqE"
+    },
+    {
+      "termino": "aeropuerto internacional las américas",
+      "trafico": "100+",
+      "noticia": "Vuelos a Cuba previstos desde República Dominicana siguen en programación pese tensiones en la isla",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
+    },
+    {
       "termino": "ahorro",
       "trafico": "100+",
-      "noticia": "Asociación de Bancos aclara que el balance mínimo no significa retención de dinero",
-      "enlace": "https://listindiario.com/economia/20261229/aba-explica-balances-minimos-cuentas-ahorro-significan-retencion-fondos_935408.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGorvdL9lySW56d8zJPdlgcsEwF12Mh8YafJd883JCDRJirpJltpsQkmFc3hM"
+      "noticia": "La ABA aclara que balance mínimo en cuentas de ahorro no constituyen retención de fondos",
+      "enlace": "https://www.diariolibre.com/economia/negocios/2026/12/29/aba-aclara-balance-minimo-requerido-no-es-una-retencion-de-fondos/3761128",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR76bW0VO7yz4U83JHbDLXGWdWWvYmkTRSoEUD32JF5ZVDGiREtEH9g_ldkgSE"
     },
     {
       "termino": "pacers - clippers",
@@ -31,14 +52,14 @@
       "trafico": "200+",
       "noticia": "Dos cazas F-16 se incendian tras colisionar en un aeropuerto de Arizona, en EE.UU.",
       "enlace": "https://elnuevodiario.com.do/dos-cazas-f-16-se-incendian-tras-colisionar-en-un-aeropuerto-de-arizona-en-ee-uu/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDXTC-IYzscfJ6ztcNxBlRWfKLhNDPGdOZO29YG8eH10OXqaI2hy9f30YReXI"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfqBaLQhZd7TzVzxMPdnDzaqrIqdaddqIZ3wTVyWTxN9JMGDmgwesGNf-CuCY"
     },
     {
       "termino": "muerte",
       "trafico": "200+",
-      "noticia": "Magistrado Raymundo “accionará” contra Ramón Tolentino: Dicen que me van a poner en 29",
-      "enlace": "https://listindiario.com/la-republica/20261229/magistrado-raymundo-accionara-comunicador-ramon-tolentino-dicen-me-poner-29_935376.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdC03q33mGWgCkwpZhrxKf2_k6l46-mCgW66edP7ew45tYi9CHs81OlhLmRTU"
+      "noticia": "Policía busca a tres personas por muerte a cuchilladas y machetazos de joven",
+      "enlace": "https://elnacional.com.do/nacionales/policiales/policia-busca-tres-personas-muerte-cuchilladas-machetazos-joven_589987.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-0AVVu68OdI9SEiksUgK8P1Owah3BdAdDUpgwO16wRsx_QOkN8Clvh4Me4Qc"
     },
     {
       "termino": "premier league",
@@ -53,27 +74,6 @@
       "noticia": "RD cerraría 2026 con una tasa de 7.4 homicidios por cada 100,000 habitantes",
       "enlace": "https://hoy.com.do/el-pais/rd-cerraria-2026-tasa-7-4-homicidios-100-000-habitantes_1113084.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDht85aoc2ffvSM-6v7pAhEieiDTBseG4pq3xPzuO4Dl7m3aiV0tAJq9NHd6k"
-    },
-    {
-      "termino": "vaguada",
-      "trafico": "1000+",
-      "noticia": "Vaguada incrementará las lluvias en este martes en varias provincias incluido el Gran Santo Domingo",
-      "enlace": "https://listindiario.com/la-republica/20261229/vaguada-provocara-incremento-lluvias-martes_935382.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTueo0r8FG8wxE-jzsyWBqBtSeYi5p8rsOyKtsCg8SAm_9nRTKgD0AHtJ2X3Ok"
-    },
-    {
-      "termino": "oposición",
-      "trafico": "1000+",
-      "noticia": "Inscripción y levantamiento de oposición a vehículos en garantía se realizará de forma automática",
-      "enlace": "https://www.diariolibre.com/economia/negocios/2026/12/29/micm-y-dgii-se-interconectan-para-facilitar-oposiciones-a-vehiculos/3761376",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJEd8BeqUtn-tvP2Av7NijHvX84YJqZVwFj5HpNTtMh40NDKimiKbRNftI4pM"
-    },
-    {
-      "termino": "jasson domínguez",
-      "trafico": "500+",
-      "noticia": "Marte, Luciano y Domínguez recuperaron crédito a los ojos de MLB",
-      "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/28/marte-luciano-y-dominguez-oxigenaron-estatus-a-los-ojos-de-mlb/3759682",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRARGzLldhEi7TGLPY-j_2GQI8bhWPZ6cZ1Dmw9XCwQ_tPwPSIGE0J-FAm_Q4E"
     }
   ]
 }
