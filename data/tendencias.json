@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-30T07:34:47.569024-04:00",
-  "hora": "07:34",
+  "updated": "2026-12-30T07:45:13.348933-04:00",
+  "hora": "07:45",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "demar derozan",
-      "trafico": "200+",
-      "noticia": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources - The Athletic",
-      "enlace": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1P572ZjQM9X4xjc6A2zfHF7dyAD7PqWYWhR_hECfnYUj28Zlg6BtFNJ7D1uU"
-    },
     {
       "termino": "alerta meteorológica",
       "trafico": "100+",
@@ -36,9 +29,9 @@
     {
       "termino": "mavericks - heat",
       "trafico": "200+",
-      "noticia": "NBA player of the night: Flagg posts 39 points and triple-double",
-      "enlace": "https://sportnewsafrica.com/en/news/nba-cooper-flagg-seals-triple-double-with-injured-arm-115-99/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6amKrAwPpEPiQQ_e9fg-VyUO4FHzAfufPNi1fWtcHJZMMPkzIwwK-wYvvaMs"
+      "noticia": "Cooper Flagg s 39-point triple-double leads Mavericks past Heat",
+      "enlace": "https://www.cbssports.com/nba/news/cooper-flaggs-39-point-triple-double-leads-mavericks-past-heat/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
     },
     {
       "termino": "thunder - bucks",
@@ -74,6 +67,13 @@
       "noticia": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
       "enlace": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaQkmMYSRIc7pE0nZ2kDzvNfg65ech167InGWosa0y6-1BHaWPKi6W7RytFTw"
+    },
+    {
+      "termino": "ahorro",
+      "trafico": "200+",
+      "noticia": "Asociación de Bancos aclara que el balance mínimo no significa retención de dinero",
+      "enlace": "https://listindiario.com/economia/20261229/aba-explica-balances-minimos-cuentas-ahorro-significan-retencion-fondos_935408.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGorvdL9lySW56d8zJPdlgcsEwF12Mh8YafJd883JCDRJirpJltpsQkmFc3hM"
     }
   ]
 }
