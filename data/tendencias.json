@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-30T12:17:27.561160-04:00",
-  "hora": "12:17",
+  "updated": "2026-12-30T12:27:52.858000-04:00",
+  "hora": "12:27",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "vinicius",
+      "trafico": "100+",
+      "noticia": "LaLiga: Vinícius Faces New Drama at Real Madrid—Is His Future on the Line?",
+      "enlace": "https://en.albat.com/breaking/laliga-vinicius-faces-new-drama-at-real-madridis-his-future-on-the-line-20261228-0020.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgjh76CdFIXkrJZ2Ii6wxL13SVc4wzzubHonzF83A_SBuybKNhzbJTC5IF8vA"
+    },
     {
       "termino": "corrupción",
       "trafico": "100+",
@@ -15,9 +22,9 @@
     {
       "termino": "diogenes vinicius",
       "trafico": "200+",
-      "noticia": "Goleiro do Santos FC e esposa publicaram fotos em lancha antes de acidente em Búzios",
-      "enlace": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/30/goleiro-do-santos-fc-e-esposa-publicaram-fotos-em-lancha-antes-de-acidente-em-buzios.ghtml",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdIVm40udBi1U6ArxoxzsX3DDD5ExUCBekKI_2PLOTT6vRI8Qts3J0zedHdcs"
+      "noticia": "Goleiro Diógenes, do Santos, morre em acidente com lancha em Búzios",
+      "enlace": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/30/corpo-acidente-buzios.ghtml",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5QCnvOSSx9oR47oyNsRV3qnrC1Go_A26u1o_T3b8_BFumE5IAWnCld87Pqug"
     },
     {
       "termino": "escudo de las américas",
@@ -28,17 +35,17 @@
     },
     {
       "termino": "espacio aéreo",
-      "trafico": "500+",
-      "noticia": "Vuelos a Cuba previstos desde República Dominicana siguen en programación pese tensiones en la isla",
-      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
+      "trafico": "100+",
+      "noticia": "Trump advierte a Cuba que se reserva todas las opciones con respaldo de aliados regionales",
+      "enlace": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/29/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones/3761722",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShh9QiQ6fGwzQ0HyysCHs8Cp48TwVSgnhd2NKJjUh7YiC7QoDgRJX9jME3WDM"
     },
     {
       "termino": "actor",
       "trafico": "100+",
-      "noticia": "Original Doctor Doom Petitions for  Fantastic Four  Movie Release",
-      "enlace": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThqA0X8wd_EBAFsDFsk2zPjWCghipOWAnhAbsGn0d6otcuMhDdaqwBcLFA6AU"
+      "noticia": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
+      "enlace": "https://www.imdb.com/news/ni66171551/?ref_=nm_nwr_1",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU8mxenf6RTreBxzUNuvvtPqCtrv2EvHaTRLDwgP5a8prMQQd_QpuzBKSOn80"
     },
     {
       "termino": "subsidio",
@@ -67,13 +74,6 @@
       "noticia": "NBA: Houston Rockets at Los Angeles Lakers",
       "enlace": "https://www.reutersconnect.com/item/nba-houston-rockets-at-los-angeles-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODQ1NDE",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkAQ3l7_NvDKkTO_EGgDKViFI81CDKUTVLN0NWfQjOvmuG0BpCC36k8TL0UAk"
-    },
-    {
-      "termino": "kings - 76ers",
-      "trafico": "1000+",
-      "noticia": "LeBron James celebrates 42nd birthday as 76ers visit Suns",
-      "enlace": "https://www.cbssports.com/nba/news/lebron-james-celebrates-42nd-birthday-as-76ers-visit-suns/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
     }
   ]
 }
