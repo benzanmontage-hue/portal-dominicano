@@ -1,37 +1,44 @@
 {
-  "updated": "2026-12-30T12:07:00.829227-04:00",
-  "hora": "12:07",
+  "updated": "2026-12-30T12:17:27.561160-04:00",
+  "hora": "12:17",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "diogenes vinicius",
+      "termino": "corrupción",
       "trafico": "100+",
+      "noticia": "Ministerio Público acusa formalmente a Santiago Hazim y otros imputados en el caso Senasa",
+      "enlace": "https://www.diariolibre.com/actualidad/justicia/2026/12/29/depositan-acusacion-formal-contra-hazim-y-otros-por-el-caso-senasa/3761623",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSurbnt6LIxKf6qE3VJF-wgWMkcYyTBDuDpsxes7IvQpoOi0m6JPiP4psdx8rs"
+    },
+    {
+      "termino": "diogenes vinicius",
+      "trafico": "200+",
       "noticia": "Goleiro do Santos FC e esposa publicaram fotos em lancha antes de acidente em Búzios",
       "enlace": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/30/goleiro-do-santos-fc-e-esposa-publicaram-fotos-em-lancha-antes-de-acidente-em-buzios.ghtml",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdIVm40udBi1U6ArxoxzsX3DDD5ExUCBekKI_2PLOTT6vRI8Qts3J0zedHdcs"
     },
     {
       "termino": "escudo de las américas",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Trump invitó a sus aliados de América Latina a una cena en Florida. Solo algunos viajaron",
       "enlace": "https://cnnespanol.cnn.com/2026/12/29/latinoamerica/trump-ausencias-escudo-americas-cuba-orix",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHLdJ6CcmwCAnr8m9YMEqG357zeQ8_-jex3INb05a9xxGY83ScWb-ayWQ1zGM"
     },
     {
       "termino": "espacio aéreo",
-      "trafico": "100+",
-      "noticia": "Incertidumbre entre los estudiantes panameños en Cuba tras el ataque de EE. UU. a la isla",
-      "enlace": "https://www.diariolibre.com/mundo/america-latina/2026/12/29/panama-recomienda-evitar-viajes-no-esenciales-a-cuba/3761499",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0naOiPmqjKZjzyMks9rEnoLGRXZe4AQ7BqhodfUvsdsr3Hd6gDoTooPX83gw"
+      "trafico": "500+",
+      "noticia": "Vuelos a Cuba previstos desde República Dominicana siguen en programación pese tensiones en la isla",
+      "enlace": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_5WLI436_sK09bYU7_9WN75fltr7HCiGVY6g9BLv7vYQzMEKv-BdJ4KYM7tk"
     },
     {
       "termino": "actor",
       "trafico": "100+",
-      "noticia": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
-      "enlace": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMZ4PIoSt4hRS5N5oG_eP_xwklMSoI-_3WH707N9SX3B3tgPoniUpI2C5m8NU"
+      "noticia": "Original Doctor Doom Petitions for  Fantastic Four  Movie Release",
+      "enlace": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThqA0X8wd_EBAFsDFsk2zPjWCghipOWAnhAbsGn0d6otcuMhDdaqwBcLFA6AU"
     },
     {
       "termino": "subsidio",
@@ -66,13 +73,6 @@
       "trafico": "1000+",
       "noticia": "LeBron James celebrates 42nd birthday as 76ers visit Suns",
       "enlace": "https://www.cbssports.com/nba/news/lebron-james-celebrates-42nd-birthday-as-76ers-visit-suns/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
-    },
-    {
-      "termino": "mavericks - heat",
-      "trafico": "200+",
-      "noticia": "Cooper Flagg s 39-point triple-double leads Mavericks past Heat",
-      "enlace": "https://www.cbssports.com/nba/news/cooper-flaggs-39-point-triple-double-leads-mavericks-past-heat/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
     }
   ]
