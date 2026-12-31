@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T08:31:48.124691-04:00",
-  "hora": "08:31",
+  "updated": "2026-12-31T08:42:15.292114-04:00",
+  "hora": "08:42",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -13,6 +13,13 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1kCJyi81PED7j0Xl9sz8AiBOGSC_2FBZeoMLe9cHdA20xXLtAP4-omNlFYZ0"
     },
     {
+      "termino": "google",
+      "trafico": "100+",
+      "noticia": "Google says the Gemini hack was material. It hasn’t said why",
+      "enlace": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD7SNcpnt3qd_fGx_6PkSDw11Kw-zBt_NpzDNqLrwcUnwLp_EioYrMOaOrZW4"
+    },
+    {
       "termino": "karl-anthony towns",
       "trafico": "100+",
       "noticia": "Red-hot Devin Booker, Suns host Karl-Anthony Towns, Knicks",
@@ -22,9 +29,9 @@
     {
       "termino": "new year s eve",
       "trafico": "1000+",
-      "noticia": "Shiffrin claims 111th World Cup victory in Austria while Haaser wins men’s super-G in Italy",
-      "enlace": "https://apnews.com/article/skiing-world-cup-slalom-shiffrin-superg-haaser-3537bd3ea20d1661ed771aeb807cf9cb",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVKsKiefNRzBU60G4ee1vOY4hCjub4_n8dDjuwtQwbRDFeFxOmePJaoEgVTs8"
+      "noticia": "UPDATE: RTD and Molson Coors provide Zero Fare for New Year’s Eve to encourage safe celebrations",
+      "enlace": "https://www.rtd-denver.com/community/news/2026/update-rtd-and-molson-coors-provide-zero-fare-for-new-year-s-eve-to-encourage-safe-celebrations",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3GNbJZLXK6cJOlkRpvhmCZP4bqyo9a1kolTdotmLcVXJCHyDh0kiBCClRdx0"
     },
     {
       "termino": "malevy leons",
@@ -63,17 +70,10 @@
     },
     {
       "termino": "warriors - rockets",
-      "trafico": "2000+",
+      "trafico": "5000+",
       "noticia": "Bogdan Bogdanović scores 11 in Houston s NBA defeat",
       "enlace": "https://karlobag.eu/en/sports/bogdan-bogdanovic-scores-11-as-houston-loses-to-golden-state-after-a-dramatic-nb-8lru6/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT902p3MKB16KrFqfLtz_dxYdFEIAQQSntJi5GLW6DKuXTTG3Q3i1uWEpNcDfc"
-    },
-    {
-      "termino": "jazz - knicks",
-      "trafico": "500+",
-      "noticia": "NBA: New York Knicks at Utah Jazz",
-      "enlace": "https://www.reutersconnect.com/item/nba-new-york-knicks-at-utah-jazz/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODk2NTY",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7BWSFpvVlpMtfUAVI8wRawrcXbBukuThmRBlYUQbGiYO9VtSMFeL5ST5hyKQ"
     }
   ]
 }
