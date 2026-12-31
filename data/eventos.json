@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-30T20:55:37.738086-04:00",
-  "hora": "20:55",
+  "updated": "2026-12-30T21:06:01.877443-04:00",
+  "hora": "21:06",
   "fecha": "30/12/2026",
   "total": 12,
   "eventos": [
+    {
+      "titulo": "Shakira marca récord histórico con su gira mundial de conciertos - www.superregional.com",
+      "fuente": "www.superregional.com",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNW51ZkdRWE12MjRiQ2NER1h6dTdKZVdfNm84Rnc0Rkk5TWJ3cnJCU0NNRUk3cVNJWXp4OGVrSVE4RXVxendKWjc5SWR6UHJ2b3JLRVNyYWg2TVBWZVFIRHREd1pReGJ6SlNfQ010MFBSLXpOZWRvOGJUa0FueVAzMU1PZ3NZeXJJUXMzeUxPQVJwc2VxNjVRVzBLNTZwWEJXaXRqLUpB?oc=5",
+      "fecha": "Thu, 31 Dec 2026 01:00:24 GMT"
+    },
     {
       "titulo": "¿Ya tienes tus entradas? Estos son los conciertos que marcarán el ritmo del 2027 en RD - El Nacional — La voz de todos",
       "fuente": "El Nacional — La voz de todos",
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYWF4VThuRW14TUR6MmhQOHp0NUlpQjYzNDZOc083TENTTTJJQ0x1QjcySGoxMHBoZm1MMGszWGtvUDU1Zk93eHhqUzZZMF9OOS10YUJWNVVwSlgzQWtaYlV3c2dfZW5CeVg2NFZ0LUdBNWthbXk4OWxsMXJ4YVZDTUFWb1FCMnVIUDBNTFFBM0dON0FmUDdXX0VNeExkYlFkRlJFLW5xRlFmM1NOaTJpRHNpWnhZTVM1LVgwRWNIdW9LampKclHSAcsBQVVfeXFMUEhEWVBNWTNvclR1QTZveWVWNUFoVTE3dVU3RXZpOG9pVlU0T0RzR2ZZaFJCdEZLQUswRGl6UVBtR2lLTUtEbWEwcGhISWxKbXA3dHBpVEJNWUJGQnhZQmg5ZXU4MV9iTnNLT2UyNTQxeFNRWUJpTmRwTEVHaVZ2Nzk3VnI0TUw4ZTlhU3VxcjZGVVlIY1lsZGROY0tYUWsxR1hIZ0IzVEx4OENrZ3pPQlJhZ1FmX3g3TXpPZmNSdkxxbWNiS3otWVljX2M?oc=5",
       "fecha": "Wed, 30 Dec 2026 13:22:43 GMT"
-    },
-    {
-      "titulo": "República Dominicana prepara cartelera de conciertos internacionales para el año 2027 - www.superregional.com",
-      "fuente": "www.superregional.com",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXpodTZQV29OMTNyMUp1NXVwWVNmQXNMZ2ZoSGJtSGRCUG00bVdKZmpwWXJ3RVF4dF8wdGQ0TW1GSEplNXJVeExON0hQNkN1LW5EcWZWLUhJOXc5WHJkUDJWQ09TdnlDMy1hMUk1T2s4RV9SRmttTkVfZzJoRkRzMnFEZ3RIR1hsdld6U0VGN0lTeTl0NkdXT1Q0OU9iSDNwQWhhLXN0Q3lDQkZiTFNvNGlOY2Z0amxDdUFVWE9hWnJ5UQ?oc=5",
-      "fecha": "Sat, 26 Dec 2026 00:00:12 GMT"
     },
     {
       "titulo": "Tres escenarios ganan protagonismo en 2026 y amplían el mapa de conciertos en República Dominicana - El Nuevo Diario",
@@ -35,22 +35,10 @@
       "fecha": "Wed, 30 Dec 2026 15:47:33 GMT"
     },
     {
-      "titulo": "Karol G aplaza su concierto en República Dominicana y anuncia nueva fecha para abril de 2027 - El Universo",
-      "fuente": "El Universo",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUkNKWjNFLWVPVWJqRDhKekZuWVRtVUl1TVgtcGFDWUJsS2lVOEo3S0VPWU5ZMnpqR1hZQTdoQy1EeTVucnQ5TlZ0djlway1sRGVCRkplWV80NVFGT0g1azNoMFl3aXFSOUU3NVFuMndQUTZGSG5Db0pucTIwVk56eFZDeVM1aWtBV3JvWnkwaXlYdFdYSHJ1czBtNGpIVi1vbUk1bFJ5ZFJHS2h3azVXajFnaHFhNkE0VzRQNEhCQmNqU3k4aXZVNUhtZ0RqZC1kSUtGcmFUbVVmZkplYUo5anN30gH2AUFVX3lxTE5iNlBNSUtrZFFXeVowSFJWS3g1bm5WNDFlc0dSN1hnd3FoSHRRY18zUHoxWW9HSGttMzlTbnJqV3JWcFBNdFZ3U0o5Y1FYUHRiZEFDY1BnejBQWW9oS2hYMDNYUDdHT29nSS03YmpPRXRrVVE3UmVDWnl5cXlsUTJoTlNzZDU5dVJQZ3ROc2RzT1l2SXl0c0RuR2JNRE9tSWctMkJoMHdRUTlmejUzMGVYOV9qSkNOclh4cGRKMEZBald4czBFdThlUmg4clpWVi02MmtnTXc1U25nRnI3V0dDQ0ZvelVxWTVZUE4wZHF5UVZWdE1HUQ?oc=5",
-      "fecha": "Thu, 19 Nov 2026 08:00:00 GMT"
-    },
-    {
       "titulo": "Estos fueron los conciertos más importantes que marcaron los escenarios de RD en 2026 - El Dia.com.do",
       "fuente": "El Dia.com.do",
       "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGdpUzBXVVp6NnlTSzd5ZG1GbmhQTEVIdFpPRjRrZkp2enp0eE8xM1RhZmNVZHBNeTFXaHZUNHIxOHMtdmZ5S2JtcmVhbkJnVDc0S19HRUlJb2RPUm5mSmR1UjByVGpkZFI4QUpQLXJnLXNxU2NXc0ZEaWhZcTd3aUxyZzlZZExRaU1hdkNhQ2ROOVVRQ1RxQllHWU9fYnRLRlJwQU5rZDRFYTQ?oc=5",
       "fecha": "Fri, 25 Dec 2026 14:30:00 GMT"
-    },
-    {
-      "titulo": "Bad Bunny concluye histórica gira mundial con $467 millones: Aquí un desglose completo, en números - Billboard",
-      "fuente": "Billboard",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzhabV8wU3VweXZQZnhmQnp3VG90Zm9yRzhCTjRLV19XeDhiVDNnZE9wOThub3NGLW1uR0k5QzNrNmZvWmh6Z1p2NzZuRG85SVJSUnllN1AxM01BYjRYSy1mOS1FQWc0Y2xGbW93UjdOOFl1U211U0lNQXlLWm5FWjYwbTd4UVNYZDZPR05fdnoteFEwckE?oc=5",
-      "fecha": "Fri, 24 Jul 2026 07:00:00 GMT"
     },
     {
       "titulo": "De Ed Sheeran al Festival Presidente: los conciertos que pusieron a RD a vibrar en 2026 - El Nacional — La voz de todos",
@@ -71,10 +59,22 @@
       "fecha": "Sat, 12 Dec 2026 08:00:00 GMT"
     },
     {
-      "titulo": "Todo listo para el Desfile y Festival Dominicano en Boston este fin de semana - Telemundo Nueva Inglaterra",
-      "fuente": "Telemundo Nueva Inglaterra",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ0NPTURjVGw4LU1lb1FUVkhNcDBHRGpQYjRuMzJWenpmQ3owQ19CYW5jMzU0dnVrZVNKWnVQTk1OaDlRTmNQeFFQanBlRlQ5OGhUZi1oS2w3N0R3WjVUOGhhdW1rajN2ZlhSZlVFWnVpbnE5WTBhUDdqZTdjaHNqc1ZmQkN4UWw5U2ZLelRUMjBXRkVPaThGb0xKTnhqUk5sdm5OQm95alg3R01GOVU3aWJWaFNFSnREeTh0U056c2xXTWIwVWRYSU1zNXNEREJGZ3hwSldwWTlkZ19mZU5kcGZn0gHqAUFVX3lxTFBlMFY5UkNBUlpsLXVEeExmT1pvX0NsU19VZVRldUdNeFRKX1BqRjJkZFY3TDBtMVVCOE1vRXhpaEczM0s3WjhSREhoTnkxNlBoemdLVDJHSEp1WXNIOW11RFZ1ckVnYlRuUHJ5OXJ3R0RnbUtfMzBiM1pWVTkwWkN1eDdpMVE2RWJ0dWMtc014TzQydnBpaFU2RTZVVzN0MWJ5Y00wVUU5LV9PX1I1SUtuQ1ZDVk9oMUY0SVpYeTd3RmZaQk5mazRrMV9zSmxKcEhhc0R5TUgtSl8tUlZfQWZEUXgzVGptOEZ1Zw?oc=5",
-      "fecha": "Fri, 14 Aug 2026 07:00:00 GMT"
+      "titulo": "República Dominicana prepara cartelera de conciertos internacionales para el año 2027 - www.superregional.com",
+      "fuente": "www.superregional.com",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXpodTZQV29OMTNyMUp1NXVwWVNmQXNMZ2ZoSGJtSGRCUG00bVdKZmpwWXJ3RVF4dF8wdGQ0TW1GSEplNXJVeExON0hQNkN1LW5EcWZWLUhJOXc5WHJkUDJWQ09TdnlDMy1hMUk1T2s4RV9SRmttTkVfZzJoRkRzMnFEZ3RIR1hsdld6U0VGN0lTeTl0NkdXT1Q0OU9iSDNwQWhhLXN0Q3lDQkZiTFNvNGlOY2Z0amxDdUFVWE9hWnJ5UQ?oc=5",
+      "fecha": "Sat, 26 Dec 2026 00:00:12 GMT"
+    },
+    {
+      "titulo": "Karol G aplaza su concierto en República Dominicana y anuncia nueva fecha para abril de 2027 - El Universo",
+      "fuente": "El Universo",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUkNKWjNFLWVPVWJqRDhKekZuWVRtVUl1TVgtcGFDWUJsS2lVOEo3S0VPWU5ZMnpqR1hZQTdoQy1EeTVucnQ5TlZ0djlway1sRGVCRkplWV80NVFGT0g1azNoMFl3aXFSOUU3NVFuMndQUTZGSG5Db0pucTIwVk56eFZDeVM1aWtBV3JvWnkwaXlYdFdYSHJ1czBtNGpIVi1vbUk1bFJ5ZFJHS2h3azVXajFnaHFhNkE0VzRQNEhCQmNqU3k4aXZVNUhtZ0RqZC1kSUtGcmFUbVVmZkplYUo5anN30gH2AUFVX3lxTE5iNlBNSUtrZFFXeVowSFJWS3g1bm5WNDFlc0dSN1hnd3FoSHRRY18zUHoxWW9HSGttMzlTbnJqV3JWcFBNdFZ3U0o5Y1FYUHRiZEFDY1BnejBQWW9oS2hYMDNYUDdHT29nSS03YmpPRXRrVVE3UmVDWnl5cXlsUTJoTlNzZDU5dVJQZ3ROc2RzT1l2SXl0c0RuR2JNRE9tSWctMkJoMHdRUTlmejUzMGVYOV9qSkNOclh4cGRKMEZBald4czBFdThlUmg4clpWVi02MmtnTXc1U25nRnI3V0dDQ0ZvelVxWTVZUE4wZHF5UVZWdE1HUQ?oc=5",
+      "fecha": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "titulo": "Luis Miguel regresará a República Dominicana en octubre de 2027 con concierto en el Olímpico - Acento",
+      "fuente": "Acento",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYzJtQ0l4NTU3TEMwcnFrRXY1N0paXzlwRHlWclEzMXducnFzS0RXcl9IRmRLQzJCMVhsaklQUGxxZTIxbVgtLTZNZE5oclktT0xid1NBa2Vla1BNZ050eEc1cC00ZUZOd2pWZThmYTk3Zmt2N1N2N0hLSkR3T0lzbXdzeUpINWh6ZUZaNHVHVmtCbWhGZjBMRXlLOVlEd3BvWFl4akIxZ3RONVpaRWQ4cGlMSnRDOWdHYTJQVXhGSlUwZGgxdUg4WVZHX0RCRjdrTTh0UUlVOA?oc=5",
+      "fecha": "Mon, 07 Dec 2026 08:00:00 GMT"
     }
   ]
 }
