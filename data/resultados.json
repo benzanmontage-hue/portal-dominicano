@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T12:53:43.399388-04:00",
+  "updated": "2026-12-31T13:04:05.953522-04:00",
   "fecha": "31/12/2026",
-  "hora": "12:53",
+  "hora": "13:04",
   "total_juegos": 53,
   "juegos": [
     {
@@ -78,12 +78,12 @@
       "compania": "Loteria Real",
       "juego": "Loto Pool",
       "numeros": [
-        "53",
-        "59",
-        "44",
-        "67"
+        "83",
+        "98",
+        "91",
+        "13"
       ],
-      "fecha": "2026-12-30T04:00:00.000Z",
+      "fecha": "2026-12-31T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4c6"
     },
     {
@@ -116,11 +116,11 @@
       "compania": "Loteria Real",
       "juego": "Nueva Yol Real",
       "numeros": [
-        "24",
-        "70",
-        "73"
+        "18",
+        "91",
+        "31"
       ],
-      "fecha": "2026-12-30T04:00:00.000Z",
+      "fecha": "2026-12-31T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4cc"
     },
     {
@@ -139,11 +139,11 @@
       "compania": "Loteria Real",
       "juego": "Quiniela Real",
       "numeros": [
-        "02",
-        "22",
-        "53"
+        "81",
+        "29",
+        "31"
       ],
-      "fecha": "2026-12-30T04:00:00.000Z",
+      "fecha": "2026-12-31T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4ae"
     },
     {
@@ -169,9 +169,9 @@
       "compania": "Loteria Real",
       "juego": "Tu Fecha Real",
       "numeros": [
-        "01"
+        "17"
       ],
-      "fecha": "2026-12-30T04:00:00.000Z",
+      "fecha": "2026-12-31T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d4ba"
     },
     {
@@ -222,11 +222,11 @@
       "compania": "Anguila",
       "juego": "Anguila 1:00 PM",
       "numeros": [
-        "39",
-        "48",
-        "40"
+        "61",
+        "49",
+        "59"
       ],
-      "fecha": "2026-12-30T04:00:00.000Z",
+      "fecha": "2026-12-31T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d611"
     },
     {
@@ -355,12 +355,11 @@
       "compania": "Anguila",
       "juego": "La Cuarteta 1:00 PM",
       "numeros": [
-        "31",
-        "95",
-        "71",
-        "49"
+        "62",
+        "42",
+        "45"
       ],
-      "fecha": "2026-12-30T04:00:00.000Z",
+      "fecha": "2026-12-31T04:00:00.000Z",
       "game_id": "6966a6d3ea7015c3b8a3d623"
     },
     {
