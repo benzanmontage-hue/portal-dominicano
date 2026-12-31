@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-31T09:03:02.482041-04:00",
-  "hora": "09:03",
+  "updated": "2026-12-31T09:13:27.822626-04:00",
+  "hora": "09:13",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "frontier airlines",
+      "trafico": "100+",
+      "noticia": "Frontier Airlines Flight 2652 lands at LaGuardia after bomb threat",
+      "enlace": "https://abc7ny.com/post/frontier-airlines-flight-2652-lands-laguardia-bomb-threat/20205510/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWHgHWpcTO3fcys4fOHCe9MJyG5RUIGjgwJswJ5RK05_NV-sOu3a9z5uj1W6I"
+    },
     {
       "termino": "powerball",
       "trafico": "100+",
@@ -22,9 +29,9 @@
     {
       "termino": "karl-anthony towns",
       "trafico": "100+",
-      "noticia": "Red-hot Devin Booker, Suns host Karl-Anthony Towns, Knicks",
-      "enlace": "https://www.cbssports.com/nba/news/red-hot-devin-booker-suns-host-karl-anthony-towns-knicks/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyASwozQ1V9vE2HUG5dN6JL6D3r68XIVPp9tbv2K3FbkSzYCbBaCb1RVrHV1E"
+      "noticia": "Karl-Anthony Towns poised to end Knicks’ 73-year rebounding title drought",
+      "enlace": "https://dailyknicks.com/karl-towns-end-knicks-73-year-rebounding-drought",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFQFnqDpGjB0HD0xyQ6W9rt9LqUhkkz8sDrzbtmVHxeFXGwHILIDrr0urfrlY"
     },
     {
       "termino": "new year s eve",
@@ -67,13 +74,6 @@
       "noticia": "Águilas apalean al Licey para sumar su primer triunfo del round robin",
       "enlace": "https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNYNZvUcHCl_X-iDGo4NBZC1EkKfUNFJmjVQpvxmFSGZgG07duz2f2oHFKPQ"
-    },
-    {
-      "termino": "warriors - rockets",
-      "trafico": "5000+",
-      "noticia": "Bogdan Bogdanović scores 11 in Houston s NBA defeat",
-      "enlace": "https://karlobag.eu/en/sports/bogdan-bogdanovic-scores-11-as-houston-loses-to-golden-state-after-a-dramatic-nb-8lru6/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT902p3MKB16KrFqfLtz_dxYdFEIAQQSntJi5GLW6DKuXTTG3Q3i1uWEpNcDfc"
     }
   ]
 }
