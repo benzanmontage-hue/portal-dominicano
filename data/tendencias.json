@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-30T23:22:17.778209-04:00",
-  "hora": "23:22",
+  "updated": "2026-12-30T23:32:58.966067-04:00",
+  "hora": "23:32",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "licey",
+      "trafico": "100+",
+      "noticia": "Águilas apalean al Licey para sumar su primer triunfo del round robin",
+      "enlace": "https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNYNZvUcHCl_X-iDGo4NBZC1EkKfUNFJmjVQpvxmFSGZgG07duz2f2oHFKPQ"
+    },
+    {
       "termino": "warriors - rockets",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Short-handed Warriors host Rockets after Anthony Davis trade",
       "enlace": "https://www.cbssports.com/nba/news/short-handed-warriors-host-rockets-after-anthony-davis-trade/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
@@ -22,15 +29,15 @@
     {
       "termino": "aguilas cibaeñas",
       "trafico": "200+",
-      "noticia": "Águilas apalean al Licey para sumar su primer triunfo del round robin",
-      "enlace": "https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNYNZvUcHCl_X-iDGo4NBZC1EkKfUNFJmjVQpvxmFSGZgG07duz2f2oHFKPQ"
+      "noticia": "LIDOM: ¿Qué hemos aprendido en el inicio del Round Robin?",
+      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17684997/lidom-ensenanzas-del-inicio-del-round-robin-2026",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyUWU0e0sGHd9-ZT43KPWX9YRZ55nNFV0VyGORhk7p9I5McFC-V1aGcGHfYGE"
     },
     {
       "termino": "suns - 76ers",
       "trafico": "500+",
-      "noticia": "[#!LIVESTREAMs!]™Philadelphia 76ers vs Phoenix Suns Live FREE NBA Match In 31 December 2026",
-      "enlace": "https://steady.page/en/allsportsneworks/posts/7592319c-4c36-473d-8797-f5245b0030e0",
+      "noticia": "【SUNS VS SIXERS】++ Philadelphia vs Phoenix: Full NBA Match Report and Game Highlights",
+      "enlace": "https://steady.page/en/sports-guru1/posts/f3d1314a-51b5-40d1-a27a-460bdd424198",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI"
     },
     {
@@ -67,13 +74,6 @@
       "noticia": "Los herederos europeos 2026 completan su formación: Leonor se sitúa en el mapa de las futuras reinas",
       "enlace": "https://www.moncloa.com/2026/12/29/herederos-europeos-2026-formacion-leonor-3496193/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIsFNvmFFB48V2ZnJE73S1xNwHSjDmvL6eIZjoDQa2ohpjnn5QQbXti-HFmFs"
-    },
-    {
-      "termino": "pistons - pelicans",
-      "trafico": "200+",
-      "noticia": "Pistons dominate third quarter, hand Pelicans ninth straight loss",
-      "enlace": "https://www.cbssports.com/nba/news/pistons-dominate-third-quarter-hand-pelicans-ninth-straight-loss/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
     }
   ]
 }
