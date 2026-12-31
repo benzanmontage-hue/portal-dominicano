@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-31T00:55:37.449018-04:00",
-  "hora": "00:55",
+  "updated": "2026-12-31T07:06:45.644104-04:00",
+  "hora": "07:06",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "new year s eve",
+      "termino": "google",
       "trafico": "200+",
-      "noticia": "Times Square gets early taste of New Year s Eve with help from Ryan Seacrest, Rita Ora",
-      "enlace": "https://abc7.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTifF7htM-0UdZZUkXYrr7TDbG_l0a2_8MOclBMUaoKINblyJ2pWtpJPmIMrCA"
+      "noticia": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "enlace": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1qYzAk0t5ZPvOd4xLzooiEvJpxJ5FcTF67ZRVRDLqopc4Sz-VomX5Ubpbdz8"
+    },
+    {
+      "termino": "new year s eve",
+      "trafico": "500+",
+      "noticia": "Dry stretch with close to seasonable temperatures",
+      "enlace": "https://spectrumnewsnecn.com/necn/new-england/news/2026/12/30/newyearseve-newengland-weather-",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLVNnYNxOOMV6cf26L0cgjBUg9EvuNbe3lTTqQPAsxn8XOV28tAitlJQtGSBc"
     },
     {
       "termino": "malevy leons",
@@ -20,6 +27,13 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc4nN4xg5xUOoZWVAZG71YQmT7UBIKHwBdNjGswK7bjSShwwnacaAowX8_bJA"
     },
     {
+      "termino": "yaxel lendeborg",
+      "trafico": "500+",
+      "noticia": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
+      "enlace": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
+    },
+    {
       "termino": "tabla de posiciones",
       "trafico": "500+",
       "noticia": "LIDOM: ¿Qué hemos aprendido en el inicio del Round Robin?",
@@ -27,22 +41,8 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyUWU0e0sGHd9-ZT43KPWX9YRZ55nNFV0VyGORhk7p9I5McFC-V1aGcGHfYGE"
     },
     {
-      "termino": "lidom",
-      "trafico": "1000+",
-      "noticia": "Boston Red Sox: Checking In on Triston Casas’ Performance in LIDOM Round Robin Play",
-      "enlace": "https://sports.yahoo.com/mlb/articles/boston-red-sox-checking-triston-203958893.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-EtOz5DvunIjZitIM19aAs6ur3Uf-DkXw3ZW1tXbANKGDxWCusgs__TOht3w"
-    },
-    {
-      "termino": "yaxel lendeborg",
-      "trafico": "100+",
-      "noticia": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
-      "enlace": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
-    },
-    {
       "termino": "resultados lidom",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Águilas apalean al Licey para sumar su primer triunfo del round robin",
       "enlace": "https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNYNZvUcHCl_X-iDGo4NBZC1EkKfUNFJmjVQpvxmFSGZgG07duz2f2oHFKPQ"
@@ -50,30 +50,30 @@
     {
       "termino": "licey",
       "trafico": "200+",
-      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
-      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
+      "noticia": "Boston Red Sox: Checking In on Triston Casas’ Performance in LIDOM Round Robin Play",
+      "enlace": "https://sports.yahoo.com/mlb/articles/boston-red-sox-checking-triston-203958893.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-EtOz5DvunIjZitIM19aAs6ur3Uf-DkXw3ZW1tXbANKGDxWCusgs__TOht3w"
     },
     {
       "termino": "warriors - rockets",
       "trafico": "2000+",
-      "noticia": "【NBA ACTION】++ Golden State vs Houston: Latest Scores, Game Story and Basketball Updates",
-      "enlace": "https://steady.page/en/live-sports-tv/posts/e8149122-9700-4d9c-b07f-2df8aa533944",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2SHw-bIwX8dRrwWuAZyj5V1D3H8AiidK7Wq6VGzSPjptxT2cFBRW6lgDhkhM"
+      "noticia": "Bogdan Bogdanović scores 11 in Houston s NBA defeat",
+      "enlace": "https://karlobag.eu/en/sports/bogdan-bogdanovic-scores-11-as-houston-loses-to-golden-state-after-a-dramatic-nb-8lru6/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT902p3MKB16KrFqfLtz_dxYdFEIAQQSntJi5GLW6DKuXTTG3Q3i1uWEpNcDfc"
     },
     {
       "termino": "jazz - knicks",
       "trafico": "500+",
-      "noticia": "Knicks look to avenge loss to Jazz as six-game trip begins",
-      "enlace": "https://www.cbssports.com/nba/news/knicks-look-to-avenge-loss-to-jazz-as-six-game-trip-begins/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
+      "noticia": "Karl-Anthony Towns sparks late run as Knicks edge Jazz 115-111",
+      "enlace": "https://www.cbssports.com/nba/news/karl-anthony-towns-sparks-late-run-as-knicks-edge-jazz-115-111/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyASwozQ1V9vE2HUG5dN6JL6D3r68XIVPp9tbv2K3FbkSzYCbBaCb1RVrHV1E"
     },
     {
-      "termino": "suns - 76ers",
-      "trafico": "1000+",
-      "noticia": "【SUNS VS SIXERS】++ Philadelphia vs Phoenix: Full NBA Match Report and Game Highlights",
-      "enlace": "https://steady.page/en/sports-guru1/posts/f3d1314a-51b5-40d1-a27a-460bdd424198",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI"
+      "termino": "aguilas cibaeñas",
+      "trafico": "200+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     }
   ]
 }
