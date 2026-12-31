@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T11:29:16.769863-04:00",
-  "hora": "11:29",
+  "updated": "2026-12-31T11:39:41.380972-04:00",
+  "hora": "11:39",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -56,10 +56,17 @@
     },
     {
       "termino": "yaxel lendeborg",
-      "trafico": "500+",
+      "trafico": "200+",
       "noticia": "Reports: Wizards trade Anthony Davis to Warriors",
       "enlace": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvKNrfTQfWOjWF9Hpafkp5z9mDGlFx_9WBZtpJg62ca9SvKKy-3u007c4xRtM"
+    },
+    {
+      "termino": "lidom",
+      "trafico": "2000+",
+      "noticia": "LIDOM: Aguilas, Estrellas Both 3-1 As Round Robin Hits First Off Day; Licey In Freefall",
+      "enlace": "https://www.worldbaseball.com/news/lidom-aguilas-estrellas-both-3-1-as-round-robin-hits-first-off-day-licey-in-free-mybkurup",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkGpz87n9aWeMj0aCeFlUogP5h9KrOwUVtVbGc02DCgrsCrG8FbDTkuDCEBHA"
     },
     {
       "termino": "tabla de posiciones",
@@ -67,13 +74,6 @@
       "noticia": "LIDOM: ¿Qué hemos aprendido en el inicio del Round Robin?",
       "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17684997/lidom-ensenanzas-del-inicio-del-round-robin-2026",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyUWU0e0sGHd9-ZT43KPWX9YRZ55nNFV0VyGORhk7p9I5McFC-V1aGcGHfYGE"
-    },
-    {
-      "termino": "resultados lidom",
-      "trafico": "2000+",
-      "noticia": "Águilas apalean al Licey para sumar su primer triunfo del round robin",
-      "enlace": "https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNYNZvUcHCl_X-iDGo4NBZC1EkKfUNFJmjVQpvxmFSGZgG07duz2f2oHFKPQ"
     }
   ]
 }
