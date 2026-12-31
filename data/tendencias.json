@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-30T21:05:57.868467-04:00",
-  "hora": "21:05",
+  "updated": "2026-12-30T21:16:23.225449-04:00",
+  "hora": "21:16",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "raptors - wizards",
+      "trafico": "100+",
+      "noticia": "Wizards visit Raptors after reported Anthony Davis trade",
+      "enlace": "https://www.cbssports.com/nba/news/wizards-visit-raptors-after-reported-anthony-davis-trade/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
+    },
     {
       "termino": "leonor de borbón",
       "trafico": "100+",
@@ -18,13 +25,6 @@
       "noticia": "Licensable picture: People gather outside of City Hall for the “Stop the war on Cuba” protest on Wednesday, Dec. 30, 2026, in Cincinnati. President",
       "enlace": "https://www.reutersconnect.com/item/people-gather-outside-of-city-hall-for-the-stop-the-war-on-cuba-protest-on-wednesday-dec-30-2026-in-cincinnati-president/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODgyODg",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqJQawipQE1fkJN2zCf_WjNw853BBIu8jKHv9WkKRV5_D1Ous-f6ecE6Meeu8"
-    },
-    {
-      "termino": "posiciones de aston villa contra liverpool fc",
-      "trafico": "2000+",
-      "noticia": "Aston Villa vs Liverpool: Visitors storm back to win 5-2",
-      "enlace": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWP5Hn_WasHYBrvU9z-zWccEfx-_jgzJqX8iUKamup6OjTaBONW0Q6t2_GbaE"
     },
     {
       "termino": "estados unidos",
@@ -50,9 +50,9 @@
     {
       "termino": "ipswich - chelsea",
       "trafico": "200+",
-      "noticia": "Ipswich Town vs Chelsea: Premier League preview, team news, stats   head-to-head",
+      "noticia": "Ipswich 0-4 Chelsea: Moises Caicedo scores twice as Chelsea win first Premier League game at Portman Road",
       "enlace": "https://www.bbc.com/sport/football/live/cwq662m0lmplt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQX_W53lJcWAkp1s5-g96GJ1jp2JLfFU4lZYFc2WXJWsCPQE42sheN_sw0iXGU"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSax_UCpjsvziCiX7FdkAqZaJZSjEI8_4fSPNDsbiQpODi-0vSGaV4djg4cofE"
     },
     {
       "termino": "senasa",
@@ -62,18 +62,18 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSurbnt6LIxKf6qE3VJF-wgWMkcYyTBDuDpsxes7IvQpoOi0m6JPiP4psdx8rs"
     },
     {
-      "termino": "familia real",
-      "trafico": "500+",
-      "noticia": "El príncipe Harry revela el incómodo ritual que vivían los adultos de la familia real en Balmoral y que él llamaba  la mazmorra de las cenas",
-      "enlace": "https://www.hola.com/realeza/casa_inglesa/20261229943491/el-principe-harry-revela-el-incomodo-ritual-que-vivian-los-adultos-de-la-familia-real-en-balmoral/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHL0g16yXtUvYtJpuaO7X6iPmQYHGcgYb6yzydpdqfRtz6IR72pnemrbeXvTM"
+      "termino": "aston villa - liverpool",
+      "trafico": "2000+",
+      "noticia": "Federico Chiesa provides  energy  for Liverpool s historic comeback win at Villa",
+      "enlace": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ8mSujBgw5xBnTVjaESy_yBBboxgUTN6x2S1JXyICq5ztjTg7sOITCYHOVxs"
     },
     {
-      "termino": "fulham - arsenal",
-      "trafico": "1000+",
+      "termino": "man utd – sunderland",
+      "trafico": "200+",
       "noticia": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
       "enlace": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0SB58V0xk-MhH8C_TTyfC0ebed2kGZP9ukzeqGaBu3EEFbHj5ZO2Tt8jWzRg"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR266-0WMKMShSNHL-YYpLglDAKuFvWS0SzpNwd8qO-a_Gzb7CirLm9EobWsmo"
     }
   ]
 }
