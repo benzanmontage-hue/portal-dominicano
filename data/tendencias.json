@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-31T07:39:42.210899-04:00",
-  "hora": "07:39",
+  "updated": "2026-12-31T07:50:08.495209-04:00",
+  "hora": "07:50",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "karl-anthony towns",
+      "trafico": "100+",
+      "noticia": "Red-hot Devin Booker, Suns host Karl-Anthony Towns, Knicks",
+      "enlace": "https://www.cbssports.com/nba/news/red-hot-devin-booker-suns-host-karl-anthony-towns-knicks/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyASwozQ1V9vE2HUG5dN6JL6D3r68XIVPp9tbv2K3FbkSzYCbBaCb1RVrHV1E"
+    },
+    {
       "termino": "new year s eve",
       "trafico": "500+",
-      "noticia": "Three bottles, 10 cocktails: The real secret to stress-free New Year’s Eve hosting",
-      "enlace": "https://www.independent.co.uk/life-style/food-and-drink/features/new-years-eve-cocktails-capsule-bar-john-gregory-smith-b3110256.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSISxMGXm0povF0mXD0TdZ6XxhCKQr8i3ly9IW_ufW-nXx8BoYKvaxAdFU29EU"
+      "noticia": "How to safely open a champagne bottle",
+      "enlace": "https://www.cnn.com/2026/12/31/health/champagne-bottle-cork-eye-injury-prevention-wellness",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-39cT0cJx0TrLEQbF1qa0FgUv_Z4wOpxhQ3XVSLkqiWPgqt7vSLsI-5OvPA8"
     },
     {
       "termino": "malevy leons",
@@ -67,13 +74,6 @@
       "noticia": "",
       "enlace": "",
       "imagen": ""
-    },
-    {
-      "termino": "suns - 76ers",
-      "trafico": "1000+",
-      "noticia": "Philadelphia 76ers vs. Phoenix Suns Live Score and Stats - December 30, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261230_PHI@PHO/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF9eC8-UaTgGAqwQpjF9PI9LsjPXL5V880LJjGFLzFwP-Sjn_VkD31jipMd9U"
     }
   ]
 }
