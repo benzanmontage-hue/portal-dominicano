@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30T23:32:58.966067-04:00",
-  "hora": "23:32",
+  "updated": "2026-12-30T23:43:18.075985-04:00",
+  "hora": "23:43",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "licey",
-      "trafico": "100+",
+      "termino": "resultados lidom",
+      "trafico": "500+",
       "noticia": "Águilas apalean al Licey para sumar su primer triunfo del round robin",
       "enlace": "https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNYNZvUcHCl_X-iDGo4NBZC1EkKfUNFJmjVQpvxmFSGZgG07duz2f2oHFKPQ"
@@ -27,17 +27,10 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
     },
     {
-      "termino": "aguilas cibaeñas",
-      "trafico": "200+",
-      "noticia": "LIDOM: ¿Qué hemos aprendido en el inicio del Round Robin?",
-      "enlace": "https://espndeportes.espn.com/beisbol/beisbolinvernal/nota/_/id/17684997/lidom-ensenanzas-del-inicio-del-round-robin-2026",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyUWU0e0sGHd9-ZT43KPWX9YRZ55nNFV0VyGORhk7p9I5McFC-V1aGcGHfYGE"
-    },
-    {
       "termino": "suns - 76ers",
       "trafico": "500+",
-      "noticia": "【SUNS VS SIXERS】++ Philadelphia vs Phoenix: Full NBA Match Report and Game Highlights",
-      "enlace": "https://steady.page/en/sports-guru1/posts/f3d1314a-51b5-40d1-a27a-460bdd424198",
+      "noticia": "[#!LIVESTREAMs!]™Philadelphia 76ers vs Phoenix Suns Live FREE NBA Match In 31 December 2026",
+      "enlace": "https://steady.page/en/allsportsneworks/posts/7592319c-4c36-473d-8797-f5245b0030e0",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI"
     },
     {
@@ -64,9 +57,9 @@
     {
       "termino": "raptors - wizards",
       "trafico": "200+",
-      "noticia": "Wizards visit Raptors after reported Anthony Davis trade",
-      "enlace": "https://www.cbssports.com/nba/news/wizards-visit-raptors-after-reported-anthony-davis-trade/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
+      "noticia": "RJ Barrett stays hot with 35 points, leads Raptors past Wizards",
+      "enlace": "https://www.cbssports.com/nba/news/rj-barrett-stays-hot-with-35-points-leads-raptors-past-wizards/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
     },
     {
       "termino": "leonor de borbón",
@@ -74,6 +67,13 @@
       "noticia": "Los herederos europeos 2026 completan su formación: Leonor se sitúa en el mapa de las futuras reinas",
       "enlace": "https://www.moncloa.com/2026/12/29/herederos-europeos-2026-formacion-leonor-3496193/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIsFNvmFFB48V2ZnJE73S1xNwHSjDmvL6eIZjoDQa2ohpjnn5QQbXti-HFmFs"
+    },
+    {
+      "termino": "pistons - pelicans",
+      "trafico": "200+",
+      "noticia": "NBA: New Orleans Pelicans at Detroit Pistons",
+      "enlace": "https://www.reutersconnect.com/item/nba-new-orleans-pelicans-at-detroit-pistons/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODgxNTM",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSki_-iLB_S5a0ULcca-ZkVfkRU_60mj4UU1i2G-M7IhgztfvDgtWHWp8fguTc"
     }
   ]
 }
