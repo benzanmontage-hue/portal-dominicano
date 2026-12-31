@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-31T15:18:57.297983-04:00",
-  "hora": "15:18",
+  "updated": "2026-12-31T15:29:19.131118-04:00",
+  "hora": "15:29",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "florida",
+      "trafico": "100+",
+      "noticia": "Okeechobee County addresses county consolidation proposal",
+      "enlace": "https://www.lakeonews.com/stories/okeechobee-county-addresses-county-consolidation-in-2027-legislative-priorities,90123",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAyDujiy3iDojFiLhQe9Sz63S81bP_Eyzfnq-neisMSIR3OuNANDFhFlhcIu0"
+    },
     {
       "termino": "hornets - spurs",
       "trafico": "1000+",
@@ -55,25 +62,18 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKJfIxzkeFGkFe3FA1IojXQvRN3UiBEXJAkDiQ81Y26IZWbLS90UKOYHYx4aE"
     },
     {
+      "termino": "miles bridges",
+      "trafico": "200+",
+      "noticia": "Is Miles Bridges making Dillon Brooks expendable?",
+      "enlace": "https://www.brightsideofthesun.com/suns-analysis/117009/miles-bridges-dillon-brooks-trade-rumors-contract-extension-february-deadline-roster-redundancy",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk6gl6tzdVcZFTQSNN5_hm7efEA37EbhfXMMGXUS9QCIKuTnLhRdLhKcUHbso"
+    },
+    {
       "termino": "new year s eve",
       "trafico": "2000+",
       "noticia": "Inside Anderson Cooper and Andy Cohen’s Decades-Long Friendship (Including Collabing on New Year’s Eve Live",
       "enlace": "https://people.com/inside-anderson-cooper-andy-cohen-friendship-12428698",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReaeKMPrxfufvcBM5QY_vhfw4yxmMUxc0naUSU56ahQiCy9omyNuUEUzHKDnA"
-    },
-    {
-      "termino": "malevy leons",
-      "trafico": "200+",
-      "noticia": "Forward Malevy Leons describes Warriors team without Draymond Green as surreal",
-      "enlace": "https://www.nbcsportsbayarea.com/video/nba/golden-state-warriors/malevy-leons-press-conference-watch-draymond-green/1992164/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7VLf8jCXGEqyJHUgRcnMcm6N84DyEFvwxRRpBMo14XUklT2kMoVi_hFDT-4"
-    },
-    {
-      "termino": "yaxel lendeborg",
-      "trafico": "200+",
-      "noticia": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
-      "enlace": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBZtNFrWxpMdoXbMc9wGZ-jCLb8hI-YULltqpsiTboRlQl9vr5H5HtEFdrAmE"
     }
   ]
 }
