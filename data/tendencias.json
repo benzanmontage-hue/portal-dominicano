@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-30T20:13:54.352983-04:00",
-  "hora": "20:13",
+  "updated": "2026-12-30T20:24:18.616086-04:00",
+  "hora": "20:24",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "pistons - pelicans",
+      "trafico": "200+",
+      "noticia": "Pistons seek third straight win as reeling Pelicans visit",
+      "enlace": "https://www.cbssports.com/nba/news/pistons-seek-third-straight-win-as-reeling-pelicans-visit/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
+    },
     {
       "termino": "posiciones de aston villa contra liverpool fc",
       "trafico": "1000+",
@@ -67,13 +74,6 @@
       "noticia": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
       "enlace": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR266-0WMKMShSNHL-YYpLglDAKuFvWS0SzpNwd8qO-a_Gzb7CirLm9EobWsmo"
-    },
-    {
-      "termino": "resultados de loteria",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
     }
   ]
 }
