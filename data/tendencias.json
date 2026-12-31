@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-31T18:16:26.611282-04:00",
-  "hora": "18:16",
+  "updated": "2026-12-31T18:26:48.610132-04:00",
+  "hora": "18:26",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "haití",
+      "trafico": "200+",
+      "noticia": "Al menos 300 muertos por la escalada de violencia en Haití: “Muchos no pueden salir por temor a palizas o ser asesinados”",
+      "enlace": "https://elpais.com/america/2026-12-18/al-menos-300-muertos-por-la-escalada-de-violencia-en-haiti-muchos-no-pueden-salir-por-temor-a-palizas-o-ser-asesinados.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPTAZjTZmnOsEukZvcRkNkxHvTyHN0GlYKQGs7zWolLkoKhP46abYgSxIdM68"
+    },
     {
       "termino": "timberwolves - nuggets",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "florida",
       "trafico": "100+",
-      "noticia": "Steven Sipple: Nebraska rally produces memorable day -- and monster win for program",
-      "enlace": "https://www.on3.com/teams/nebraska-cornhuskers/news/steven-sipple-nebraska-rally-produces-memorable-day-and-monster-win-for-program/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcvrtl3pn8xalwP8eDfzzCR8pv-Y6sJYaqnaLoYuHNCReu77PBUM0D_oVNOu8"
+      "noticia": "10 Best Small Towns in Florida With Mom-and-Pop Businesses, Quiet Shorelines, and Laid-back Vibes",
+      "enlace": "https://www.travelandleisure.com/trip-ideas-best-small-towns-florida-12338512",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQsmpozfbbJNqFRdbkNOOtSvlEoqD22JM7w_M8sWIdJt8L43WIj_s87h3onrg"
     },
     {
       "termino": "hornets - spurs",
@@ -67,13 +74,6 @@
       "noticia": "Google says the Gemini hack was material. It hasn’t said why",
       "enlace": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD7SNcpnt3qd_fGx_6PkSDw11Kw-zBt_NpzDNqLrwcUnwLp_EioYrMOaOrZW4"
-    },
-    {
-      "termino": "karl-anthony towns",
-      "trafico": "100+",
-      "noticia": "Is Josh Hart next for a Knicks extension? ‘Hopefully, we can figure something out’ - The Athletic",
-      "enlace": "https://www.nytimes.com/athletic/7892705/2026/12/27/knicks-josh-hart-contract-extension-nba/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr3pRcI2kQypd8ORLc0LKeq0u2O8_Zsn9HBQCd4qvkHLiSjl9sHq5rjVItURE"
     }
   ]
 }
