@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T08:21:23.256359-04:00",
-  "hora": "08:21",
+  "updated": "2026-12-31T08:31:48.124691-04:00",
+  "hora": "08:31",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -41,13 +41,6 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
     },
     {
-      "termino": "lidom",
-      "trafico": "2000+",
-      "noticia": "Boston Red Sox: Checking In on Triston Casas’ Performance in LIDOM Round Robin Play",
-      "enlace": "https://sports.yahoo.com/mlb/articles/boston-red-sox-checking-triston-203958893.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-EtOz5DvunIjZitIM19aAs6ur3Uf-DkXw3ZW1tXbANKGDxWCusgs__TOht3w"
-    },
-    {
       "termino": "tabla de posiciones",
       "trafico": "500+",
       "noticia": "LIDOM: ¿Qué hemos aprendido en el inicio del Round Robin?",
@@ -56,10 +49,17 @@
     },
     {
       "termino": "resultados lidom",
-      "trafico": "1000+",
+      "trafico": "2000+",
       "noticia": "Águilas apalean al Licey para sumar su primer triunfo del round robin",
       "enlace": "https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNYNZvUcHCl_X-iDGo4NBZC1EkKfUNFJmjVQpvxmFSGZgG07duz2f2oHFKPQ"
+    },
+    {
+      "termino": "licey",
+      "trafico": "200+",
+      "noticia": "Boston Red Sox: Checking In on Triston Casas’ Performance in LIDOM Round Robin Play",
+      "enlace": "https://sports.yahoo.com/mlb/articles/boston-red-sox-checking-triston-203958893.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-EtOz5DvunIjZitIM19aAs6ur3Uf-DkXw3ZW1tXbANKGDxWCusgs__TOht3w"
     },
     {
       "termino": "warriors - rockets",
