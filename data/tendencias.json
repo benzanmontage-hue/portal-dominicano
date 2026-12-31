@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30T22:51:20.171790-04:00",
-  "hora": "22:51",
+  "updated": "2026-12-30T23:01:40.636310-04:00",
+  "hora": "23:01",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "warriors - rockets",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Short-handed Warriors host Rockets after Anthony Davis trade",
       "enlace": "https://www.cbssports.com/nba/news/short-handed-warriors-host-rockets-after-anthony-davis-trade/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
@@ -48,6 +48,13 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
     },
     {
+      "termino": "miguel díaz-canel",
+      "trafico": "100+",
+      "noticia": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+      "enlace": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Sb72zqbpdy2OoTZXZSRNIgQvN2PMgdnB2FGLpbQLZdkFZYj6DP3_WHbxrZo"
+    },
+    {
       "termino": "raptors - wizards",
       "trafico": "200+",
       "noticia": "Wizards visit Raptors after reported Anthony Davis trade",
@@ -67,13 +74,6 @@
       "noticia": "Pistons seek third straight win as reeling Pelicans visit",
       "enlace": "https://www.cbssports.com/nba/news/pistons-seek-third-straight-win-as-reeling-pelicans-visit/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
-    },
-    {
-      "termino": "estados unidos",
-      "trafico": "500+",
-      "noticia": "Trump sends formal war powers notification on Cuba to Congress",
-      "enlace": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb-geSG-R8sNhMndPcOknupdLikDGYZHBLzKzOtJ5JPZUDsmEZhtBzf_BUMuw"
     }
   ]
 }
