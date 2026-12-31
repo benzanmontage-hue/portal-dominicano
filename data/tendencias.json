@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-30T22:30:38.318042-04:00",
-  "hora": "22:30",
+  "updated": "2026-12-30T22:40:59.902192-04:00",
+  "hora": "22:40",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "warriors - rockets",
+      "trafico": "200+",
+      "noticia": "Short-handed Warriors host Rockets after Anthony Davis trade",
+      "enlace": "https://www.cbssports.com/nba/news/short-handed-warriors-host-rockets-after-anthony-davis-trade/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
+    },
+    {
+      "termino": "jazz - knicks",
+      "trafico": "200+",
+      "noticia": "Knicks look to avenge loss to Jazz as six-game trip begins",
+      "enlace": "https://www.cbssports.com/nba/news/knicks-look-to-avenge-loss-to-jazz-as-six-game-trip-begins/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
+    },
     {
       "termino": "aguilas cibaeñas",
       "trafico": "100+",
@@ -15,8 +29,8 @@
     {
       "termino": "suns - 76ers",
       "trafico": "200+",
-      "noticia": "WATCH Philadelphia 76ers vs Phoenix Suns LIVE, Score Updates, Stats and NBA Play-by-Play",
-      "enlace": "https://steady.page/en/allsportsneworks/posts/97040314-9267-4b0c-8189-1871d278551b",
+      "noticia": "[#!LIVESTREAMs!]™Philadelphia 76ers vs Phoenix Suns Live FREE NBA Match In 31 December 2026",
+      "enlace": "https://steady.page/en/allsportsneworks/posts/7592319c-4c36-473d-8797-f5245b0030e0",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI"
     },
     {
@@ -60,20 +74,6 @@
       "noticia": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
       "enlace": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Sb72zqbpdy2OoTZXZSRNIgQvN2PMgdnB2FGLpbQLZdkFZYj6DP3_WHbxrZo"
-    },
-    {
-      "termino": "anthropic",
-      "trafico": "100+",
-      "noticia": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-      "enlace": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfHSlhrtSFdHjKhvLJmbksfEXCeSIdiAuoMnwWz6codA5P_-C0KsaHfqD_fVI"
-    },
-    {
-      "termino": "newcastle - nottingham forest",
-      "trafico": "100+",
-      "noticia": "Who Won Newcastle vs Nottm Forest? 2-2 Draw as Forest Fight Back From Two Goals Down",
-      "enlace": "https://aroundprague.cz/en/news/sport/who-won-newcastle-vs-nottm-forest-2-2-draw-as-forest-fight-back-from-two-goals",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYGRQQE0d6SRRaybwjNukCVfi3QV82HL9OFP9Ot67ob85-gDP8rALAnqLidsE"
     }
   ]
 }
