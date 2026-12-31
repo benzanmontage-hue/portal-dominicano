@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-31T00:24:35.026449-04:00",
-  "hora": "00:24",
+  "updated": "2026-12-31T00:34:54.704033-04:00",
+  "hora": "00:34",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "malevy leons",
+      "trafico": "200+",
+      "noticia": "GSW starts Podz, Leons, Lendeborg, Santos, Bassey",
+      "enlace": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/gsw-starts-podz-leons-lendeborg-santos-bassey",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc4nN4xg5xUOoZWVAZG71YQmT7UBIKHwBdNjGswK7bjSShwwnacaAowX8_bJA"
+    },
     {
       "termino": "lidom",
       "trafico": "2000+",
@@ -28,21 +35,21 @@
     },
     {
       "termino": "licey",
-      "trafico": "100+",
-      "noticia": "Boston Red Sox: Checking In on Triston Casas’ Performance in LIDOM Round Robin Play",
-      "enlace": "https://sports.yahoo.com/mlb/articles/boston-red-sox-checking-triston-203958893.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-EtOz5DvunIjZitIM19aAs6ur3Uf-DkXw3ZW1tXbANKGDxWCusgs__TOht3w"
+      "trafico": "200+",
+      "noticia": "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+      "enlace": "https://www.mlb.com/es/news/licey-arma-ataque-de-siete-carreras-y-gana-en-el-debut-de-guerrero-jr",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS913NKFuwOE1-93Q7EeW0ZU0-A0xM20Qazp8VjeWt_XzCXoLUK6Jiw4nfz_YE"
     },
     {
       "termino": "warriors - rockets",
       "trafico": "2000+",
-      "noticia": "Short-handed Warriors host Rockets after Anthony Davis trade",
-      "enlace": "https://www.cbssports.com/nba/news/short-handed-warriors-host-rockets-after-anthony-davis-trade/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
+      "noticia": "Preview: Warriors host Rockets on day one without Draymond",
+      "enlace": "https://www.goldenstateofmind.com/general/114477/preview-warriors-host-rockets-on-day-one-without-draymond",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsmPxvZ8iLg7RJOdKTW74x9ru6xI93ClVwbQ6KdjtmFcAzgQdls2G4quLzbCA"
     },
     {
       "termino": "jazz - knicks",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Knicks look to avenge loss to Jazz as six-game trip begins",
       "enlace": "https://www.cbssports.com/nba/news/knicks-look-to-avenge-loss-to-jazz-as-six-game-trip-begins/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
@@ -64,16 +71,9 @@
     {
       "termino": "guantánamo",
       "trafico": "200+",
-      "noticia": "“When Will This Nightmare End?” Former Gitmo Detainees Face Deportation to War-Torn Yemen",
-      "enlace": "https://www.democracynow.org/2026/12/30/guantanamo_yemenis_face_deportation_from_oman",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRQ7g00EJYS2mpGlfsTWvkW1zF-5kpdazB3EK4MeMQmvYZmxaqEPVNdQkVAxU"
-    },
-    {
-      "termino": "bulls - celtics",
-      "trafico": "200+",
-      "noticia": "Celtics beat Bulls 115-100 for 13th straight win",
-      "enlace": "https://www.cbssports.com/nba/news/celtics-beat-bulls-115-100-for-13th-straight-win/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp3aLoLqoqtiDSOzybuh0pY6nIqDaYEPrFjb5g6RQ_iITjzk86QE9sIKL_EyI"
+      "noticia": "For U.S., Guantánamo Bay Base Is Foothold in a Hostile State",
+      "enlace": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Cmn6Hnlk9BV3Xd_fIvqARceB_4SlEPkz2qKKedtFf1XNVRfm_fEpY1eBkAY"
     }
   ]
 }
