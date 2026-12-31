@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-31T16:42:58.343669-04:00",
-  "hora": "16:42",
+  "updated": "2026-12-31T16:53:29.424229-04:00",
+  "hora": "16:53",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "cavaliers - clippers",
+      "trafico": "100+",
+      "noticia": "Clippers visit Cavaliers seeking rhythm with Aaron Gordon",
+      "enlace": "https://www.cbssports.com/nba/news/clippers-visit-cavaliers-seeking-rhythm-with-aaron-gordon/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyASwozQ1V9vE2HUG5dN6JL6D3r68XIVPp9tbv2K3FbkSzYCbBaCb1RVrHV1E"
+    },
+    {
       "termino": "florida",
       "trafico": "100+",
-      "noticia": "Florida Gators Face Nebraska Without Jadan Baugh in ReliaQuest Bowl",
-      "enlace": "https://cwibc.co.id/en/florida-jadan-baugh-reliaquest-bowl",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvGDT8-mzI3QCAJQ1SidUIsJnnvr9C83v-0bsrzrVWGZ7KbwyaAjG8X--9Q1o"
+      "noticia": "Southwest Florida to see a clear but chilly start to 2027",
+      "enlace": "https://www.gulfcoastnewsnow.com/article/weather-chilly-new-years-day-southwest-florida/74823687",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRta69y74BcFmYRipxv9-2EEvD4BX6BMTABwvEJmcpqrh_iY5NZL-BO-3UlJGk"
     },
     {
       "termino": "hornets - spurs",
@@ -36,9 +43,9 @@
     {
       "termino": "frontier airlines",
       "trafico": "100+",
-      "noticia": "Frontier Airlines Flight 2652 lands at LaGuardia after bomb threat",
-      "enlace": "https://abc7ny.com/post/frontier-airlines-flight-2652-lands-laguardia-bomb-threat/20205510/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWHgHWpcTO3fcys4fOHCe9MJyG5RUIGjgwJswJ5RK05_NV-sOu3a9z5uj1W6I"
+      "noticia": "Man accused of attacking woman who helped his  scared  daughter on Fort Myers-bound Frontier flight",
+      "enlace": "https://www.gulfcoastnewsnow.com/article/frontier-plane-attack-drunk-daughter-arrest-fort-myers/74804737",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbMY-6hLr5RunqB3Ps_T3YzQYya_sVcQyVYgp1Z0WKshCgFTK2bdI05CIjTzs"
     },
     {
       "termino": "powerball",
@@ -67,13 +74,6 @@
       "noticia": "Is Miles Bridges making Dillon Brooks expendable?",
       "enlace": "https://www.brightsideofthesun.com/suns-analysis/117009/miles-bridges-dillon-brooks-trade-rumors-contract-extension-february-deadline-roster-redundancy",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk6gl6tzdVcZFTQSNN5_hm7efEA37EbhfXMMGXUS9QCIKuTnLhRdLhKcUHbso"
-    },
-    {
-      "termino": "new year s eve",
-      "trafico": "2000+",
-      "noticia": "Licensable video: Moscow cancels New Year s Eve fireworks and tightens security in city center",
-      "enlace": "https://www.reutersconnect.com/item/moscow-cancels-new-years-eve-fireworks-and-tightens-security-in-city-center/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMzg3OTkxMDAx",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTp3RMADDE-2KZFtz_jLjo5bJbF3XuTwCZAqo0abUYq2vny6A8Az8rWHIxGTkY"
     }
   ]
 }
