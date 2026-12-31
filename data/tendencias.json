@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T15:39:40.431437-04:00",
-  "hora": "15:39",
+  "updated": "2026-12-31T15:50:02.123210-04:00",
+  "hora": "15:50",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -8,9 +8,9 @@
     {
       "termino": "florida",
       "trafico": "100+",
-      "noticia": "Okeechobee County addresses county consolidation proposal",
-      "enlace": "https://www.lakeonews.com/stories/okeechobee-county-addresses-county-consolidation-in-2027-legislative-priorities,90123",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAyDujiy3iDojFiLhQe9Sz63S81bP_Eyzfnq-neisMSIR3OuNANDFhFlhcIu0"
+      "noticia": "Southwest Florida to see a clear but chilly start to 2027",
+      "enlace": "https://www.gulfcoastnewsnow.com/article/weather-chilly-new-years-day-southwest-florida/74823687",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRta69y74BcFmYRipxv9-2EEvD4BX6BMTABwvEJmcpqrh_iY5NZL-BO-3UlJGk"
     },
     {
       "termino": "hornets - spurs",
@@ -55,6 +55,13 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD7SNcpnt3qd_fGx_6PkSDw11Kw-zBt_NpzDNqLrwcUnwLp_EioYrMOaOrZW4"
     },
     {
+      "termino": "brandin podziemski",
+      "trafico": "200+",
+      "noticia": "Brandin Podziemski To Undergo MRI On Hip",
+      "enlace": "https://www.hoopsrumors.com/2026/12/brandin-podziemski-to-undergo-mri-on-hip.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm4Qt8BR6sWyK8d4jA0iSGoNQDsHDl4ZL9dgDVRgQGpzxrpxu_qdTn73FsH94"
+    },
+    {
       "termino": "karl-anthony towns",
       "trafico": "100+",
       "noticia": "Is Josh Hart next for a Knicks extension? ‘Hopefully, we can figure something out’ - The Athletic",
@@ -67,13 +74,6 @@
       "noticia": "Is Miles Bridges making Dillon Brooks expendable?",
       "enlace": "https://www.brightsideofthesun.com/suns-analysis/117009/miles-bridges-dillon-brooks-trade-rumors-contract-extension-february-deadline-roster-redundancy",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk6gl6tzdVcZFTQSNN5_hm7efEA37EbhfXMMGXUS9QCIKuTnLhRdLhKcUHbso"
-    },
-    {
-      "termino": "new year s eve",
-      "trafico": "2000+",
-      "noticia": "Licensable picture: New Year s Eve – Stralsund",
-      "enlace": "https://www.reutersconnect.com/item/new-years-eve-stralsund/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMzFYOTlYNzA1OTgw",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4oYT1pCgSSTdqYnJO0tz4S-sUYgTgSD4BB4-Bto4SPw5-xqgncleBiedUSko"
     }
   ]
 }
