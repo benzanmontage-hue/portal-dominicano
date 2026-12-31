@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-30T21:47:35.366575-04:00",
-  "hora": "21:47",
+  "updated": "2026-12-30T21:57:58.145371-04:00",
+  "hora": "21:57",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "numero de loteria",
+      "trafico": "2000+",
+      "noticia": "Resultados de las principales loterías del martes 29 de diciembre del 2026",
+      "enlace": "https://eldia.com.do/resultados-de-las-principales-loterias-del-martes-29-de-diciembre-del-2026/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQX53ThhKHIve3Kgx_t_eCZR-fmgQXeoQZPH4jEoJyVQLIuJx0dHk3t9zGXehY"
+    },
     {
       "termino": "guantánamo",
       "trafico": "100+",
@@ -17,7 +24,7 @@
       "trafico": "200+",
       "noticia": "Celtics put 12-game winning streak on the line against Bulls",
       "enlace": "https://www.cbssports.com/nba/news/celtics-put-12-game-winning-streak-on-the-line-against-bulls/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
     },
     {
       "termino": "miguel díaz-canel",
@@ -35,7 +42,7 @@
     },
     {
       "termino": "leonor de borbón",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Los herederos europeos 2026 completan su formación: Leonor se sitúa en el mapa de las futuras reinas",
       "enlace": "https://www.moncloa.com/2026/12/29/herederos-europeos-2026-formacion-leonor-3496193/",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIsFNvmFFB48V2ZnJE73S1xNwHSjDmvL6eIZjoDQa2ohpjnn5QQbXti-HFmFs"
@@ -43,9 +50,9 @@
     {
       "termino": "pistons - pelicans",
       "trafico": "200+",
-      "noticia": "NBA: Washington Wizards at Toronto Raptors",
-      "enlace": "https://www.reutersconnect.com/item/nba-washington-wizards-at-toronto-raptors/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODg1ODQ",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd2AkOh10bLUKQOnlj8bK5lLSsawx4dtbLKyc7oVYXvVB2GGv8dZ17NnhJstU"
+      "noticia": "Pistons seek third straight win as reeling Pelicans visit",
+      "enlace": "https://www.cbssports.com/nba/news/pistons-seek-third-straight-win-as-reeling-pelicans-visit/",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
     },
     {
       "termino": "estados unidos",
@@ -64,16 +71,9 @@
     {
       "termino": "newcastle - nottingham forest",
       "trafico": "100+",
-      "noticia": "Newcastle 2-2 Nottingham Forest: Four-goal thriller at St James  Park with Dan Burn sent off",
-      "enlace": "https://www.bbc.com/sport/football/live/cm4gg284p3qjt",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-CMoLiHgY8U9d_tz2tGv4Byk5f3Mk_FVWa1O78jGHbJ-oiRn_aBVfRTQRLn8"
-    },
-    {
-      "termino": "ipswich - chelsea",
-      "trafico": "200+",
-      "noticia": "Ipswich 0-4 Chelsea: Moises Caicedo scores twice as Chelsea win first Premier League game at Portman Road",
-      "enlace": "https://www.bbc.com/sport/football/live/cwq662m0lmplt",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSax_UCpjsvziCiX7FdkAqZaJZSjEI8_4fSPNDsbiQpODi-0vSGaV4djg4cofE"
+      "noticia": "Who Won Newcastle vs Nottm Forest? 2-2 Draw as Forest Fight Back From Two Goals Down",
+      "enlace": "https://aroundprague.cz/en/news/sport/who-won-newcastle-vs-nottm-forest-2-2-draw-as-forest-fight-back-from-two-goals",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYGRQQE0d6SRRaybwjNukCVfi3QV82HL9OFP9Ot67ob85-gDP8rALAnqLidsE"
     }
   ]
 }
