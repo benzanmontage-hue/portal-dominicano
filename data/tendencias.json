@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T23:12:00.391287-04:00",
-  "hora": "23:12",
+  "updated": "2026-12-30T23:22:17.778209-04:00",
+  "hora": "23:22",
   "fecha": "30/12/2026",
   "pais": "República Dominicana",
   "total": 10,
@@ -21,7 +21,7 @@
     },
     {
       "termino": "aguilas cibaeñas",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Águilas apalean al Licey para sumar su primer triunfo del round robin",
       "enlace": "https://www.mlb.com/es/news/aguilas-vencen-al-licey-y-consiguen-su-primer-triunfo-del-round-robin",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNYNZvUcHCl_X-iDGo4NBZC1EkKfUNFJmjVQpvxmFSGZgG07duz2f2oHFKPQ"
@@ -48,6 +48,13 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
     },
     {
+      "termino": "miguel díaz-canel",
+      "trafico": "100+",
+      "noticia": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+      "enlace": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Sb72zqbpdy2OoTZXZSRNIgQvN2PMgdnB2FGLpbQLZdkFZYj6DP3_WHbxrZo"
+    },
+    {
       "termino": "raptors - wizards",
       "trafico": "200+",
       "noticia": "Wizards visit Raptors after reported Anthony Davis trade",
@@ -64,16 +71,9 @@
     {
       "termino": "pistons - pelicans",
       "trafico": "200+",
-      "noticia": "Pistons seek third straight win as reeling Pelicans visit",
-      "enlace": "https://www.cbssports.com/nba/news/pistons-seek-third-straight-win-as-reeling-pelicans-visit/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtBxf6VFw_zJfaB8SvTwVLSmORpPXtmRGXOsh9YcXnUIgAljQLbQJOCyvnKa4"
-    },
-    {
-      "termino": "estados unidos",
-      "trafico": "500+",
-      "noticia": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
-      "enlace": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Sb72zqbpdy2OoTZXZSRNIgQvN2PMgdnB2FGLpbQLZdkFZYj6DP3_WHbxrZo"
+      "noticia": "Pistons dominate third quarter, hand Pelicans ninth straight loss",
+      "enlace": "https://www.cbssports.com/nba/news/pistons-dominate-third-quarter-hand-pelicans-ninth-straight-loss/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6KhIp2RWHDOh7qFYDAaEGwZJAmeX9OWraumHnkV6sm7OPn35NUs9NJ9wdEuM"
     }
   ]
 }
