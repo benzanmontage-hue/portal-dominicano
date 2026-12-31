@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-31T00:34:54.704033-04:00",
-  "hora": "00:34",
+  "updated": "2026-12-31T00:45:15.347586-04:00",
+  "hora": "00:45",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "new year s eve",
+      "trafico": "200+",
+      "noticia": "Wind advisory issued for parts of Hawaii",
+      "enlace": "https://cedarnews.net/newstasks/1377206/wind-advisory-issued-for-parts-of-hawaii-2/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8nljiygGD1dWwaXjnx2ZwWY4VddORDsEhWg8Sn2SmnsRZ6CGs8k5CfsR30f0"
+    },
     {
       "termino": "malevy leons",
       "trafico": "200+",
@@ -28,7 +35,7 @@
     },
     {
       "termino": "yaxel lendeborg",
-      "trafico": "500+",
+      "trafico": "100+",
       "noticia": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
       "enlace": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
@@ -43,9 +50,9 @@
     {
       "termino": "warriors - rockets",
       "trafico": "2000+",
-      "noticia": "Preview: Warriors host Rockets on day one without Draymond",
-      "enlace": "https://www.goldenstateofmind.com/general/114477/preview-warriors-host-rockets-on-day-one-without-draymond",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsmPxvZ8iLg7RJOdKTW74x9ru6xI93ClVwbQ6KdjtmFcAzgQdls2G4quLzbCA"
+      "noticia": "【NBA ACTION】++ Golden State vs Houston: Latest Scores, Game Story and Basketball Updates",
+      "enlace": "https://steady.page/en/live-sports-tv/posts/e8149122-9700-4d9c-b07f-2df8aa533944",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2SHw-bIwX8dRrwWuAZyj5V1D3H8AiidK7Wq6VGzSPjptxT2cFBRW6lgDhkhM"
     },
     {
       "termino": "jazz - knicks",
@@ -56,7 +63,7 @@
     },
     {
       "termino": "suns - 76ers",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "[#!LIVESTREAMs!]™Philadelphia 76ers vs Phoenix Suns Live FREE NBA Match In 31 December 2026",
       "enlace": "https://steady.page/en/allsportsneworks/posts/7592319c-4c36-473d-8797-f5245b0030e0",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI"
@@ -67,13 +74,6 @@
       "noticia": "Resultados de las principales loterías del martes 29 de diciembre del 2026",
       "enlace": "https://eldia.com.do/resultados-de-las-principales-loterias-del-martes-29-de-diciembre-del-2026/",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQX53ThhKHIve3Kgx_t_eCZR-fmgQXeoQZPH4jEoJyVQLIuJx0dHk3t9zGXehY"
-    },
-    {
-      "termino": "guantánamo",
-      "trafico": "200+",
-      "noticia": "For U.S., Guantánamo Bay Base Is Foothold in a Hostile State",
-      "enlace": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Cmn6Hnlk9BV3Xd_fIvqARceB_4SlEPkz2qKKedtFf1XNVRfm_fEpY1eBkAY"
     }
   ]
 }
