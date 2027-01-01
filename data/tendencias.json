@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-31T20:31:08.398000-04:00",
-  "hora": "20:31",
+  "updated": "2026-12-31T20:41:30.316558-04:00",
+  "hora": "20:41",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "weather tomorrow",
+      "trafico": "500+",
+      "noticia": "Nasty New Year s Eve weather forecast for parts of Alberta with wet snow on tap",
+      "enlace": "https://dailyhive.com/calgary/new-years-eve-weather-forecast-alberta-snow",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTsbSV0_6AaO0Af7TJIgGMmR3pmQcHF5Gd3vn8H4BIoHIiVTdfSyrsq9Kxyk"
+    },
     {
       "termino": "kings - nets",
       "trafico": "200+",
@@ -22,9 +29,9 @@
     {
       "termino": "hawks - bucks",
       "trafico": "100+",
-      "noticia": "Bucks’ Fast Start Fades in Atlanta as Losing Streak Reaches 12 Games",
-      "enlace": "https://wtmj.com/sports/2026/12/31/bucks-fast-start-fades-in-atlanta-as-losing-streak-reaches-12-games/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWtCT4Dk9kxgEFi1QyM2kOh8tLeP8cF1BVkHcbb6-kSo8V4mgXByjkrotEDjY"
+      "noticia": "BUCKS POSTCAST: Kel el Ware   Brayden Burries Score 55 in Bucks Loss to Hawks | 12-Straight",
+      "enlace": "https://www.12news.com/video/sports/locked-on/lo-wisconsin/bucks-postcast/bucks-postcast-kelel-ware-brayden-burries-score-55-in-bucks-loss-to-hawks-12-straight/535-7d756535-21f6-403e-a488-6798af3a0551",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtbTBN99ZMsxGiOFLe0AYb09_QsllYLhrFxB0mO3JBE6ZvDFNKDbABqO74pls"
     },
     {
       "termino": "timberwolves - nuggets",
@@ -36,16 +43,16 @@
     {
       "termino": "cavaliers - clippers",
       "trafico": "200+",
-      "noticia": "Cavs, Mitchell ruin Garland’s return",
-      "enlace": "https://www.cleveland19.com/2026/12/31/cavs-mitchell-ruin-garlands-return/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbyR097nZ_AedjbLnVXzzqJQBVT6VSD5G9v5tDdFhAZpzcnWWbHs2hy0D_pQ4"
+      "noticia": "Donovan Mitchell s 42 points power Cavaliers past Clippers",
+      "enlace": "https://www.cbssports.com/nba/news/donovan-mitchells-42-points-power-cavaliers-past-clippers/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEM8eMcodJUKE6KKWDuti3zo_vaahFaPuTr8zlDgshJ3IzJUerSu-B9lLcQHE"
     },
     {
       "termino": "florida",
       "trafico": "100+",
-      "noticia": "What s changing in South Florida in 2027? New laws, political leadership, major trials and more",
-      "enlace": "https://www.nbcmiami.com/news/local/whats-changing-in-south-florida-in-2027-new-laws-political-leadership-major-trials-and-more/3904445/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXw-jHjfcoa3Sglyyq3uLvn2GQswSWsjcLPy93zkPbM65B_FVV8jWvmuc3fcg"
+      "noticia": "The pirate ship, the comeback and a top-10 bowl win? Tom s takes",
+      "enlace": "https://omaha.com/sports/huskers/football/article_2c0f105a-dd81-4c03-befe-2ba50ed99c34.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkH9-g5wO_leqA24qUZZ6pddS0zwzzCb9bMCFUNIkPwZ1c5A2coJPMrSAsKQ4"
     },
     {
       "termino": "hornets - spurs",
@@ -67,13 +74,6 @@
       "noticia": "Leones del Escogido vs Estrellas Orientales: Spread Prediction Market — Odds   Analytics",
       "enlace": "https://cryptorank.io/prediction-markets/kxlidomspread-27jan021830escest",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTn8q5pFJLQ5YkUvqYBw4w_3qTVLtww9d902m0tixMba_8ITHb7yD90vQSfU6Y"
-    },
-    {
-      "termino": "república dominicana",
-      "trafico": "200+",
-      "noticia": "US State Department issues rare regional warning for Caribbean after Cuba attack",
-      "enlace": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWIsGzdGmRXn15Vk0yZwMqxb69ENxcO43nIZOjY1d6sBC_0vgcJLNSV_krfeE"
     }
   ]
 }
