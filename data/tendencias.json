@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-01T12:12:02.567252-04:00",
-  "hora": "12:12",
+  "updated": "2027-01-01T12:22:27.443540-04:00",
+  "hora": "12:22",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "al-nassr - al hilal",
+      "trafico": "200+",
+      "noticia": "Cautious return: will Salem Al-Dawsari play against Al-Nassr?",
+      "enlace": "https://www.livescore.com/en/news/football/more/cautious-return-will-salem-al-dawsari-play-against-al-nassr-goal/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT23yWu3GbpM_m9hUc65aCtLF2XGePaDrQ0vgNSazLnDtdzInp-XUmIshrc3o8"
+    },
     {
       "termino": "bravo",
       "trafico": "200+",
@@ -17,7 +24,7 @@
       "trafico": "500+",
       "noticia": "Raúl Castro says Cuba will  overcome obstacles  as Trump says Castros could leave country",
       "enlace": "https://www.bbc.com/news/articles/c6d99l5721g3o",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkmb_oWK4Y1J8W8f2AIF2HL0BaA8IleFJ9jt5B8fGkqbCR3RG4BVD_D1d_ClY"
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzn07cJ85GtvkHOzPXij9izPTDC5JP1Nu0MQxh9vY-eCQIK-KbsZNUPWU03Oo"
     },
     {
       "termino": "peter walker",
@@ -29,9 +36,9 @@
     {
       "termino": "météo",
       "trafico": "500+",
-      "noticia": "Tempête Éric : 1.500 clients privés d électricité dans l Indre et le Cher en fin de matinée",
-      "enlace": "https://www.ici.fr/centre-val-de-loire/indre-36/tempete-eric-1-500-clients-prives-d-electricite-dans-l-indre-et-le-cher-en-fin-de-matinee-6968342",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFJqU503Awox-ONnPlwFyfg_FG2OKSE1bGseW5eta-0qHvZxwyQrukctDMbTg"
+      "noticia": "Avec la tempête Eric, les risques d inondation sont  d autant plus importants que notre forêt a brûlé , souligne le maire de Lège-Cap-Ferret",
+      "enlace": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/avec-la-tempete-eric-les-risques-d-inondation-sont-d-autant-plus-importants-que-notre-foret-a-brule-souligne-le-maire-de-lege-cap-ferret_8352494.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyGSvpPTNGrKnA0v2P7aioaMIc36-1tkT6zUw7DmhY9UrrhrOjle2OwhI2_1A"
     },
     {
       "termino": "donald trump",
@@ -43,9 +50,9 @@
     {
       "termino": "weather",
       "trafico": "1000+",
-      "noticia": "A foggy start to 2027 with winter nowhere in sight",
-      "enlace": "https://www.mprnews.org/story/2027/01/01/a-foggy-start-to-2027-with-winter-nowhere-in-sight",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLisha4-U0SFG5PQJCYzvPRp430ouCSRGFme6ZnBj-jHOXGnPDrNOEaKrSFSg"
+      "noticia": "A very nice day starts off 2027, before a slight chance of overnight showers",
+      "enlace": "https://www.washingtonpost.com/weather/2027/01/01/dc-area-forecast-jan-1-2027/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhSA_OvqWsI6S_ZdZrz2CHLZlJxWuChdvIt-BtrVPxMt5lxtGTaqKa9_aFoH0"
     },
     {
       "termino": "new year s day",
@@ -67,13 +74,6 @@
       "noticia": "OpenAI’s Codex app sent users’ unfinished code even with analytics off",
       "enlace": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWB7Dz2-vzte4ToC7adzy5mLDNuC5jE-p6xkU6jm4JfFtQU7h-74KUfBtqdY"
-    },
-    {
-      "termino": "cuenta regresiva 2027",
-      "trafico": "500+",
-      "noticia": "[Imagen] Ambiente emocionante mientras la gente espera la cuenta regresiva de 2027.",
-      "enlace": "https://www.vietnam.vn/es/anh-ron-rang-khong-khi-cho-don-countdown-2027",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa3ypaM3RdpEM7e7ve-F2v77U99FmfKs90BY1fbcLY9FoOiGjUSuPI08Kledg"
     }
   ]
 }
