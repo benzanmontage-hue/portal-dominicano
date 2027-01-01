@@ -1,16 +1,23 @@
 {
-  "updated": "2027-01-01T13:45:50.378255-04:00",
-  "hora": "13:45",
+  "updated": "2027-01-01T13:56:14.923904-04:00",
+  "hora": "13:56",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "peter walker actor marlboro",
+      "trafico": "200+",
+      "noticia": "Beloved actor from classic TV shows dies at 99",
+      "enlace": "https://www.cleveland.com/entertainment/2026/12/beloved-actor-from-classic-tv-shows-dies-at-99.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVi9TgqTFVsq582R0BCWUU_TnvgNjYyoJ5UWkM45TWWavmYd-DpVhwZyOjwhU"
+    },
+    {
       "termino": "al-nassr - al hilal",
       "trafico": "1000+",
-      "noticia": "Al Nassr vs. Al Hilal Start Time Today: How to Watch the Riyadh Derby",
-      "enlace": "https://aroundprague.cz/en/news/world/al-nassr-vs-al-hilal-start-time-today-how-to-watch-the-riyadh-derby",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO-xOm3EKT1_uOsGBrAksYjLRUZbcTBwJI9oDh1aQYAE23npABwWMFozqvEQ4"
+      "noticia": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
+      "enlace": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQjFTMUI",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSNCDKZQnEvlRi78nR44UPMO-Rhk-1zyqpy5rxa8ObUtWyhYzj0obOaIWxXvM"
     },
     {
       "termino": "bravo",
@@ -27,25 +34,18 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzn07cJ85GtvkHOzPXij9izPTDC5JP1Nu0MQxh9vY-eCQIK-KbsZNUPWU03Oo"
     },
     {
-      "termino": "peter walker",
-      "trafico": "100+",
-      "noticia": "Beloved actor from classic TV shows dies at 99",
-      "enlace": "https://www.cleveland.com/entertainment/2026/12/beloved-actor-from-classic-tv-shows-dies-at-99.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVi9TgqTFVsq582R0BCWUU_TnvgNjYyoJ5UWkM45TWWavmYd-DpVhwZyOjwhU"
-    },
-    {
       "termino": "météo",
       "trafico": "500+",
-      "noticia": "C est un spectacle magnifique  : à Barneville-Carteret, de nombreux promeneurs veulent voir  la mer en furie",
-      "enlace": "https://www.ici.fr/normandie/manche-50/barneville-carteret/c-est-un-spectacle-magnifique-a-barneville-carteret-de-nombreux-promeneurs-veulent-voir-la-mer-en-furie-4754704",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL2tQltdlZDAdqyZ7IE8CXyPA-7-fchRJyvZnrhlk9mW5qRcRTyBHPmzxtdvE"
+      "noticia": "Tempête Eric : les fermetures de routes se multiplient dans les Alpes face aux fortes chutes de neige",
+      "enlace": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/tempete-eric-les-fermetures-de-routes-se-multiplient-dans-les-alpes-face-aux-fortes-chutes-de-neige-3474227.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMFPOzbQoOPQtzRgmwN0XFdGbOUGA92po-N6bE_K_YvP5dnb9SyIip2-KUuv4"
     },
     {
       "termino": "donald trump",
       "trafico": "500+",
-      "noticia": "Trump declines to rule out sending troops into Cuba",
-      "enlace": "https://www.cnn.com/2026/12/31/politics/trump-troops-cuba-attack",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkVi_LODDulH8uVo5uBuF0GJzgOPkrDhTcQEXtNqaMLCSWtj6q6m-jm0l-ZiE"
+      "noticia": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
+      "enlace": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG1J5NCu47l3tethXrNpBjdqg4uJe7gv-gklM-NalpDoLngWNj7Co2QNuV4DQ"
     },
     {
       "termino": "weather",
