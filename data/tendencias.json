@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-01T09:45:29.987655-04:00",
-  "hora": "09:45",
+  "updated": "2027-01-01T09:55:51.898007-04:00",
+  "hora": "09:55",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "raúl castro",
+      "trafico": "100+",
+      "noticia": "Raúl Castro says Cuba will  overcome obstacles  as Trump says Castros could leave country",
+      "enlace": "https://www.bbc.com/news/articles/c6d99l5721g3o",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkmb_oWK4Y1J8W8f2AIF2HL0BaA8IleFJ9jt5B8fGkqbCR3RG4BVD_D1d_ClY"
+    },
     {
       "termino": "peter walker",
       "trafico": "100+",
@@ -14,7 +21,7 @@
     },
     {
       "termino": "météo",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Tempête Eric pour le Nouvel An 2027 : jusqu à 130 km/h attendus",
       "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-28/risque-de-tempete-pour-nouvel-an-un-debut-d-annee-2027-sous-surveillance-95555",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp32tZsF01-1m2HjJnFG4s07YWc9B_SplDzfhskPZpFZp41uLGI7rwbssERbY"
@@ -22,9 +29,9 @@
     {
       "termino": "donald trump",
       "trafico": "100+",
-      "noticia": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
-      "enlace": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStnDi1dNhtrkphts1xHrHTsclKOXcLa0etkPxt4J_XY6LkeUfK2sWZThWey68"
+      "noticia": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
+      "enlace": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG1J5NCu47l3tethXrNpBjdqg4uJe7gv-gklM-NalpDoLngWNj7Co2QNuV4DQ"
     },
     {
       "termino": "weather",
@@ -36,9 +43,9 @@
     {
       "termino": "new year s day",
       "trafico": "1000+",
-      "noticia": "What’s open and closed on New Year’s Day 2027 in Massachusetts",
-      "enlace": "https://www.bostonglobe.com/2026/12/30/metro/open-and-closed-on-new-years-day-in-mass/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLZUrJdzhdWoGUvJ0NR8lqvXaJ0vO9_C4Wy_UWu7qyA-MT2Gs1Dg00F_RsA0o"
+      "noticia": "New Year’s 2027: Celebrations Around the World",
+      "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoBywkQfmt_gUPQKZfoRVW_1dr4RQQsbnTegxS4Xh_FkyqOGaclzfCDdqS3I"
     },
     {
       "termino": "chatgpt",
@@ -55,15 +62,8 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWB7Dz2-vzte4ToC7adzy5mLDNuC5jE-p6xkU6jm4JfFtQU7h-74KUfBtqdY"
     },
     {
-      "termino": "2027",
-      "trafico": "200+",
-      "noticia": "New Year’s 2027: Celebrations Around the World",
-      "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoBywkQfmt_gUPQKZfoRVW_1dr4RQQsbnTegxS4Xh_FkyqOGaclzfCDdqS3I"
-    },
-    {
       "termino": "happy new year",
-      "trafico": "1000+",
+      "trafico": "500+",
       "noticia": "MERRIE S MUSINGS: Designing plans to ring in 2027",
       "enlace": "https://www.goshennews.com/nappanee-pace/merries-musings-designing-plans-to-ring-in-2027/article_471f5e42-38ae-4aee-b50e-2e50f9c0efde.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrvCsl6AZ923iamZsCiEQE9uLqRFWNombQ6aj-v29i9P7vg8fxJ2mMI6oSZ9w"
