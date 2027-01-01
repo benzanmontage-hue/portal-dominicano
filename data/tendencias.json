@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-01T16:33:44.671576-04:00",
-  "hora": "16:33",
+  "updated": "2027-01-01T16:44:06.162462-04:00",
+  "hora": "16:44",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "leeds - everton",
+      "trafico": "100+",
+      "noticia": "Leeds United v Everton: Premier League – live",
+      "enlace": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRo_f3FC_lsKYUiBW9ljQOmSMqoUU9RCRfYuJkxSghvfYgS12R9yDnsAeOAEg"
+    },
     {
       "termino": "draymond green",
       "trafico": "100+",
@@ -43,23 +50,23 @@
     {
       "termino": "météo",
       "trafico": "500+",
-      "noticia": "La France alerte sur les risques d’inondations et d’avalanches liés à la tempête Éric dans 68 départements",
-      "enlace": "https://www.spa.gov.sa/fr/N2769963",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwA2tv45_lT0YdRWokkW6nos0Y0IRgoRcV3I4nJJ15MXaK6ctMLQq_700H7e0"
+      "noticia": "Météo SAMEDI 2 janvier : retour au calme dans la fraîcheur",
+      "enlace": "https://france3-regions.franceinfo.fr/normandie/meteo-samedi-2-janvier-retour-au-calme-dans-la-fraicheur-3474188.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm4KAmqfemkZua6LULP6mL0tJ77tJa0CelII59IwI3SqrXfjufCt5xu6360d8"
     },
     {
       "termino": "donald trump",
       "trafico": "500+",
-      "noticia": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
-      "enlace": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG1J5NCu47l3tethXrNpBjdqg4uJe7gv-gklM-NalpDoLngWNj7Co2QNuV4DQ"
+      "noticia": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "enlace": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBqnn6BUnu8gyJRxDbroY5g4jjpmDmesRBIVW1CSw8gNfKy6PTwVIIXetRj5A"
     },
     {
       "termino": "weather",
       "trafico": "1000+",
-      "noticia": "Weather Updates",
-      "enlace": "https://tournamentofroses.com/weather-updates/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBaH8x4-WHo42g7czgZ_Eoa2NPDp2kQ4TYABfSXw4jbr2VxJueiqV24yAtUAk"
+      "noticia": "Rose Parade will go ahead Saturday after historic delay, officials say",
+      "enlace": "https://apnews.com/article/rose-parade-postponed-new-date-2027-8da10e78dab5c754391c545eeb92b7a8",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQEccAor27sqMOO0-cyf-0Z-6-e_qFQlMt_3KYGQ2dNlL6WVeTVZel4_5XVcM"
     },
     {
       "termino": "new year s day",
@@ -67,13 +74,6 @@
       "noticia": "Here’s everything open on New Year’s Day, from grocery stores and banks to chain restaurants",
       "enlace": "https://nypost.com/2027/01/01/lifestyle/whats-open-and-closed-on-new-years-day-2027-store-hours-restaurants-and-bank-closures/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0PdDjAbUEF_xb4t8nRLZKmMbOu9yM4tpyhT9tmVHRghCdbqODa73fOBd_pak"
-    },
-    {
-      "termino": "chatgpt",
-      "trafico": "1000+",
-      "noticia": "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
-      "enlace": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaGYvyyz9OG1BqX_hnHCnkSTdgOnS8velkZoEYXEEJ8FlbH-PSxZFU-yFHefI"
     }
   ]
 }
