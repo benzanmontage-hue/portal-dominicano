@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T08:32:57.256776-04:00",
-  "hora": "08:32",
+  "updated": "2027-01-01T08:43:18.268454-04:00",
+  "hora": "08:43",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -15,9 +15,9 @@
     {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "Weather Updates",
-      "enlace": "https://tournamentofroses.com/weather-updates/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBaH8x4-WHo42g7czgZ_Eoa2NPDp2kQ4TYABfSXw4jbr2VxJueiqV24yAtUAk"
+      "noticia": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+      "enlace": "https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49yHpsRJEcbW4plm3ekhFlRV86-Kw84gwg6EHfq5OMCIzsW87TO7yuIbCWzM"
     },
     {
       "termino": "new year s day",
@@ -55,13 +55,6 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEM8eMcodJUKE6KKWDuti3zo_vaahFaPuTr8zlDgshJ3IzJUerSu-B9lLcQHE"
     },
     {
-      "termino": "lakers - pelicans",
-      "trafico": "200+",
-      "noticia": "Brooklyn Nets vs Golden State Warriors Prediction, 2 Jan 2027",
-      "enlace": "https://scoregpt.app/ai-nba-predictions/brooklyn-nets-vs-golden-state-warriors-2027-01-02",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbUHHv5TNK70asQnYASQbLAeBYr1Bb7ZqF6vrBuvgrzHSJK0zm1fdB4mfs1N4"
-    },
-    {
       "termino": "thunder - heat",
       "trafico": "500+",
       "noticia": "Miami Heat vs. Oklahoma City Thunder Live Score and Stats - December 31, 2026 Gametracker",
@@ -70,10 +63,17 @@
     },
     {
       "termino": "pelicans - lakers",
-      "trafico": "1000+",
-      "noticia": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
-      "enlace": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiMUsFBUYysTE6s1lvu5iBTWCoAWDFREd1o38dgyy2lrl3soGXdsuewYdexEo"
+      "trafico": "2000+",
+      "noticia": "Brooklyn Nets vs Golden State Warriors Prediction, 2 Jan 2027",
+      "enlace": "https://scoregpt.app/ai-nba-predictions/brooklyn-nets-vs-golden-state-warriors-2027-01-02",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbUHHv5TNK70asQnYASQbLAeBYr1Bb7ZqF6vrBuvgrzHSJK0zm1fdB4mfs1N4"
+    },
+    {
+      "termino": "météo demain",
+      "trafico": "500+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
     }
   ]
 }
