@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T09:24:44.129783-04:00",
-  "hora": "09:24",
+  "updated": "2027-01-01T09:35:06.300117-04:00",
+  "hora": "09:35",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -15,27 +15,34 @@
     {
       "termino": "donald trump",
       "trafico": "100+",
-      "noticia": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
-      "enlace": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStnDi1dNhtrkphts1xHrHTsclKOXcLa0etkPxt4J_XY6LkeUfK2sWZThWey68"
+      "noticia": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "enlace": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0JwhglvstADd1JSdYSLL8vHZvq1V0g9Ecedgnol3ufrUivJQ1-ZwO5__xW5c"
     },
     {
       "termino": "weather",
-      "trafico": "500+",
-      "noticia": "Winter Storm Warnings: Up to 40 Inches of Snow and 65 MPH Gusts Through Saturday Night",
-      "enlace": "https://www.autoblog.com/news/winter-storm-warnings-up-to-40-inches-of-snow-and-65-mph-gusts-through-saturday-night",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3GyhpCt8EVcgnxLPrHA09_Zc7HOFAwhB8fORM8c3al-YElGqbN3oPMDcxngw"
+      "trafico": "1000+",
+      "noticia": "A very nice day starts off 2027, before a slight chance of overnight showers",
+      "enlace": "https://www.washingtonpost.com/weather/2027/01/01/dc-area-forecast-jan-1-2027/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhSA_OvqWsI6S_ZdZrz2CHLZlJxWuChdvIt-BtrVPxMt5lxtGTaqKa9_aFoH0"
     },
     {
       "termino": "new year s day",
       "trafico": "1000+",
-      "noticia": "What s open and closed on New Year s Day 2027? Today s hours for the post office, restaurants, banks and more.",
-      "enlace": "https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbkWkEwDCJ2ChDPjz0YOy4AlV4AyJitL5DnhOhpqK1VMIFskMqW13-gdr_P8E"
+      "noticia": "What’s open and closed on New Year’s Day 2027 in Massachusetts",
+      "enlace": "https://www.bostonglobe.com/2026/12/30/metro/open-and-closed-on-new-years-day-in-mass/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLZUrJdzhdWoGUvJ0NR8lqvXaJ0vO9_C4Wy_UWu7qyA-MT2Gs1Dg00F_RsA0o"
     },
     {
       "termino": "chatgpt",
       "trafico": "1000+",
+      "noticia": "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
+      "enlace": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaGYvyyz9OG1BqX_hnHCnkSTdgOnS8velkZoEYXEEJ8FlbH-PSxZFU-yFHefI"
+    },
+    {
+      "termino": "chat gpt",
+      "trafico": "200+",
       "noticia": "OpenAI’s Codex app sent users’ unfinished code even with analytics off",
       "enlace": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWB7Dz2-vzte4ToC7adzy5mLDNuC5jE-p6xkU6jm4JfFtQU7h-74KUfBtqdY"
@@ -67,13 +74,6 @@
       "noticia": "Miami Heat vs. Oklahoma City Thunder Live Score and Stats - December 31, 2026 Gametracker",
       "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261231_MIA@OKC/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-5Ic1pbk524_00ge_zYfqKZbPK_X8ZN0dIYyWa9JH5lsiiUQGFVRWLeBUMb4"
-    },
-    {
-      "termino": "pelicans - lakers",
-      "trafico": "2000+",
-      "noticia": "Brooklyn Nets vs Golden State Warriors Prediction, 2 Jan 2027",
-      "enlace": "https://scoregpt.app/ai-nba-predictions/brooklyn-nets-vs-golden-state-warriors-2027-01-02",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbUHHv5TNK70asQnYASQbLAeBYr1Bb7ZqF6vrBuvgrzHSJK0zm1fdB4mfs1N4"
     }
   ]
 }
