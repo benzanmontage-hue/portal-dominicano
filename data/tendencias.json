@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T18:37:57.606009-04:00",
-  "hora": "18:37",
+  "updated": "2027-01-01T18:48:19.094721-04:00",
+  "hora": "18:48",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -27,11 +27,18 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDje3Sj9_iDMCaWuifvQkxoNWZTBfg7LqmezZ09u_zr9I0G3Std8mATj65QXY"
     },
     {
+      "termino": "draymond green",
+      "trafico": "200+",
+      "noticia": "Mike Dunleavy: Draymond Green is the top defensive player of his generation",
+      "enlace": "https://www.hoopshype.com/story/sports/nba/2027/01/01/mike-dunleavy-draymond-green-is-the-top-defensive-player-of-his-generation/93446099007/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvtbs9obEGvbG088o0zCzJ2kcWX3q9Z3U5NyKn4hsYNmzVUMk9r5rSDQypaQo"
+    },
+    {
       "termino": "peter walker actor marlboro",
       "trafico": "200+",
-      "noticia": "Marlboro Man Peter Walker, who also acted on Broadway and television, dies at 99",
-      "enlace": "https://www.israelhayom.com/2026/12/31/peter-walker-marlboro-man-dies-99/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRI8RO5575rrLe4my1xP5UOpLQxEzwSixQ_ubGwjdLau6gCwUkuvnGN3-CGbCo"
+      "noticia": "Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99",
+      "enlace": "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9NZEDPsqpVHTQ8cymFKdvlyp22bC3GNhfI5QpCXzN5HFWTU89SjZ8aysjztw"
     },
     {
       "termino": "al-nassr - al hilal",
@@ -57,9 +64,9 @@
     {
       "termino": "météo",
       "trafico": "500+",
-      "noticia": "Au moins deux blessés graves, des foyers privés d électricité, des trains à l arrêt… Les premiers dégâts et conséquences de la tempête Eric dans l Hexagone",
-      "enlace": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjmlvx3SEEeeAodrCP3ixZF7yFDCrvPCl2eDfk1m49T_VlxLpY1VaI_KDVXhQ"
+      "noticia": "Météo du réveillon du Nouvel An en Bretagne : une soirée calme avant la tempête Éric",
+      "enlace": "https://www.temps-breton.fr/index.php/actualites/informations/nuit-du-nouvel-an-a-quoi-sattendre-en-bretagne",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrlc8a-1d1Nsjm5OVFVpq27sZpK1dDoZWVMLmv3CBzM8Hv_ZwKsMue-5008XU"
     },
     {
       "termino": "donald trump",
@@ -67,13 +74,6 @@
       "noticia": "Trump expected to meet with senior officials to discuss next steps as he says Iran is ‘misbehaving’",
       "enlace": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG1J5NCu47l3tethXrNpBjdqg4uJe7gv-gklM-NalpDoLngWNj7Co2QNuV4DQ"
-    },
-    {
-      "termino": "weather",
-      "trafico": "1000+",
-      "noticia": "Weather Updates",
-      "enlace": "https://tournamentofroses.com/weather-updates/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBaH8x4-WHo42g7czgZ_Eoa2NPDp2kQ4TYABfSXw4jbr2VxJueiqV24yAtUAk"
     }
   ]
 }
