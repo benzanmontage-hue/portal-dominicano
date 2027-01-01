@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-31T22:26:50.855090-04:00",
-  "hora": "22:26",
+  "updated": "2026-12-31T22:37:13.293148-04:00",
+  "hora": "22:37",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "suns - knicks",
+      "trafico": "100+",
+      "noticia": "Red-hot Devin Booker, Suns host Karl-Anthony Towns, Knicks",
+      "enlace": "https://www.cbssports.com/nba/news/red-hot-devin-booker-suns-host-karl-anthony-towns-knicks/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEM8eMcodJUKE6KKWDuti3zo_vaahFaPuTr8zlDgshJ3IzJUerSu-B9lLcQHE"
+    },
     {
       "termino": "thunder - heat",
       "trafico": "100+",
@@ -36,9 +43,9 @@
     {
       "termino": "kings - nets",
       "trafico": "200+",
-      "noticia": "Mikel Brown Jr. leads Nets to rout of Kings as rookie grabs first NBA meeting with rival",
-      "enlace": "https://nypost.com/2026/12/31/sports/mikel-brown-jr-leads-nets-to-rout-of-kings-rival-darius-acuff-jr/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPV5R4Q467YPPPjbzcj0i8NoxsBCcYGkTPUroxBri41zFKtgF14kL21_FyyCo"
+      "noticia": "Sacramento’s latest collapse sends Kings into 2027 at 4-28",
+      "enlace": "https://sactownsports.com/nba/sacramento-kings/nets-collapse",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStSCpK8HPLowIokA0Zxa5hRnHfT9I4kdWiFxF92YY1grU8UFzFjr4G_FYgXTA"
     },
     {
       "termino": "haití",
@@ -64,16 +71,9 @@
     {
       "termino": "cavaliers - clippers",
       "trafico": "200+",
-      "noticia": "NBA: Los Angeles Lakers at New Orleans Pelicans",
-      "enlace": "https://www.reutersconnect.com/item/nba-los-angeles-lakers-at-new-orleans-pelicans/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2OTQxNzI",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1GAnW0blOxKfVmw_diChcv5EQeLcfWAF4f4I8Eb0UE3mFChgHw-tEPioEDm8"
-    },
-    {
-      "termino": "florida",
-      "trafico": "100+",
-      "noticia": "Analytics Review: Nebraska Flips the Script Against Florida",
-      "enlace": "https://www.si.com/college/nebraska/football/huskers-flip-script-vs-florida-analytics-review-01mb754rszhn",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUMfGIXCfDvLogPqBbX4O5LEPdxrTm_Y5KVdVcle9NxnBnsRMAEPHiK3Kg6N0"
+      "noticia": "Licensable picture: Dena Ivey throws a teeshirt to the crowd during Nashville Big Bash, New Year’s Eve celebration at Bicentennial Capitol Mall",
+      "enlace": "https://www.reutersconnect.com/item/dena-ivey-throws-a-teeshirt-to-the-crowd-during-nashville-big-bash-new-years-eve-celebration-at-bicentennial-capitol-mall/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVVTQVRPREFZMzA2OTQ1OTc",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDw2vfHYBEKyCgWcoX2uGo_Z5eKmy2jOn9jqx4DhMj_ZWG8Ktd2G6jXYrzkYo"
     }
   ]
 }
