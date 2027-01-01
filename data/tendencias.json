@@ -1,30 +1,37 @@
 {
-  "updated": "2027-01-01T00:57:00.363406-04:00",
-  "hora": "00:57",
+  "updated": "2027-01-01T07:09:44.043242-04:00",
+  "hora": "07:09",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
-      "termino": "chatgpt",
-      "trafico": "500+",
-      "noticia": "LuminaBench alleges ChatGPT desktop uploads private code despite disabled training",
-      "enlace": "https://digg.com/ai/k0gl5t6h",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS28SAdDTho7zuj846S6VWDxxn3NAi4_9JMpC3ndr6Lyt_tNdYhNK68xAHy6A"
+      "termino": "weather",
+      "trafico": "200+",
+      "noticia": "Weather Updates",
+      "enlace": "https://tournamentofroses.com/weather-updates/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBaH8x4-WHo42g7czgZ_Eoa2NPDp2kQ4TYABfSXw4jbr2VxJueiqV24yAtUAk"
     },
     {
-      "termino": "happy new year 2027",
-      "trafico": "200+",
-      "noticia": "World welcomes 2027 with hopes and reflection",
-      "enlace": "https://www.abs-cbn.com/news/world/2027/1/1/world-welcomes-2027-with-hopes-and-reflection-1029",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNi2UcA_HYrt99MqWFz6Wp5wy6QPzvkwTY80QdXPBnELm-gxSwddrRIhevnXs"
+      "termino": "new year s day",
+      "trafico": "500+",
+      "noticia": "What s open and closed on New Year s Eve and New Year s Day? Here s what to know",
+      "enlace": "https://www.scrippsnews.com/life/holidays-and-celebrations/whats-open-and-closed-on-new-years-eve-and-new-years-day-heres-what-to-know",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUbf2HtQF8mMK46mb0ROKK6E5yjxqrYl07F-kv9zxJjB_cL2c-lGxbh6QuFHE"
+    },
+    {
+      "termino": "chatgpt",
+      "trafico": "1000+",
+      "noticia": "OpenAI’s Codex app sent users’ unfinished code even with analytics off",
+      "enlace": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWB7Dz2-vzte4ToC7adzy5mLDNuC5jE-p6xkU6jm4JfFtQU7h-74KUfBtqdY"
     },
     {
       "termino": "happy new year",
-      "trafico": "200+",
-      "noticia": "How to Watch  Dick Clark s New Year s Rockin  Eve  for Free Online to See Lainey Wilson, RAYE, Ne-Yo   More",
-      "enlace": "https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoU7jwkfPhY3Sxh0dTxF-ahlVPbp8MB3vQMglGqAQhU5AXaS6v60CWx3otI_A"
+      "trafico": "1000+",
+      "noticia": "World welcomes new year with spectacular firework displays - follow live",
+      "enlace": "https://www.bbc.com/news/live/cw4gny1m62y3t",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpZsvVXWw3mDeDIE2GSvbo1KTjnmWJ7BDihDUaaoUoTsDkArrr_t-KMSDB96Y"
     },
     {
       "termino": "suns - knicks",
@@ -36,44 +43,37 @@
     {
       "termino": "thunder - heat",
       "trafico": "500+",
-      "noticia": "Shai Gilgeous-Alexander scores 40 to power Thunder past Heat",
-      "enlace": "https://www.cbssports.com/nba/news/shai-gilgeous-alexander-scores-40-to-power-thunder-past-heat/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRmnG2dAUD9ldZ_FP-aTi1NtclWnEaiKtq3-E7l4LQ59voFGggr-I6obSJ1oI"
+      "noticia": "Miami Heat vs. Oklahoma City Thunder Live Score and Stats - December 31, 2026 Gametracker",
+      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261231_MIA@OKC/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-5Ic1pbk524_00ge_zYfqKZbPK_X8ZN0dIYyWa9JH5lsiiUQGFVRWLeBUMb4"
     },
     {
       "termino": "pelicans - lakers",
-      "trafico": "1000+",
-      "noticia": "Luka Doncic, Austin Reaves lead Lakers past Pelicans, 116-111",
-      "enlace": "https://www.cbssports.com/nba/news/luka-doncic-austin-reaves-lead-lakers-past-pelicans-116-111/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRmnG2dAUD9ldZ_FP-aTi1NtclWnEaiKtq3-E7l4LQ59voFGggr-I6obSJ1oI"
+      "trafico": "2000+",
+      "noticia": "【WESTERN CONFERENCE】++ New Orleans vs Los Angeles: NBA Match Report and Latest Basketball News",
+      "enlace": "https://steady.page/en/livesportstv/posts/bd99f739-480b-4507-98dc-56eef32a08ef",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI"
     },
     {
       "termino": "météo demain",
       "trafico": "500+",
-      "noticia": "Tempête Eric pour le Nouvel An 2027 : jusqu à 130 km/h attendus",
-      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-28/risque-de-tempete-pour-nouvel-an-un-debut-d-annee-2027-sous-surveillance-95555",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp32tZsF01-1m2HjJnFG4s07YWc9B_SplDzfhskPZpFZp41uLGI7rwbssERbY"
+      "noticia": "Météo demain : un samedi 2 janvier froid, pluvieux, venteux et neigeux",
+      "enlace": "https://www.meteoconsult.fr/actualites-meteo/2026-12-31/95663-meteo-demain-un-samedi-2-janvier-froid-pluvieux-venteux-et-neigeux",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi-fs89ctgxIiNMxrEG6cqd8UJpKXYJsyt1-EWUkISkHbPyEzt-0YjS0DYLGI"
     },
     {
       "termino": "weather tomorrow",
       "trafico": "1000+",
-      "noticia": "First Day of 2027 Weather: Overcast Jakarta, Light Rain",
-      "enlace": "https://en.tempo.co/read/2126704/first-day-of-2027-weather-overcast-jakarta-light-rain",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1EeCxXXKUWx2QWyiQLmxKyonqr-apLZOBUvbYZzf_WasRAmWqRtQgKPw72m0"
+      "noticia": "Hyderabad wakes up to misty morning as temperatures remain pleasant",
+      "enlace": "https://telanganatoday.com/hyderabad-wakes-up-to-misty-morning-as-temperatures-remain-pleasant",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi_5BXE1JvRtkUJPHEWlh8bZ1b7Mm0YhcTL4RqkbruLIjNjYRW3NB23d2HT5k"
     },
     {
       "termino": "kings - nets",
       "trafico": "200+",
       "noticia": "Kings look to halt five-game skid as Nets visit",
       "enlace": "https://www.cbssports.com/nba/news/kings-look-to-halt-five-game-skid-as-nets-visit/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5-AxOrDIvwgq8r5pwIncpTtVGbV8Bulw79KRxod5aXPkl9x6NgWqfQWBF1n4"
-    },
-    {
-      "termino": "haití",
-      "trafico": "1000+",
-      "noticia": "Al menos 300 muertos por la escalada de violencia en Haití: “Muchos no pueden salir por temor a palizas o ser asesinados”",
-      "enlace": "https://elpais.com/america/2026-12-18/al-menos-300-muertos-por-la-escalada-de-violencia-en-haiti-muchos-no-pueden-salir-por-temor-a-palizas-o-ser-asesinados.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPTAZjTZmnOsEukZvcRkNkxHvTyHN0GlYKQGs7zWolLkoKhP46abYgSxIdM68"
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROjCWAIQrh2IAlmoO6Z8RvI0ANJwaWXEAilAy_Q7jjU-ubAgkt0vtFpP-cU7U"
     }
   ]
 }
