@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-31T20:51:50.990369-04:00",
-  "hora": "20:51",
+  "updated": "2026-12-31T21:02:13.728984-04:00",
+  "hora": "21:02",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "météo demain",
+      "trafico": "200+",
+      "noticia": "Tempête Eric pour le Nouvel An 2027 : jusqu à 130 km/h attendus",
+      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-28/risque-de-tempete-pour-nouvel-an-un-debut-d-annee-2027-sous-surveillance-95555",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp32tZsF01-1m2HjJnFG4s07YWc9B_SplDzfhskPZpFZp41uLGI7rwbssERbY"
+    },
     {
       "termino": "weather tomorrow",
       "trafico": "500+",
@@ -29,9 +36,9 @@
     {
       "termino": "hawks - bucks",
       "trafico": "100+",
-      "noticia": "BUCKS POSTCAST: Kel el Ware   Brayden Burries Score 55 in Bucks Loss to Hawks | 12-Straight",
-      "enlace": "https://www.12news.com/video/sports/locked-on/lo-wisconsin/bucks-postcast/bucks-postcast-kelel-ware-brayden-burries-score-55-in-bucks-loss-to-hawks-12-straight/535-7d756535-21f6-403e-a488-6798af3a0551",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtbTBN99ZMsxGiOFLe0AYb09_QsllYLhrFxB0mO3JBE6ZvDFNKDbABqO74pls"
+      "noticia": "NBA: Milwaukee Bucks at Atlanta Hawks",
+      "enlace": "https://www.reutersconnect.com/item/nba-milwaukee-bucks-at-atlanta-hawks/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2OTM3OTc",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnjXgDR_MA-JJN8Iw-BtwPYDxyCFJuKrMDkrkS884QxmzDt75CU0e0-x3AStc"
     },
     {
       "termino": "timberwolves - nuggets",
@@ -67,13 +74,6 @@
       "noticia": "Actor sues Grand Theft Auto VI makers over Boobie Ike resemblance",
       "enlace": "https://www.bbc.com/news/articles/cj3vv9nvnk5go",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwLA1DmQfm3Cagl3ABNaSCoSCQIJLCPAOMNxDEukBk01DC1O9l0GQveYo6tCc"
-    },
-    {
-      "termino": "estrellas orientales",
-      "trafico": "200+",
-      "noticia": "Leones del Escogido vs Estrellas Orientales: Spread Prediction Market — Odds   Analytics",
-      "enlace": "https://cryptorank.io/prediction-markets/kxlidomspread-27jan021830escest",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTn8q5pFJLQ5YkUvqYBw4w_3qTVLtww9d902m0tixMba_8ITHb7yD90vQSfU6Y"
     }
   ]
 }
