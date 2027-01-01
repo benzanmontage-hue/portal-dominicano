@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-01T10:58:00.583332-04:00",
-  "hora": "10:58",
+  "updated": "2027-01-01T11:08:23.088099-04:00",
+  "hora": "11:08",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "bravo",
+      "trafico": "100+",
+      "noticia": "Andy Cohen Reveals He Didn’t Propose to Kevin Sobieski with an Engagement Ring",
+      "enlace": "https://people.com/andy-cohen-reveals-he-proposed-boyfriend-kevin-sobieski-without-engagement-ring-12436539",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn75SyS6WF_CKXd-o3SeJIFlPZe3eo7Ot-0lIZ0FaPkjgJhGovKGw8Z8zDQoM"
+    },
     {
       "termino": "raúl castro",
       "trafico": "200+",
@@ -62,18 +69,11 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWB7Dz2-vzte4ToC7adzy5mLDNuC5jE-p6xkU6jm4JfFtQU7h-74KUfBtqdY"
     },
     {
-      "termino": "happy new year 2027",
+      "termino": "cuenta regresiva 2027",
       "trafico": "500+",
-      "noticia": "Happy 2027, dear readers!",
-      "enlace": "https://www.nacionale.com/en/articles/happy-2027-dear-readers",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ4NvhOIMoqwC-aRQQKjvKdc7zZgRmPesMHCbG7pdZd5u1f0aJa32r6QCD8o0"
-    },
-    {
-      "termino": "2027",
-      "trafico": "200+",
-      "noticia": "New Year’s 2027: Celebrations Around the World",
-      "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoBywkQfmt_gUPQKZfoRVW_1dr4RQQsbnTegxS4Xh_FkyqOGaclzfCDdqS3I"
+      "noticia": "[Imagen] Ambiente emocionante mientras la gente espera la cuenta regresiva de 2027.",
+      "enlace": "https://www.vietnam.vn/es/anh-ron-rang-khong-khi-cho-don-countdown-2027",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa3ypaM3RdpEM7e7ve-F2v77U99FmfKs90BY1fbcLY9FoOiGjUSuPI08Kledg"
     }
   ]
 }
