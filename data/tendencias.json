@@ -1,30 +1,30 @@
 {
-  "updated": "2027-01-01T08:43:18.268454-04:00",
-  "hora": "08:43",
+  "updated": "2027-01-01T08:53:39.483541-04:00",
+  "hora": "08:53",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "météo",
-      "trafico": "200+",
-      "noticia": "Météo. La météo du vendredi 1 janvier 2027 à Concarneau et ses environs",
-      "enlace": "https://www.ouest-france.fr/meteo/bretagne/concarneau-29900/la-meteo-du-jour-a-concarneau-992dc4c1-87dd-48d6-b28f-4f56a31d7e20",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb3Ju72zFfm5_CDCp6zgiH_ZMMzDKJDApBUjYbqO9_Ch2I-xCZRw5Bta2PJkc"
+      "trafico": "1000+",
+      "noticia": "Tempête Eric pour le Nouvel An 2027 : jusqu à 130 km/h attendus",
+      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-28/risque-de-tempete-pour-nouvel-an-un-debut-d-annee-2027-sous-surveillance-95555",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp32tZsF01-1m2HjJnFG4s07YWc9B_SplDzfhskPZpFZp41uLGI7rwbssERbY"
     },
     {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
-      "enlace": "https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49yHpsRJEcbW4plm3ekhFlRV86-Kw84gwg6EHfq5OMCIzsW87TO7yuIbCWzM"
+      "noticia": "North Country New Year’s weather Friday January 1, 2027",
+      "enlace": "https://www.informnny.com/top-stories/north-country-wake-up-weather-friday-january-1-2027/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEQeGBTQL5R_M5OeE2QzeBobHmtGixLZeutQ3GgA7AevWgj2EP2ouKhVMZl1Y"
     },
     {
       "termino": "new year s day",
-      "trafico": "500+",
-      "noticia": "What’s open and closed on New Year’s Day 2027 in Massachusetts",
-      "enlace": "https://www.bostonglobe.com/2026/12/30/metro/open-and-closed-on-new-years-day-in-mass/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLZUrJdzhdWoGUvJ0NR8lqvXaJ0vO9_C4Wy_UWu7qyA-MT2Gs1Dg00F_RsA0o"
+      "trafico": "1000+",
+      "noticia": "New Year’s 2027: Celebrations Around the World",
+      "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoBywkQfmt_gUPQKZfoRVW_1dr4RQQsbnTegxS4Xh_FkyqOGaclzfCDdqS3I"
     },
     {
       "termino": "chatgpt",
@@ -32,13 +32,6 @@
       "noticia": "OpenAI’s Codex app sent users’ unfinished code even with analytics off",
       "enlace": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWB7Dz2-vzte4ToC7adzy5mLDNuC5jE-p6xkU6jm4JfFtQU7h-74KUfBtqdY"
-    },
-    {
-      "termino": "2027",
-      "trafico": "200+",
-      "noticia": "New Year’s 2027: Celebrations Around the World",
-      "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoBywkQfmt_gUPQKZfoRVW_1dr4RQQsbnTegxS4Xh_FkyqOGaclzfCDdqS3I"
     },
     {
       "termino": "happy new year",
@@ -69,11 +62,18 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbUHHv5TNK70asQnYASQbLAeBYr1Bb7ZqF6vrBuvgrzHSJK0zm1fdB4mfs1N4"
     },
     {
-      "termino": "météo demain",
-      "trafico": "500+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
+      "termino": "weather tomorrow",
+      "trafico": "1000+",
+      "noticia": "Hyderabad wakes up to misty morning as temperatures remain pleasant",
+      "enlace": "https://telanganatoday.com/hyderabad-wakes-up-to-misty-morning-as-temperatures-remain-pleasant",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi_5BXE1JvRtkUJPHEWlh8bZ1b7Mm0YhcTL4RqkbruLIjNjYRW3NB23d2HT5k"
+    },
+    {
+      "termino": "kings - nets",
+      "trafico": "200+",
+      "noticia": "Kings look to halt five-game skid as Nets visit",
+      "enlace": "https://www.cbssports.com/nba/news/kings-look-to-halt-five-game-skid-as-nets-visit/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5-AxOrDIvwgq8r5pwIncpTtVGbV8Bulw79KRxod5aXPkl9x6NgWqfQWBF1n4"
     }
   ]
 }
