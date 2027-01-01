@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T07:41:10.662138-04:00",
-  "hora": "07:41",
+  "updated": "2027-01-01T07:51:30.303200-04:00",
+  "hora": "07:51",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -27,11 +27,18 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWB7Dz2-vzte4ToC7adzy5mLDNuC5jE-p6xkU6jm4JfFtQU7h-74KUfBtqdY"
     },
     {
+      "termino": "2027",
+      "trafico": "500+",
+      "noticia": "World welcomes in 2027 with sparkling New Year’s Eve celebrations – as it happened",
+      "enlace": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates?page=with%3Ablock-6b3750f18f0848269f6e6f45",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7nNp464NUaQfdcQXUVKdNotCkWv9cEtXjJzvyZensTjQ2Vo-L33nAElHS9sg"
+    },
+    {
       "termino": "happy new year",
-      "trafico": "1000+",
-      "noticia": "World welcomes new year with spectacular firework displays - follow live",
-      "enlace": "https://www.bbc.com/news/live/cw4gny1m62y3t",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpZsvVXWw3mDeDIE2GSvbo1KTjnmWJ7BDihDUaaoUoTsDkArrr_t-KMSDB96Y"
+      "trafico": "500+",
+      "noticia": "Happy New Year from TAPinto Raritan Bay",
+      "enlace": "https://www.tapinto.net/towns/raritan-bay/articles/happy-new-year-from-tapinto-raritan-bay-5",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfc7rjELzcMO1zmWEg8z04r0oLLRrAchq5ZHvilzNnXRM8QEcCazhiQVl_ZLs"
     },
     {
       "termino": "suns - knicks",
@@ -67,13 +74,6 @@
       "noticia": "Hyderabad wakes up to misty morning as temperatures remain pleasant",
       "enlace": "https://telanganatoday.com/hyderabad-wakes-up-to-misty-morning-as-temperatures-remain-pleasant",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi_5BXE1JvRtkUJPHEWlh8bZ1b7Mm0YhcTL4RqkbruLIjNjYRW3NB23d2HT5k"
-    },
-    {
-      "termino": "kings - nets",
-      "trafico": "200+",
-      "noticia": "Kings look to halt five-game skid as Nets visit",
-      "enlace": "https://www.cbssports.com/nba/news/kings-look-to-halt-five-game-skid-as-nets-visit/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROjCWAIQrh2IAlmoO6Z8RvI0ANJwaWXEAilAy_Q7jjU-ubAgkt0vtFpP-cU7U"
     }
   ]
 }
