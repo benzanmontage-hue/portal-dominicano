@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01T08:12:14.896122-04:00",
-  "hora": "08:12",
+  "updated": "2027-01-01T08:22:36.227610-04:00",
+  "hora": "08:22",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "météo",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "Météo. La météo du vendredi 1 janvier 2027 à Concarneau et ses environs",
       "enlace": "https://www.ouest-france.fr/meteo/bretagne/concarneau-29900/la-meteo-du-jour-a-concarneau-992dc4c1-87dd-48d6-b28f-4f56a31d7e20",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb3Ju72zFfm5_CDCp6zgiH_ZMMzDKJDApBUjYbqO9_Ch2I-xCZRw5Bta2PJkc"
@@ -15,9 +15,9 @@
     {
       "termino": "weather",
       "trafico": "500+",
-      "noticia": "Weather Updates",
-      "enlace": "https://tournamentofroses.com/weather-updates/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBaH8x4-WHo42g7czgZ_Eoa2NPDp2kQ4TYABfSXw4jbr2VxJueiqV24yAtUAk"
+      "noticia": "A very nice day starts off 2027, before a slight chance of overnight showers",
+      "enlace": "https://www.washingtonpost.com/weather/2027/01/01/dc-area-forecast-jan-1-2027/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhSA_OvqWsI6S_ZdZrz2CHLZlJxWuChdvIt-BtrVPxMt5lxtGTaqKa9_aFoH0"
     },
     {
       "termino": "new year s day",
@@ -35,14 +35,14 @@
     },
     {
       "termino": "2027",
-      "trafico": "1000+",
+      "trafico": "200+",
       "noticia": "New Year’s 2027: Celebrations Around the World",
       "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoBywkQfmt_gUPQKZfoRVW_1dr4RQQsbnTegxS4Xh_FkyqOGaclzfCDdqS3I"
     },
     {
-      "termino": "happy new year 2027",
-      "trafico": "200+",
+      "termino": "happy new year",
+      "trafico": "1000+",
       "noticia": "MERRIE S MUSINGS: Designing plans to ring in 2027",
       "enlace": "https://www.goshennews.com/nappanee-pace/merries-musings-designing-plans-to-ring-in-2027/article_471f5e42-38ae-4aee-b50e-2e50f9c0efde.html",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrvCsl6AZ923iamZsCiEQE9uLqRFWNombQ6aj-v29i9P7vg8fxJ2mMI6oSZ9w"
