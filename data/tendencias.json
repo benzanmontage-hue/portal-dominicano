@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T09:04:00.568896-04:00",
-  "hora": "09:04",
+  "updated": "2027-01-01T09:14:22.923005-04:00",
+  "hora": "09:14",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -22,9 +22,9 @@
     {
       "termino": "new year s day",
       "trafico": "1000+",
-      "noticia": "New Year’s 2027: Celebrations Around the World",
-      "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoBywkQfmt_gUPQKZfoRVW_1dr4RQQsbnTegxS4Xh_FkyqOGaclzfCDdqS3I"
+      "noticia": "What s open and closed on New Year s Day 2027? Today s hours for the post office, restaurants, banks and more.",
+      "enlace": "https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbkWkEwDCJ2ChDPjz0YOy4AlV4AyJitL5DnhOhpqK1VMIFskMqW13-gdr_P8E"
     },
     {
       "termino": "chatgpt",
@@ -32,6 +32,13 @@
       "noticia": "OpenAI’s Codex app sent users’ unfinished code even with analytics off",
       "enlace": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWB7Dz2-vzte4ToC7adzy5mLDNuC5jE-p6xkU6jm4JfFtQU7h-74KUfBtqdY"
+    },
+    {
+      "termino": "2027",
+      "trafico": "200+",
+      "noticia": "New Year’s 2027: Celebrations Around the World",
+      "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoBywkQfmt_gUPQKZfoRVW_1dr4RQQsbnTegxS4Xh_FkyqOGaclzfCDdqS3I"
     },
     {
       "termino": "happy new year",
@@ -64,16 +71,9 @@
     {
       "termino": "météo demain",
       "trafico": "500+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
-    },
-    {
-      "termino": "weather tomorrow",
-      "trafico": "1000+",
-      "noticia": "Bihar Weather Today (January 1): Dense Fog In 18 Districts As New Year 2027 Begins, Mercury May Fall Further",
-      "enlace": "https://patnapress.com/bihar-weather-today-january-1-2027-dense-fog-18-districts/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvdUOpn4-idDdKBNQWP674EMyEH1MELkvuc15_L7ZAyWB0GSQg1uuSiVDGMgs"
+      "noticia": "Météo demain : un samedi 2 janvier refroidi, avec beaucoup de pluie dans le sud",
+      "enlace": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-31/meteo-demain-un-samedi-2-janvier-froid-pluvieux-venteux-et-neigeux-95663",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWfPNffNY5DlykrVNBcw29Oo8Yf4ePc7x5LebgqJ0B1M-lLoIL70htB06hC1E"
     }
   ]
 }
