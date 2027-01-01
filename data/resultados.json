@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T12:01:35.714464-04:00",
+  "updated": "2027-01-01T12:12:00.438349-04:00",
   "fecha": "01/01/2027",
-  "hora": "12:01",
+  "hora": "12:12",
   "total_juegos": 53,
   "juegos": [
     {
@@ -462,9 +462,9 @@
       "compania": "La Primera",
       "juego": "El Quinielón Día",
       "numeros": [
-        "66"
+        "95"
       ],
-      "fecha": "2026-12-31T04:00:00.000Z",
+      "fecha": "2027-01-01T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5d2"
     },
     {
@@ -480,11 +480,11 @@
       "compania": "La Primera",
       "juego": "La Primera Día",
       "numeros": [
-        "74",
-        "57",
-        "61"
+        "15",
+        "33",
+        "44"
       ],
-      "fecha": "2026-12-31T04:00:00.000Z",
+      "fecha": "2027-01-01T04:00:00.000Z",
       "game_id": "6966a6d2ea7015c3b8a3d5c0"
     },
     {
