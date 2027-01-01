@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-31T21:55:44.251573-04:00",
-  "hora": "21:55",
+  "updated": "2026-12-31T22:06:05.945775-04:00",
+  "hora": "22:06",
   "fecha": "31/12/2026",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "thunder - heat",
+      "trafico": "100+",
+      "noticia": "Thunder seek fifth straight win against slumping Heat",
+      "enlace": "https://www.cbssports.com/nba/news/thunder-seek-fifth-straight-win-against-slumping-heat/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyASwozQ1V9vE2HUG5dN6JL6D3r68XIVPp9tbv2K3FbkSzYCbBaCb1RVrHV1E"
+    },
     {
       "termino": "pelicans - lakers",
       "trafico": "500+",
@@ -64,16 +71,9 @@
     {
       "termino": "florida",
       "trafico": "100+",
-      "noticia": "Carriker Chronicles Gator Bowl Gut Reaction",
-      "enlace": "https://www.si.com/college/nebraska/football/carriker-chronicles-gator-bowl-gut-reaction",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHno25VcAZWRhuIPwNF9YDf97duyXpmLEAf0tCMwjqG8qOdyDOHB8KcR4Jo0U"
-    },
-    {
-      "termino": "hornets - spurs",
-      "trafico": "1000+",
-      "noticia": "Victor Wembanyama breaks Spurs record, leads rout of Hornets",
-      "enlace": "https://www.cbssports.com/nba/news/victor-wembanyama-breaks-spurs-record-leads-rout-of-hornets/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyASwozQ1V9vE2HUG5dN6JL6D3r68XIVPp9tbv2K3FbkSzYCbBaCb1RVrHV1E"
+      "noticia": "Analytics Review: Nebraska Flips the Script Against Florida",
+      "enlace": "https://www.si.com/college/nebraska/football/huskers-flip-script-vs-florida-analytics-review-01mb754rszhn",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUMfGIXCfDvLogPqBbX4O5LEPdxrTm_Y5KVdVcle9NxnBnsRMAEPHiK3Kg6N0"
     }
   ]
 }
