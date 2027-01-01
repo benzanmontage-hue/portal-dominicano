@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-01T17:46:13.353910-04:00",
-  "hora": "17:46",
+  "updated": "2027-01-01T17:56:34.066573-04:00",
+  "hora": "17:56",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "wizards - spurs",
+      "trafico": "200+",
+      "noticia": "Streaking Spurs visit Wizards after Anthony Davis trade",
+      "enlace": "https://www.cbssports.com/nba/news/streaking-spurs-visit-wizards-after-anthony-davis-trade/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbIIN6euv3pj6bCoc-4FQF535Ouv48WbRha6-LlK2FfLLGnh7kBxMWMdDkj2A"
+    },
     {
       "termino": "leeds - everton",
       "trafico": "200+",
@@ -42,7 +49,7 @@
     },
     {
       "termino": "raúl castro",
-      "trafico": "500+",
+      "trafico": "1000+",
       "noticia": "Raúl Castro says Cuba will  overcome obstacles  as Trump says Castros could leave country",
       "enlace": "https://www.bbc.com/news/articles/c6d99l5721g3o",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzn07cJ85GtvkHOzPXij9izPTDC5JP1Nu0MQxh9vY-eCQIK-KbsZNUPWU03Oo"
@@ -67,13 +74,6 @@
       "noticia": "Weather Updates",
       "enlace": "https://tournamentofroses.com/weather-updates/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBaH8x4-WHo42g7czgZ_Eoa2NPDp2kQ4TYABfSXw4jbr2VxJueiqV24yAtUAk"
-    },
-    {
-      "termino": "new year s day",
-      "trafico": "2000+",
-      "noticia": "Fire destroys Lehigh Valley home on New Year s Day",
-      "enlace": "https://www.nbcphiladelphia.com/news/local/house-fire-forks-township-lehigh-valley-pennsylvania-friday/4520075/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqbSmJ0pbBFJDVE9Fy-x6W6gu3rJfRUxDE98TD1oP5_us_HdEg1aVSIEP5utU"
     }
   ]
 }
