@@ -1,23 +1,30 @@
 {
-  "updated": "2027-01-01T00:12:36.235370-04:00",
-  "hora": "00:12",
+  "updated": "2027-01-01T00:23:53.396913-04:00",
+  "hora": "00:23",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "chatgpt",
+      "trafico": "500+",
+      "noticia": "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
+      "enlace": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaGYvyyz9OG1BqX_hnHCnkSTdgOnS8velkZoEYXEEJ8FlbH-PSxZFU-yFHefI"
+    },
+    {
       "termino": "happy new year 2027",
       "trafico": "100+",
-      "noticia": "Kurti wishes everyone a Happy New Year 2027, promises economic transformation",
-      "enlace": "https://www.dukagjini.com/en/2026/12/kurti-wishes-happy-2027-promises-economic-transformation/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm1ior6zWxorwyxr46715c-JANXEBV-A_IudckBRfdIR5Go2GRoym_JLHcKuw"
+      "noticia": "New Year’s 2027: Celebrations Around the World",
+      "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQczejOxSPbkwqQAUZAKOIYWUdITL7VY1pwIfktHRcf-0bwVXE7RN7jhx4OkQw"
     },
     {
       "termino": "happy new year",
-      "trafico": "100+",
-      "noticia": "How to Watch  Dick Clark s New Year s Rockin  Eve  for Free Online to See Lainey Wilson, RAYE, Ne-Yo   More",
-      "enlace": "https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoU7jwkfPhY3Sxh0dTxF-ahlVPbp8MB3vQMglGqAQhU5AXaS6v60CWx3otI_A"
+      "trafico": "200+",
+      "noticia": "Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027 — Photos",
+      "enlace": "https://deadline.com/gallery/dick-clarks-new-years-rockin-eve-with-ryan-seacrest-2027-photos/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-EvK46gzMsqAL8uu0vwsckngoJJhdoqIRtUHO7jiqJVkzOYU_4hlC-ara9ro"
     },
     {
       "termino": "suns - knicks",
@@ -36,9 +43,9 @@
     {
       "termino": "pelicans - lakers",
       "trafico": "1000+",
-      "noticia": "Luka Doncic, surging Lakers visit reeling Pelicans",
-      "enlace": "https://www.cbssports.com/nba/news/luka-doncic-surging-lakers-visit-reeling-pelicans/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyASwozQ1V9vE2HUG5dN6JL6D3r68XIVPp9tbv2K3FbkSzYCbBaCb1RVrHV1E"
+      "noticia": "Luka Doncic, Austin Reaves lead Lakers past Pelicans, 116-111",
+      "enlace": "https://www.cbssports.com/nba/news/luka-doncic-austin-reaves-lead-lakers-past-pelicans-116-111/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRmnG2dAUD9ldZ_FP-aTi1NtclWnEaiKtq3-E7l4LQ59voFGggr-I6obSJ1oI"
     },
     {
       "termino": "météo demain",
@@ -67,13 +74,6 @@
       "noticia": "Al menos 300 muertos por la escalada de violencia en Haití: “Muchos no pueden salir por temor a palizas o ser asesinados”",
       "enlace": "https://elpais.com/america/2026-12-18/al-menos-300-muertos-por-la-escalada-de-violencia-en-haiti-muchos-no-pueden-salir-por-temor-a-palizas-o-ser-asesinados.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPTAZjTZmnOsEukZvcRkNkxHvTyHN0GlYKQGs7zWolLkoKhP46abYgSxIdM68"
-    },
-    {
-      "termino": "hawks - bucks",
-      "trafico": "100+",
-      "noticia": "Milwaukee Bucks vs. Atlanta Hawks Live Score and Stats - December 31, 2026 Gametracker",
-      "enlace": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261231_MIL@ATL/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl4oqfXQ1zwc9S6Ii0zMFqF2AVF4pXP_-mB3xLURM_Zt_N5o90Xt5ZebY3jIM"
     }
   ]
 }
