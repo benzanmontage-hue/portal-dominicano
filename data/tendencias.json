@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T21:45:57.964317-04:00",
-  "hora": "21:45",
+  "updated": "2027-01-01T21:56:22.726886-04:00",
+  "hora": "21:56",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -20,11 +20,18 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjQ7KmxKOo7YppImfT9nHD4f1H_NYGHRuKRnnHmax24ZjBpd9ZptYAo8DfE8A"
     },
     {
+      "termino": "irán",
+      "trafico": "100+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
+    {
       "termino": "iran",
       "trafico": "1000+",
-      "noticia": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
-      "enlace": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl00Wl02TkM6CfLaNJuV2u2dPlsHvdNdfRtPnIJhxdoL1g6CSPEI2aoCK0ohg"
+      "noticia": "US and Israel launch renewed airstrikes against Iran: Live updates",
+      "enlace": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE"
     },
     {
       "termino": "aeropuerto internacional de fort lauderdale-hollywood",
@@ -67,13 +74,6 @@
       "noticia": "Draymond Green breaks silence on Warriors trade with 2-words for Steph Curry",
       "enlace": "https://sports.yahoo.com/nba/articles/draymond-green-breaks-silence-warriors-010729871.html",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcYBRo-UbU-two_OJyaArGK1FVsWC0Us7qOIkb8KmE31r2zXSth22PWUNIBRY"
-    },
-    {
-      "termino": "peter walker actor marlboro",
-      "trafico": "200+",
-      "noticia": "Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99",
-      "enlace": "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9NZEDPsqpVHTQ8cymFKdvlyp22bC3GNhfI5QpCXzN5HFWTU89SjZ8aysjztw"
     }
   ]
 }
