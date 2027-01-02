@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T22:48:16.767237-04:00",
-  "hora": "22:48",
+  "updated": "2027-01-01T22:58:36.897130-04:00",
+  "hora": "22:58",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -15,9 +15,9 @@
     {
       "termino": "netflix",
       "trafico": "200+",
-      "noticia": "3 exciting Netflix thrillers to watch this week (December 28-January 3)",
-      "enlace": "https://www.yahoo.com/entertainment/movies/articles/3-exciting-netflix-thrillers-watch-230015056.html",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-3WwdB-Zr5nKBOnnDYV3PlaW3SEhL3JFpr6tttrg1-5_K9aqkOEEDc3oMLbE"
+      "noticia": "The Twin – Review | Netflix Series",
+      "enlace": "https://www.heavenofhorror.com/reviews/the-twin-2027-netflix-series/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb5o9tZQ-_5hbFIQBo72H6nOeGZs-mJO1JrnxSNRU9BAZEzeEP05Q1CPDTz58"
     },
     {
       "termino": "bucks - 76ers",
@@ -27,18 +27,11 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjQ7KmxKOo7YppImfT9nHD4f1H_NYGHRuKRnnHmax24ZjBpd9ZptYAo8DfE8A"
     },
     {
-      "termino": "irán",
-      "trafico": "200+",
-      "noticia": "",
-      "enlace": "",
-      "imagen": ""
-    },
-    {
       "termino": "iran",
       "trafico": "1000+",
-      "noticia": "US-Israeli attacks targeted Iran’s top leaders as well as suspected chemical weapons sites: Live updates",
-      "enlace": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE"
+      "noticia": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+      "enlace": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl00Wl02TkM6CfLaNJuV2u2dPlsHvdNdfRtPnIJhxdoL1g6CSPEI2aoCK0ohg"
     },
     {
       "termino": "aeropuerto internacional de fort lauderdale-hollywood",
@@ -74,6 +67,13 @@
       "noticia": "Leeds cruise past Everton to go fourth in Premier League",
       "enlace": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM"
+    },
+    {
+      "termino": "draymond green",
+      "trafico": "200+",
+      "noticia": "Warriors Acquire 10-Time NBA All-Star   NBA Champion Anthony Davis In Trade With Wizards",
+      "enlace": "https://warriors.com/news/warriors-acquire-anthony-davis",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGUQSvav0W7ZC6d2OX4W4qdJTotWsYcGxx5MWL2vViaLrMFx8juN1lo2DGTf8"
     }
   ]
 }

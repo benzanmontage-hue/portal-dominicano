@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T22:48:22-04:00",
+ "actualizado": "2027-01-01T22:58:42-04:00",
  "sorteos": {
   "Americanas|Florida Día": [
    {
@@ -460,6 +460,14 @@
    }
   ],
   "Americanas|Florida Noche": [
+   {
+    "fecha": "2027-01-01",
+    "numeros": [
+     "50",
+     "50",
+     "10"
+    ]
+   },
    {
     "fecha": "2026-12-31",
     "numeros": [
@@ -6978,6 +6986,14 @@
   ],
   "Florida|Pick 2 Noche": [
    {
+    "fecha": "2027-01-01",
+    "numeros": [
+     "4",
+     "6",
+     "7"
+    ]
+   },
+   {
     "fecha": "2026-12-31",
     "numeros": [
      "7",
@@ -7950,6 +7966,15 @@
    }
   ],
   "Florida|Pick 3 Noche": [
+   {
+    "fecha": "2027-01-01",
+    "numeros": [
+     "1",
+     "5",
+     "0",
+     "7"
+    ]
+   },
    {
     "fecha": "2026-12-31",
     "numeros": [
@@ -9037,6 +9062,16 @@
    }
   ],
   "Florida|Pick 4 Noche": [
+   {
+    "fecha": "2027-01-01",
+    "numeros": [
+     "5",
+     "0",
+     "1",
+     "0",
+     "7"
+    ]
+   },
    {
     "fecha": "2026-12-31",
     "numeros": [
@@ -10238,6 +10273,17 @@
    }
   ],
   "Florida|Pick 5 Noche": [
+   {
+    "fecha": "2027-01-01",
+    "numeros": [
+     "3",
+     "1",
+     "0",
+     "8",
+     "1",
+     "7"
+    ]
+   },
    {
     "fecha": "2026-12-31",
     "numeros": [
