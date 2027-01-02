@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T22:37:53.769769-04:00",
-  "hora": "22:37",
+  "updated": "2027-01-01T22:48:16.767237-04:00",
+  "hora": "22:48",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -27,15 +27,22 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjQ7KmxKOo7YppImfT9nHD4f1H_NYGHRuKRnnHmax24ZjBpd9ZptYAo8DfE8A"
     },
     {
+      "termino": "irán",
+      "trafico": "200+",
+      "noticia": "",
+      "enlace": "",
+      "imagen": ""
+    },
+    {
       "termino": "iran",
       "trafico": "1000+",
-      "noticia": "U.S. drops  Mother of All Bombs  on Iran, official says",
-      "enlace": "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqAcgMlAvFEFuY7y9aD1uVIlXlFMt4xpDZe2i4hAjTralOtKJgDV3b_jdSR9I"
+      "noticia": "US-Israeli attacks targeted Iran’s top leaders as well as suspected chemical weapons sites: Live updates",
+      "enlace": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE"
     },
     {
       "termino": "aeropuerto internacional de fort lauderdale-hollywood",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
       "enlace": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStaFUl0IV5-wu9Vdt679W7DqlE5VgvFXwacrfDsoh-r40edMKg4-FHk-BK_v4"
@@ -50,9 +57,9 @@
     {
       "termino": "arthur sales",
       "trafico": "100+",
-      "noticia": "Brazilian Soccer Star Arthur Sales Dies at 24 After Collision During Practice",
-      "enlace": "https://people.com/brazilian-soccer-star-arthur-sales-dies-at-24-after-collision-during-practice-12437627",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOgqkJoYKxMDVpjzX87CNNmZMBkKCG7JDWJNHr3ANjVKGfcTrqfgvd16MtPFE"
+      "noticia": "Sales, 24, dies after suffering head injury in training",
+      "enlace": "https://www.bbc.com/sport/football/articles/cwm223yggr3no",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGevBsVpn4xHfrX8lvK1FNUwyGYFZ_sICyjM4JmdtRZCD0MRNEYzPdpB1sons"
     },
     {
       "termino": "tigres del licey",
@@ -67,13 +74,6 @@
       "noticia": "Leeds cruise past Everton to go fourth in Premier League",
       "enlace": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM"
-    },
-    {
-      "termino": "draymond green",
-      "trafico": "200+",
-      "noticia": "Warriors Acquire 10-Time NBA All-Star   NBA Champion Anthony Davis In Trade With Wizards",
-      "enlace": "https://warriors.com/news/warriors-acquire-anthony-davis",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGUQSvav0W7ZC6d2OX4W4qdJTotWsYcGxx5MWL2vViaLrMFx8juN1lo2DGTf8"
     }
   ]
 }
