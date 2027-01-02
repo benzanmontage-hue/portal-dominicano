@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-02T09:30:40.956075-04:00",
-  "hora": "09:30",
+  "updated": "2027-01-02T09:41:04.879626-04:00",
+  "hora": "09:41",
   "fecha": "02/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "béisbol",
+      "trafico": "100+",
+      "noticia": "Liga Profesional de Béisbol Colombiano Roundup: The Caimanes de Barranquilla Continue to Cruise in First Place",
+      "enlace": "https://www.worldbaseball.com/news/liga-profesional-de-beisbol-colombiano-roundup-mybwexk1",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkYwX6UXgHaplT0sYVf3eOj78NvWSfUEKWvBMFT48R0Es7njMhz5zOecdKrJA"
+    },
     {
       "termino": "rayo vallecano - atlético madrid",
       "trafico": "500+",
@@ -48,6 +55,13 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCoTqH5FRQawKyNsVortTApqyG6Sa0EjLcTbCDrIArxbNK8qLF7BU4mY-ap44"
     },
     {
+      "termino": "irán",
+      "trafico": "1000+",
+      "noticia": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+      "enlace": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ3aHZT7HBkmfREDgl4aku7Wl2nJaEB_EMql-cAw8LHx1_O8EAEMYPBEIEDUE"
+    },
+    {
       "termino": "bucks - 76ers",
       "trafico": "1000+",
       "noticia": "LeBron James records triple-double at 42 as 76ers beat Bucks",
@@ -55,25 +69,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgKUMK-7xUN-sXack4dQCv2hOqyGzBeFDFFkzYMrpwDsePA2eQSAQBJtmVVvQ"
     },
     {
-      "termino": "iran",
-      "trafico": "1000+",
-      "noticia": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes",
-      "enlace": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQASyynx0_RqAmttqG1XAHBrE12kEf5n_VDxY2ZxBnGniAQFg3KSa-beqMtDcc"
-    },
-    {
       "termino": "aeropuerto internacional de fort lauderdale-hollywood",
       "trafico": "500+",
       "noticia": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
       "enlace": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4ntkXoDqE3eIJLeiz4YUCI-X4_RVyJJVqDvUSSRL_IpfOHXb0t5V-8OjPM54"
-    },
-    {
-      "termino": "wizards - spurs",
-      "trafico": "1000+",
-      "noticia": "Victor Wembanyama: ‘My main responsibility is for my team’",
-      "enlace": "https://www.talkbasket.net/237857-victor-wembanyama-my-main-responsibility-is-for-my-team",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVIxSbPw7F8fLCigwDcoxw2hY3ug-mAx-L7yIOk-DaSgjiNMGQswRA3Bk8RsY"
     }
   ]
 }
