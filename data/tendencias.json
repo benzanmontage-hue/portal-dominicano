@@ -1,17 +1,10 @@
 {
-  "updated": "2027-01-02T07:05:02.108566-04:00",
-  "hora": "07:05",
+  "updated": "2027-01-02T07:15:41.760427-04:00",
+  "hora": "07:15",
   "fecha": "02/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "jetblue airways",
-      "trafico": "500+",
-      "noticia": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-      "enlace": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4ntkXoDqE3eIJLeiz4YUCI-X4_RVyJJVqDvUSSRL_IpfOHXb0t5V-8OjPM54"
-    },
     {
       "termino": "jazz - celtics",
       "trafico": "500+",
@@ -41,6 +34,13 @@
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxVdFys6hEo0ympBAyf6sBSBIPb4WOePJROoX8hoYO2b81hXK8gUoR40ZVvaI"
     },
     {
+      "termino": "irán",
+      "trafico": "1000+",
+      "noticia": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+      "enlace": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGdn4GyVW7teVomrFCDpkzPx7i2Xz1h19LDXcXXaKYxBV9X60qSlCyrp3UTjQ"
+    },
+    {
       "termino": "bucks - 76ers",
       "trafico": "1000+",
       "noticia": "LeBron James records triple-double at 42 as 76ers beat Bucks",
@@ -48,11 +48,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgKUMK-7xUN-sXack4dQCv2hOqyGzBeFDFFkzYMrpwDsePA2eQSAQBJtmVVvQ"
     },
     {
-      "termino": "iran",
-      "trafico": "2000+",
-      "noticia": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
-      "enlace": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd4aiLAkF8K-RghwpnguWOg-MGdKBT4llugqY6DftbzfhZdVAezb9q35TZYRQ"
+      "termino": "aeropuerto internacional de fort lauderdale-hollywood",
+      "trafico": "500+",
+      "noticia": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "enlace": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4ntkXoDqE3eIJLeiz4YUCI-X4_RVyJJVqDvUSSRL_IpfOHXb0t5V-8OjPM54"
     },
     {
       "termino": "wizards - spurs",
