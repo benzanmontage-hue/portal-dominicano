@@ -1,23 +1,30 @@
 {
-  "updated": "2027-01-01T21:04:25.769642-04:00",
-  "hora": "21:04",
+  "updated": "2027-01-01T21:14:48.811435-04:00",
+  "hora": "21:14",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "bucks - 76ers",
+      "trafico": "100+",
+      "noticia": "Joel Embiid, LeBron James set to return as 76ers visit Bucks",
+      "enlace": "https://www.cbssports.com/nba/news/joel-embiid-lebron-james-set-to-return-as-76ers-visit-bucks/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjQ7KmxKOo7YppImfT9nHD4f1H_NYGHRuKRnnHmax24ZjBpd9ZptYAo8DfE8A"
+    },
+    {
       "termino": "iran",
       "trafico": "1000+",
-      "noticia": "US and Israel launch renewed airstrikes against Iran: Live updates",
-      "enlace": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE"
+      "noticia": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "enlace": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Bkg01Y8COAot-0BRBwQSgAUCIOGHyS_drSfxiTh6I7oObopbSD3QKRJLdag"
     },
     {
       "termino": "aeropuerto internacional de fort lauderdale-hollywood",
       "trafico": "200+",
-      "noticia": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
-      "enlace": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIbYP96Ur3HG1QcRtSJzqGOwdMkIE3kJ3Qrr-mEKXlDgSZJsnj_8RbdlGuBI"
+      "noticia": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "enlace": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStaFUl0IV5-wu9Vdt679W7DqlE5VgvFXwacrfDsoh-r40edMKg4-FHk-BK_v4"
     },
     {
       "termino": "wizards - spurs",
@@ -43,9 +50,9 @@
     {
       "termino": "draymond green",
       "trafico": "200+",
-      "noticia": "Warriors GM Mike Dunleavy describes phone call informing Draymond Green of trade",
-      "enlace": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/mike-dunleavy-draymond-green-trade-call/1992402/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3VUSaYw2fSEZLN2oz3WsniIcGIhjo8qn5HY6VnAzBPUlzFzCHEMhwisbGkDY"
+      "noticia": "Wizards coach hasn t spoken with Draymond Green since trade",
+      "enlace": "https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTASqKNyj7M-MbA044KAUc8W1p4ahn1tFJeRXLruxVh0vsbfpkSysoum0qmgHc"
     },
     {
       "termino": "peter walker actor marlboro",
@@ -55,11 +62,11 @@
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9NZEDPsqpVHTQ8cymFKdvlyp22bC3GNhfI5QpCXzN5HFWTU89SjZ8aysjztw"
     },
     {
-      "termino": "al-nassr fc – al-hilal",
+      "termino": "al nassr",
       "trafico": "200+",
-      "noticia": "Licensable picture: Al-Nassr v Al-Hilal - Saudi Pro League",
-      "enlace": "https://www.reutersconnect.com/item/al-nassr-v-al-hilal-saudi-pro-league/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUFOQURMMDAwTVg3VkRR",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxU04tL8mHFyt8qk_R67hhPu3_Hsr0dGCLdNWMGbOVMvlxOf5yiqt5WqxpawQ"
+      "noticia": "Licensable picture: Missile alert in Tel Aviv: Israelis take cover in shelters",
+      "enlace": "https://www.reutersconnect.com/item/missile-alert-in-tel-aviv-israelis-take-cover-in-shelters/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUFOQURMMDAwTVg3VzYz",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrRro1tDZj4PgkmjE8-ZvTXu6FTZrzczS1nwsmlyeuGQITU7GIlfeOR5Cl3Fo"
     },
     {
       "termino": "jour de l an",
@@ -67,13 +74,6 @@
       "noticia": "Ukraine : la trêve du Nouvel an avec la Russie terminée, alerte aux missiles à Kiev",
       "enlace": "https://www.lefigaro.fr/international/ukraine-la-treve-du-nouvel-an-terminee-alerte-aux-missiles-a-kiev-20270101",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdsu9VYuOOfn4_eshMCnsndPZ8C-DqdK0nAQYjKMKOR0jlbPNKVjmvxWIhb9w"
-    },
-    {
-      "termino": "al-nassr - al hilal",
-      "trafico": "1000+",
-      "noticia": "Licensable picture: Missile alert in Tel Aviv: Israelis take cover in shelters",
-      "enlace": "https://www.reutersconnect.com/item/missile-alert-in-tel-aviv-israelis-take-cover-in-shelters/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUFOQURMMDAwTVg3VzYz",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrRro1tDZj4PgkmjE8-ZvTXu6FTZrzczS1nwsmlyeuGQITU7GIlfeOR5Cl3Fo"
     }
   ]
 }
