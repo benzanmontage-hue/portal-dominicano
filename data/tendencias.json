@@ -1,15 +1,22 @@
 {
-  "updated": "2027-01-01T20:43:27.471975-04:00",
-  "hora": "20:43",
+  "updated": "2027-01-01T20:54:01.146435-04:00",
+  "hora": "20:54",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "aeropuerto internacional de fort lauderdale-hollywood",
+      "trafico": "100+",
+      "noticia": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+      "enlace": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIbYP96Ur3HG1QcRtSJzqGOwdMkIE3kJ3Qrr-mEKXlDgSZJsnj_8RbdlGuBI"
+    },
+    {
       "termino": "wizards - spurs",
       "trafico": "1000+",
-      "noticia": "Streaking Spurs visit Wizards after Anthony Davis trade",
-      "enlace": "https://www.cbssports.com/nba/news/streaking-spurs-visit-wizards-after-anthony-davis-trade/",
+      "noticia": "Dylan Harper, Victor Wembanyama lead Spurs to eighth straight win",
+      "enlace": "https://www.cbssports.com/nba/news/dylan-harper-victor-wembanyama-lead-spurs-to-eighth-straight-win/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjQ7KmxKOo7YppImfT9nHD4f1H_NYGHRuKRnnHmax24ZjBpd9ZptYAo8DfE8A"
     },
     {
@@ -50,9 +57,9 @@
     {
       "termino": "jour de l an",
       "trafico": "100+",
-      "noticia": "Guerre en Ukraine : « la lionne est blessée, mais elle se bat », le message d’espoir de Volodymyr Zelensky pour le Nouvel An",
-      "enlace": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-la-lionne-est-blessee-mais-elle-se-bat-le-message-despoir-de-volodymyr-zelensky-pour-le-nouvel-an-01-01-2027-L5DLPL5GV5DVBBG6WT3UBEQACQ.php",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQL3ZnTxkBrFVX1iORIJkLEC-0uSXlHtGpKfcijwKxALZdkTsUJ5lZdWcDeoA"
+      "noticia": "Ukraine : la trêve du Nouvel an avec la Russie terminée, alerte aux missiles à Kiev",
+      "enlace": "https://www.lefigaro.fr/international/ukraine-la-treve-du-nouvel-an-terminee-alerte-aux-missiles-a-kiev-20270101",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdsu9VYuOOfn4_eshMCnsndPZ8C-DqdK0nAQYjKMKOR0jlbPNKVjmvxWIhb9w"
     },
     {
       "termino": "al-nassr - al hilal",
@@ -67,13 +74,6 @@
       "noticia": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
       "enlace": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFDK2IKAjsplFh6dHQCVWGYsqU25MSTaky3fB-EPCyg_K4j6qUJykRnnwcsZs"
-    },
-    {
-      "termino": "raúl castro",
-      "trafico": "1000+",
-      "noticia": "Raúl Castro says Cuba will  overcome obstacles  as Trump says Castros could leave country",
-      "enlace": "https://www.bbc.com/news/articles/c6d99l5721g3o",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzn07cJ85GtvkHOzPXij9izPTDC5JP1Nu0MQxh9vY-eCQIK-KbsZNUPWU03Oo"
     }
   ]
 }
