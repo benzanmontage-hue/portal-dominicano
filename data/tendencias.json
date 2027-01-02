@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-01T21:56:22.726886-04:00",
-  "hora": "21:56",
+  "updated": "2027-01-01T22:06:45.946362-04:00",
+  "hora": "22:06",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "rockets - mavericks",
+      "trafico": "100+",
+      "noticia": "Houston Rockets vs Dallas Mavericks: preview, prediction and stats",
+      "enlace": "https://www.nbamaniacs.com/en/houston-rockets-vs-dallas-mavericks-preview-prediction-stats/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8AehZyGu4JSjKTRLLNJqr64_Y3O_PzHyBmvv1ziSrhMRBvI3sD5qqx7vCdYM"
+    },
     {
       "termino": "netflix",
       "trafico": "200+",
@@ -66,14 +73,7 @@
       "trafico": "200+",
       "noticia": "Leeds cruise past Everton to go fourth in Premier League",
       "enlace": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDje3Sj9_iDMCaWuifvQkxoNWZTBfg7LqmezZ09u_zr9I0G3Std8mATj65QXY"
-    },
-    {
-      "termino": "draymond green",
-      "trafico": "200+",
-      "noticia": "Draymond Green breaks silence on Warriors trade with 2-words for Steph Curry",
-      "enlace": "https://sports.yahoo.com/nba/articles/draymond-green-breaks-silence-warriors-010729871.html",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcYBRo-UbU-two_OJyaArGK1FVsWC0Us7qOIkb8KmE31r2zXSth22PWUNIBRY"
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM"
     }
   ]
 }
