@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-02T09:09:51.390740-04:00",
-  "hora": "09:09",
+  "updated": "2027-01-02T09:20:17.433132-04:00",
+  "hora": "09:20",
   "fecha": "02/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
       "termino": "rayo vallecano - atlético madrid",
-      "trafico": "200+",
+      "trafico": "500+",
       "noticia": "Preview: Rayo Vallecano vs Atletico Madrid - prediction, team news, lineups",
       "enlace": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/rayo-vallecano-vs-atletico-prediction-team-news-lineups_612211.html",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe7VN4sih5F_5tNVKFYvv0JluKM7HQFu-rDOVIzejB3hCR438-9q0J8kArVt0"
@@ -43,9 +43,16 @@
     {
       "termino": "netflix",
       "trafico": "200+",
-      "noticia": "Netflix’s ‘His   Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials",
-      "enlace": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxVdFys6hEo0ympBAyf6sBSBIPb4WOePJROoX8hoYO2b81hXK8gUoR40ZVvaI"
+      "noticia": "Netflix Officially Confirms ‘The Witcher’ Season 5 Release Window",
+      "enlace": "https://collider.com/the-witcher-season-5-netflix-2027-release-window/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAExIpdLIVBGfJPnco8OXYnMoGLIXlxfa82TQuTx5OtitLoUPfjFBMv2S0KpE"
+    },
+    {
+      "termino": "irán",
+      "trafico": "1000+",
+      "noticia": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes",
+      "enlace": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQASyynx0_RqAmttqG1XAHBrE12kEf5n_VDxY2ZxBnGniAQFg3KSa-beqMtDcc"
     },
     {
       "termino": "bucks - 76ers",
@@ -53,13 +60,6 @@
       "noticia": "LeBron James records triple-double at 42 as 76ers beat Bucks",
       "enlace": "https://www.cbssports.com/nba/news/lebron-james-records-triple-double-at-42-as-76ers-beat-bucks/",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgKUMK-7xUN-sXack4dQCv2hOqyGzBeFDFFkzYMrpwDsePA2eQSAQBJtmVVvQ"
-    },
-    {
-      "termino": "iran",
-      "trafico": "1000+",
-      "noticia": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes",
-      "enlace": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQASyynx0_RqAmttqG1XAHBrE12kEf5n_VDxY2ZxBnGniAQFg3KSa-beqMtDcc"
     },
     {
       "termino": "aeropuerto internacional de fort lauderdale-hollywood",
