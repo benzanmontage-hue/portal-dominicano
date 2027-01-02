@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T20:31:57.624238-04:00",
-  "hora": "20:31",
+  "updated": "2027-01-01T20:42:20.082507-04:00",
+  "hora": "20:42",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -48,6 +48,13 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxU04tL8mHFyt8qk_R67hhPu3_Hsr0dGCLdNWMGbOVMvlxOf5yiqt5WqxpawQ"
     },
     {
+      "termino": "jour de l an",
+      "trafico": "100+",
+      "noticia": "Ukraine : la trêve du Nouvel an avec la Russie terminée, alerte aux missiles à Kiev",
+      "enlace": "https://www.lefigaro.fr/international/ukraine-la-treve-du-nouvel-an-terminee-alerte-aux-missiles-a-kiev-20270101",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdsu9VYuOOfn4_eshMCnsndPZ8C-DqdK0nAQYjKMKOR0jlbPNKVjmvxWIhb9w"
+    },
+    {
       "termino": "al-nassr - al hilal",
       "trafico": "1000+",
       "noticia": "Licensable picture: Missile alert in Tel Aviv: Israelis take cover in shelters",
@@ -67,13 +74,6 @@
       "noticia": "Raúl Castro says Cuba will  overcome obstacles  as Trump says Castros could leave country",
       "enlace": "https://www.bbc.com/news/articles/c6d99l5721g3o",
       "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzn07cJ85GtvkHOzPXij9izPTDC5JP1Nu0MQxh9vY-eCQIK-KbsZNUPWU03Oo"
-    },
-    {
-      "termino": "météo",
-      "trafico": "500+",
-      "noticia": "Météo du réveillon du Nouvel An en Bretagne : une soirée calme avant la tempête Éric",
-      "enlace": "https://www.temps-breton.fr/index.php/actualites/informations/nuit-du-nouvel-an-a-quoi-sattendre-en-bretagne",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrlc8a-1d1Nsjm5OVFVpq27sZpK1dDoZWVMLmv3CBzM8Hv_ZwKsMue-5008XU"
     }
   ]
 }
