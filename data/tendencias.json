@@ -1,13 +1,20 @@
 {
-  "updated": "2027-01-01T20:54:01.146435-04:00",
-  "hora": "20:54",
+  "updated": "2027-01-01T21:04:25.769642-04:00",
+  "hora": "21:04",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
     {
+      "termino": "iran",
+      "trafico": "1000+",
+      "noticia": "US and Israel launch renewed airstrikes against Iran: Live updates",
+      "enlace": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE"
+    },
+    {
       "termino": "aeropuerto internacional de fort lauderdale-hollywood",
-      "trafico": "100+",
+      "trafico": "200+",
       "noticia": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
       "enlace": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIbYP96Ur3HG1QcRtSJzqGOwdMkIE3kJ3Qrr-mEKXlDgSZJsnj_8RbdlGuBI"
@@ -15,9 +22,9 @@
     {
       "termino": "wizards - spurs",
       "trafico": "1000+",
-      "noticia": "Dylan Harper, Victor Wembanyama lead Spurs to eighth straight win",
-      "enlace": "https://www.cbssports.com/nba/news/dylan-harper-victor-wembanyama-lead-spurs-to-eighth-straight-win/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjQ7KmxKOo7YppImfT9nHD4f1H_NYGHRuKRnnHmax24ZjBpd9ZptYAo8DfE8A"
+      "noticia": "NBA Matchups: January 1",
+      "enlace": "https://establishtherun.com/nba-matchups-january-1-4/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzfFZSHXP_fZYTbNpIeHkuM_iiG7pQnblyRrlbAotOeBWQx0LF0LQ6xPOzXCY"
     },
     {
       "termino": "arthur sales",
@@ -36,9 +43,9 @@
     {
       "termino": "draymond green",
       "trafico": "200+",
-      "noticia": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
-      "enlace": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiMUsFBUYysTE6s1lvu5iBTWCoAWDFREd1o38dgyy2lrl3soGXdsuewYdexEo"
+      "noticia": "Warriors GM Mike Dunleavy describes phone call informing Draymond Green of trade",
+      "enlace": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/mike-dunleavy-draymond-green-trade-call/1992402/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3VUSaYw2fSEZLN2oz3WsniIcGIhjo8qn5HY6VnAzBPUlzFzCHEMhwisbGkDY"
     },
     {
       "termino": "peter walker actor marlboro",
@@ -67,13 +74,6 @@
       "noticia": "Licensable picture: Missile alert in Tel Aviv: Israelis take cover in shelters",
       "enlace": "https://www.reutersconnect.com/item/missile-alert-in-tel-aviv-israelis-take-cover-in-shelters/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUFOQURMMDAwTVg3VzYz",
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrRro1tDZj4PgkmjE8-ZvTXu6FTZrzczS1nwsmlyeuGQITU7GIlfeOR5Cl3Fo"
-    },
-    {
-      "termino": "bravo",
-      "trafico": "200+",
-      "noticia": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
-      "enlace": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFDK2IKAjsplFh6dHQCVWGYsqU25MSTaky3fB-EPCyg_K4j6qUJykRnnwcsZs"
     }
   ]
 }
