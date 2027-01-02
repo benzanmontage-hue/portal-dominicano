@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-02T08:07:38.099335-04:00",
-  "hora": "08:07",
+  "updated": "2027-01-02T08:18:00.336996-04:00",
+  "hora": "08:18",
   "fecha": "02/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "jetblue airways",
+      "trafico": "500+",
+      "noticia": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
+      "enlace": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIbYP96Ur3HG1QcRtSJzqGOwdMkIE3kJ3Qrr-mEKXlDgSZJsnj_8RbdlGuBI"
+    },
     {
       "termino": "jazz - celtics",
       "trafico": "500+",
@@ -36,23 +43,16 @@
     {
       "termino": "bucks - 76ers",
       "trafico": "1000+",
-      "noticia": "LeBron James records triple-double at 42 as 76ers beat Bucks",
-      "enlace": "https://www.cbssports.com/nba/news/lebron-james-records-triple-double-at-42-as-76ers-beat-bucks/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgKUMK-7xUN-sXack4dQCv2hOqyGzBeFDFFkzYMrpwDsePA2eQSAQBJtmVVvQ"
+      "noticia": "76ers fans blast Nick Nurse for not playing Labaron Philon Jr. when despite injuries",
+      "enlace": "https://sports.yahoo.com/nba/articles/76ers-fans-blast-nick-nurse-072144141.html",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0b138xrlMIESpHPWE6WHZ8VwBxAN66gnFovVpym9CDz3NVFZS6TFlVCMxSFk"
     },
     {
       "termino": "iran",
       "trafico": "1000+",
       "noticia": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
       "enlace": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTqsFNZ0YElhoGvCJ-oTligOVDjZnnmf9eyDdUEkwGQR6iIegMY34_4mj38HY"
-    },
-    {
-      "termino": "aeropuerto internacional de fort lauderdale-hollywood",
-      "trafico": "500+",
-      "noticia": "Both runways reopen at FLL after JetBlue flight’s nose gear collapsed during landing",
-      "enlace": "https://wsvn.com/news/local/broward/jetblue-landing-gear-collapse-fll/",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuwC8h5xdBq8W8mPJLAoCGuREVEN1KhChEsxLMQrBYzUPtsKy8-HjtKTW8anw"
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGdn4GyVW7teVomrFCDpkzPx7i2Xz1h19LDXcXXaKYxBV9X60qSlCyrp3UTjQ"
     },
     {
       "termino": "wizards - spurs",
