@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T10:01:49.813023-04:00",
-  "hora": "10:01",
+  "updated": "2027-01-02T10:12:14.528812-04:00",
+  "hora": "10:12",
   "fecha": "02/01/2027",
   "pais": "República Dominicana",
   "total": 10,
@@ -11,6 +11,13 @@
       "noticia": "Liga Profesional de Béisbol Colombiano Roundup: The Caimanes de Barranquilla Continue to Cruise in First Place",
       "enlace": "https://www.worldbaseball.com/news/liga-profesional-de-beisbol-colombiano-roundup-mybwexk1",
       "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkYwX6UXgHaplT0sYVf3eOj78NvWSfUEKWvBMFT48R0Es7njMhz5zOecdKrJA"
+    },
+    {
+      "termino": "nicolás maduro",
+      "trafico": "100+",
+      "noticia": "Venezuelans torn between hope and frustration a year after Maduro’s capture",
+      "enlace": "https://apnews.com/article/venezuela-us-attack-one-year-later-maduro-trump-1869a5e35b145a72b416499a35e44225",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJoA8smtRl5_QQkqamWQ1Cp1W3Y2h7qtGW7lR2HxuohLemxhT2jj6GycehFbM"
     },
     {
       "termino": "rayo vallecano - atlético madrid",
@@ -55,13 +62,6 @@
       "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCoTqH5FRQawKyNsVortTApqyG6Sa0EjLcTbCDrIArxbNK8qLF7BU4mY-ap44"
     },
     {
-      "termino": "irán",
-      "trafico": "1000+",
-      "noticia": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
-      "enlace": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ3aHZT7HBkmfREDgl4aku7Wl2nJaEB_EMql-cAw8LHx1_O8EAEMYPBEIEDUE"
-    },
-    {
       "termino": "bucks - 76ers",
       "trafico": "1000+",
       "noticia": "LeBron James records triple-double at 42 as 76ers beat Bucks",
@@ -69,11 +69,11 @@
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgKUMK-7xUN-sXack4dQCv2hOqyGzBeFDFFkzYMrpwDsePA2eQSAQBJtmVVvQ"
     },
     {
-      "termino": "aeropuerto internacional de fort lauderdale-hollywood",
-      "trafico": "500+",
-      "noticia": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
-      "enlace": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIbYP96Ur3HG1QcRtSJzqGOwdMkIE3kJ3Qrr-mEKXlDgSZJsnj_8RbdlGuBI"
+      "termino": "iran",
+      "trafico": "1000+",
+      "noticia": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+      "enlace": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkctyxPP65GoVihw33KMydsqnCTBzP2AnDbBkXanvdQWQfh9wgy5_q79Akd2I"
     }
   ]
 }
