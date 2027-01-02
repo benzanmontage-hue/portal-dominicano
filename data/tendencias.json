@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-01T23:08:59.639338-04:00",
-  "hora": "23:08",
+  "updated": "2027-01-01T23:19:22.053393-04:00",
+  "hora": "23:19",
   "fecha": "01/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
+    {
+      "termino": "jazz - celtics",
+      "trafico": "100+",
+      "noticia": "Celtics look to push winning streak to 14 in visit to Jazz",
+      "enlace": "https://www.cbssports.com/nba/news/celtics-look-to-push-winning-streak-to-14-in-visit-to-jazz/",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbIIN6euv3pj6bCoc-4FQF535Ouv48WbRha6-LlK2FfLLGnh7kBxMWMdDkj2A"
+    },
     {
       "termino": "rockets - mavericks",
       "trafico": "200+",
@@ -57,9 +64,9 @@
     {
       "termino": "tigres del licey",
       "trafico": "500+",
-      "noticia": "Mike Wilner: The early results are positive for the Jays’ Vladimir Guerrero Jr. in winter ball",
-      "enlace": "https://www.thestar.com/sports/blue-jays/the-early-results-are-positive-for-the-jays-vladimir-guerrero-jr-in-winter-ball/article_1370e649-bb3b-4f8b-becf-300d040eab90.html",
-      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4P4cWgH_KDaV0GmElrp3rxE7dJgJmEH8IqDlL8lh0tqrHNVIwdLfq3uu8ybg"
+      "noticia": "What to make of Vladimir Guerrero Jr.’s winter league adjustments - The Athletic",
+      "enlace": "https://www.nytimes.com/athletic/7899855/2026/12/31/vladimir-guerrero-jr-winter-league-adjustments/",
+      "imagen": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUdXnTiCXZYPFT1biuAPMb7BI82FrO2rOyw36K2aRMlHfWROUQutJSVC4hJEI"
     },
     {
       "termino": "leeds - everton",
@@ -67,13 +74,6 @@
       "noticia": "Leeds cruise past Everton to go fourth in Premier League",
       "enlace": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
       "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM"
-    },
-    {
-      "termino": "draymond green",
-      "trafico": "200+",
-      "noticia": "Warriors Acquire 10-Time NBA All-Star   NBA Champion Anthony Davis In Trade With Wizards",
-      "enlace": "https://warriors.com/news/warriors-acquire-anthony-davis",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGUQSvav0W7ZC6d2OX4W4qdJTotWsYcGxx5MWL2vViaLrMFx8juN1lo2DGTf8"
     }
   ]
 }
