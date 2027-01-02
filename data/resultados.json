@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T20:00:53.967290-04:00",
+  "updated": "2027-01-01T20:11:14.602599-04:00",
   "fecha": "01/01/2027",
-  "hora": "20:00",
+  "hora": "20:11",
   "total_juegos": 53,
   "juegos": [
     {
@@ -67,11 +67,11 @@
       "compania": "Loteria Real",
       "juego": "Lotería Real Noche",
       "numeros": [
-        "96",
-        "76",
-        "40"
+        "52",
+        "40",
+        "13"
       ],
-      "fecha": "2026-12-31T04:00:00.000Z",
+      "fecha": "2027-01-01T04:00:00.000Z",
       "game_id": "6a97691c445bdb3562dc7f17"
     },
     {
@@ -639,11 +639,11 @@
       "compania": "Loteria Real",
       "juego": "Lotería Real Noche",
       "numeros": [
-        "96",
-        "76",
-        "40"
+        "52",
+        "40",
+        "13"
       ],
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "compania": "La Primera",

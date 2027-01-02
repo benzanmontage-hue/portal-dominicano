@@ -1,33 +1,33 @@
 {
-  "updated": "2027-01-01T20:00:56.032238-04:00",
-  "hora": "20:00",
+  "updated": "2027-01-01T20:11:17.143889-04:00",
+  "hora": "20:11",
   "fecha": "01/01/2027",
-  "fuente_updated": "Fri, 01 Jan 2027 00:02:31 +0000",
-  "dop_por_usd": 61.29,
+  "fuente_updated": "Sat, 02 Jan 2027 00:02:31 +0000",
+  "dop_por_usd": 61.31,
   "conversiones": [
     {
       "moneda": "Dólar (USD)",
       "codigo": "USD",
       "bandera": "🇺🇸",
       "a": "DOP",
-      "valor": 61.29,
-      "texto": "1 USD = 61.29 DOP"
+      "valor": 61.31,
+      "texto": "1 USD = 61.31 DOP"
     },
     {
       "moneda": "Euro (EUR)",
       "codigo": "EUR",
       "bandera": "🇪🇺",
       "a": "DOP",
-      "valor": 64.79,
-      "texto": "1 EUR = 64.79 DOP"
+      "valor": 64.75,
+      "texto": "1 EUR = 64.75 DOP"
     },
     {
       "moneda": "Dólar (USD)",
       "codigo": "USD",
       "bandera": "🇺🇸",
       "a": "EUR",
-      "valor": 0.946,
-      "texto": "1 USD = 0.946 EUR"
+      "valor": 0.947,
+      "texto": "1 USD = 0.947 EUR"
     },
     {
       "moneda": "Peso mexicano (MXN)",
