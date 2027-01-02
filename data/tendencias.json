@@ -1,17 +1,10 @@
 {
-  "updated": "2027-01-02T08:18:00.336996-04:00",
-  "hora": "08:18",
+  "updated": "2027-01-02T08:28:25.251828-04:00",
+  "hora": "08:28",
   "fecha": "02/01/2027",
   "pais": "República Dominicana",
   "total": 10,
   "tendencias": [
-    {
-      "termino": "jetblue airways",
-      "trafico": "500+",
-      "noticia": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
-      "enlace": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIbYP96Ur3HG1QcRtSJzqGOwdMkIE3kJ3Qrr-mEKXlDgSZJsnj_8RbdlGuBI"
-    },
     {
       "termino": "jazz - celtics",
       "trafico": "500+",
@@ -50,9 +43,16 @@
     {
       "termino": "iran",
       "trafico": "1000+",
-      "noticia": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
-      "enlace": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGdn4GyVW7teVomrFCDpkzPx7i2Xz1h19LDXcXXaKYxBV9X60qSlCyrp3UTjQ"
+      "noticia": "Iran war live: US and Israel reignite all-out war and Iran fires missiles across Mideast",
+      "enlace": "https://www.reuters.com/live/iran-war-live-us-israel-launch-new-wave-major-air-attacks-tehran-2027-01-02/",
+      "imagen": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrv0DGceGd5tbkrToneFDddLBf4eRZ88xMnrY54I3wXo-ishXsfi1H8nVjy0c"
+    },
+    {
+      "termino": "aeropuerto internacional de fort lauderdale-hollywood",
+      "trafico": "500+",
+      "noticia": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
+      "enlace": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
+      "imagen": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIbYP96Ur3HG1QcRtSJzqGOwdMkIE3kJ3Qrr-mEKXlDgSZJsnj_8RbdlGuBI"
     },
     {
       "termino": "wizards - spurs",
